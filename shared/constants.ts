@@ -13,7 +13,7 @@ export const ROOM_CODE_PATTERN = /^[A-HJKMNP-Z2-9]{4,6}$/;
 /** Oda bu kadar süre hareketsiz kalırsa Durable Object depolaması silinir. */
 export const ROOM_TTL_MS = 60 * 60 * 1000;
 
-export const MAX_PLAYERS_PER_ROOM = 16;
+export const MAX_PLAYERS_PER_ROOM = 20;
 export const MIN_PLAYERS_PER_TEAM = 2;
 export const PLAYER_NAME_MAX_LENGTH = 16;
 

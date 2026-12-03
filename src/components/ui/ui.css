@@ -334,3 +334,15 @@
     opacity: 0;
   }
 }
+
+/* Kalabalık odada (takımda 6+ oyuncu) otomatik sıkıştırma */
+.player-chip--compact {
+  padding: 4px 8px;
+  gap: 6px;
+  font-size: 14px;
+}
+.player-chip--compact .player-chip__avatar {
+  width: 22px;
+  height: 22px;
+  font-size: 12px;
+}

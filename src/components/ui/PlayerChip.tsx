@@ -3,10 +3,10 @@ import type { Player } from '@shared/types';
 import { Badge } from './Badge';
 import { cx } from './cx';
 
-export const PlayerChip = memo(function PlayerChip({ player, isSelf }: { player: Player; isSelf?: boolean }) {
+export const PlayerChip = memo(function PlayerChip({ player, isSelf, compact }: { player: Player; isSelf?: boolean; compact?: boolean }) {
   const initial = player.name.trim().charAt(0).toLocaleUpperCase('tr-TR') || '?';
   return (
-    <div className={cx('player-chip', !player.connected && 'player-chip--offline')}>
+    <div className={cx('player-chip', compact && 'player-chip--compact', !player.connected && 'player-chip--offline')}>
       <span className={cx('player-chip__avatar', player.team && `player-chip__avatar--${player.team}`)} aria-hidden>
         {initial}
       </span>

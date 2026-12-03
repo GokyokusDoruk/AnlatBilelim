@@ -31,7 +31,7 @@ function TeamCard({ team }: { team: TeamId }) {
       <div className="stack">
         {players.length === 0 ? <span className="muted">Henüz kimse yok</span> : null}
         {players.map((p) => (
-          <PlayerChip key={p.id} player={p} isSelf={p.id === selfId} />
+          <PlayerChip key={p.id} player={p} isSelf={p.id === selfId} compact={players.length > 6} />
         ))}
         {!inTeam ? (
           <Button variant={team === 'A' ? 'team-a' : 'team-b'} block onClick={() => sendAction({ t: 'lobby:setTeam', team })}>
@@ -87,7 +87,7 @@ function UnassignedCard() {
     <Card title="Takım seçmeyenler">
       <div className="stack">
         {players.map((p) => (
-          <PlayerChip key={p.id} player={p} isSelf={p.id === selfId} />
+          <PlayerChip key={p.id} player={p} isSelf={p.id === selfId} compact={players.length > 6} />
         ))}
       </div>
     </Card>

@@ -40,18 +40,34 @@ interface TripleCardViewProps {
   card: TripleCard;
   /** Verilirse her kelimenin sağında dokunulabilir tik kutusu çıkar (Gözlemci). */
   onTick?: (index: number) => void;
+  /** Verilirse her kelimenin yanında "İptal" çıkar (Gözlemci): sorunlu kelime yok sayılır. */
+  onCancel?: (index: number) => void;
 }
 
 /** 3 kelimelik kart. Gözlemci tik atar; Anlatıcı bilinenleri salt okunur görür. */
-export const TripleCardView = memo(function TripleCardView({ card, onTick }: TripleCardViewProps) {
+export const TripleCardView = memo(function TripleCardView({ card, onTick, onCancel }: TripleCardViewProps) {
   return (
     <div className="triple-card" key={card.words.join('|')}>
       {card.words.map((word, i) => {
         const solved = card.solved[i] === true;
+        const voided = card.voided[i] === true;
         return (
-          <div key={word} className={cx('triple-word', solved && 'triple-word--solved')} style={{ '--i': i } as CSSProperties}>
+          <div key={word} className={cx('triple-word', solved && 'triple-word--solved', voided && 'triple-word--voided')} style={{ '--i': i } as CSSProperties}>
             <span className="triple-word__text">{word}</span>
-            {onTick ? (
+            {onCancel ? (
+              <button
+                type="button"
+                className="triple-word__cancel"
+                aria-pressed={voided}
+                onClick={() => {
+                  navigator.vibrate?.(15);
+                  onCancel(i);
+                }}
+              >
+                {voided ? 'Geri al' : 'İptal'}
+              </button>
+            ) : null}
+            {onTick && !voided ? (
               <button
                 type="button"
                 className={cx('tick', solved && 'tick--on')}

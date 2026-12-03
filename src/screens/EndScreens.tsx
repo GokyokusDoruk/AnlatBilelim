@@ -1,5 +1,6 @@
 /** Tur özeti ve oyun sonu ekranları. Süsleme sadece CSS'tir (canvas / rAF yok), sızıntı riski taşımaz. */
-import { BOARD_SIZE } from '@shared/constants';
+import { useEffect, useState } from 'react';
+import { BOARD_SIZE, SUMMARY_MIN_MS } from '@shared/constants';
 import type { RoundSummary, TeamId } from '@shared/types';
 import { Button, Card, ModeTag } from '../components/ui';
 import { sendAction } from '../net/connection';
@@ -45,10 +46,43 @@ function summaryHeadline(s: RoundSummary): string {
   return `${s.stepsAdvanced} adım ilerledi`;
 }
 
+/** Özet ekranı en az SUMMARY_MIN_MS görünür; "Tamam" ondan sonra açılır. */
+function useMinWait(ms: number): boolean {
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    const t = setTimeout(() => setReady(true), ms);
+    return () => clearTimeout(t);
+  }, [ms]);
+  return ready;
+}
+
+function SummaryAck() {
+  const ready = useMinWait(SUMMARY_MIN_MS);
+  const selfId = useGameStore((x) => x.selfId);
+  const acks = useGameStore((x) => x.summaryAcks);
+  const connected = useGameStore((x) => x.players.filter((p) => p.connected).length);
+  const isHost = useIsHost();
+  const acked = selfId !== null && acks.includes(selfId);
+  return (
+    <div className="stack">
+      <Button variant="primary" size="lg" block disabled={!ready || acked} onClick={() => sendAction({ t: 'summary:ack' })}>
+        {acked ? 'Diğerleri bekleniyor…' : 'Tamam'}
+      </Button>
+      <span className="muted" style={{ textAlign: 'center' }}>
+        Herkes Tamam deyince devam edilir ({acks.length}/{connected})
+      </span>
+      {isHost ? (
+        <Button variant="ghost" onClick={() => sendAction({ t: 'summary:continue' })}>
+          Beklemeden devam (kurucu)
+        </Button>
+      ) : null}
+    </div>
+  );
+}
+
 export function SummaryView() {
   const s = useGameStore((x) => x.lastSummary);
   const positions = useGameStore((x) => x.board.positions);
-  const isHost = useIsHost();
   if (!s) return null;
   const other: TeamId = s.team === 'A' ? 'B' : 'A';
   return (
@@ -67,13 +101,7 @@ export function SummaryView() {
         </div>
         <TeamBar team={s.team} position={s.newPosition} gained={s.stepsAdvanced} />
         <TeamBar team={other} position={positions[other]} gained={0} />
-        {isHost ? (
-          <Button variant="primary" onClick={() => sendAction({ t: 'summary:continue' })}>
-            Devam
-          </Button>
-        ) : (
-          <span className="muted">Birazdan otomatik devam edecek.</span>
-        )}
+        <SummaryAck />
       </div>
     </Card>
   );

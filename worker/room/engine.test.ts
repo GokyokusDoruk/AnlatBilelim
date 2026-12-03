@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { BOARD_SIZE } from '../../shared/constants';
+import { BOARD_SIZE, SUMMARY_AUTO_MS } from '../../shared/constants';
 import { CardDeck, WORDS } from '../../shared/words';
 import type { TabuCard, TripleCard } from '../../shared/types';
 import * as e from './engine';
@@ -331,7 +331,7 @@ describe('karışık mod, kazanma ve tur geçişi', () => {
     const room = started(ctx);
     playRoundAt(room, ctx);
     e.endRound(room, ctx, false);
-    expect(room.phaseDeadline).toBe(ctx.now + 12_000);
+    expect(room.phaseDeadline).toBe(ctx.now + SUMMARY_AUTO_MS);
     expect(e.continueFromSummary(room, uid(3), ctx).ok).toBe(false); // kurucu değil
     e.onDeadline(room, { ...ctx, now: room.phaseDeadline! });
     expect(room.phase).toBe('pre_round');
@@ -472,5 +472,89 @@ describe('kukla modu', () => {
     expect(room.round!.passesUsed).toBe(2);
     expect((room.roundCard as TripleCard).solved).toEqual([false, false, false]);
     expect(e.pass(room, room.round!.narratorId, ctx).ok).toBe(false); // 1 hak, 3 kelime
+  });
+});
+
+describe('iptal (sorunlu kelime)', () => {
+  it('Anlatma: iptal kartı geçer, puan ve pass yazmaz; yalnızca Gözlemci yapabilir', () => {
+    const ctx = makeCtx();
+    const room = started(ctx);
+    playRoundAt(room, ctx);
+    const before = (room.roundCard as TabuCard).word;
+    expect(e.cancelWord(room, room.round!.narratorId, undefined, ctx).ok).toBe(false);
+    expect(e.cancelWord(room, room.round!.observerId, undefined, ctx).ok).toBe(true);
+    expect((room.roundCard as TabuCard).word).not.toBe(before);
+    expect(room.round).toMatchObject({ correct: 0, forbiddenHits: 0, passesUsed: 0 });
+  });
+
+  it('Anlatma: yasaklı kelime -1 yazar ve kartı geçer', () => {
+    const ctx = makeCtx();
+    const room = started(ctx);
+    playRoundAt(room, ctx);
+    const before = (room.roundCard as TabuCard).word;
+    e.markForbidden(room, room.round!.observerId, undefined, ctx);
+    expect(room.round!.forbiddenHits).toBe(1);
+    expect((room.roundCard as TabuCard).word).not.toBe(before);
+  });
+
+  it('üçlü kart: iptal edilen kelime pass hakkı yemez, tik atılamaz, geri alınabilir', () => {
+    const ctx = makeCtx();
+    const room = roomAtPosition(4, ctx); // 15 Kelime
+    e.startRound(room, room.round!.observerId, ctx);
+    const obs = room.round!.observerId;
+    expect(e.cancelWord(room, obs, 1, ctx).ok).toBe(true);
+    expect((room.roundCard as TripleCard).voided).toEqual([false, true, false]);
+    expect(e.markCorrect(room, obs, 1, ctx).ok).toBe(false);
+    expect(e.pass(room, room.round!.narratorId, ctx).ok).toBe(true);
+    expect(room.round!.passesUsed).toBe(2); // 3 değil, iptal edilen sayılmadı
+  });
+
+  it('üçlü kart: kalan kelimeler bilinip biri iptal edilince yeni kart gelir; tikli kelime iptalinde puan geri alınır', () => {
+    const ctx = makeCtx();
+    const room = roomAtPosition(4, ctx);
+    e.startRound(room, room.round!.observerId, ctx);
+    const obs = room.round!.observerId;
+    const first = room.roundCard as TripleCard;
+    e.markCorrect(room, obs, 0, ctx);
+    e.markCorrect(room, obs, 1, ctx);
+    expect(room.round!.correct).toBe(2);
+    e.cancelWord(room, obs, 1, ctx); // tikli kelime iptal: puan -1
+    expect(room.round!.correct).toBe(1);
+    e.cancelWord(room, obs, 2, ctx); // 0 bilindi, 1 ve 2 iptal: hepsi çözüldü/iptal -> yeni kart
+    expect((room.roundCard as TripleCard).words).not.toEqual(first.words);
+    expect((room.roundCard as TripleCard).voided).toEqual([false, false, false]);
+  });
+});
+
+describe('tur özeti: herkes Tamam deyince geç', () => {
+  function summaryRoom() {
+    const ctx = makeCtx();
+    const room = started(ctx);
+    playRoundAt(room, ctx);
+    e.endRound(room, ctx, false);
+    expect(room.phase).toBe('round_summary');
+    return { room, ctx };
+  }
+
+  it('erken basış reddedilir, herkes basınca sıradaki tura geçilir', () => {
+    const { room, ctx } = summaryRoom();
+    expect(e.ackSummary(room, uid(1), { ...ctx, now: ctx.now + 500 }).ok).toBe(false);
+    const later = { ...ctx, now: ctx.now + 2500 };
+    for (const i of [1, 2, 3]) {
+      expect(e.ackSummary(room, uid(i), later).ok).toBe(true);
+      expect(room.phase).toBe('round_summary');
+    }
+    e.ackSummary(room, uid(4), later);
+    expect(room.phase).not.toBe('round_summary');
+    expect(room.summaryAcks).toEqual([]);
+  });
+
+  it('bağlantısı kopan oyuncu beklemeyi tıkamaz', () => {
+    const { room, ctx } = summaryRoom();
+    const later = { ...ctx, now: ctx.now + 2500 };
+    for (const i of [1, 2, 3]) e.ackSummary(room, uid(i), later);
+    room.players.find((p) => p.id === uid(4))!.connected = false;
+    e.onRosterChanged(room, later);
+    expect(room.phase).not.toBe('round_summary');
   });
 });

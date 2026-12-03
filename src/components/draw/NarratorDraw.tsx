@@ -154,7 +154,7 @@ function NarratorDrawInner({ round, card }: { round: RoundPublicState; card: Tri
     <div className="stack">
       <div className="draw-words">
         {card.words.map((w, i) => (
-          <div key={w} className={cx('draw-word', card.solved[i] && 'draw-word--solved')}>
+          <div key={w} className={cx('draw-word', card.solved[i] && 'draw-word--solved', card.voided[i] && 'draw-word--voided')}>
             {w}
           </div>
         ))}

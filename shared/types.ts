@@ -60,6 +60,8 @@ export interface TripleCard {
   readonly words: readonly [string, string, string];
   /** words ile aynı index: gözlemcinin attığı tikler. */
   readonly solved: readonly [boolean, boolean, boolean];
+  /** Gözlemcinin iptal ettiği (sorunlu) kelimeler: yok sayılır, pass hakkı yemez, puan yazmaz. */
+  readonly voided: readonly [boolean, boolean, boolean];
 }
 
 export type Card = TabuCard | TripleCard;
@@ -129,4 +131,6 @@ export interface RoomSnapshot {
   readonly winner: TeamId | null;
   /** Karışık basamakta çarkın sonucu ve animasyon başlangıcı (senkron rulet, Task 4). */
   readonly roulette: { readonly result: GameMode; readonly startedAt: number; readonly seed: number } | null;
+  /** Tur özetinde "Tamam" diyen oyuncular; bağlı herkes basınca sıradaki tura geçilir. */
+  readonly summaryAcks: readonly string[];
 }

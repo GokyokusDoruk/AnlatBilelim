@@ -6,7 +6,7 @@ import { TabuCardView } from '../../components/game/WordCard';
 import { Spinner } from '../../components/ui';
 import { sendAction } from '../../net/connection';
 import { useGameStore } from '../../store/gameStore';
-import { ListenerView, PassLine, RoundShell } from './parts';
+import { ListenerBig, ListenerView, PassLine, RoundShell } from './parts';
 
 /** Anlatma modu (60 sn): 1 kelime + 6 yasaklı, 3 pass. */
 export function AnlatmaRound({ round, role }: { round: RoundPublicState; role: Role }) {
@@ -14,8 +14,8 @@ export function AnlatmaRound({ round, role }: { round: RoundPublicState; role: R
 
   if (role === 'listener') {
     return (
-      <RoundShell round={round} role={role}>
-        <ListenerView round={round} />
+      <RoundShell round={round} role={role} hideTimer>
+        <ListenerBig round={round} />
       </RoundShell>
     );
   }
@@ -32,7 +32,7 @@ export function AnlatmaRound({ round, role }: { round: RoundPublicState; role: R
   return (
     <RoundShell round={round} role={role}>
       {card ? (
-        <TabuCardView card={card} onToggle={role === 'observer' ? (index) => sendAction({ t: 'round:forbidden', index }) : undefined} />
+        <TabuCardView card={card} onToggle={role === 'observer' ? () => sendAction({ t: 'round:forbidden' }) : undefined} />
       ) : <Spinner label="Kart yükleniyor" />}
       {role === 'narrator' ? <NarratorControls round={round} card={card} /> : <ObserverControls round={round} card={card} />}
     </RoundShell>
@@ -62,7 +62,6 @@ function NarratorControls({ round, card }: { round: RoundPublicState; card: Tabu
 
 /** `readOnly`: Gözlemci'nin takım arkadaşı butonları görür ama basamaz (skor zaten Dinleyici bölümünde). */
 function ObserverControls({ round, card, readOnly = false }: { round: RoundPublicState; card: TabuCard | null; readOnly?: boolean }) {
-  const burned = card?.hit.some(Boolean) === true;
   return (
     <>
       <div className="round__actions round__actions--two">
@@ -70,9 +69,12 @@ function ObserverControls({ round, card, readOnly = false }: { round: RoundPubli
           Doğru Bilindi (+1)
         </ActionButton>
         <ActionButton variant="danger" size="lg" disabled={readOnly} onClick={() => sendAction({ t: 'round:forbidden' })}>
-          {burned ? 'Kart Yandı, Sonraki' : 'Yasaklı Kelime (−1)'}
+          Yasaklı Kelime (−1)
         </ActionButton>
       </div>
+      <ActionButton variant="default" disabled={readOnly || !card} onClick={() => sendAction({ t: 'round:cancel' })}>
+        İptal (kelimede sorun var, geç)
+      </ActionButton>
       <div className="row" style={{ justifyContent: 'space-between' }}>
         {readOnly ? <span className="muted" style={{ fontSize: 13 }}>Butonları yalnızca Gözlemci kullanır</span> : <ScorePill label="Tur skoru" value={round.correct - round.forbiddenHits} />}
         <PassLine round={round} />

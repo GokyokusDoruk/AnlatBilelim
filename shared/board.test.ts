@@ -3,7 +3,7 @@ import { ALL_MODES, advance, canPass, passCost, passesLeft, stepKind } from './b
 import type { TabuCard, TripleCard } from './types';
 
 const tabu: TabuCard = { kind: 'tabu', word: 'x', forbidden: ['a', 'b', 'c', 'd', 'e', 'f'], hit: [false, false, false, false, false, false] };
-const triple = (solved: [boolean, boolean, boolean]): TripleCard => ({ kind: 'triple', words: ['a', 'b', 'c'], solved });
+const triple = (solved: [boolean, boolean, boolean], voided: [boolean, boolean, boolean] = [false, false, false]): TripleCard => ({ kind: 'triple', words: ['a', 'b', 'c'], solved, voided });
 
 describe('tahta kuralları', () => {
   it('sabit modlu basamaklar ve geri kalan karışık', () => {
@@ -28,6 +28,7 @@ describe('tahta kuralları', () => {
     expect(passCost(tabu)).toBe(1);
     expect(passCost(triple([false, false, false]))).toBe(3);
     expect(passCost(triple([true, false, false]))).toBe(2);
+    expect(passCost(triple([true, false, false], [false, true, false]))).toBe(1); // iptal edilen sayılmaz
   });
 
   it('kalan hak maliyetten azsa pass kapalı', () => {

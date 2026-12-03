@@ -4,7 +4,10 @@
   gap: var(--space-4);
   padding-top: var(--space-2);
 }
+/* Sağ üstteki sabit sayaç içeriği örtmesin */
 .round__role {
+  min-height: 52px;
+  padding-right: 96px;
   display: flex;
   align-items: center;
   gap: var(--space-2);
@@ -310,3 +313,88 @@
   }
 }
 
+
+/* ---------- Dinleyici ekranı: kocaman sayaç + altında sayılar ---------- */
+.big-timer {
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 1;
+  font-size: clamp(96px, 36vw, 200px);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+.big-timer--warn {
+  color: var(--warning, #ffb020);
+}
+.big-timer--critical {
+  color: var(--danger);
+  animation: timer-pulse 1s steps(2, start) infinite;
+}
+.big-stats {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-5);
+}
+.big-stat {
+  text-align: center;
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 1;
+}
+.big-stat__value {
+  display: block;
+  font-variant-numeric: tabular-nums;
+  color: var(--success);
+}
+.big-stat__label {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--font-body, inherit);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+/* Sayaç boyutunun 1/3'ü ve 1/2'si */
+.big-stat--third .big-stat__value {
+  font-size: clamp(32px, 12vw, 67px);
+}
+.big-stat--half .big-stat__value {
+  font-size: clamp(48px, 18vw, 100px);
+}
+.big-stat--low .big-stat__value {
+  color: var(--danger);
+}
+.listener__headline--small {
+  font-size: clamp(16px, 4.5vw, 20px);
+  color: var(--text-muted);
+}
+
+/* Gözlemci: kelimeyi iptal et */
+.triple-word__cancel {
+  all: unset;
+  flex: none;
+  cursor: pointer;
+  font-family: var(--font-body, inherit);
+  font-size: 13px;
+  font-weight: 800;
+  color: #8a1f1f;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: 2px solid rgba(138, 31, 31, 0.35);
+}
+.triple-word__cancel:active {
+  transform: scale(0.95);
+}
+.triple-word--voided {
+  background: #d8d8d8;
+  opacity: 0.6;
+}
+.triple-word--voided .triple-word__text {
+  text-decoration: line-through;
+}
+.draw-word--voided {
+  opacity: 0.4;
+  text-decoration: line-through;
+}

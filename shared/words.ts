@@ -87,6 +87,7 @@ export class CardDeck {
       kind: 'triple',
       words: [list[bag.next()]!, list[bag.next()]!, list[bag.next()]!],
       solved: [false, false, false],
+      voided: [false, false, false],
     };
   }
 }

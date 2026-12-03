@@ -35,10 +35,15 @@ export const useMyRole = (): Role | null =>
 export const usePlayerName = (id: string | null | undefined): string =>
   useGameStore((s) => (id ? (s.players.find((p) => p.id === id)?.name ?? '') : ''));
 
-/** Anlatıcı/Gözlemci tur sırasında yalnızca kartına odaklanır; tahta ve skor gizlenir. */
+/**
+ * Tur sırasında Anlatıcı, Gözlemci ve Dinleyici yalnızca kendi ekranına odaklanır (kart / sayaç / çizim);
+ * tahta ve skor gizlenir. Gözlemci takımı tahtayı görmeye devam eder.
+ */
 export const useFocusMode = (): boolean =>
   useGameStore((s) => {
     const r = s.round;
     if (s.phase !== 'round' || !r || !s.selfId) return false;
-    return r.narratorId === s.selfId || r.observerId === s.selfId;
+    if (r.narratorId === s.selfId || r.observerId === s.selfId) return true;
+    const me = s.players.find((p) => p.id === s.selfId);
+    return me !== undefined && me.team === r.team; // anlatan takımın Dinleyicileri
   });

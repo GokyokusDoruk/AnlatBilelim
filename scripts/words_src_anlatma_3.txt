@@ -845,3 +845,253 @@ Sıla|şarkıcı, Sarı Sarı, pop, kadın, Aşkın Olayım, Gazi
 Teoman|rock, şarkıcı, Paramparça, Mavi Gelecek, İstanbul, Kapak
 Mor ve Ötesi|rock, grup, Bir Derdim Var, Deli, Harun, Eurovision
 Duman|rock, grup, Kağıt Ev, Helal Olsun, Kürşat, İstanbul
+Döviz|dolar, kur, para, banka, Euro, çevirmek
+Hisse Senedi|borsa, yatırım, şirket, ortak, kâr, pay
+Emlak|ev, satış, arsa, kira, danışman, tapu
+Birleşmiş Milletler|BM, New York, ülkeler, barış, kurum, genel kurul
+NATO|ittifak, askeri, ülkeler, savunma, Brüksel, anlaşma
+Altın Küre|ödül, film, dizi, Hollywood, tören, heykel
+Cannes|film, festival, Fransa, Palme d'Or, kırmızı halı, sinema
+Viyana|Avusturya, müzik, kahve, başkent, şehir, vals
+Prag|Çekya, köprü, şehir, bira, başkent, saat
+Amsterdam|Hollanda, kanal, bisiklet, lale, şehir, başkent
+Kahire|Mısır, Nil, piramit, başkent, şehir, kalabalık
+Sidney|Avustralya, opera, köprü, şehir, kanguru, liman
+Rio|Brezilya, karnaval, plaj, şehir, kurtarıcı İsa, futbol
+Grand Canyon|Amerika, kanyon, Arizona, doğa, vadi, turist
+Amazon|nehir, orman, Brezilya, yağmur ormanı, yeşil, akciğer
+Yanardağ|lav, patlama, dağ, magma, kül, volkan
+Nükleer|enerji, santral, atom, bomba, radyasyon, uranyum
+Akü|araba, pil, şarj, elektrik, kutup, enerji
+Jeneratör|elektrik, yakıt, kesinti, motor, enerji, gürültü
+Yapay Zeka|robot, bilgisayar, öğrenmek, ChatGPT, algoritma, veri
+Kodlamak|bilgisayar, program, yazılımcı, satır, dil, geliştirmek
+Siber Saldırı|hacker, bilgisayar, sistem, veri, virüs, güvenlik
+Hacker|bilgisayar, sızmak, şifre, siber, korsan, kod
+Elektrikli Araba|şarj, motor, Tesla, çevre, pil, sessiz
+Jeff Bezos|Amazon, milyarder, kurucu, uzay, zengin, kitap
+Microsoft|Windows, Bill Gates, Office, yazılım, şirket, bilgisayar
+Samsung|telefon, Kore, elektronik, Galaxy, televizyon, şirket
+Toyota|araba, Japon, otomobil, marka, hibrit, Corolla
+Mercedes|araba, Alman, yıldız, lüks, otomobil, marka
+Ferrari|araba, İtalyan, kırmızı, hız, lüks, Formula
+Nike|spor, ayakkabı, tik, marka, Amerikan, logo
+Adidas|spor, ayakkabı, üç çizgi, marka, Alman, forma
+Coca Cola|içecek, kırmızı, gazlı, Amerikan, şişe, marka
+IKEA|mobilya, İsveç, mavi sarı, katalog, köfte, montaj
+Disneyland|çizgi film, park, Mickey, tatil, çocuk, eğlence
+The Beatles|grup, Liverpool, İngiliz, rock, John Lennon, Yesterday
+Madonna|pop, şarkıcı, Amerikan, ünlü, sahne, kraliçe
+Cristiano Ronaldo|futbol, Portekiz, forma, gol, CR7, Real Madrid
+Sefiller|roman, Victor Hugo, Fransız, Jean Valjean, kitap, yoksul
+Suç ve Ceza|roman, Dostoyevski, Rus, katil, kitap, vicdan
+Küçük Prens|roman, gül, çocuk, uzay, Fransız, tilki
+Harry Potter ve Felsefe Taşı|kitap, büyücü, film, Hogwarts, Rowling, ilk
+Matrix|film, hap, gerçek, Neo, bilgisayar, kırmızı
+Yıldız Savaşları|film, uzay, kılıç, Darth Vader, Jedi, galaksi
+Terminatör|film, robot, Arnold, gelecek, geri dönmek, makine
+Rocky|film, boks, merdiven, Stallone, ring, Amerikan
+Forrest Gump|film, koşmak, Tom Hanks, çikolata, bank, Amerikan
+Esaretin Bedeli|film, hapishane, kaçmak, Andy, kütüphane, kitap
+Baba Filmi|mafya, Marlon Brando, film, aile, Corleone, Sicilya
+Thanos|kötü, Marvel, eldiven, taş, Avengers, mor
+Iron Man|Marvel, zırh, Tony Stark, kahraman, demir, uçmak
+Wonder Woman|kahraman, kadın, Amazon, DC, ip, kalkan
+Truva Filmi|savaş, Brad Pitt, Aşil, film, at, antik
+Breaking Bad|dizi, Walter White, uyuşturucu, kimya, Amerikan, öğretmen
+Tarkan Tevetoğlu|şarkıcı, Türk, megastar, Şımarık, pop, albüm
+Kürk Mantolu Madonna|roman, Sabahattin Ali, aşk, Berlin, kitap, Raif
+Çalıkuşu|roman, Reşat Nuri, Türk, Feride, kitap, dizi
+23 Nisan|çocuk, bayram, Meclis, kutlama, Ankara, Atatürk
+Ramazan Bayramı|şeker, el öpmek, ziyaret, tatil, Müslüman, oruç
+Kandil|gece, Müslüman, simit, dua, mübarek, camii
+Noel|Aralık, çam, Hristiyan, hediye, Noel Baba, kutlama
+Anneler Günü|Mayıs, anne, hediye, çiçek, kutlama, sevgi
+Babalar Günü|Haziran, baba, hediye, kravat, kutlama, sevgi
+Öğretmenler Günü|24 Kasım, öğretmen, hediye, çiçek, kutlama, okul
+Üniversite|kampüs, öğrenci, profesör, fakülte, sınav, mezun
+Erasmus|değişim, öğrenci, Avrupa, üniversite, burs, yurt dışı
+YKS|sınav, üniversite, Türk, öğrenci, test, puan
+Dershane|sınav, ders, öğrenci, ek, kurs, test
+Karne Hediyesi|okul, çocuk, hediye, not, zayıf, aile
+Piyasa|alışveriş, ticaret, fiyat, ekonomi, çarşı, mal
+Olta|balık, tutmak, iğne, ip, yem, göl
+Donald Duck|ördek, Disney, çizgi film, denizci, kızgın, ses
+Sevimli Dostlar|çizgi film, hayvan, Türk, çocuk, orman, hikaye
+Paw Patrol|köpek, çizgi film, kurtarma, çocuk, yavru, görev
+Dora|çizgi film, kız, harita, maymun, İspanyolca, macera
+Barney|mor, dinozor, çocuk, dizi, şarkı, Amerikan
+Teletubbies|renkli, çocuk, dizi, anten, bebek, tepeler
+Susam Sokağı|çocuk, kukla, dizi, Elmo, sokak, eğitim
+Tweety|sarı, kuş, çizgi film, kafes, kedi, Sylvester
+Snoopy|köpek, çizgi film, Charlie, beyaz, uçak, kulübe
+Charlie Brown|çocuk, çizgi film, Snoopy, kel, Amerikan, mahalle
+Asterix|Galya, çizgi roman, Fransız, bıyık, Obelix, kahraman
+Obelix|menhir, çizgi roman, şişman, Galya, Asterix, domuz
+Lucky Luke|kovboy, çizgi roman, hızlı, Dalton, at, Batı
+Dalton|kovboy, çizgi roman, kardeşler, hırsız, Lucky Luke, boy
+Smurf|mavi, küçük, mantar, ev, çizgi film, Belçika
+Gargamel|kötü, sihirbaz, Şirinler, kedi, çizgi film, Azrael
+Rick and Morty|çizgi film, bilim, bilim adamı, torun, portal, uzay
+Homer Simpson|baba, sarı, çizgi film, donut, nükleer, ahmak
+Bart|çizgi film, sarı, kaykay, yaramaz, Simpson, oğlan
+Family Guy|çizgi film, Peter, köpek, aile, komik, bebek
+South Park|çizgi film, dört çocuk, kaba, komik, kar, Kenny
+Futurama|çizgi film, gelecek, robot, Fry, uzay, komik
+Aquaman|su, DC, kahraman, deniz, Atlantis, çatal
+Flash|hızlı, DC, kahraman, kırmızı, şimşek, koşmak
+Green Lantern|yeşil, yüzük, DC, kahraman, uzay, fener
+Superman|pelerin, uçmak, kahraman, kırmızı, S, Kryptonlu
+Supergirl|pelerin, uçmak, kahraman, kız, DC, güç
+Catwoman|kedi, maske, kadın, hırsız, Batman, DC
+Deadpool|kırmızı, maske, kahraman, komik, Marvel, katana
+Wolverine|pençe, Marvel, X-Men, kahraman, kıl, iyileşmek
+Magneto|manyetik, Marvel, X-Men, kötü, kask, metal
+Professor X|tekerlekli sandalye, Marvel, X-Men, zihin, kel, okul
+Black Panther|Wakanda, Marvel, kahraman, kedi, siyah, Afrika
+Captain America|kalkan, Marvel, kahraman, Amerikan, süper asker, bayrak
+Black Widow|casus, Marvel, Natasha, kadın, kahraman, Avengers
+Hawkeye|ok, Marvel, nişancı, Avengers, yay, kahraman
+Doctor Strange|büyücü, Marvel, pelerin, kahraman, büyü, boyut
+Ant-Man|küçük, Marvel, karınca, kahraman, hap, böcek
+Groot|ağaç, Marvel, ben Groot'um, dal, Galaksinin Koruyucuları, dev
+Rocket|rakun, Marvel, silah, Groot, Galaksinin Koruyucuları, uzay
+Loki|Marvel, Thor, kardeş, hile, tanrı, kötü
+Venom|siyah, Marvel, dil, Örümcek Adam, kötü, canavar
+Anadolu Hisarı|İstanbul, Boğaz, kale, Osmanlı, Asya, Rumeli
+Çırağan|İstanbul, saray, otel, Boğaz, Beşiktaş, lüks
+Arnavutköy|İstanbul, Boğaz, ahşap ev, balık, sahil, semt
+Moda|İstanbul, Kadıköy, sahil, dondurma, semt, çay bahçesi
+Üsküdar|İstanbul, Asya, Kız Kulesi, vapur, semt, Altunizade
+Taksim|İstanbul, meydan, Cumhuriyet Anıtı, İstiklal, kalabalık, miting
+İstiklal Caddesi|İstanbul, nostaljik, tramvay, Taksim, yürüyüş, mağaza
+Nişantaşı|İstanbul, lüks, mağaza, moda, semt, kafe
+Bağdat Caddesi|İstanbul, Asya, alışveriş, moda, lüks, mağaza
+Eminönü|İstanbul, vapur, Mısır Çarşısı, köprü, balık ekmek, iskele
+Karaköy|İstanbul, Galata, kafe, vapur, liman, semt
+Balat|İstanbul, renkli, ev, antika, Haliç, semt
+Eyüp|İstanbul, Haliç, sultan, cami, türbe, Pierre Loti
+Pierre Loti|İstanbul, tepe, Haliç, kafe, manzara, Eyüp
+Çamlıca|İstanbul, tepe, cami, Asya, manzara, kule
+Emirgan|İstanbul, lale, park, Boğaz, bahar, festival
+Belgrad Ormanı|İstanbul, orman, koşu, piknik, yeşil, doğa
+Adalar|İstanbul, Marmara, Büyükada, vapur, phaeton, tatil
+Büyükada|İstanbul, ada, phaeton, Marmara, tatil, bisiklet
+Heybeliada|İstanbul, ada, Marmara, tatil, deniz, okul
+Şile|İstanbul, Karadeniz, bez, fener, plaj, sahil
+Kilyos|İstanbul, plaj, Karadeniz, yaz, sahil, deniz
+Polonezköy|İstanbul, köy, orman, Polonya, piknik, doğa
+Sarıyer|İstanbul, Boğaz, balık, semt, Karadeniz, orman
+Maltepe|İstanbul, Asya, sahil, semt, miting, park
+Pendik|İstanbul, Asya, havaalanı, sahil, semt, liman
+Metrobüs|İstanbul, yol, kalabalık, ayrı şerit, otobüs, köprü
+Haliç|İstanbul, körfez, Eyüp, Galata, deniz, tarihi
+Galata Köprüsü|İstanbul, Haliç, balıkçı, olta, tramvay, yemek
+Osmangazi Köprüsü|Kocaeli, Yalova, Marmara, asma, İzmit, otoyol
+Çanakkale Köprüsü|Boğaz, 1915, dünyanın en uzun, asma, Lapseki, otoyol
+Eğirdir|Isparta, göl, elma, Akdeniz, tatil, ada
+Beyşehir|Konya, göl, Isparta, tatlı su, Eşrefoğlu, ada
+İznik|Bursa, göl, çini, Roma, zeytin, tarihi
+Manyas|Balıkesir, göl, kuş, Marmara, bataklık, kuş cenneti
+Kızılırmak|nehir, Karadeniz, Sivas, Samsun, uzun, kırmızı
+Sakarya Nehri|nehir, Karadeniz, Eskişehir, meydan muharebesi, uzun, Adapazarı
+Fırat|nehir, Mezopotamya, Irak, Suriye, uzun, Doğu
+Dicle|nehir, Diyarbakır, Mezopotamya, Irak, Hasankeyf, Doğu
+Meriç|nehir, Edirne, Yunan, Trakya, sınır, uzun
+Çoruh|nehir, Artvin, rafting, baraj, Karadeniz, Doğu
+Menderes|nehir, Ege, kıvrılmak, Aydın, Denizli, harita
+Ceyhan|nehir, Adana, Akdeniz, petrol, Kahramanmaraş, ova
+Seyhan|nehir, Adana, baraj, ova, Akdeniz, köprü
+Gediz|nehir, Manisa, Ege, İzmir, Kütahya, ova
+Munzur|nehir, Tunceli, dağ, vadi, Dersim, saf
+Kaçkar|dağ, Rize, Karadeniz, yayla, tırmanış, zirve
+Erciyes|dağ, Kayseri, kayak, volkan, kar, İç Anadolu
+Süphan|dağ, Van, volkan, Doğu, kar, zirve
+Kaz Dağları|Çanakkale, oksijen, doğa, ağaç, zeytin, Edremit
+Olympos Dağı|Yunan, tanrı, Zeus, mitoloji, yüksek, Yunanistan
+Toros|dağ, Akdeniz, yayla, sıra, kar, yörük
+Kızılcahamam|Ankara, orman, kaplıca, piknik, Soğuksu, doğa
+Beypazarı|Ankara, havuç, tarihi, ev, tatlı, maden suyu
+Mudurnu|Bolu, ahşap, ev, tarih, köfte, Roma
+Göynük|Bolu, ev, tarihi, Osmanlı, ahşap, şirin
+Yedigöller|Bolu, göl, orman, doğa, sonbahar, milli park
+Saklıkent|Muğla, kanyon, serin, Fethiye, buz gibi, yürümek
+Dalyan|Muğla, nehir, Kaunos, kaplumbağa, çamur, kral
+Kaunos|Muğla, antik, Dalyan, kaya mezar, kral, tiyatro
+Köyceğiz|Muğla, göl, sığla, Dalyan, yeşil, Ortaca
+Akyaka|Muğla, Gökova, rüzgar, sörf, ev, tatil
+Gökova|Muğla, körfez, tekne, koy, deniz, tatil
+Ürgüp|Nevşehir, Kapadokya, şarap, otel, tüf, mağara
+Uçhisar|Nevşehir, Kapadokya, kale, kaya, balon, manzara
+Avanos|Nevşehir, çömlek, Kızılırmak, testi, Kapadokya, usta
+Derinkuyu|Nevşehir, yeraltı şehri, Kapadokya, tünel, derin, saklanmak
+Kaymaklı|Nevşehir, yeraltı şehri, Kapadokya, tünel, dar, Hristiyan
+Frig Vadisi|Eskişehir, kaya, Midas, antik, Afyon, vadi
+Midas|kral, altın, dokunmak, Frig, eşek kulağı, efsane
+Gelibolu Yarımadası|Çanakkale, 1915, savaş, şehit, Anzak, milli park
+Eceabat|Çanakkale, feribot, Gelibolu, Boğaz, 1915, ilçe
+Gökçeada|ada, Ege, İmroz, rüzgar, tatil, Rum
+Bozburun|Muğla, yarımada, koy, tekne, sünger, Marmaris
+Kekova|Antalya, batık şehir, tekne, Demre, deniz, Simena
+Simena|Antalya, Kekova, kale, kaya mezar, deniz, Kaleköy
+Myra|Antalya, Noel Baba, antik, Demre, kaya mezar, tiyatro
+Patara|Antalya, plaj, kaplumbağa, antik, kum, Likya
+Tlos|Antalya, antik, Likya, kaya mezar, kale, Fethiye
+Letoon|Antalya, antik, Likya, UNESCO, tapınak, Xanthos
+Xanthos|Antalya, antik, Likya, UNESCO, anıt, mezar
+Sagalassos|Burdur, antik, dağ, Roma, çeşme, kazı
+Side|Antalya, antik, Apollon, tapınak, plaj, Manavgat
+Perge|Antalya, antik, stadyum, Roma, kapı, sütun
+Phaselis|Antalya, antik, koy, liman, çam, Kemer
+Termessos|Antalya, antik, dağ, Roma, kaya, Büyük İskender
+Arykanda|Antalya, antik, Likya, tiyatro, dağ, ören
+Priene|Aydın, antik, Atina, Menderes, tapınak, ızgara
+Miletos|Aydın, antik, Tales, tiyatro, Ege, liman
+Didyma|Aydın, antik, Apollon, tapınak, Medusa, Didim
+Assos|Çanakkale, antik, Aristo, liman, Behramkale, taş
+Kyzikos|Balıkesir, antik, Erdek, liman, Marmara, kazı
+Pergamon|İzmir, antik, Bergama, Akropolis, Asklepion, kütüphane
+Barış Akarsu|şarkıcı, Türk, trafik kazası, sahne, rock, Hayat
+Erkin Koray|şarkıcı, Türk, rock, gitar, Anadolu, Cemalım
+Selda Bağcan|şarkıcı, Türk, halk, Anadolu rock, protesto, kadın
+Fikret Kızılok|şarkıcı, Türk, Zaman Zaman, gitar, besteci, söz
+Kayahan|şarkıcı, Türk, bestekar, pop, Pop Star, erkek
+Simge|şarkıcı, Türk, pop, Miş Miş, kadın, sahne
+Işın Karaca|şarkıcı, Türk, kadın, pop, sahne, ünlü
+Aleyna Tilki|şarkıcı, Türk, genç, pop, sahne, kadın
+Haluk Levent|şarkıcı, Türk, rock, AHBAP, konser, yardım
+Ferdi Tayfur|şarkıcı, Türk, arabesk, Ferdi Baba, film, sahne
+Bergen|şarkıcı, Türk, arabesk, Adana, kadın, albüm
+Juventus|futbol, İtalya, Torino, siyah beyaz, takım, yaşlı hanım
+Milan|futbol, İtalya, kırmızı siyah, takım, San Siro, Rossoneri
+İnter|futbol, İtalya, mavi siyah, takım, Milano, derbi
+Lazio|futbol, İtalya, Roma, takım, mavi, kartal
+Real Madrid|futbol, İspanya, beyaz, takım, Bernabeu, Şampiyonlar Ligi
+Sevilla|futbol, İspanya, takım, Avrupa Ligi, Endülüs, şehir
+Valencia|futbol, İspanya, takım, portakal, şehir, yarasa
+Bayern Münih|futbol, Almanya, kırmızı, takım, Bundesliga, şampiyon
+Dortmund|futbol, Almanya, sarı siyah, takım, tribün, Borussia
+Liverpool|futbol, İngiltere, kırmızı, takım, Anfield, Beatles
+Manchester United|futbol, İngiltere, kırmızı, takım, Old Trafford, şeytan
+Manchester City|futbol, İngiltere, açık mavi, takım, Guardiola, petrol
+Chelsea|futbol, İngiltere, mavi, takım, Londra, Abramovich
+Arsenal|futbol, İngiltere, kırmızı beyaz, Londra, top, takım
+Tottenham|futbol, İngiltere, Londra, beyaz, horoz, takım
+Celtic|futbol, İskoçya, yeşil beyaz, takım, Glasgow, Rangers
+Ajax|futbol, Hollanda, Amsterdam, takım, kırmızı beyaz, Cruyff
+Benfica|futbol, Portekiz, Lizbon, kırmızı, kartal, takım
+Porto|futbol, Portekiz, mavi beyaz, ejderha, takım, Mourinho
+Marsilya|futbol, Fransa, Akdeniz, takım, Vélodrome, liman
+Lyon|futbol, Fransa, takım, kadınlar, Aulas, şehir
+Zenit|futbol, Rusya, takım, mavi, Petersburg, şehir
+Konyaspor|futbol, Konya, takım, yeşil beyaz, Kayseri, Anadolu
+Antalyaspor|futbol, Antalya, takım, kırmızı beyaz, Akdeniz, Bozdağ
+Sivasspor|futbol, Sivas, takım, kırmızı beyaz, Anadolu, Yiğido
+Kasımpaşa|futbol, İstanbul, takım, lacivert, mahalle, Recep Tayyip
+Bursaspor|futbol, Bursa, takım, yeşil beyaz, timsah, Anadolu
+Göztepe|futbol, İzmir, takım, sarı kırmızı, Kordon, derbi
+Karşıyaka|futbol, İzmir, takım, kırmızı yeşil, basketbol, Bostanlı
+Altay|futbol, İzmir, takım, siyah beyaz, Alsancak, eski
+Adanaspor|futbol, Adana, takım, turuncu, Çukurova, Demirspor
+Eskişehirspor|futbol, Eskişehir, takım, kırmızı siyah, Porsuk, Anadolu
+Kayserispor|futbol, Kayseri, takım, sarı kırmızı, Anadolu, Erciyes

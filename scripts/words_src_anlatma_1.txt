@@ -858,3 +858,253 @@ Dursun Özbek|başkan, Galatasaray, kulüp, iş insanı, futbol, seçim
 Kadıköy|İstanbul, vapur, Asya, boğa, mahalle, Moda
 Beşiktaş Çarşı|taraftar, grup, Kartal, siyah beyaz, Barış Manço, tribün
 Şeker Bayramı|bayram, harçlık, Ramazan, lokum, ziyaret, tatlı
+Boya Kalemi|renk, çizmek, resim, kutu, çocuk, kırmızı
+Suluboya|resim, fırça, renk, su, palet, kağıt
+Öğrenci|okul, sınıf, ders, sınav, çanta, defter
+Koli|paket, kargo, taşınmak, karton, bant, kutu
+Çivi|çekiç, duvar, çakmak, demir, tahta, asmak
+Bahçe|çiçek, ağaç, çim, ev, sulamak, bitki
+Mandalina|meyve, turuncu, kış, soymak, dilim, küçük
+Kahvaltı|sabah, yumurta, çay, peynir, zeytin, sofra
+Kola|gazlı, şişe, siyah, soğuk, içecek, buz
+Pamuk|şeker, beyaz, tarla, kumaş, bulut, yumuşak
+Kulak|duymak, küpe, ses, kepçe, yan, işitmek
+Ağız|dil, diş, konuşmak, yemek, dudak, açmak
+Puzzle|parça, birleştirmek, resim, yapboz, kutu, zeka
+Parka|çocuk, bank, oyun, salıncak, yeşil, gezmek
+Şarkı|söylemek, sözler, müzik, melodi, albüm, şarkıcı
+Van|kedi, göl, kahvaltı, şehir, Doğu, Akdamar
+Piramit|Mısır, firavun, üçgen, çöl, tarihi, mumya
+Mısır Ülkesi|piramit, Nil, Kahire, Afrika, firavun, ülke
+Tom Hanks|aktör, Forrest Gump, Amerikalı, film, Oscar, ünlü
+Hogwarts|büyü, okul, Harry Potter, İngiltere, yatılı, değnek
+Elsa|buz, kar, prenses, Frozen, kraliçe, güç
+Nemo|balık, turuncu, çizgi film, deniz, kaybolmak, baba
+Simba|aslan, Aslan Kral, çizgi film, Afrika, yavru, kral
+Mickey|fare, Disney, kulak, çizgi, ünlü, Minnie
+Heidi Kız|dağ, İsviçre, çizgi film, keçi, dede, hikaye
+Gökdoğan|kuş, yırtıcı, av, pençe, gökyüzü, şahin
+Atmaca|kuş, yırtıcı, av, pençe, küçük, çevik
+Şahin|kuş, yırtıcı, av, pençe, avcılık, keskin
+Akbaba|kuş, leş, yırtıcı, kel, geniş kanat, çöl
+Pelikan|kuş, gaga, balık, torba, göl, büyük
+Albatros|kuş, okyanus, geniş kanat, deniz, uçmak, büyük
+Karabatak|deniz, kuş, dalmak, balık, siyah, kıyı
+Tukan|kuş, gaga, turuncu, tropik, renkli, büyük
+Sülün|kuş, tüy, av, uzun kuyruk, parlak, orman
+Keklik|kuş, av, dağ, ötmek, kırmızı, ayak
+Bıldırcın|kuş, yumurta, küçük, benekli, av, kafes
+Kuğu|kuş, göl, beyaz, zarif, boyun, yüzmek
+Turna|kuş, göç, uzun bacak, uçmak, çığlık, V
+Saka|kuş, kafes, ötmek, sarı, küçük, evcil
+Bülbül|kuş, şarkı, gül, ötmek, gece, sesi
+Karatavuk|kuş, siyah, ötmek, sarı gaga, bahçe, küçük
+Serçe|kuş, küçük, çatı, kırıntı, cıvıl, minik
+Kumru|kuş, gri, gu gu, çatı, sevimli, sesi
+Ağaçkakan|kuş, gaga, kütük, delmek, vurmak, orman
+Hüthüt|kuş, ibik, Süleyman, tüy, haber, uzun gaga
+Kolibri|kuş, minik, nektar, kanat, çiçek, hızlı
+Devekuşu|kuş, büyük, koşmak, Afrika, uçamaz, yumurta
+Emu|kuş, Avustralya, büyük, koşmak, uçamaz, tüy
+Kivi|kuş, Yeni Zelanda, uçamaz, küçük, gaga, tüylü
+Kunduz|baraj, nehir, kuyruk, diş, ağaç, kemirgen
+Su Samuru|nehir, yüzmek, tüy, kürk, sevimli, balık
+Lama|And, yün, tüy, tükürmek, hayvan, boyun
+Alpaka|And, yün, hayvan, tüy, kürk, sevimli
+Gergedan|boynuz, Afrika, büyük, burun, kalın deri, savan
+Hipopotam|büyük, nehir, Afrika, ağız, su, kalın
+Vaşak|kedi, yabani, kulak, orman, kuyruk, avcı
+Panter|siyah, kedi, hızlı, orman, avcı, pembe
+Jaguar|kedi, Amerika, benekli, orman, avcı, araba
+Leopar|benekli, kedi, ağaç, Afrika, avcı, hızlı
+Çita|hız, kedi, benekli, Afrika, koşmak, savan
+Puma|kedi, Amerika, dağ, avcı, spor, ayakkabı
+Kaplan|çizgili, kedi, Asya, turuncu, avcı, orman
+Koala|Avustralya, okaliptüs, ağaç, uyku, sevimli, sırt
+Ornitorenk|Avustralya, gaga, yumurta, memeli, kuyruk, garip
+Armadillo|kabuk, Amerika, yuvarlanmak, zırh, böcek, küçük
+Tembel Hayvan|ağaç, yavaş, uyumak, Amerika, tırmanmak, kürk
+Lemur|Madagaskar, kuyruk, ağaç, maymun, sevimli, halkalı
+Goril|Afrika, büyük, göğüs, orman, maymun, güçlü
+Şempanze|maymun, orman, zeki, Afrika, ağaç, muz
+Orangutan|maymun, kızıl, Borneo, ağaç, orman, uzun kol
+Mandril|maymun, renkli, yüz, Afrika, burun, kırmızı mavi
+Antilop|boynuz, hızlı, Afrika, savan, ceylan, sürü
+Ceylan|zarif, hızlı, Afrika, boynuz, sürü, Diyarbakır
+Yaban Domuzu|orman, diş, av, kıllı, Obelix, kızgın
+Çakal|kurt, uluma, Afrika, gece, leş, köpek
+Sırtlan|gülmek, Afrika, leş, savan, leopar, sürü
+Porsuk|kazmak, yuva, siyah beyaz, gece, orman, tüylü
+Gelincik|küçük, çevik, kürk, tavuk, gece, uzun gövde
+Kokarca|koku, siyah beyaz, sıkmak, tüylü, savunma, gece
+Köstebek|toprak, kazmak, yeraltı, kör, tünel, bahçe
+Gine Domuzu|evcil, küçük, kafes, sevimli, yemek, kemirgen
+Çinçilla|kürk, kemirgen, küçük, yumuşak, And, evcil
+Sansar|kürk, küçük, ormanda, gelincik, kemirgen, sevimli
+Denizanası|deniz, yakmak, şeffaf, dokunaç, sudaki, yüzmek
+Orka|katil, siyah beyaz, balina, okyanus, zeki, yunus
+Mors|kutup, diş, buz, fok, bıyık, büyük
+Manta|deniz, geniş, vatoz, yüzmek, kanat, okyanus
+Vatoz|deniz, geniş, yassı, kuyruk, kum, zehir
+Torpido|balık, elektrik, deniz, silah, denizaltı, çarpmak
+Palamut|balık, sonbahar, İstanbul, ızgara, Boğaz, lakerda
+Lüfer|balık, İstanbul, Boğaz, sonbahar, ızgara, Marmara
+Uskumru|balık, ekmek arası, ızgara, Eminönü, İstanbul, Boğaz
+Sardalya|balık, konserve, küçük, kutu, Akdeniz, ızgara
+Alabalık|balık, nehir, dere, kırmızı benek, ızgara, çiftlik
+Ton Balığı|balık, konserve, büyük, deniz, sandviç, salata
+Kılıç Balığı|balık, burun, deniz, uzun, şiş, ızgara
+Mersin Balığı|havyar, balık, büyük, nehir, lüks, Hazar
+Piranha|balık, Amazon, diş, sürü, etçil, nehir
+Palyaço Balığı|Nemo, turuncu, beyaz, anemon, deniz, çizgi
+Altın Balık|akvaryum, kase, turuncu, evcil, dilek, su
+Semender|kertenkele, su, kuyruk, ateş, küçük, amfibi
+Bukalemun|renk, kertenkele, dil, değiştirmek, ağaç, saklanmak
+İguana|kertenkele, tropik, yeşil, evcil, sırt, uzun
+Komodo|ejderha, kertenkele, Endonezya, büyük, zehir, ada
+Kertenkele|sürüngen, kuyruk, duvar, güneş, küçük, kopmak
+Gekko|kertenkele, duvar, tavan, tırmanmak, sigorta, küçük
+Kobra|yılan, zehir, sıçrama, başlık, Hint, fakir
+Piton|yılan, büyük, sarmak, Asya, zehirsiz, sıkmak
+Anakonda|yılan, büyük, Amazon, sarmak, su, film
+Çıngıraklı Yılan|zehir, kuyruk, ses, Amerika, çöl, tehlikeli
+Akrep|zehir, kuyruk, iğne, çöl, burç, sokmak
+Tarantula|örümcek, tüylü, büyük, zehir, tropik, korku
+Kara Dul|örümcek, zehir, siyah, kırmızı, dişi, tehlikeli
+Peygamber Devesi|böcek, yeşil, avlanmak, kol, dua, çevik
+Çekirge|böcek, zıplamak, tarla, yeşil, sürü, ot
+Cırcır Böceği|böcek, ses, gece, yaz, ötmek, bahçe
+Yusufçuk|böcek, kanat, su, ince, uçmak, nehir
+Karasinek|böcek, pis, evde, yapışkan, vızıldamak, öldürmek
+Pire|kedi, köpek, kaşınmak, küçük, zıplamak, sokmak
+Bit|saç, kaşınmak, çocuk, okul, küçük, tarak
+Kene|kan, böcek, sokmak, köpek, kaşınmak, yapışmak
+Güve|gece, ışık, kumaş, dolap, kanat, küçük
+Koza|kelebek, ipek, tırtıl, sarmak, böcek, dönüşüm
+Eşek Arısı|iğne, sarı, sokmak, tehlikeli, uçmak, yuvası
+Yaban Arısı|iğne, sarı, sokmak, tehlikeli, uçmak, yuvası
+Bombus|arı, iri, tüylü, çiçek, vızıltı, polen
+Termit|böcek, ahşap, yemek, koloni, tahta, yuva
+Sülük|kan, su, emmek, tedavi, nehir, yapışmak
+Salyangoz Kabuğu|kabuk, yavaş, spiral, çıplak, deniz, sümük
+İnci|deniz, midye, beyaz, kolye, değerli, kabuk
+Deniz Kabuğu|kıyı, plaj, spiral, kum, midye, koleksiyon
+Papatya Çayı|bitki, çay, sakinleştirici, beyaz, içmek, ılık
+Adaçayı|bitki, çay, boğaz, kış, kokulu, yeşil
+Ihlamur|çay, ağaç, hasta, ağaçta, kokulu, kış
+Lavanta|bitki, mor, koku, Fransa, yağ, tarla
+Defne|yaprak, bitki, yeşil, sabun, tencere, çelenk
+Rezene|bitki, tohum, yeşil, koku, balık, salata
+Kimyon|baharat, köfte, tohum, toz, kokulu, sarı
+Zerdeçal|baharat, sarı, toz, Hint, sağlık, boya
+Hindistan Cevizi|tropik, palmiye, süt, kabuk, beyaz, kuru
+Kakao|çikolata, çekirdek, toz, Afrika, ağaç, acı
+Pirinç Tarlası|su, Asya, çiftçi, çamur, tane, yeşil
+Buğday|ekmek, un, tarla, başak, sarı, hasat
+Arpa|tane, bira, tarla, hayvan, başak, tahıl
+Çavdar|tane, ekmek, tahıl, siyah, tarla, başak
+Yulaf|kahvaltı, tahıl, ezme, sağlık, sütlü, lapa
+Mısır Koçanı|tane, sarı, haşlamak, ızgara, tarla, yaprak
+Ayçiçeği|sarı, çiçek, yağ, çekirdek, güneş, tarla
+Pamuk Tarlası|beyaz, çiftçi, toplamak, hasat, kumaş, bulut
+Keten|kumaş, bitki, ince, lif, beyaz, yazlık
+Kenevir|bitki, ip, lif, tarla, yağ, yeşil
+Tütün|sigara, yaprak, bitki, kurutmak, tarla, Ege
+Nergis|sarı, çiçek, bahar, soğan, koku, Narcissus
+Sümbül|bahar, çiçek, koku, mor, soğan, saksı
+Kardelen|kar, çiçek, kış, beyaz, ilk, erken
+Zambak|beyaz, çiçek, koku, Fransa, saf, uzun
+Orkide|çiçek, saksı, egzotik, lüks, nazik, süs
+Karanfil Çiçeği|kırmızı, çiçek, 8 Mart, koku, kadınlar, sap
+Menekşe|mor, çiçek, bahar, küçük, koku, saksı
+Çuha Çiçeği|çiçek, bahar, sarı, küçük, süs, bahçe
+Sukulent|saksı, etli, yaprak, su, küçük, süs
+Bonsai|minyatür, ağaç, Japon, saksı, süs, budamak
+Bambu|Çin, panda, uzun, boru, yeşil, kamış
+Palmiye|tropik, ağaç, hindistan cevizi, plaj, yaprak, hurma
+Çınar|ağaç, büyük, gölge, yaşlı, yaprak, gövde
+Meşe|ağaç, palamut, sert, orman, gövde, yaprak
+Çam|ağaç, iğne yaprak, kozalak, Noel, yeşil, reçine
+Ladin|ağaç, iğne yaprak, orman, kozalak, dağ, kutup
+Köknar|ağaç, iğne yaprak, orman, Noel, Kafkas, kozalak
+Servi|ağaç, mezarlık, uzun, ince, yeşil, kapalı
+Kavak|ağaç, uzun, sıra, yol, hızlı, yaprak
+Söğüt|ağaç, sarkık, su, nehir, dal, ağlayan
+Huş|ağaç, beyaz, gövde, orman, kuzey, kabuk
+Akçaağaç|ağaç, Kanada, şurup, yaprak, sonbahar, kırmızı
+Dut|ağaç, meyve, ipek böceği, mor, yaz, tatlı
+Ayva|meyve, sarı, tatlı, ağaç, sert, reçel
+Zeytin Ağacı|ağaç, yağ, barış, Ege, gümüş, yaşlı
+Mango|meyve, tropik, sarı, Hint, tatlı, çekirdek
+Avokado|meyve, yeşil, ezmek, sağlık, çekirdek, tost
+Kivi Meyvesi|meyve, yeşil, tüylü, ekşi, vitamin, çekirdek
+Papaya|meyve, tropik, turuncu, tohum, tatlı, sağlık
+Liçi|meyve, tropik, Çin, kabuk, beyaz, tatlı
+Ejder Meyvesi|meyve, tropik, pembe, kabuk, tohum, egzotik
+Frambuaz|meyve, kırmızı, orman, tatlı, ekşi, küçük
+Yaban Mersini|meyve, mavi, orman, küçük, sağlık, yaz
+Kuşburnu|meyve, kırmızı, çay, çalı, vitamin, kış
+Kızılcık|meyve, kırmızı, şerbet, ekşi, ağaç, çekirdek
+Alıç|meyve, kırmızı, ağaç, ekşi, küçük, çalı
+Mürver|ağaç, çiçek, şerbet, çay, mor, küçük
+Turunç|meyve, ekşi, acı, turuncu, reçel, ağaç
+Greyfurt|meyve, kırmızı, ekşi, diyet, sarı, dilim
+Bergamot|meyve, çay, koku, yeşil, ağaç, Earl Grey
+Muşmula|meyve, kahverengi, kış, ağaç, çekirdek, ekşi
+Trabzon Hurması|meyve, kış, turuncu, yumuşak, tatlı, ağaç
+Karadut|meyve, mor, tatlı, ağaç, yaz, leke
+Kuşkonmaz|sebze, yeşil, sivri, bahar, ince, sağlık
+Lahana|sebze, yaprak, kış, sarma, beyaz, mor
+Pancar|sebze, kırmızı, kök, şeker, salata, toprak
+Şalgam|sebze, kök, içecek, mor, Adana, acı
+Semizotu|sebze, yaz, ot, yoğurt, pazar, yeşil
+Tere|ot, yeşil, salata, su, acı, yaprak
+Roka|salata, yeşil, acı, ot, yaprak, İtalyan
+Nane Yaprağı|ot, yeşil, çay, kokulu, ferah, dişi
+Biberiye Dalı|ot, yeşil, kokulu, dal, et, baharat
+Trüf|mantar, pahalı, toprak, domuz, lüks, Fransa
+Spirulina|alg, yeşil, toz, sağlık, besin, deniz
+Tofu|soya, Asya, beyaz, vegan, peynir, yumuşak
+Seitan|buğday, vegan, et, protein, gluten, sebze
+Kinoa|tahıl, Amerika, sağlık, protein, sebze, küçük
+Bulgur|pilav, buğday, kırmak, köfte, kaşık, tane
+Kuskus|tahıl, Afrika, küçük, buhar, Fas, yemek
+Erişte|hamur, çorba, ince, yufka, uzun, el
+Tarhana|çorba, yoğurt, kış, kurutmak, toz, anne
+Gevrek|ekmek, Ankara, çıtır, susam, kuru, çay
+Müsli|kahvaltı, yulaf, süt, tahıl, fındık, kuru
+Gönye|dik açı, cetvel, üçgen, okul, çizmek, ölçmek
+Açıölçer|derece, okul, yarım daire, matematik, ölçmek, plastik
+Abaküs|boncuk, sayı, eski, çubuk, hesap, Çin
+Şerit Metre|uzunluk, ölçü, terzi, yuvarlak, çekmek, santim
+İngiliz Anahtarı|somun, ayarlamak, tamirci, alet, sıkmak, boru
+Keski|oymak, taş, ahşap, çekiç, heykel, alet
+Eğe|aşındırmak, demir, tırnak, alet, pürüz, cilalamak
+Dibek|döymek, taş, bulgur, havan, eski, köy
+Havan|dövmek, baharat, ezmek, sap, mutfak, taş
+Sapan|fırlatmak, taş, lastik, çocuk, avcı, Davut
+Yay|ok, germek, nişan, kemer, ip, fırlatmak
+Miğfer|baş, savaş, metal, asker, şövalye, korumak
+Mancınık|kale, taş, fırlatmak, savaş, kuşatma, ortaçağ
+Hançer|bıçak, kısa, keskin, saplamak, süslü, gizli
+Topuz|savaş, silah, ağır, vurmak, küre, ortaçağ
+Bumerang|atmak, geri gelmek, Avustralya, ahşap, eğri, yerli
+Tabanca|silah, kurşun, ateş, tetik, polis, kılıf
+Mayın|patlamak, toprak, savaş, deniz, tehlikeli, basmak
+Tank|savaş, paletli, top, asker, zırhlı, ağır
+Savaş Gemisi|top, deniz, asker, donanma, kaptan, ağır
+Savaş Uçağı|pilot, füze, hızlı, asker, havada, jet
+Deltaplan|kanat, yamaç, uçmak, rüzgar, süzülmek, havada
+Jet Ski|deniz, motor, hız, sürmek, su, tatil
+Kano|kürek, nehir, kayık, tek kişilik, su, yarış
+Kayık|kürek, göl, sandal, balık, su, küçük
+Sandal|kürek, göl, kayık, küçük, su, sallanmak
+Entari|uzun, kadın, geleneksel, elbise, Osmanlı, giymek
+Kavuk|baş, Osmanlı, sarık, şapka, yüksek, giymek
+Çarık|ayak, deri, köylü, eski, ayakkabı, bağ
+Yemeni|baş, kadın, yazma, geleneksel, çiçekli, bağlamak
+Poşu|baş, yazma, Karadeniz, bağlamak, kadın, süs
+Ferace|kadın, Osmanlı, giymek, uzun, örtü, eski
+Tesbih|çekmek, boncuk, dua, taneler, el, otuz üç
+Seccade|namaz, halı, serilmek, ibadet, kıble, secde
+Kuran|kitap, Müslüman, dua, okumak, kutsal, sure

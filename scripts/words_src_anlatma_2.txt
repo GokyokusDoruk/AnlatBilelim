@@ -873,3 +873,253 @@ Gazapizm|rap, şarkıcı, Heyecanı Yok, albüm, sahne, İstanbul
 Kenan Sofuoğlu|motosiklet, şampiyon, Dünya, pist, yarışçı, Türk
 Can Öncü|motosiklet, yarışçı, genç, pist, Türk, Moto3
 Toprak Razgatlıoğlu|motosiklet, şampiyon, Dünya, pist, yarışçı, Türk
+Hakim|mahkeme, karar, dava, tokmak, adalet, cübbe
+Tenis|raket, kort, top, file, servis, maç
+Dalış|deniz, tüp, oksijen, su altı, maske, derin
+Güreş|minder, tutmak, Kırkpınar, yağlı, sporcu, pehlivan
+Bowling|lobut, top, pist, devirmek, spor, atış
+Alyans|yüzük, evlilik, parmak, nişan, altın, damat
+Kurban|bayram, koyun, kesmek, et, Müslüman, dağıtmak
+Cami|ezan, minare, namaz, ibadet, imam, halı
+Kilise|çan, haç, ibadet, papaz, Hristiyan, vaaz
+Sinagog|Yahudi, ibadet, mabet, haham, Cuma, dua
+Havaalanı|uçak, bilet, bavul, pist, kontrol, terminal
+Kaza|araba, çarpışma, yaralı, trafik, hasar, ambulans
+İşsiz|iş, aramak, çalışmamak, gelir, işsizlik, başvuru
+E-posta|mesaj, gönderici, internet, adres, mail, kutu
+İnternet|bağlantı, ağ, site, modem, wifi, tarayıcı
+Wifi|internet, şifre, modem, kablosuz, bağlanmak, ağ
+Şarj|telefon, kablo, pil, priz, doldurmak, adaptör
+Selfie|telefon, çekmek, fotoğraf, kendi, kamera, poz
+Spotify|müzik, çalma listesi, dinlemek, uygulama, abonelik, şarkı
+Tıraş Olmak|ustura, sakal, jilet, köpük, yüz, erkek
+Duş Almak|banyo, su, sabun, yıkanmak, şampuan, havlu
+Diş Fırçalamak|macun, ağız, sabah, temizlik, fırça, köpük
+Bulaşık Yıkamak|sabun, tabak, lavabo, mutfak, süngerlik, deterjan
+Ütü Yapmak|gömlek, kırışık, buhar, düzeltmek, çamaşır, masası
+Çamaşır Yıkamak|makine, deterjan, kirli, kurutmak, asmak, leke
+Yemek Pişirmek|mutfak, ocak, tencere, tarif, lezzet, aşçı
+Sofra Kurmak|tabak, çatal, bıçak, bardak, masa, örtü
+Alışveriş Yapmak|market, sepet, kasa, mağaza, almak, para
+Pazarlık Etmek|fiyat, indirim, satıcı, pazar, ucuz, tezgah
+Kuyrukta Beklemek|sıra, bekle, uzun, kasa, sabır, ileri
+Sıra Beklemek|kuyruk, bekle, numara, ileri, uzun, sabır
+Toz Almak|temizlik, bez, mobilya, silmek, ev, süpürmek
+Öksürük|hasta, boğaz, şurup, grip, öksürmek, kuru
+Lens|göz, numara, gözlük, takmak, cam, şeffaf
+Peruk|saç, takma, sahte, uzun, komik, gösteri
+Uyku|yatak, rüya, gece, yorgun, horlamak, dinlenmek
+Kabus|uyku, rüya, korku, gece, uyanmak, kötü
+Esnemek|ağız, uykusuz, yorgun, açmak, bulaşıcı, sıkıcı
+Hapşırmak|burun, nezle, mendil, alerji, hapşuu, ses
+Hıçkırık|ses, su, tutmak, boğaz, nefes, sıkıntı
+Gıdıklamak|kahkaha, el, kıvranmak, ayak, sinir, gülmek
+Alkışlamak|el, ses, tebrik, beğenmek, seyirci, vurmak
+Gözyaşı|ağlamak, damla, göz, üzüntü, yanak, tuzlu
+Utanmak|kızarmak, yüz, mahcup, rezil, çekinmek, mahçubiyet
+Kıskanmak|sevgili, rakip, kırgın, çekememek, hasetçi, öfke
+Korkmak|kaçmak, titremek, kabus, panik, çığlık, endişe
+Şaşırmak|ağız, bakmak, sürpriz, inanamamak, ağzı açık, hayret
+Heyecanlanmak|kalp, çarpmak, sabırsız, merak, titremek, tedirgin
+Özlemek|uzak, hasret, sevgili, anılar, beklemek, gurbet
+Kızmak|sinir, bağırmak, öfke, kırmak, kızgın, sakin
+Barışmak|kırgın, el sıkışmak, küsmek, kavga, özür, dostluk
+Küsmek|kırılmak, konuşmamak, arkadaş, sırt çevirmek, barışmak, kızmak
+Kavga|dövüşmek, bağırmak, tartışma, yumruk, ayırmak, öfke
+Teşekkür|sağ ol, minnet, nezaket, söylemek, hediye, mersi
+İddaa|maç, tahmin, bahis, kupon, futbol, oran
+Müşteri|alışveriş, mağaza, satıcı, kasiyer, ürün, hizmet
+Kampanya|indirim, mağaza, fırsat, reklam, ürün, fiyat
+Logo|marka, simge, şirket, tasarım, işaret, amblem
+Kargo Takip|paket, numara, teslimat, dağıtım, nerede, sipariş
+Online Alışveriş|internet, sipariş, kargo, sepet, ürün, ödeme
+Vatan Bilgisayar|elektronik, mağaza, telefon, Türk, zincir, sipariş
+Vodafone|operatör, hat, kırmızı, telefon, internet, İngiliz
+Boğaz Köprüsü|İstanbul, köprü, Avrupa, Asya, deniz, trafik
+Alanya|Antalya, kale, deniz, plaj, tatil, Kleopatra
+Samsun|Karadeniz, 19 Mayıs, şehir, liman, Atatürk, Bafra
+Mersin|Akdeniz, limon, liman, tantuni, şehir, Kızkalesi
+Kırklareli|Trakya, şehir, peynir, sınır, Bulgaristan, İğneada
+Rahle|kitap, ahşap, Kuran, ayak, okumak, eski
+Mihrap|cami, kıble, niş, imam, Mekke, oyma
+Minber|cami, imam, vaaz, cuma, basamak, merdiven
+Hilal|ay, yarım, bayrak, İslam, ince, gökyüzü
+Haç|Hristiyan, kilise, boyun, artı, Hz. İsa, çarmıh
+Mum Yakmak|ışık, kibrit, alev, dilek, kilise, fitil
+Ayin|kilise, dini, tören, papaz, Pazar, ibadet
+Ziyaretgah|kutsal, türbe, dilek, ziyaret, adak, veli
+Türbe|ölü, kutsal, ziyaret, sultan, mezar, Osmanlı
+Tekke|tarikat, dervişler, zikir, Osmanlı, şeyh, dini
+Lif|duş, sabun, köpük, ovmak, banyo, sünger
+Fincan Tabağı|kahve, porselen, küçük, bardak, altlık, çay
+Türk Lokumu|şeker, tatlı, pudra şekeri, yumuşak, çay, kutu
+Macun|Mesir, şeker, tatlı, Manisa, yapışkan, diş
+Akide|şeker, renkli, tatlı, sert, çocuk, bayram
+Pişmaniye|Kocaeli, tatlı, ince, tel, şeker, un
+Çökelek|peynir, süt, ekşi, ev, yoğurt, tereyağı
+Hellim|Kıbrıs, peynir, ızgara, tuzlu, nane, süt
+Otlu Peynir|Van, kahvaltı, yeşil, ot, süt, doğu
+Jambon|dilim, domuz, sandviç, et, pembe, kahvaltı
+İçli Köfte|bulgur, kıyma, Antep, yumurta şekli, kızartma, Arap
+Sarma|yaprak, pirinç, zeytinyağlı, üzüm, ince, sarmak
+Karnıyarık|patlıcan, kıymalı, yarık, ana yemek, domates, fırın
+İmambayıldı|patlıcan, zeytinyağlı, soğan, soğuk, imam, domates
+Hünkar Beğendi|patlıcan, kuzu, Osmanlı, püre, saray, lezzet
+Musakka|patlıcan, kıyma, fırın, Yunan, Balkan, katman
+Şakşuka|patlıcan, domates, kızartma, Arap, soğuk, meze
+Falafel|nohut, kızartma, Arap, top, dürüm, vejetaryen
+Keşkül|badem, tatlı, Osmanlı, süt, kase, hindistan cevizi
+Güllaç|Ramazan, tatlı, gül suyu, süt, ince, nar
+Şekerpare|şerbet, tatlı, irmik, fındık, yuvarlak, Osmanlı
+Kadayıf|şerbet, tel, tatlı, cevizli, Ramazan, fırın
+Brownie|çikolata, tatlı, kahverengi, kare, kek, dondurma
+Cupcake|kek, tatlı, küçük, krema, kalıp, doğum günü
+Makaron|Fransız, renkli, tatlı, badem, ince, yuvarlak
+Baget|Fransız, uzun, ekmek, sert, Paris, fırın
+Pretzel|Alman, bükülmüş, ekmek, tuzlu, bira, düğüm
+Ramen|Japon, çorba, erişte, kase, yumurta, çubuk
+Dim Sum|Çin, buhar, hamur, küçük, sepet, lokma
+Tempura|Japon, kızartma, hamur, karides, çıtır, sebze
+Wasabi|Japon, yeşil, acı, sushi, burun, macun
+Kimchi|Kore, lahana, ekşi, acı, fermente, yemek
+Taco|Meksika, tortilla, katlamak, kıyma, acı, sos
+Burrito|Meksika, tortilla, sarmak, fasulye, et, büyük
+Nachos|Meksika, cips, peynir, mısır, sos, atıştırmalık
+Guacamole|avokado, Meksika, ezme, sos, yeşil, nachos
+Salsa|Meksika, domates, sos, acı, cips, soğan
+Paella|İspanya, pirinç, safran, deniz, tava, sarı
+Gazpacho|İspanya, domates, soğuk, çorba, yaz, kırmızı
+Lazanya|İtalyan, makarna, katman, fırın, kıyma, beşamel
+Rizotto|İtalyan, pirinç, kremsi, mantar, krema, tava
+Ravioli|İtalyan, makarna, dolgu, kare, hamur, peynir
+Pesto|İtalyan, fesleğen, sos, yeşil, çam fıstığı, makarna
+Carbonara|İtalyan, makarna, yumurta, krema, bacon, sos
+Tortellini|İtalyan, makarna, halka, dolgu, küçük, çorba
+Fondü|peynir, eritmek, İsviçre, ekmek, tatlı, çatal
+Raclette|peynir, İsviçre, eritmek, patates, sıcak, kızartmak
+Quiche|Fransız, turta, yumurta, tuzlu, fırın, peynir
+Ratatuy|Fransız, sebze, güveç, çizgi film, patlıcan, fare
+Kruton|ekmek, kızartılmış, salata, küçük, çıtır, çorba
+Bruschetta|İtalyan, ekmek, domates, kızartma, fesleğen, meze
+Antipasto|İtalyan, meze, başlangıç, zeytin, peynir, tabak
+Gnocchi|İtalyan, patates, hamur, topçuk, makarna, sos
+Bifteği|et, biftek, ızgara, kan, Amerikan, ağır
+Rosto|et, fırın, kızartmak, Pazar, sebze, dilim
+Sosisli|hot dog, ekmek, hardal, sokak, parmak, mayonez
+Nugget|tavuk, kızartma, çıtır, çocuk, fast food, sos
+Tavuk Kanat|acı, kızartma, bira, maç, sos, çıtır
+Milkshake|süt, dondurma, pipet, soğuk, bardak, çalkalamak
+Smoothie|meyve, blender, sağlık, soğuk, içecek, kalın
+Latte|kahve, süt, köpük, kafe, sanat, sıcak
+Mocha|kahve, çikolata, süt, sıcak, kafe, tatlı
+Frappe|kahve, soğuk, buz, köpük, yaz, pipet
+Chai|çay, baharat, süt, Hint, tarçın, sıcak
+Matcha|yeşil, toz, çay, Japon, köpük, fırça
+Kombucha|çay, fermente, ekşi, sağlık, gazlı, mantar
+Sangria|İspanya, şarap, meyve, kırmızı, buz, yaz
+Mojito|kokteyl, nane, rom, limon, buz, Küba
+Margarita|kokteyl, tekila, tuz, limon, Meksika, buz
+Şampanya|Fransa, köpük, mantar, kutlama, kadeh, patlamak
+Viski|İskoç, kadeh, buz, malt, alkol, bar
+Rakı|aslan sütü, su, beyaz, anason, meze, Türk
+Bira|köpük, arpa, bardak, maç, soğuk, şişe
+Şarap|üzüm, kadeh, kırmızı, bağ, mantar, fıçı
+Votka|Rus, şeffaf, alkol, soğuk, şişe, kadeh
+Kokteyl|bar, kadeh, şemsiye, alkol, karıştırmak, buz
+Absinthe|yeşil, alkol, Fransız, ot, ressam, şeker
+Bluetooth|kablosuz, kulaklık, telefon, eşleşmek, mavi, bağlantı
+USB|bağlantı, bilgisayar, kablo, bellek, port, takmak
+Flash Bellek|USB, dosya, taşımak, küçük, bilgisayar, veri
+Harddisk|bilgisayar, veri, depolamak, disk, dosya, hafıza
+Modem|internet, ışık, wifi, kablo, bağlantı, ADSL
+Router|internet, wifi, ağ, anten, kablosuz, bağlantı
+Server|sunucu, internet, bilgisayar, veri, bulut, çökmek
+QR Kod|tarama, kare, telefon, kamera, siyah beyaz, menü
+Barkod|çizgi, market, okumak, fiyat, ürün, kasa
+NFC|temassız, telefon, kart, yaklaştırmak, ödeme, kablosuz
+GPS|konum, uydu, harita, navigasyon, bulmak, telefon
+Sonar|ses, denizaltı, su, yankı, derinlik, balık
+Hologram|üç boyutlu, ışık, görüntü, yansıtmak, sahte, film
+Metaverse|sanal dünya, Facebook, avatar, gözlük, dijital, evren
+NFT|dijital, sanat, kripto, resim, satın almak, koleksiyon
+Blockchain|zincir, kripto, veri, dağıtık, Bitcoin, blok
+Kripto Cüzdan|Bitcoin, dijital, anahtar, para, saklamak, borsa
+Fidye Yazılımı|şifrelemek, hacker, bilgisayar, para, kilit, saldırı
+Phishing|oltalama, e-posta, sahte, şifre, dolandırıcı, link
+Spam|istenmeyen, e-posta, reklam, kutu, mesaj, gereksiz
+Reklam Engelleyici|internet, tarayıcı, eklenti, pop-up, site, kapatmak
+Streamer|canlı yayın, oyun, Twitch, izleyici, kamera, bağış
+Vlog|video, günlük, YouTube, çekmek, kamera, kişisel
+Story|sosyal medya, 24 saat, paylaşmak, fotoğraf, video, Instagram
+Reels|kısa video, Instagram, müzik, kaydırmak, izlemek, dans
+Snapchat|fotoğraf, kaybolmak, hayalet, sarı, mesaj, filtre
+LinkedIn|iş, profil, kariyer, CV, bağlantı, sosyal ağ
+Pinterest|resim, pano, ilham, kaydetmek, sosyal medya, fikir
+Reddit|forum, alt başlık, oy, internet, tartışma, kurbağa
+Discord|oyun, sohbet, sunucu, ses, mor, topluluk
+Twitch|oyun, yayın, canlı, izleyici, mor, bağış
+Telegram|mesajlaşma, uygulama, kâğıt uçak, grup, kanal, mavi
+Zoom|video, toplantı, ders, uzaktan, kamera, ekran
+Skype|görüntülü, arama, mavi, uzaktan, konuşmak, eski
+Wikipedia|ansiklopedi, bilgi, internet, makale, özgür, küre
+Google Maps|harita, yol, konum, navigasyon, uygulama, rota
+Google Translate|çeviri, dil, uygulama, kelime, metin, yabancı
+Uber|taksi, uygulama, şoför, araba, ücret, çağırmak
+Airbnb|ev, kiralamak, tatil, konaklama, uygulama, misafir
+Booking|otel, rezervasyon, site, oda, tatil, yorum
+Ebay|açık artırma, alışveriş, site, satış, ikinci el, internet
+Alibaba|Çin, site, toptan, alışveriş, ihracat, sipariş
+PayPal|ödeme, internet, para, hesap, transfer, güvenli
+Visa|kart, ödeme, banka, pasaport, yurt dışı, Mavi
+Mastercard|kart, ödeme, banka, kırmızı sarı, kredi, daire
+ChatGPT|yapay zeka, sohbet, soru, cevap, OpenAI, robot
+Siri|Apple, ses, asistan, iPhone, soru, telefon
+Alexa|Amazon, hoparlör, ses, asistan, evde, sormak
+Tamagotchi|dijital, evcil, yumurta, bakmak, 90lar, oyuncak
+Gameboy|oyun, el, Nintendo, taşınabilir, gri, 90lar
+PlayStation|oyun, konsol, Sony, kol, disk, PS5
+Xbox|oyun, konsol, Microsoft, kol, yeşil, disk
+Nintendo Switch|oyun, konsol, Japon, kol, taşınabilir, Mario
+Atari|oyun, eski, konsol, joystick, klasik, retro
+Pacman|oyun, sarı, hayalet, labirent, yemek, klasik
+Tetris|oyun, blok, düşmek, satır, Rus, şekiller
+Space Invaders|oyun, uzay, klasik, piksel, atış, uzaylı
+Pong|oyun, çubuk, top, ilk, siyah, ekran
+Super Mario|oyun, Nintendo, bıyık, mantar, kırmızı, tamirci
+Zelda|oyun, Link, Nintendo, kılıç, prenses, macera
+Sonic|oyun, mavi, kirpi, hız, Sega, halka
+PUBG|oyun, savaş, hayatta kalmak, tava, silah, son kişi
+Among Us|oyun, hain, uzay gemisi, astronot, renkli, görev
+Roblox|oyun, çocuk, platform, kendi, blok, avatar
+Counter Strike|oyun, nişancı, takım, terörist, silah, bomba
+League of Legends|oyun, şampiyon, takım, MOBA, harita, kule
+Candy Crush|oyun, şeker, telefon, eşleştirmek, seviye, patlamak
+Flappy Bird|oyun, kuş, boru, telefon, zor, tıklamak
+Pokemon Go|oyun, telefon, yakalamak, harita, topu, yürümek
+Clash of Clans|oyun, köy, saldırı, kabile, telefon, savaş
+Sims|oyun, hayat, ev, karakter, inşa, simülasyon
+GTA|oyun, suç, araba, açık dünya, çete, şehir
+Tomb Raider|oyun, Lara Croft, hazine, macera, mezar, silah
+Assassin's Creed|oyun, suikastçı, tarih, parkur, gizli bıçak, Ubisoft
+Call of Duty|oyun, savaş, nişancı, silah, askeri, çok oyunculu
+Doom|oyun, nişancı, cehennem, şeytan, klasik, silah
+Mortal Kombat|oyun, dövüş, kan, ölüm, karakter, vuruş
+Street Fighter|oyun, dövüş, Ryu, Japon, vuruş, ateş topu
+Digimon|dijital, canavar, çizgi film, evrim, Japon, oyun
+Dragon Ball|çizgi film, Goku, Japon, enerji, saç, anime
+Naruto|anime, ninja, Japon, saç, Konoha, turuncu
+One Piece|anime, korsan, Luffy, Japon, gemi, hazine
+Sailor Moon|anime, kız, Japon, ay, dönüşüm, savaşçı
+Doraemon|çizgi film, mavi, kedi, cep, gelecek, Japon
+Totoro|çizgi film, Japon, orman, yumuşak, Ghibli, büyük
+Hello Kitty|kedi, pembe, Japon, kurdele, marka, oyuncak
+Godzilla|canavar, Japon, dev, film, şehir, yıkmak
+King Kong|goril, dev, film, bina, tırmanmak, Empire State
+Transformers|robot, araba, film, dönüşmek, savaş, Optimus
+Power Rangers|renkli, kostüm, süper, dizi, çocuk, robot
+Ben 10|çizgi film, saat, dönüşmek, uzaylı, çocuk, kahraman
+Scooby Doo|köpek, çizgi film, hayalet, gizem, Shaggy, korkak
+Flintstones|çizgi film, taş devri, Fred, mağara, ayak, araba
+Pink Panther|pembe, çizgi film, panter, dedektif, müzik, Inspector
+Bugs Bunny|tavşan, havuç, çizgi film, Looney Tunes, komik, Elmer
+Daffy Duck|ördek, siyah, çizgi film, Looney Tunes, komik, Bugs

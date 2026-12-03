@@ -1,11 +1,13 @@
 import { MIN_PLAYERS_PER_TEAM } from '@shared/constants';
 import { LEVEL_LABELS, WORD_LEVELS, type TeamId } from '@shared/types';
-import { Button, Card, PlayerChip } from '../components/ui';
+import { useState } from 'react';
+import { sanitizeName } from '@shared/validation';
+import { Button, Card, PlayerChip, TextInput } from '../components/ui';
 import { sendAction } from '../net/connection';
 import { useGameStore } from '../store/gameStore';
-import { useSelf, useTeamPlayers } from '../store/selectors';
+import { useSelf, useTeamName, useTeamPlayers } from '../store/selectors';
 
-const TEAM_TITLES: Record<TeamId, string> = { A: 'Takım A · Kırmızı', B: 'Takım B · Mavi' };
+const TEAM_COLOR: Record<TeamId, string> = { A: 'Kırmızı', B: 'Mavi' };
 
 export function LobbyView() {
   return (
@@ -26,9 +28,12 @@ function TeamCard({ team }: { team: TeamId }) {
   const self = useSelf();
   const selfId = useGameStore((s) => s.selfId);
   const inTeam = self?.team === team;
+  const name = useTeamName(team);
+  const isCaptain = useGameStore((s) => s.teamCaptains[team] === s.selfId);
   return (
-    <Card team={team} title={`${TEAM_TITLES[team]} (${players.length})`}>
+    <Card team={team} title={`${name} · ${TEAM_COLOR[team]} (${players.length})`}>
       <div className="stack">
+        {isCaptain && inTeam ? <RenameTeam team={team} current={name} /> : null}
         {players.length === 0 ? <span className="muted">Henüz kimse yok</span> : null}
         {players.map((p) => (
           <PlayerChip key={p.id} player={p} isSelf={p.id === selfId} compact={players.length > 6} />
@@ -40,6 +45,48 @@ function TeamCard({ team }: { team: TeamId }) {
         ) : null}
       </div>
     </Card>
+  );
+}
+
+/** Takım kaptanı (takımı ilk seçen) takımın adını değiştirir. */
+function RenameTeam({ team, current }: { team: TeamId; current: string }) {
+  const [open, setOpen] = useState(false);
+  const [value, setValue] = useState(current);
+  const clean = sanitizeName(value);
+  if (!open) {
+    return (
+      <Button
+        size="sm"
+        variant="ghost"
+        onClick={() => {
+          setValue(current);
+          setOpen(true);
+        }}
+      >
+        ✎ Takım adını değiştir (kaptan)
+      </Button>
+    );
+  }
+  return (
+    <form
+      className="stack"
+      onSubmit={(e) => {
+        e.preventDefault();
+        if (!clean) return;
+        sendAction({ t: 'lobby:renameTeam', team, name: clean });
+        setOpen(false);
+      }}
+    >
+      <TextInput label="Takım adı" value={value} maxLength={16} autoFocus onChange={(e) => setValue(e.target.value)} />
+      <div className="row" style={{ gap: 8 }}>
+        <Button type="submit" variant="primary" size="sm" disabled={!clean}>
+          Kaydet
+        </Button>
+        <Button type="button" size="sm" variant="ghost" onClick={() => setOpen(false)}>
+          Vazgeç
+        </Button>
+      </div>
+    </form>
   );
 }
 

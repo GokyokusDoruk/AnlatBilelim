@@ -16,6 +16,7 @@ export interface ModeRouletteProps {
   now: () => number;
   /** Çarkı çeviren (sırası gelen) takım: çarkın ortasında ve çerçevesinde görünür. */
   team?: TeamId | null;
+  teamName?: string;
 }
 
 const MAX_SIZE = 320;
@@ -70,7 +71,7 @@ function drawWheel(canvas: HTMLCanvasElement, size: number): void {
   }
 }
 
-export function ModeRoulette({ result, startedAt, seed, now, team = null }: ModeRouletteProps) {
+export function ModeRoulette({ result, startedAt, seed, now, team = null, teamName }: ModeRouletteProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const pointerRef = useRef<HTMLDivElement>(null);
   const [revealed, setRevealed] = useState(() => now() - startedAt >= ROULETTE_SPIN_MS);
@@ -123,7 +124,7 @@ export function ModeRoulette({ result, startedAt, seed, now, team = null }: Mode
     <div className={`roulette${revealed ? ' roulette--done' : ' roulette--spin'}${team ? ` roulette--team-${team.toLowerCase()}` : ''}`}>
       {team ? (
         <div className={`roulette__team roulette__team--${team.toLowerCase()}`}>
-          Takım {team} çarkı çeviriyor!
+          {teamName ?? `Takım ${team}`} çarkı çeviriyor!
         </div>
       ) : null}
       <div className="roulette__stage">

@@ -7,20 +7,21 @@ import { BoardView } from '../components/board/Board';
 import { Button, Card, ModeTag } from '../components/ui';
 import { sendAction } from '../net/connection';
 import { useGameStore } from '../store/gameStore';
+import { useTeamName } from '../store/selectors';
 import './end.css';
 
-const teamName = (t: TeamId) => (t === 'A' ? 'Takım A' : 'Takım B');
 
 function useIsHost() {
   return useGameStore((x) => x.players.find((p) => p.id === x.selfId)?.isHost ?? false);
 }
 
 function TeamBar({ team, position, gained }: { team: TeamId; position: number; gained: number }) {
+  const name = useTeamName(team);
   const pct = Math.min(100, (position / BOARD_SIZE) * 100);
   return (
     <div className="endbar">
       <div className="endbar__head">
-        <strong>{teamName(team)}</strong>
+        <strong>{name}</strong>
         <span>
           {position} / {BOARD_SIZE}
           {gained > 0 ? <em className="endbar__gain"> +{gained}</em> : null}
@@ -107,6 +108,7 @@ function UpcomingStrip({ position }: { position: number }) {
 export function SummaryView() {
   const s = useGameStore((x) => x.lastSummary);
   const positions = useGameStore((x) => x.board.positions);
+  const names = useGameStore((x) => x.teamNames);
   const myTeam = useGameStore((x) => x.players.find((p) => p.id === x.selfId)?.team ?? null);
   if (!s) return null;
   const other: TeamId = s.team === 'A' ? 'B' : 'A';
@@ -125,7 +127,7 @@ export function SummaryView() {
           <Stat label="Pass" value={s.passesUsed} />
           <Stat label="Adım" value={`+${s.stepsAdvanced}`} tone={s.stepsAdvanced ? 'good' : undefined} />
         </div>
-        <BoardView positions={positions} turnTeam={null} animateFrom={from} />
+        <BoardView positions={positions} turnTeam={null} animateFrom={from} names={names} />
         <TeamBar team={s.team} position={s.newPosition} gained={s.stepsAdvanced} />
         <TeamBar team={other} position={positions[other]} gained={0} />
         {myTeam === s.team ? <UpcomingStrip position={s.newPosition} /> : null}
@@ -139,6 +141,7 @@ const CONFETTI = Array.from({ length: 28 }, (_, i) => i);
 
 export function GameOverView() {
   const winner = useGameStore((x) => x.winner);
+  const winnerName = useGameStore((x) => (x.winner ? x.teamNames[x.winner] : ''));
   const positions = useGameStore((x) => x.board.positions);
   const isHost = useIsHost();
   return (
@@ -150,7 +153,7 @@ export function GameOverView() {
           ))}
         </div>
       ) : null}
-      <Card title={winner ? `${teamName(winner)} kazandı!` : 'Oyun bitti'} team={winner}>
+      <Card title={winner ? `${winnerName} kazandı!` : 'Oyun bitti'} team={winner}>
         <div className="stack">
           <div className="gameover__trophy" aria-hidden>
             🏆

@@ -11,7 +11,8 @@ import { MIN_PLAYERS_PER_TEAM, ROULETTE_MS, SUMMARY_AUTO_MS, SUMMARY_MIN_MS } fr
 import type { ErrorCode } from '../../shared/protocol';
 import type { CardDeck } from '../../shared/words';
 import type { GameMode, Player, TeamId, TripleCard } from '../../shared/types';
-import { findPlayer, type RoomData } from './RoomData';
+import { sanitizeName } from '../../shared/validation';
+import { captainOf, findPlayer, type RoomData } from './RoomData';
 
 export interface EngineCtx {
   now: number;
@@ -60,8 +61,24 @@ export function setTeam(room: RoomData, playerId: string, team: TeamId): ActionR
   if (team !== 'A' && team !== 'B') return fail('bad_message', 'Geçersiz takım.');
   // Oyun sürerken takım değiştirilemez; sadece takımsız kalan geç katılımcı takım seçebilir.
   if (inGame(room) && p.team !== null) return fail('not_allowed', 'Oyun sırasında takım değiştirilemez.');
+  // Takımı ilk seçen kaptan olur (mevcut kaptan hâlâ takımdaysa değişmez).
+  if (captainOf(room, team) === null) room.teamCaptainIds[team] = playerId;
   p.team = team;
   p.ready = false;
+  return OK;
+}
+
+/** Takım adını yalnızca o takımın kaptanı, yalnızca lobide değiştirir. */
+export function renameTeam(room: RoomData, playerId: string, team: TeamId, name: unknown): ActionResult {
+  if (team !== 'A' && team !== 'B') return fail('bad_message', 'Geçersiz takım.');
+  if (room.phase !== 'lobby') return fail('not_allowed', 'Takım adı yalnızca lobide değişir.');
+  const p = findPlayer(room, playerId);
+  if (!p || p.team !== team || captainOf(room, team) !== playerId) return fail('not_allowed', 'Takım adını yalnızca takım kaptanı değiştirebilir.');
+  const clean = sanitizeName(name);
+  if (!clean) return fail('bad_message', 'Geçersiz takım adı.');
+  const other = room.teamNames[team === 'A' ? 'B' : 'A'];
+  if (clean.toLocaleLowerCase('tr') === other.toLocaleLowerCase('tr')) return fail('not_allowed', 'İki takımın adı aynı olamaz.');
+  room.teamNames = { ...room.teamNames, [team]: clean };
   return OK;
 }
 

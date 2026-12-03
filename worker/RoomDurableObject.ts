@@ -71,6 +71,8 @@ export class RoomDurableObject extends DurableObject<Env> {
       if (this.room) {
         this.room.summaryAcks ??= [];
         this.room.summaryAt ??= null;
+        this.room.teamNames ??= { A: 'Takım A', B: 'Takım B' };
+        this.room.teamCaptainIds ??= { A: null, B: null };
       }
       this.lastActivityPersistedAt = this.room?.lastActivity ?? 0;
     });
@@ -265,6 +267,9 @@ export class RoomDurableObject extends DurableObject<Env> {
         break;
       case 'lobby:setReady':
         result = typeof msg.ready === 'boolean' ? engine.setReady(room, playerId, msg.ready, ctx) : badMessage();
+        break;
+      case 'lobby:renameTeam':
+        result = engine.renameTeam(room, playerId, msg.team, msg.name);
         break;
       case 'lobby:setLevel':
         result = engine.setLevel(room, playerId, msg.level);

@@ -3,7 +3,7 @@ import { BOARD_SIZE, SUMMARY_AUTO_MS, SUMMARY_MIN_MS, ROULETTE_MS } from '../../
 import { CardDeck, WORDS } from '../../shared/words';
 import type { TabuCard, TripleCard } from '../../shared/types';
 import * as e from './engine';
-import { createRoomData, joinPlayer, type RoomData } from './RoomData';
+import { captainOf, createRoomData, joinPlayer, type RoomData } from './RoomData';
 
 const uid = (n: number) => `00000000-0000-4000-8000-${String(n).padStart(12, '0')}`;
 
@@ -556,5 +556,37 @@ describe('tur özeti: herkes Tamam deyince geç', () => {
     room.players.find((p) => p.id === uid(4))!.connected = false;
     e.onRosterChanged(room, later);
     expect(room.phase).not.toBe('round_summary');
+  });
+});
+
+describe('takım kaptanı ve takım adı', () => {
+  it('takımı ilk seçen kaptan olur ve adı değiştirebilir', () => {
+    const room = lobby();
+    expect(e.renameTeam(room, uid(1), 'A', 'Aslanlar').ok).toBe(true);
+    expect(room.teamNames.A).toBe('Aslanlar');
+  });
+
+  it('kaptan olmayan, başka takımın kaptanı ve lobi dışı değişiklik reddedilir', () => {
+    const room = lobby();
+    expect(e.renameTeam(room, uid(2), 'A', 'Kaplanlar').ok).toBe(false);
+    expect(e.renameTeam(room, uid(1), 'B', 'Kaplanlar').ok).toBe(false);
+    expect(room.teamNames.A).toBe('Takım A');
+    room.phase = 'round';
+    expect(e.renameTeam(room, uid(1), 'A', 'Kaplanlar').ok).toBe(false);
+  });
+
+  it('boş, aynı adlı ve çok uzun adlar uygun şekilde ele alınır', () => {
+    const room = lobby();
+    expect(e.renameTeam(room, uid(1), 'A', '   ').ok).toBe(false);
+    expect(e.renameTeam(room, uid(1), 'A', 'takım b').ok).toBe(false);
+    e.renameTeam(room, uid(1), 'A', 'x'.repeat(50));
+    expect(room.teamNames.A.length).toBeLessThanOrEqual(16);
+  });
+
+  it('kaptan takımdan ayrılırsa takımın ilk oyuncusu kaptan olur', () => {
+    const room = lobby();
+    room.players.find((p) => p.id === uid(1))!.team = null;
+    expect(captainOf(room, 'A')).toBe(uid(2));
+    expect(e.renameTeam(room, uid(2), 'A', 'Yeni').ok).toBe(true);
   });
 });

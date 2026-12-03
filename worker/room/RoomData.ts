@@ -24,6 +24,9 @@ export interface RoomData {
   /** Tur özetinde "Tamam" diyenler ve özetin açıldığı an (en az bekleme için). */
   summaryAcks: string[];
   summaryAt: number | null;
+  teamNames: Record<TeamId, string>;
+  /** Takımı ilk seçen oyuncu (kaptan). Geçersizse takımın ilk oyuncusu kaptan sayılır. */
+  teamCaptainIds: Record<TeamId, string | null>;
 
   // --- Sadece sunucuda tutulan alanlar (snapshot'a girmez) ---
   /** Aktif kart. Yalnızca Anlatıcı ve Gözlemci'ye 'private' mesajıyla gönderilir. */
@@ -51,6 +54,8 @@ export function createRoomData(code: string, now: number): RoomData {
     roulette: null,
     summaryAcks: [],
     summaryAt: null,
+    teamNames: { A: 'Takım A', B: 'Takım B' },
+    teamCaptainIds: { A: null, B: null },
     roundCard: null,
     narratorCursor: { A: 0, B: 0 },
     observerCursor: { A: 0, B: 0 },
@@ -128,5 +133,14 @@ export function toSnapshot(room: RoomData): RoomSnapshot {
     winner: room.winner,
     roulette: room.roulette,
     summaryAcks: room.summaryAcks,
+    teamNames: room.teamNames,
+    teamCaptains: { A: captainOf(room, 'A'), B: captainOf(room, 'B') },
   };
+}
+
+/** Takım kaptanı: ilk seçen hâlâ takımdaysa o, değilse takımın ilk oyuncusu. */
+export function captainOf(room: RoomData, team: TeamId): string | null {
+  const id = room.teamCaptainIds?.[team] ?? null;
+  if (id && room.players.some((p) => p.id === id && p.team === team)) return id;
+  return room.players.find((p) => p.team === team)?.id ?? null;
 }

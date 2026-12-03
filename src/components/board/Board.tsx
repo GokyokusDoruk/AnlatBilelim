@@ -185,17 +185,20 @@ function Pawn({ team, x, y, s, turn, steps }: { team: TeamId; x: number; y: numb
 
 export interface BoardProps {
   positions: Record<TeamId, number>;
+  /** Takım adları; verilmezse "Takım A/B". */
+  names?: Record<TeamId, string>;
   /** Sırası gelen takım; sıradaki basamağı vurgulanır. Null ise vurgu yok. */
   turnTeam: TeamId | null;
   /** Verilirse piyonlar önce bu konumdan başlar, sonra gerçek konuma adım adım yürür (tur sonu gösterimi). */
   animateFrom?: Record<TeamId, number>;
 }
 
+const DEFAULT_NAMES: Record<TeamId, string> = { A: 'Takım A', B: 'Takım B' };
 const STEP_MS = 420;
 const MAX_WALK_MS = 5600;
 
 /** Saf görünüm: yüksekten bakışlı 3B spiral tahta (45. basamak ortada yıldız), piyonlar tek tek zıplayarak yürür. */
-export const BoardView = memo(function BoardView({ positions, turnTeam, animateFrom }: BoardProps) {
+export const BoardView = memo(function BoardView({ positions, turnTeam, animateFrom, names = DEFAULT_NAMES }: BoardProps) {
   const a = useSteppedValue(positions.A, STEP_MS, MAX_WALK_MS, animateFrom?.A ?? positions.A);
   const b = useSteppedValue(positions.B, STEP_MS, MAX_WALK_MS, animateFrom?.B ?? positions.B);
   const sharedCell = a > 0 && a === b;
@@ -221,7 +224,7 @@ export const BoardView = memo(function BoardView({ positions, turnTeam, animateF
       className="board"
       viewBox={`0 0 ${SCREEN_W} ${SCREEN_H}`}
       role="img"
-      aria-label={`Oyun tahtası. Takım A ${positions.A}. basamakta, Takım B ${positions.B}. basamakta. Bir basamağa dokunarak modunu görebilirsin.`}
+      aria-label={`Oyun tahtası. ${names.A} ${positions.A}. basamakta, ${names.B} ${positions.B}. basamakta. Bir basamağa dokunarak modunu görebilirsin.`}
       onClick={() => setPicked(null)}
     >
       <defs>
@@ -268,14 +271,16 @@ export function BoardLegend() {
 }
 
 /** Yarış şeridi: iki takımın ilerlemesi ve fark, tahtadan bağımsız net okunur. */
-export const RaceBar = memo(function RaceBar({ positions, turnTeam }: { positions: Record<TeamId, number>; turnTeam: TeamId | null }) {
+export const RaceBar = memo(function RaceBar({ positions, turnTeam, names }: { positions: Record<TeamId, number>; turnTeam: TeamId | null; names: Record<TeamId, string> }) {
   const diff = positions.A - positions.B;
-  const lead = diff === 0 ? 'Başa baş!' : `Takım ${diff > 0 ? 'A' : 'B'} ${Math.abs(diff)} adım önde`;
+  const lead = diff === 0 ? 'Başa baş!' : `${names[diff > 0 ? 'A' : 'B']} ${Math.abs(diff)} adım önde`;
   return (
     <div className="race" aria-label={lead}>
       {(['A', 'B'] as const).map((t) => (
         <div key={t} className={cx('race__lane', turnTeam === t && 'race__lane--turn')}>
-          <span className={`race__name race__name--${t.toLowerCase()}`}>{t}</span>
+          <span className={`race__name race__name--${t.toLowerCase()}`} title={names[t]}>
+            {t}
+          </span>
           <div className="race__track">
             <div className={`race__fill race__fill--${t.toLowerCase()}`} style={{ width: `${(positions[t] / BOARD_SIZE) * 100}%` }} />
             <span className="race__flag">★</span>
@@ -293,11 +298,12 @@ export const RaceBar = memo(function RaceBar({ positions, turnTeam }: { position
 /** Store'a bağlı sürüm: yalnızca pozisyonlar ve sıra değişince render olur. */
 export function Board({ showLegend = true, highlightTurn = true }: { showLegend?: boolean; highlightTurn?: boolean }) {
   const positions = useGameStore((s) => s.board.positions);
+  const names = useGameStore((s) => s.teamNames);
   const turnTeam = useGameStore((s) => (highlightTurn && s.phase !== 'lobby' && s.phase !== 'game_over' ? s.turnTeam : null));
   return (
     <div>
-      <RaceBar positions={positions} turnTeam={turnTeam} />
-      <BoardView positions={positions} turnTeam={turnTeam} />
+      <RaceBar positions={positions} turnTeam={turnTeam} names={names} />
+      <BoardView positions={positions} turnTeam={turnTeam} names={names} />
       {showLegend ? <BoardLegend /> : null}
     </div>
   );

@@ -19,6 +19,7 @@ export type ClientMessage =
   // Lobi (Task 3)
   | { t: 'lobby:setTeam'; team: TeamId }
   | { t: 'lobby:setReady'; ready: boolean }
+  | { t: 'lobby:renameTeam'; team: TeamId; name: string } // yalnızca takım kaptanı, yalnızca lobide
   | { t: 'lobby:setLevel'; level: number } // yalnızca kurucu, yalnızca lobide
   // Tur (Task 3-7)
   | { t: 'round:start' } // Gözlemci "Tur Başlat"
@@ -109,6 +110,7 @@ const CLIENT_TYPES: ReadonlySet<string> = new Set<ClientMessageType>([
   'leave',
   'lobby:setTeam',
   'lobby:setReady',
+  'lobby:renameTeam',
   'lobby:setLevel',
   'round:start',
   'round:correct',

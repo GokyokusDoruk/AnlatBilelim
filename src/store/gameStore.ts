@@ -51,6 +51,8 @@ const initialState: GameState = {
   winner: null,
   roulette: null,
   summaryAcks: [],
+  teamNames: { A: 'Takım A', B: 'Takım B' },
+  teamCaptains: { A: null, B: null },
 };
 
 /** JSON eşitliği küçük nesnelerde ucuzdur; değişmemiş dilimin referansını korur. */
@@ -73,6 +75,8 @@ function mergeSnapshot(state: GameState, s: RoomSnapshot): Partial<GameState> {
     lastSummary: keep(state.lastSummary, s.lastSummary),
     roulette: keep(state.roulette, s.roulette),
     summaryAcks: keep(state.summaryAcks, s.summaryAcks ?? []),
+    teamNames: keep(state.teamNames, s.teamNames ?? initialState.teamNames),
+    teamCaptains: keep(state.teamCaptains, s.teamCaptains ?? initialState.teamCaptains),
     // Tur aktif değilse özel kart verisini bellekte tutma.
     privateData: s.phase === 'round' ? state.privateData : null,
   };

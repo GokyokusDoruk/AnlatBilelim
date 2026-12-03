@@ -39,6 +39,7 @@ export type RoomPhase =
   | 'pre_round' // Roller atandı, Gözlemci "Tur Başlat" bekleniyor
   | 'round' // Süre işliyor
   | 'round_summary'
+  | 'waiting' // Bir takımda bağlı oyuncu kalmadı: kopanlar dönünce oyun kaldığı yerden sürer
   | 'game_over';
 
 // ---------------------------------------------------------------------------

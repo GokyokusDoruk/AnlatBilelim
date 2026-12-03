@@ -146,8 +146,12 @@ export function beginTurn(room: RoomData, ctx: EngineCtx): void {
   const narrator = pickRotating(connectedTeamPlayers(room, team), room.narratorCursor[team]);
   const observer = pickRotating(connectedTeamPlayers(room, rival), room.observerCursor[rival]);
   if (!narrator || !observer) {
-    // Bir takımda bağlı oyuncu kalmadı: oyunu sürdürmek anlamsız.
-    resetToLobby(room);
+    // Bir takımda bağlı oyuncu kalmadı: tahta ve skor korunur, kopanlar dönünce oyun sürer.
+    room.phase = 'waiting';
+    room.round = null;
+    room.roundCard = null;
+    room.roulette = null;
+    room.phaseDeadline = null;
     return;
   }
 
@@ -382,7 +386,7 @@ export function endRound(room: RoomData, ctx: EngineCtx, endedByClueLimit: boole
 export function continueFromSummary(room: RoomData, playerId: string, ctx: EngineCtx): ActionResult {
   const p = findPlayer(room, playerId);
   if (!p?.isHost) return fail('not_allowed', 'Bunu yalnızca oda kurucusu yapabilir.');
-  if (room.phase === 'game_over') {
+  if (room.phase === 'game_over' || room.phase === 'waiting') {
     resetToLobby(room);
     return OK;
   }
@@ -440,7 +444,7 @@ export function onDeadline(room: RoomData, ctx: EngineCtx): boolean {
 
 /**
  * Oyuncu ayrıldı veya bağlantısı koptu: oyun akışını güvenli tut.
- *  - Bir takımda hiç bağlı oyuncu kalmadıysa lobiye dönülür.
+ *  - Bir takımda hiç bağlı oyuncu kalmadıysa oyun "waiting" durumunda bekler; dönünce kaldığı yerden sürer.
  *  - Tur öncesinde (çark/Tur Başlat bekleme) Anlatıcı veya Gözlemci düştüyse roller yeniden seçilir.
  *  - Tur sürerken süre işlemeye devam eder; rol sahibi dönerse kaldığı yerden devam eder.
  */
@@ -449,10 +453,11 @@ export function onRosterChanged(room: RoomData, ctx: EngineCtx): void {
     return;
   }
   const bothTeamsPresent = connectedTeamPlayers(room, 'A').length > 0 && connectedTeamPlayers(room, 'B').length > 0;
-  if (!bothTeamsPresent) {
-    resetToLobby(room);
+  if (room.phase === 'waiting') {
+    if (bothTeamsPresent) beginTurn(room, ctx); // kopanlar döndü: kaldığı yerden devam
     return;
   }
+  if (room.phase === 'game_over') return;
   if (room.phase === 'round_summary') {
     advanceIfAllAcked(room, ctx); // ayrılan oyuncu beklemeyi tıkamasın
     return;

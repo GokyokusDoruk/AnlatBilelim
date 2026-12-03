@@ -126,12 +126,38 @@ describe('rol rotasyonu', () => {
     }
   });
 
-  it('bir takımın tamamı kopunca lobiye dönülür', () => {
+  it('bir takımın tamamı kopunca oyun bekler, dönünce kaldığı yerden sürer', () => {
+    const ctx = makeCtx();
+    const room = started(ctx);
+    room.board.positions.A = 11;
+    for (const id of [uid(3), uid(4)]) room.players.find((p) => p.id === id)!.connected = false;
+    e.onRosterChanged(room, ctx);
+    expect(room.phase).toBe('waiting');
+    expect(room.board.positions.A).toBe(11); // skor korunur
+    room.players.find((p) => p.id === uid(3))!.connected = true;
+    e.onRosterChanged(room, ctx);
+    expect(room.phase).toBe('pre_round');
+    expect(room.round).not.toBeNull();
+  });
+
+  it('bekleme sırasında kurucu lobiye dönebilir', () => {
     const ctx = makeCtx();
     const room = started(ctx);
     for (const id of [uid(3), uid(4)]) room.players.find((p) => p.id === id)!.connected = false;
     e.onRosterChanged(room, ctx);
+    expect(e.continueFromSummary(room, uid(1), ctx).ok).toBe(true);
     expect(room.phase).toBe('lobby');
+  });
+
+  it('tur sürerken oyuncu kopsa da süre işler ve tur normal biter', () => {
+    const ctx = makeCtx();
+    const room = started(ctx);
+    playRoundAt(room, ctx);
+    room.players.find((p) => p.id === room.round!.narratorId)!.connected = false;
+    e.onRosterChanged(room, ctx);
+    expect(room.phase).toBe('round');
+    e.onDeadline(room, { ...ctx, now: room.phaseDeadline! });
+    expect(room.phase).toBe('round_summary');
   });
 });
 

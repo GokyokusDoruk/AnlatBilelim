@@ -826,3 +826,35 @@ Yıldız Tilbe|şarkıcı, Delikanlım, sahne, kadın, ağır, arabesk
 Ebru Gündeş|şarkıcı, pop, Aşk Mahkûm, sahne, kadın, prenses
 Burak Özçivit|oyuncu, dizi, Kara Para Aşk, Kuruluş Osman, aktör, Fahriye
 Tuba Büyüküstün|oyuncu, dizi, Kuzey Güney, güzel, aktris, sinema
+# --- Türkiye özel isimleri 2 ---
+Hülya Avşar|oyuncu, şarkıcı, sunucu, güzel, Yeşilçam, ünlü
+Demet Akalın|şarkıcı, pop, Kabus, sahne, dans, sarışın
+Ceza|rap, şarkıcı, Suspus, Holocaust, Yeraltı, İstanbul
+Sagopa Kajmer|rap, Bir Pesimistin Gözyaşları, şarkıcı, albüm, müzik, sahne
+Ezhel|rap, Geceler, şarkıcı, genç, müzik, Müptezhel
+Tuğba Ekinci|şarkıcı, pop, sahne, genç, TikTok, hit
+Kenan Imirzalıoğlu|oyuncu, Ezel, dizi, aktör, Sinem Kobal, yakışıklı
+Sinem Kobal|oyuncu, dizi, güzel, Kenan, aktris, Bahar
+Serenay Sarıkaya|oyuncu, Cesur ve Güzel, dizi, güzel, aktris, İstanbul
+Çağatay Ulusoy|oyuncu, dizi, Medcezir, aktör, yakışıklı, Poyraz Karayel
+Meryem Uzerli|oyuncu, Hürrem, Muhteşem Yüzyıl, Almanya, aktris, sarışın
+Halit Ergenç|oyuncu, Kanuni, Muhteşem Yüzyıl, aktör, dizi, Rüya
+Tolga Sarıtaş|oyuncu, dizi, aktör, Bihter, İstanbul, yakışıklı
+Okan Yalabık|oyuncu, Behzat, dizi, Peyman, aktör, tiyatro
+Nurgül Yeşilçay|oyuncu, dizi, aktris, Hayat Bilgisi, Ezel, güzel
+Ahmet Kural|oyuncu, komedyen, Bir Zamanlar, Çok Güzel Hareketler, YouTube, sahne
+Cem Gelinoğlu|stand-up, komedi, sahne, mizah, seyirci, komedyen
+Cengiz Kurtoğlu|oyuncu, dizi, aktör, Kuzey, yakışıklı, TV
+Vodafone Park|stadyum, Beşiktaş, İnönü, futbol, tribün, Dolmabahçe
+Şükrü Saracoğlu Stadyumu|Fenerbahçe, Kadıköy, futbol, tribün, saha, kanarya
+Atatürk Olimpiyat Stadyumu|İstanbul, final, futbol, tribün, Şampiyonlar Ligi, 2005
+İstanbul Mucizesi|Liverpool, Milan, 2005, Şampiyonlar Ligi, final, penaltı
+Süper Lig|futbol, takımlar, şampiyon, Türkiye, puan durumu, kupa
+Anadolu Efes|basketbol, takım, Avrupa, İstanbul, Euroleague, forma
+Melih Gökçek|belediye başkanı, Ankara, eski, siyaset, tweet, AKP
+Aziz Yıldırım|başkan, Fenerbahçe, eski, kulüp, futbol, iş insanı
+Ali Koç|başkan, Fenerbahçe, kulüp, iş insanı, holding, seçim
+Dursun Özbek|başkan, Galatasaray, kulüp, iş insanı, futbol, seçim
+Kadıköy|İstanbul, vapur, Asya, boğa, mahalle, Moda
+Beşiktaş Çarşı|taraftar, grup, Kartal, siyah beyaz, Barış Manço, tribün
+Şeker Bayramı|bayram, harçlık, Ramazan, lokum, ziyaret, tatlı

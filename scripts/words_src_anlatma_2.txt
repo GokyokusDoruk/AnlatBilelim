@@ -841,3 +841,35 @@ Rüştü Reçber|kaleci, 2002, Barcelona, Fenerbahçe, eldiven, milli
 Hakan Çalhanoğlu|futbolcu, Inter, serbest vuruş, milli, Bayer, Milan
 Arda Güler|futbolcu, Real Madrid, genç, milli, Fenerbahçe, yetenek
 Filenin Sultanları|voleybol, kadın, milli, EuroVolley, Avrupa, takım
+# --- Türkiye özel isimleri 2 ---
+Çaykur|çay, Rize, Rizeli, paket, marka, demlik
+Turkish Airlines|havayolu, uçak, Türk, bayrak, THY, bilet
+Sabancı|iş insanı, holding, aile, Adana, Koç, şirket
+Koç Holding|şirket, iş insanı, Vehbi, aile, İstanbul, Sabancı
+Beko|buzdolabı, çamaşır makinesi, Türk, marka, Arçelik, beyaz eşya
+Karaca|tencere, ev, mutfak, marka, set, çeyiz
+Bim|market, mağaza, indirim, orta boy, ucuz, A101
+A101|market, mağaza, indirim, Perşembe, ucuz, şube
+Mado|dondurma, Maraş, kafe, Mardin, tatlı, Ahmet
+Köfteci Yusuf|köfte, restoran, ekmek, zincir, ızgara, İstanbul
+Hamdi Restoran|Mısır Çarşısı, kebap, Eminönü, İstanbul, manzara, lokanta
+Sultanahmet Köftecisi|köfte, piyaz, tarihi, lokanta, Fatih, İstanbul
+Ciğerci Apo|ciğer, şiş, İstanbul, restoran, Beyoğlu, tabak
+Vedat Milor|yazar, yemek, eleştirmen, Fransa, restoran, program
+Mehmet Yalçınkaya|şef, yemek, MasterChef, program, jüri, restoran
+Somer Sivrioğlu|şef, yemek, MasterChef, program, jüri, restoran
+Danilo Zanna|şef, yemek, MasterChef, program, jüri, İtalyan
+Nusret|et, Salt Bae, restoran, tuz, şef, İstanbul
+Göksel Kartal|şarkıcı, rock, sahne, albüm, Aşkın Nur Yengi, Tarkan
+Kerimcan Durmaz|şarkıcı, pop, rap, sahne, albüm, Türk
+Murat Dalkılıç|şarkıcı, pop, sahne, Kış Masalı, albüm, ses
+Oğuzhan Koç|şarkıcı, pop, sahne, albüm, hit, dizi
+Merve Özbey|şarkıcı, pop, Antik, sahne, albüm, hit
+Zeynep Dizdar|şarkıcı, pop, sahne, albüm, hit, Türk
+Simge Sağın|şarkıcı, pop, sahne, hit, Miş Miş, dans
+Buray|şarkıcı, pop, sahne, albüm, hit, Sarı
+Norm Ender|rap, şarkıcı, Eminönü, sahne, albüm, Türk
+Gazapizm|rap, şarkıcı, Heyecanı Yok, albüm, sahne, İstanbul
+Kenan Sofuoğlu|motosiklet, şampiyon, Dünya, pist, yarışçı, Türk
+Can Öncü|motosiklet, yarışçı, genç, pist, Türk, Moto3
+Toprak Razgatlıoğlu|motosiklet, şampiyon, Dünya, pist, yarışçı, Türk

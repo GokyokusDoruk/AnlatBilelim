@@ -511,3 +511,29 @@ Trendyol
 e-Devlet
 Sokağa Çıkma Yasağı
 Aşı Randevusu
+# --- Türkiye özel isimleri 2 ---
+Şok Market
+Mado
+Simit Sarayı
+Köfteci Yusuf
+Nusret
+Tuz Bae
+Fazıl Say
+Ceza
+Ezhel
+Kenan Sofuoğlu
+Toprak Razgatlıoğlu
+Can Öncü
+Türkan Şoray
+Tarık Akan
+Cem Karaca
+Sinem Kobal
+Kenan İmirzalıoğlu
+Nurgül Yeşilçay
+Okan Yalabık
+Tolga Sarıtaş
+Cengiz Kurtoğlu
+Merve Özbey
+Simge Sağın
+Buray
+Oğuzhan Koç

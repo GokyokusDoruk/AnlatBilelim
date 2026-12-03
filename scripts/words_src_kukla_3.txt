@@ -509,3 +509,24 @@ Avrasya Tüneli
 Yavuz Sultan Selim Köprüsü
 Çamlıca Camii
 Kanal İstanbul
+# --- Türkiye özel isimleri 2 ---
+Murat Dalkılıç
+Göksel Kartal
+Zeynep Dizdar
+Norm Ender
+Gazapizm
+Sagopa Kajmer
+Tuğba Ekinci
+Vedat Milor
+Danilo Zanna
+Somer Sivrioğlu
+Mehmet Yalçınkaya
+Kerimcan Durmaz
+Turkish Airlines
+Koç Holding
+Sabancı
+Beko
+Vestel
+Karaca
+Ülker
+Eti

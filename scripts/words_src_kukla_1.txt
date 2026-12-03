@@ -492,3 +492,34 @@ Marmaray
 Pandemi
 Kovid
 Maske Takmak
+# --- Türkiye özel isimleri 2 ---
+Kemal Sunal
+Şener Şen
+Hülya Avşar
+Demet Akalın
+Serenay Sarıkaya
+Çağatay Ulusoy
+Meryem Uzerli
+Halit Ergenç
+Ahmet Kural
+Cem Gelinoğlu
+Vodafone Park
+Şükrü Saracoğlu
+Atatürk Olimpiyat Stadyumu
+İstanbul Mucizesi
+Süper Lig
+Anadolu Efes
+Şampiyonlar Ligi
+Aziz Yıldırım
+Ali Koç
+Dursun Özbek
+Kadıköy
+Çarşı Grubu
+Şeker Bayramı
+Hıdırellez
+Çaykur
+Arçelik
+Turkcell
+Türk Hava Yolları
+Bim
+A101

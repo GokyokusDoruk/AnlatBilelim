@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { BOARD_SIZE, SUMMARY_AUTO_MS } from '../../shared/constants';
+import { BOARD_SIZE, SUMMARY_AUTO_MS, SUMMARY_MIN_MS, ROULETTE_MS } from '../../shared/constants';
 import { CardDeck, WORDS } from '../../shared/words';
 import type { TabuCard, TripleCard } from '../../shared/types';
 import * as e from './engine';
-import { createRoomData, joinPlayer, type RoomData } from './RoomData';
+import { captainOf, createRoomData, joinPlayer, removePlayer, type RoomData } from './RoomData';
 
 const uid = (n: number) => `00000000-0000-4000-8000-${String(n).padStart(12, '0')}`;
 
@@ -300,7 +300,7 @@ describe('karışık mod, kazanma ve tur geçişi', () => {
     const room = roomAtPosition(22, ctx);
     expect(room.phase).toBe('roulette');
     expect(room.roulette).toMatchObject({ startedAt: ctx.now, result: room.round!.mode });
-    expect(room.phaseDeadline).toBe(ctx.now + 5000);
+    expect(room.phaseDeadline).toBe(ctx.now + ROULETTE_MS);
     expect(e.startRound(room, room.round!.observerId, ctx).ok).toBe(false); // çark bitmeden başlamaz
     e.onDeadline(room, { ...ctx, now: room.phaseDeadline! });
     expect(room.phase).toBe('pre_round');
@@ -539,7 +539,7 @@ describe('tur özeti: herkes Tamam deyince geç', () => {
   it('erken basış reddedilir, herkes basınca sıradaki tura geçilir', () => {
     const { room, ctx } = summaryRoom();
     expect(e.ackSummary(room, uid(1), { ...ctx, now: ctx.now + 500 }).ok).toBe(false);
-    const later = { ...ctx, now: ctx.now + 2500 };
+    const later = { ...ctx, now: ctx.now + SUMMARY_MIN_MS + 500 };
     for (const i of [1, 2, 3]) {
       expect(e.ackSummary(room, uid(i), later).ok).toBe(true);
       expect(room.phase).toBe('round_summary');
@@ -551,10 +551,68 @@ describe('tur özeti: herkes Tamam deyince geç', () => {
 
   it('bağlantısı kopan oyuncu beklemeyi tıkamaz', () => {
     const { room, ctx } = summaryRoom();
-    const later = { ...ctx, now: ctx.now + 2500 };
+    const later = { ...ctx, now: ctx.now + SUMMARY_MIN_MS + 500 };
     for (const i of [1, 2, 3]) e.ackSummary(room, uid(i), later);
     room.players.find((p) => p.id === uid(4))!.connected = false;
     e.onRosterChanged(room, later);
     expect(room.phase).not.toBe('round_summary');
+  });
+});
+
+describe('takım kaptanı ve takım adı', () => {
+  it('takımı ilk seçen kaptan olur ve adı değiştirebilir', () => {
+    const room = lobby();
+    expect(e.renameTeam(room, uid(1), 'A', 'Aslanlar').ok).toBe(true);
+    expect(room.teamNames.A).toBe('Aslanlar');
+  });
+
+  it('kaptan olmayan, başka takımın kaptanı ve lobi dışı değişiklik reddedilir', () => {
+    const room = lobby();
+    expect(e.renameTeam(room, uid(2), 'A', 'Kaplanlar').ok).toBe(false);
+    expect(e.renameTeam(room, uid(1), 'B', 'Kaplanlar').ok).toBe(false);
+    expect(room.teamNames.A).toBe('Takım A');
+    room.phase = 'round';
+    expect(e.renameTeam(room, uid(1), 'A', 'Kaplanlar').ok).toBe(false);
+  });
+
+  it('boş, aynı adlı ve çok uzun adlar uygun şekilde ele alınır', () => {
+    const room = lobby();
+    expect(e.renameTeam(room, uid(1), 'A', '   ').ok).toBe(false);
+    expect(e.renameTeam(room, uid(1), 'A', 'takım b').ok).toBe(false);
+    e.renameTeam(room, uid(1), 'A', 'x'.repeat(50));
+    expect(room.teamNames.A.length).toBeLessThanOrEqual(16);
+  });
+
+  it('kaptan takımdan ayrılırsa takımın ilk oyuncusu kaptan olur', () => {
+    const room = lobby();
+    room.players.find((p) => p.id === uid(1))!.team = null;
+    expect(captainOf(room, 'A')).toBe(uid(2));
+    expect(e.renameTeam(room, uid(2), 'A', 'Yeni').ok).toBe(true);
+  });
+});
+
+describe('kaptanlık hakkı kaybı', () => {
+  it('kaptan takımdan çıkıp geri dönse de hakkı geri gelmez', () => {
+    const room = lobby();
+    e.setTeam(room, uid(1), 'B'); // kaptan A'dan çıktı
+    expect(captainOf(room, 'A')).toBe(uid(2));
+    e.setTeam(room, uid(1), 'A'); // geri döndü
+    expect(captainOf(room, 'A')).toBe(uid(2));
+    expect(e.renameTeam(room, uid(1), 'A', 'Eski').ok).toBe(false);
+  });
+
+  it('odadan ayrılan kaptan geri girince hak almaz', () => {
+    const room = lobby();
+    removePlayer(room, uid(1));
+    joinPlayer(room, uid(1), 'P1', 9);
+    e.setTeam(room, uid(1), 'A');
+    expect(captainOf(room, 'A')).toBe(uid(2));
+  });
+
+  it('boş takıma ilk giren kaptan olur', () => {
+    const room = createRoomData('ABCDE', 0);
+    joinPlayer(room, uid(1), 'P1', 1);
+    e.setTeam(room, uid(1), 'B');
+    expect(captainOf(room, 'B')).toBe(uid(1));
   });
 });

@@ -133,4 +133,8 @@ export interface RoomSnapshot {
   readonly roulette: { readonly result: GameMode; readonly startedAt: number; readonly seed: number } | null;
   /** Tur özetinde "Tamam" diyen oyuncular; bağlı herkes basınca sıradaki tura geçilir. */
   readonly summaryAcks: readonly string[];
+  /** Takım adları (varsayılan "Takım A/B"); takım kaptanı lobide değiştirebilir. */
+  readonly teamNames: Readonly<Record<TeamId, string>>;
+  /** Her takımın kaptanı: takımı ilk seçen (o ayrılırsa takımın ilk oyuncusu). Yoksa null. */
+  readonly teamCaptains: Readonly<Record<TeamId, string | null>>;
 }

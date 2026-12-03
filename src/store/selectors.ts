@@ -19,6 +19,9 @@ export const useSelf = (): Player | undefined =>
 export const useTeamPlayers = (team: TeamId | null): Player[] =>
   useGameStore(useShallow((s) => s.players.filter((p) => p.team === team)));
 
+/** Takımın görünen adı (kaptan değiştirebilir). */
+export const useTeamName = (team: TeamId): string => useGameStore((s) => s.teamNames[team]);
+
 /** Kendi rolüm: tur yoksa null. */
 export const useMyRole = (): Role | null =>
   useGameStore((s) => {

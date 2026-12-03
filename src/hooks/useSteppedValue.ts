@@ -3,11 +3,11 @@ import { useEffect, useRef, useState } from 'react';
 /**
  * Tam sayı bir değere basamak basamak yürür (tahtada piyon adım adım ilerlesin diye).
  * Toplam süre `maxTotalMs` ile sınırlıdır; tek bir setTimeout zinciri kullanır ve
- * unmount / hedef değişiminde temizlenir. İlk değer animasyonsuz gösterilir.
+ * unmount / hedef değişiminde temizlenir. İlk değer (`initial`, verilmezse hedef) animasyonsuz gösterilir; farklıysa hedefe yürür.
  */
-export function useSteppedValue(target: number, stepMs = 160, maxTotalMs = 1400): number {
-  const [value, setValue] = useState(target);
-  const current = useRef(target);
+export function useSteppedValue(target: number, stepMs = 160, maxTotalMs = 1400, initial: number = target): number {
+  const [value, setValue] = useState(initial);
+  const current = useRef(initial);
 
   useEffect(() => {
     if (current.current === target) return;

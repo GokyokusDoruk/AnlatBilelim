@@ -16,7 +16,7 @@ export function GameStatusView() {
   const focus = useFocusMode();
   return (
     <>
-      {focus ? null : <ScoreBar />}
+      {focus || phase === 'round_summary' ? null : <ScoreBar />}
       <div className="phase-enter" key={phase}>
         {phase === 'roulette' ? <RouletteInfo /> : null}
         {phase === 'pre_round' ? <PreRound /> : null}
@@ -31,12 +31,13 @@ export function GameStatusView() {
 function ScoreBar() {
   const positions = useGameStore((s) => s.board.positions);
   const turnTeam = useGameStore((s) => s.turnTeam);
+  const names = useGameStore((s) => s.teamNames);
   return (
     <div className="teams">
       {(['A', 'B'] as const).map((t) => (
         <Card key={t} team={t}>
           <div className="row" style={{ justifyContent: 'space-between' }}>
-            <strong>{t === 'A' ? 'Takım A' : 'Takım B'}</strong>
+            <strong>{names[t]}</strong>
             {turnTeam === t ? <Badge tone={t === 'A' ? 'team-a' : 'team-b'}>Sırada</Badge> : null}
           </div>
           <div style={{ fontSize: 28, fontFamily: 'var(--font-display)', fontWeight: 800 }}>
@@ -70,10 +71,12 @@ function RoleLine() {
 
 function RouletteInfo() {
   const roulette = useGameStore((s) => s.roulette);
+  const turnTeam = useGameStore((s) => s.turnTeam);
+  const teamNames = useGameStore((s) => s.teamNames);
   if (!roulette) return null;
   return (
     <Card title="Karışık basamak: mod çarkı">
-      <ModeRoulette result={roulette.result} startedAt={roulette.startedAt} seed={roulette.seed} now={serverNow} />
+      <ModeRoulette result={roulette.result} startedAt={roulette.startedAt} seed={roulette.seed} now={serverNow} team={turnTeam} teamName={teamNames[turnTeam]} />
     </Card>
   );
 }

@@ -1,24 +1,27 @@
 /** Tur özeti ve oyun sonu ekranları. Süsleme sadece CSS'tir (canvas / rAF yok), sızıntı riski taşımaz. */
 import { useEffect, useState } from 'react';
+import { BOARD_STEPS } from '@shared/board';
 import { BOARD_SIZE, SUMMARY_MIN_MS } from '@shared/constants';
 import type { RoundSummary, TeamId } from '@shared/types';
+import { BoardView } from '../components/board/Board';
 import { Button, Card, ModeTag } from '../components/ui';
 import { sendAction } from '../net/connection';
 import { useGameStore } from '../store/gameStore';
+import { useTeamName } from '../store/selectors';
 import './end.css';
 
-const teamName = (t: TeamId) => (t === 'A' ? 'Takım A' : 'Takım B');
 
 function useIsHost() {
   return useGameStore((x) => x.players.find((p) => p.id === x.selfId)?.isHost ?? false);
 }
 
 function TeamBar({ team, position, gained }: { team: TeamId; position: number; gained: number }) {
+  const name = useTeamName(team);
   const pct = Math.min(100, (position / BOARD_SIZE) * 100);
   return (
     <div className="endbar">
       <div className="endbar__head">
-        <strong>{teamName(team)}</strong>
+        <strong>{name}</strong>
         <span>
           {position} / {BOARD_SIZE}
           {gained > 0 ? <em className="endbar__gain"> +{gained}</em> : null}
@@ -80,11 +83,36 @@ function SummaryAck() {
   );
 }
 
+/** Oynayan takımın ilerleme sonrası konumu: bir geri, şu an, iki ileri (hangi modları oynayacakları). */
+function UpcomingStrip({ position }: { position: number }) {
+  const items = [position - 1, position, position + 1, position + 2].filter((n) => n >= 1 && n <= BOARD_SIZE);
+  return (
+    <div className="upcoming" aria-label="Takımının yaklaşan basamakları">
+      <div className="upcoming__title">Takımının yolu</div>
+      <div className="upcoming__row">
+        {items.map((n) => {
+          const role = n < position ? 'back' : n === position ? 'now' : n === position + 1 ? 'next' : 'later';
+          return (
+            <div key={n} className={`upcoming__item upcoming__item--${role}`}>
+              <span className="upcoming__tag">{role === 'back' ? 'Geride' : role === 'now' ? 'Şu an' : role === 'next' ? 'Sıradaki' : 'Sonraki'}</span>
+              <span className="upcoming__num">{n === BOARD_SIZE ? '★' : n}</span>
+              {n === BOARD_SIZE ? <span className="mode-tag">Bitiş</span> : <ModeTag kind={BOARD_STEPS[n - 1]!} />}
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
 export function SummaryView() {
   const s = useGameStore((x) => x.lastSummary);
   const positions = useGameStore((x) => x.board.positions);
+  const names = useGameStore((x) => x.teamNames);
+  const myTeam = useGameStore((x) => x.players.find((p) => p.id === x.selfId)?.team ?? null);
   if (!s) return null;
   const other: TeamId = s.team === 'A' ? 'B' : 'A';
+  const from = { ...positions, [s.team]: s.newPosition - s.stepsAdvanced };
   return (
     <Card title="Tur Bitti!" team={s.team}>
       <div className="stack">
@@ -99,8 +127,10 @@ export function SummaryView() {
           <Stat label="Pass" value={s.passesUsed} />
           <Stat label="Adım" value={`+${s.stepsAdvanced}`} tone={s.stepsAdvanced ? 'good' : undefined} />
         </div>
+        <BoardView positions={positions} turnTeam={null} animateFrom={from} names={names} />
         <TeamBar team={s.team} position={s.newPosition} gained={s.stepsAdvanced} />
         <TeamBar team={other} position={positions[other]} gained={0} />
+        {myTeam === s.team ? <UpcomingStrip position={s.newPosition} /> : null}
         <SummaryAck />
       </div>
     </Card>
@@ -111,6 +141,7 @@ const CONFETTI = Array.from({ length: 28 }, (_, i) => i);
 
 export function GameOverView() {
   const winner = useGameStore((x) => x.winner);
+  const winnerName = useGameStore((x) => (x.winner ? x.teamNames[x.winner] : ''));
   const positions = useGameStore((x) => x.board.positions);
   const isHost = useIsHost();
   return (
@@ -122,7 +153,7 @@ export function GameOverView() {
           ))}
         </div>
       ) : null}
-      <Card title={winner ? `${teamName(winner)} kazandı!` : 'Oyun bitti'} team={winner}>
+      <Card title={winner ? `${winnerName} kazandı!` : 'Oyun bitti'} team={winner}>
         <div className="stack">
           <div className="gameover__trophy" aria-hidden>
             🏆

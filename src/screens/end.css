@@ -25,3 +25,51 @@
 }
 @keyframes confetti-fall { to { transform: translateY(105vh) rotate(720deg); } }
 @media (prefers-reduced-motion: reduce) { .confetti { display: none; } .gameover__trophy { animation: none; } .endbar__fill { transition: none; } }
+
+/* Tur sonu: takımın yaklaşan basamakları */
+.upcoming {
+  display: grid;
+  gap: 6px;
+}
+.upcoming__title {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.upcoming__row {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 6px;
+}
+.upcoming__item {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  padding: 8px 4px;
+  border-radius: var(--radius-md);
+  background: var(--bg-sunken);
+  border: 1px solid var(--border);
+  opacity: 0.7;
+}
+.upcoming__item--now {
+  opacity: 1;
+  border-color: var(--accent);
+}
+.upcoming__item--next {
+  opacity: 1;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(255, 210, 63, 0.3);
+}
+.upcoming__tag {
+  font-size: 10px;
+  font-weight: 800;
+  color: var(--text-dim);
+}
+.upcoming__num {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 800;
+}

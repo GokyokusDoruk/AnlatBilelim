@@ -22,27 +22,38 @@ export function stepWindow(position: number): number[] {
 
 export const kindOf = (step: number): StepKind | 'finish' => (step >= BOARD_SIZE ? 'finish' : BOARD_STEPS[step - 1]!);
 
+/** Takımın şu an oynadığı basamak: konum + tur içi net skor + 1 (en fazla bitiş basamağı). */
+export function liveStep(base: number, net: number): number {
+  return Math.min(BOARD_SIZE, advance(base, net) + 1);
+}
+
+/** Şu anki basamak ve ondan sonraki 2 basamak. */
+export function barSteps(step: number): number[] {
+  return [step, step + 1, step + 2].filter((n) => n <= BOARD_SIZE);
+}
+
+const BAR_TAG = ['Şimdi', 'Sıradaki', 'Sonra'] as const;
+
 /**
- * Dinleyici ekranının altındaki ince bar: takımın şu anki basamağı ve çevresi. Takım bildikçe
- * (bilinen − yasaklı) canlı olarak ilerler; böylece sıradaki oyunlar önceden görülür.
+ * Dinleyici ekranının altındaki ince bar (4 oyun modunun hepsinde): takımın oynadığı basamak ve
+ * sonraki 2 basamağın oyunu. Takım bir kelime bildikçe (bilinen − yasaklı) bir adım kayar, böylece
+ * bildikleri takdirde hangi oyuna geçecekleri önceden görünür.
  */
 export const StepBar = memo(function StepBar() {
-  const position = useGameStore((s) => {
+  const step = useGameStore((s) => {
     const r = s.round;
-    if (!r) return 0;
-    return advance(s.board.positions[r.team], r.correct - r.forbiddenHits);
+    return r ? liveStep(s.board.positions[r.team], r.correct - r.forbiddenHits) : 1;
   });
-  const items = stepWindow(position);
+  const items = barSteps(step);
   // Geçiş animasyonu olan atalarda `fixed` bozulmasın diye doğrudan body'ye çizilir.
   return createPortal(
-    <div className="stepbar" role="status" aria-label={`Takım ${position}. basamakta`}>
-      {position === 0 ? <span className="stepbar__item stepbar__item--now">Başlangıç</span> : null}
-      {items.map((n) => {
+    <div className="stepbar" role="status" aria-label={`Takım ${step}. basamakta`}>
+      {items.map((n, i) => {
         const kind = kindOf(n);
-        const role = n < position ? 'back' : n === position ? 'now' : 'ahead';
         return (
-          <span key={n} className={`stepbar__item stepbar__item--${role}`}>
-            <i className={`legend-dot legend-dot--${kind === 'finish' ? 'finish' : kind}`} />
+          <span key={n} className={`stepbar__item stepbar__item--${i === 0 ? 'now' : 'ahead'}`}>
+            <em>{BAR_TAG[i]}</em>
+            <i className={`legend-dot legend-dot--${kind}`} />
             <b>{n}</b>
             {kind === 'finish' ? 'Bitiş' : STEP_LABEL[kind]}
           </span>

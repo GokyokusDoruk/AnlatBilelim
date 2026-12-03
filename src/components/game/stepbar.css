@@ -81,3 +81,12 @@
   outline: 2px solid var(--accent);
   transition: all 300ms var(--ease-spring);
 }
+
+.stepbar {
+  justify-content: space-around;
+}
+.stepbar__item em {
+  font-style: normal;
+  font-size: 10px;
+  opacity: 0.8;
+}

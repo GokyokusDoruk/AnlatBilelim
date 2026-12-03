@@ -70,10 +70,11 @@ function RoleLine() {
 
 function RouletteInfo() {
   const roulette = useGameStore((s) => s.roulette);
+  const turnTeam = useGameStore((s) => s.turnTeam);
   if (!roulette) return null;
   return (
     <Card title="Karışık basamak: mod çarkı">
-      <ModeRoulette result={roulette.result} startedAt={roulette.startedAt} seed={roulette.seed} now={serverNow} />
+      <ModeRoulette result={roulette.result} startedAt={roulette.startedAt} seed={roulette.seed} now={serverNow} team={turnTeam} />
     </Card>
   );
 }

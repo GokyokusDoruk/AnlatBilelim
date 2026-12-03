@@ -14,8 +14,55 @@
   /* Dönen kare canvas'ın köşeleri taşmasın (yatay kaydırma çubuğu oluşmasın). */
   overflow: hidden;
   border-radius: 50%;
-  box-shadow: 0 0 0 6px var(--bg-sunken), 0 0 0 9px var(--border), var(--shadow-2);
+  box-shadow: 0 0 0 6px var(--bg-sunken), 0 0 0 9px var(--ring, var(--border)), var(--shadow-2);
   line-height: 0;
+}
+.roulette--team-a {
+  --ring: var(--team-a);
+}
+.roulette--team-b {
+  --ring: var(--team-b);
+}
+/* Dönerken çerçeve nabız gibi parlar, durunca sabitlenir */
+.roulette--spin .roulette__clip {
+  animation: wheel-glow 520ms ease-in-out infinite alternate;
+}
+@keyframes wheel-glow {
+  to {
+    box-shadow: 0 0 0 6px var(--bg-sunken), 0 0 0 9px var(--ring, var(--accent)), 0 0 38px 8px var(--ring, var(--accent));
+  }
+}
+.roulette--done .roulette__clip {
+  box-shadow: 0 0 0 6px var(--bg-sunken), 0 0 0 9px var(--ring, var(--accent)), 0 0 44px 10px var(--ring, var(--accent));
+  animation: wheel-land 700ms ease-out;
+}
+@keyframes wheel-land {
+  from {
+    transform: scale(1.06);
+  }
+}
+.roulette__team {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 20px;
+  padding: 6px 16px;
+  border-radius: 999px;
+  color: #fff;
+}
+.roulette__team--a {
+  background: var(--team-a);
+}
+.roulette__team--b {
+  background: var(--team-b);
+}
+.roulette__wait {
+  color: var(--text-dim);
+  animation: wait-blink 600ms ease-in-out infinite alternate;
+}
+@keyframes wait-blink {
+  to {
+    opacity: 0.4;
+  }
 }
 .roulette__wheel {
   display: block;
@@ -28,6 +75,7 @@
   width: 0;
   height: 0;
   transform: translateX(-50%);
+  transform-origin: 50% 0;
   border-left: 14px solid transparent;
   border-right: 14px solid transparent;
   border-top: 28px solid var(--accent);
@@ -42,6 +90,20 @@
   background: var(--bg);
   border: 4px solid var(--accent);
   z-index: 1;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 26px;
+  color: #fff;
+}
+.roulette__hub--a {
+  background: var(--team-a);
+  border-color: #fff;
+}
+.roulette__hub--b {
+  background: var(--team-b);
+  border-color: #fff;
 }
 .roulette__result {
   min-height: 48px;
@@ -49,11 +111,17 @@
   align-items: center;
   gap: var(--space-3);
   font-family: var(--font-display);
-  font-size: 22px;
+  font-size: 26px;
   font-weight: 800;
 }
 .roulette__result--in {
   animation: result-pop 560ms var(--ease-spring);
+}
+@media (prefers-reduced-motion: reduce) {
+  .roulette--spin .roulette__clip,
+  .roulette__wait {
+    animation: none;
+  }
 }
 @keyframes result-pop {
   from {

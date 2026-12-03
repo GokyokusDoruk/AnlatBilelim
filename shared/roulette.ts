@@ -7,9 +7,11 @@
 import { ALL_MODES } from './board';
 import type { GameMode } from './types';
 
-/** Çarkın dönüş süresi. Sunucudaki ROULETTE_MS'den kısadır; kalan süre sonuç gösterimidir. */
-export const ROULETTE_SPIN_MS = 4_000;
-const FULL_SPINS = 5;
+/** Çarkın dönüş süresi (5 sn). Sunucudaki ROULETTE_MS'den kısadır; kalan süre sonuç gösterimidir. */
+/** Kenardaki çivi aralığı (derece): işaretçi her çivide titrer. */
+export const PEG_DEG = 22.5;
+export const ROULETTE_SPIN_MS = 5_000;
+const FULL_SPINS = 7;
 export const SEGMENT_DEG = 360 / ALL_MODES.length;
 
 /** Küçük, hızlı, tohumlu rastgele sayı üreteci (mulberry32). */

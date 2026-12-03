@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { ALL_MODES, MODE_CONFIG } from '@shared/board';
-import { ROULETTE_SPIN_MS, SEGMENT_DEG, rouletteAngle } from '@shared/roulette';
-import type { GameMode } from '@shared/types';
+import { PEG_DEG, ROULETTE_SPIN_MS, SEGMENT_DEG, rouletteAngle } from '@shared/roulette';
+import type { GameMode, TeamId } from '@shared/types';
 import { createDisposer } from '../../lib/disposer';
 import { MODE_COLORS } from '../../theme/modeColors';
 import { ModeTag } from '../ui';
@@ -14,6 +14,8 @@ export interface ModeRouletteProps {
   seed: number;
   /** Sunucu saatine göre şimdi (geç bağlanan / yeniden bağlanan doğru kareyi görsün). */
   now: () => number;
+  /** Çarkı çeviren (sırası gelen) takım: çarkın ortasında ve çerçevesinde görünür. */
+  team?: TeamId | null;
 }
 
 const MAX_SIZE = 320;
@@ -57,10 +59,20 @@ function drawWheel(canvas: HTMLCanvasElement, size: number): void {
     ctx.fillText(MODE_CONFIG[mode].label, r - size * 0.06, 0);
     ctx.restore();
   });
+
+  // Kenardaki çiviler: işaretçi her birinde titrer.
+  for (let a = 0; a < 360; a += PEG_DEG) {
+    const rad = ((a - 90) * Math.PI) / 180;
+    ctx.beginPath();
+    ctx.arc(c + Math.cos(rad) * (r - 5), c + Math.sin(rad) * (r - 5), size * 0.012, 0, Math.PI * 2);
+    ctx.fillStyle = '#fff6cf';
+    ctx.fill();
+  }
 }
 
-export function ModeRoulette({ result, startedAt, seed, now }: ModeRouletteProps) {
+export function ModeRoulette({ result, startedAt, seed, now, team = null }: ModeRouletteProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
+  const pointerRef = useRef<HTMLDivElement>(null);
   const [revealed, setRevealed] = useState(() => now() - startedAt >= ROULETTE_SPIN_MS);
 
   useEffect(() => {
@@ -72,8 +84,16 @@ export function ModeRoulette({ result, startedAt, seed, now }: ModeRouletteProps
     drawWheel(canvas, size());
     d.listen(window, 'resize', () => drawWheel(canvas, size()));
 
+    const pointer = pointerRef.current;
     const apply = (elapsed: number) => {
-      canvas.style.transform = `rotate(${rouletteAngle(result, seed, elapsed).toFixed(2)}deg)`;
+      const angle = rouletteAngle(result, seed, elapsed);
+      canvas.style.transform = `rotate(${angle.toFixed(2)}deg)`;
+      if (pointer) {
+        // Çiviye çarpınca işaretçi geri savrulur, sonra yerine döner.
+        const into = ((angle % PEG_DEG) + PEG_DEG) % PEG_DEG;
+        const kick = elapsed < ROULETTE_SPIN_MS ? Math.max(0, 1 - into / 7) : 0;
+        pointer.style.transform = `translateX(-50%) rotate(${(-kick * 26).toFixed(1)}deg)`;
+      }
     };
 
     let raf = 0;
@@ -82,6 +102,8 @@ export function ModeRoulette({ result, startedAt, seed, now }: ModeRouletteProps
       apply(elapsed);
       if (elapsed >= ROULETTE_SPIN_MS) {
         setRevealed(true);
+        if (pointer) pointer.style.transform = 'translateX(-50%)';
+        navigator.vibrate?.(120);
         return; // Çark durdu: rAF döngüsü kapanır, boşta CPU harcanmaz.
       }
       raf = requestAnimationFrame(frame);
@@ -98,13 +120,20 @@ export function ModeRoulette({ result, startedAt, seed, now }: ModeRouletteProps
   }, [result, startedAt, seed, now]);
 
   return (
-    <div className="roulette">
+    <div className={`roulette${revealed ? ' roulette--done' : ' roulette--spin'}${team ? ` roulette--team-${team.toLowerCase()}` : ''}`}>
+      {team ? (
+        <div className={`roulette__team roulette__team--${team.toLowerCase()}`}>
+          Takım {team} çarkı çeviriyor!
+        </div>
+      ) : null}
       <div className="roulette__stage">
-        <div className="roulette__pointer" aria-hidden />
+        <div ref={pointerRef} className="roulette__pointer" aria-hidden />
         <div className="roulette__clip">
           <canvas ref={canvasRef} className="roulette__wheel" role="img" aria-label="Mod çarkı" />
         </div>
-        <div className="roulette__hub" aria-hidden />
+        <div className={`roulette__hub${team ? ` roulette__hub--${team.toLowerCase()}` : ''}`} aria-hidden>
+          {team}
+        </div>
       </div>
       <div className={revealed ? 'roulette__result roulette__result--in' : 'roulette__result'} aria-live="polite">
         {revealed ? (
@@ -113,7 +142,7 @@ export function ModeRoulette({ result, startedAt, seed, now }: ModeRouletteProps
             <ModeTag kind={result} />
           </>
         ) : (
-          <span className="muted">Çark dönüyor…</span>
+          <span className="roulette__wait">Çark dönüyor…</span>
         )}
       </div>
     </div>

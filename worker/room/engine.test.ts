@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { BOARD_SIZE, SUMMARY_AUTO_MS, SUMMARY_MIN_MS } from '../../shared/constants';
+import { BOARD_SIZE, SUMMARY_AUTO_MS, SUMMARY_MIN_MS, ROULETTE_MS } from '../../shared/constants';
 import { CardDeck, WORDS } from '../../shared/words';
 import type { TabuCard, TripleCard } from '../../shared/types';
 import * as e from './engine';
@@ -300,7 +300,7 @@ describe('karışık mod, kazanma ve tur geçişi', () => {
     const room = roomAtPosition(22, ctx);
     expect(room.phase).toBe('roulette');
     expect(room.roulette).toMatchObject({ startedAt: ctx.now, result: room.round!.mode });
-    expect(room.phaseDeadline).toBe(ctx.now + 5000);
+    expect(room.phaseDeadline).toBe(ctx.now + ROULETTE_MS);
     expect(e.startRound(room, room.round!.observerId, ctx).ok).toBe(false); // çark bitmeden başlamaz
     e.onDeadline(room, { ...ctx, now: room.phaseDeadline! });
     expect(room.phase).toBe('pre_round');

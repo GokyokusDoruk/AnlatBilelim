@@ -99,7 +99,7 @@ function RoomView({ code }: { code: string }) {
       ) : (
         <>
           {phase === 'lobby' ? <LobbyView /> : <GameStatusView />}
-          {focus ? null : (
+          {focus || phase === 'round_summary' ? null : (
             <Card title="Oyun Tahtası">
               <Board />
             </Card>

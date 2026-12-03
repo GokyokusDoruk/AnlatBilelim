@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { BOARD_SIZE, SUMMARY_AUTO_MS } from '../../shared/constants';
+import { BOARD_SIZE, SUMMARY_AUTO_MS, SUMMARY_MIN_MS } from '../../shared/constants';
 import { CardDeck, WORDS } from '../../shared/words';
 import type { TabuCard, TripleCard } from '../../shared/types';
 import * as e from './engine';
@@ -539,7 +539,7 @@ describe('tur özeti: herkes Tamam deyince geç', () => {
   it('erken basış reddedilir, herkes basınca sıradaki tura geçilir', () => {
     const { room, ctx } = summaryRoom();
     expect(e.ackSummary(room, uid(1), { ...ctx, now: ctx.now + 500 }).ok).toBe(false);
-    const later = { ...ctx, now: ctx.now + 2500 };
+    const later = { ...ctx, now: ctx.now + SUMMARY_MIN_MS + 500 };
     for (const i of [1, 2, 3]) {
       expect(e.ackSummary(room, uid(i), later).ok).toBe(true);
       expect(room.phase).toBe('round_summary');
@@ -551,7 +551,7 @@ describe('tur özeti: herkes Tamam deyince geç', () => {
 
   it('bağlantısı kopan oyuncu beklemeyi tıkamaz', () => {
     const { room, ctx } = summaryRoom();
-    const later = { ...ctx, now: ctx.now + 2500 };
+    const later = { ...ctx, now: ctx.now + SUMMARY_MIN_MS + 500 };
     for (const i of [1, 2, 3]) e.ackSummary(room, uid(i), later);
     room.players.find((p) => p.id === uid(4))!.connected = false;
     e.onRosterChanged(room, later);

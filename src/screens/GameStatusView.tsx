@@ -16,7 +16,7 @@ export function GameStatusView() {
   const focus = useFocusMode();
   return (
     <>
-      {focus ? null : <ScoreBar />}
+      {focus || phase === 'round_summary' ? null : <ScoreBar />}
       <div className="phase-enter" key={phase}>
         {phase === 'roulette' ? <RouletteInfo /> : null}
         {phase === 'pre_round' ? <PreRound /> : null}

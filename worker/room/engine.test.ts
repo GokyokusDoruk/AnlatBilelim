@@ -3,7 +3,7 @@ import { BOARD_SIZE, SUMMARY_AUTO_MS, SUMMARY_MIN_MS, ROULETTE_MS } from '../../
 import { CardDeck, WORDS } from '../../shared/words';
 import type { TabuCard, TripleCard } from '../../shared/types';
 import * as e from './engine';
-import { captainOf, createRoomData, joinPlayer, type RoomData } from './RoomData';
+import { captainOf, createRoomData, joinPlayer, removePlayer, type RoomData } from './RoomData';
 
 const uid = (n: number) => `00000000-0000-4000-8000-${String(n).padStart(12, '0')}`;
 
@@ -588,5 +588,31 @@ describe('takım kaptanı ve takım adı', () => {
     room.players.find((p) => p.id === uid(1))!.team = null;
     expect(captainOf(room, 'A')).toBe(uid(2));
     expect(e.renameTeam(room, uid(2), 'A', 'Yeni').ok).toBe(true);
+  });
+});
+
+describe('kaptanlık hakkı kaybı', () => {
+  it('kaptan takımdan çıkıp geri dönse de hakkı geri gelmez', () => {
+    const room = lobby();
+    e.setTeam(room, uid(1), 'B'); // kaptan A'dan çıktı
+    expect(captainOf(room, 'A')).toBe(uid(2));
+    e.setTeam(room, uid(1), 'A'); // geri döndü
+    expect(captainOf(room, 'A')).toBe(uid(2));
+    expect(e.renameTeam(room, uid(1), 'A', 'Eski').ok).toBe(false);
+  });
+
+  it('odadan ayrılan kaptan geri girince hak almaz', () => {
+    const room = lobby();
+    removePlayer(room, uid(1));
+    joinPlayer(room, uid(1), 'P1', 9);
+    e.setTeam(room, uid(1), 'A');
+    expect(captainOf(room, 'A')).toBe(uid(2));
+  });
+
+  it('boş takıma ilk giren kaptan olur', () => {
+    const room = createRoomData('ABCDE', 0);
+    joinPlayer(room, uid(1), 'P1', 1);
+    e.setTeam(room, uid(1), 'B');
+    expect(captainOf(room, 'B')).toBe(uid(1));
   });
 });

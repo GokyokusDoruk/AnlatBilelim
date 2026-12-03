@@ -101,6 +101,7 @@ export function markDisconnected(room: RoomData, playerId: string): void {
 /** Oyuncu odadan kendi isteğiyle çıkar. */
 export function removePlayer(room: RoomData, playerId: string): void {
   room.players = room.players.filter((p) => p.id !== playerId);
+  settleCaptains(room);
   ensureHost(room);
 }
 
@@ -143,4 +144,12 @@ export function captainOf(room: RoomData, team: TeamId): string | null {
   const id = room.teamCaptainIds?.[team] ?? null;
   if (id && room.players.some((p) => p.id === id && p.team === team)) return id;
   return room.players.find((p) => p.team === team)?.id ?? null;
+}
+
+/**
+ * Kaptanlığı kalıcı hâle getirir: takımdan çıkan (ya da odadan ayrılan) kaptan hakkını kaybeder,
+ * geri dönse bile eski hakkı gelmez; boşalan kaptanlık takımın ilk oyuncusuna geçer.
+ */
+export function settleCaptains(room: RoomData): void {
+  room.teamCaptainIds = { A: captainOf(room, 'A'), B: captainOf(room, 'B') };
 }

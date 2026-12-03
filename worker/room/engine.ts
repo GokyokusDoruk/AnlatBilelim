@@ -12,7 +12,7 @@ import type { ErrorCode } from '../../shared/protocol';
 import type { CardDeck } from '../../shared/words';
 import type { GameMode, Player, TeamId, TripleCard } from '../../shared/types';
 import { sanitizeName } from '../../shared/validation';
-import { captainOf, findPlayer, type RoomData } from './RoomData';
+import { captainOf, findPlayer, settleCaptains, type RoomData } from './RoomData';
 
 export interface EngineCtx {
   now: number;
@@ -61,10 +61,10 @@ export function setTeam(room: RoomData, playerId: string, team: TeamId): ActionR
   if (team !== 'A' && team !== 'B') return fail('bad_message', 'Geçersiz takım.');
   // Oyun sürerken takım değiştirilemez; sadece takımsız kalan geç katılımcı takım seçebilir.
   if (inGame(room) && p.team !== null) return fail('not_allowed', 'Oyun sırasında takım değiştirilemez.');
-  // Takımı ilk seçen kaptan olur (mevcut kaptan hâlâ takımdaysa değişmez).
-  if (captainOf(room, team) === null) room.teamCaptainIds[team] = playerId;
+  // Takımı ilk seçen kaptan olur; takımdan çıkan kaptan hakkını kaybeder (geri dönse bile).
   p.team = team;
   p.ready = false;
+  settleCaptains(room);
   return OK;
 }
 

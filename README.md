@@ -1,6 +1,6 @@
 # Anlat Bilelim
 
-Aynı odadaki arkadaşların kendi telefon/bilgisayar tarayıcılarından senkronize oynadığı, 3 modlu (Anlatma, Çizme, 15 Kelime) Türkçe parti oyunu. Giriş yok: isim + oda kodu yeterli.
+Aynı odadaki arkadaşların kendi telefon/bilgisayar tarayıcılarından senkronize oynadığı, 4 modlu (Anlatma, Çizme, Kukla, 15 Kelime) Türkçe parti oyunu. Giriş yok: isim + oda kodu yeterli.
 
 ## Kurulum
 
@@ -86,7 +86,7 @@ Yerel geliştirmede `.dev.vars` içine `DEV_TOOLS=1` yazılırsa (gitignore'da),
 
 ## Tahta ve çark
 
-Kukla modu oyundan çıkarıldı: eski Kukla basamakları (5, 13, 14, 24, 25, 28, 36, 38) sırayla 15 Kelime, Çizme ve Anlatma oldu; karışık basamak çarkı da artık 3 dilimli (Anlatma, Çizme, 15 Kelime). Kukla'nın kodu (`shared/kukla*.ts`, `src/components/kukla/`, motordaki kukla dalı) tekrar açılabilsin diye yerinde duruyor; `ALL_MODES` ve `FIXED_STEPS`'e eklemek yeterli.
+Kukla modu geri döndü ve tahtaya 8 basamak serpiştirildi (3, 8, 14, 20, 27, 33, 38, 42); karışık basamak çarkı 4 dilimli. Kukla, 15 Kelime gibi 3 kelimelik karttır: Anlatıcı (kuklayı yöneten) + Gözlemci (tik atan, rakip takım), süre 120 sn, toplam 3 pass hakkı. Pass'te tik atılmamış her kelime bir hak düşürür. Kukla'da Anlatıcı kuklanın kendisidir: kartı görüp kelimeleri bedeniyle canlandırır (konuşmadan), takımı bilir; Gözlemci doğru bilinen kelimeye tik atar, Anlatıcı istediğinde Pass der. Ekranda 3B sahne ya da klip yoktur.
 
 - `src/components/board/Board.tsx`: 45 basamaklı yılan düzenli tahta. Mod renkleri, sıradaki basamak vurgusu, piyonlar basamak basamak yürür (`useSteppedValue`, tek `setTimeout` zinciri).
 - `src/components/roulette/ModeRoulette.tsx` + `shared/roulette.ts`: sunucu yalnızca `result`, `seed` ve `startedAt` yollar. Her cihaz çark açısını sunucu saatine göre kendisi hesaplar, bu yüzden hepsi aynı anda aynı yerde durur ve geç bağlanan doğru kareyi görür. Çark canvas'a bir kez çizilir, dönüş CSS transform ile yapılır, durunca rAF döngüsü kapanır, unmount'ta canvas belleği bırakılır.
@@ -94,7 +94,7 @@ Kukla modu oyundan çıkarıldı: eski Kukla basamakları (5, 13, 14, 24, 25, 28
 
 ## Kelime havuzu
 
-`shared/data/words_tr.json`: 4 mod × 4 seviye, her seviyede en az 330, toplam mod başına 1400+ kelime (Anlatma 1900+, özel isimler dahil) (1 Kolay, 2 Orta, 3 Zor, 4 Çok Zor). Anlatma kartı = kelime + 6 yasaklı; Kukla kelimesi bir hareket klibine bağlıdır (`Kelime|Klip Adı`). Seviyeyi oda kurucusu lobide seçer.
+`shared/data/words_tr.json`: 4 mod × 4 seviye, her seviyede en az 450 kelime (Anlatma ~800, Çizme ~570, Kukla ~460, 15 Kelime ~550; mod başına 1800-3200) (1 Kolay, 2 Orta, 3 Zor, 4 Çok Zor). Anlatma kartı = kelime + 6 yasaklı; Kukla kartı 15 Kelime gibi 3 kelime çeker (`Kelime|Klip Adı`). Seviyeyi oda kurucusu lobide seçer.
 Kaynaklar `scripts/words_src_<mod>_<seviye>.txt` dosyalarındadır; düzenledikten sonra `npm run words:build` çalıştır.
 `npm run build` önce `words:check` ile her dosyada en az 150 kelime, mod içinde seviyeler arası tekrar olmaması ve her kartta tam 6 yasaklı kelime olmasını doğrular.
 Kartlar `shared/words.ts` içindeki `CardDeck` ile çekilir: havuz tükenmeden aynı kelime tekrar gelmez.

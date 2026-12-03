@@ -330,7 +330,6 @@ export class RoomDurableObject extends DurableObject<Env> {
     const round = room.round;
     if (!sender || room.phase !== 'round' || !round || round.narratorId !== sender) return;
     if (channel === BinaryChannel.Draw && round.mode !== 'cizme') return;
-    if (channel === BinaryChannel.Puppet && round.mode !== 'kukla') return;
 
     for (const other of this.ctx.getWebSockets()) {
       if (other === ws) continue;

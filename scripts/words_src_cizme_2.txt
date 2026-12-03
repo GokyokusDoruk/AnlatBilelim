@@ -48,3 +48,19 @@ Sanatçı Atölyesi, Şövale, Palet Bıçağı, Tuval Çerçevesi, Fırça Tak�
 Fiş Okuyucu, Market Arabası, Kasa Önü, Reyon, Sepet Arabası, Bakkal Defteri, Kantar, Manav Tezgâhı, Yılan Oyunu, Pacman
 Tetris, Satranç Tahtası, Domino Taşları, İskambil Kâğıdı, Joker, Poker Çipi, Mangal Yakmak, Olta Atmak, Kampçı, Sırt Çantasıyla Yürümek
 Pusulayla Yön Bulmak, Haritaya Bakmak
+# --- yeni eklenenler ---
+Deniz Kaplumbağası, Fok, Mors, Sirk Çadırı, Akrobat, İp Cambazı, Ateş Yutan, Aslan Terbiyecisi, Trapez, Gösteri
+Kale Surları, Mancınık, Tahta At, Okçu Kulesi, Kral Tahtı, Hendek, Savaş Gemisi, Bayrak Direği, Hot Dog, Taco
+Sushi, Pizza Dilimi, Waffle, Pankek, Kruvasan, Donut, Muffin, Çikolata Fabrikası, Pastane, Kasap
+Manav, Bakkal, Eczane, Çiçekçi, Kitapçı, Panter, Karaca, Gemi Enkazı, Mercan Kayalığı, Şamandıra
+Dümen, Planör, Kağıt Uçak, Drone, Jet, Plaj Çantası, Güneş Kremi, Cankurtaran, Dondurma Arabası, Tamirhane
+Vites, Silecek, Aks, Kaput, Motor, Gidon, Sele, Pedal, Zincir, Jant
+Fren, Beton Mikseri, Yol Silindiri, Çatı Katı, Bodrum, Teras, Veranda, Kiler, Çamaşırhane, Koltuk Takımı
+Sehpa, Kitaplık, Vitrin, Konsol, Mutfak, Banyo, Salon, Çocuk Odası, Çalışma Odası, Koridor
+Antre, Misafir Odası, Evye, Tezgah, Davlumbaz, Mikrodalga, Kettle, Tahta Kaşık, Havan, Kesme Tahtası
+Soyacak, Açacak, Domino, Satranç, Dama, Tavla, Okey, İskambil, Puzzle, Monopoly
+Tripod, Film Şeridi, Projektör, Sinema Perdesi, Sahne, Orkestra, Şef, Dirijan, Nota Sehpası, Seyirci
+Çerçeve, Tuval, Sergi, Sözlük, Atlas, Roman, Hikâye Kitabı, Masal, Çizgi Roman, Gazete
+Dergi, Pul, Mektup, Kargo, Kurye, Karatahta, Okul Önlüğü, Kürsü, Globe, Deney Tüpü
+Laboratuvar Önlüğü, Mars, Satürn, Jüpiter, Ay Aracı, Astronot Kaskı, Kapadokya, Peri Bacası, Mağara Evi, Kaya Kilisesi
+Çömlek, Çini, Sfenks, Firavun, Nil, Kum Fırtınası, Hiyeroglif, Eyfel Kulesi, Pisa Kulesi, Big Ben

@@ -1,337 +1,532 @@
-Acele Etmek|Koşmak
-Yarışı Kazanmak|Koşmak
-Teslim Tarihine Yetişmek|Koşmak
-Sınava Geç Kalmak|Koşmak
-Sevinçten Havaya Uçmak|Zıplamak
-Heyecanlanmak|Zıplamak
-Gol Sevinci|Zıplamak
-Müjdeyi Alınca|Zıplamak
-Akıntıya Karşı Gitmek|Yüzmek
-Dalga Geçmek|Yüzmek
-Boğulmak Üzere Olmak|Yüzmek
-Nehri Geçmek|Yüzmek
-Neşelenmek|Dans Etmek
-Başarıyı Kutlamak|Dans Etmek
-Rüzgârda Savrulmak|Dans Etmek
-Ritme Kapılmak|Dans Etmek
-Rahatlamak|Uyumak
-Pes Etmek|Uyumak
-Tembellik Yapmak|Uyumak
-Dinlenmek|Uyumak
-Obur Olmak|Yemek Yemek
-Açlıktan Ölmek|Yemek Yemek
-Doymak|Yemek Yemek
-Diyete Başlamak|Yemek Yemek
-Ferahlamak|Su İçmek
-Susuzluğu Gidermek|Su İçmek
-Şifa Bulmak|Su İçmek
-Kana Kana İçmek|Su İçmek
-Pişman Olmak|Ağlamak
-Hüzünlenmek|Ağlamak
-Kaybı Kabullenmek|Ağlamak
-Mağdur Olmak|Ağlamak
-Alay Etmek|Gülmek
-Eğlenmek|Gülmek
-Mutlu Olmak|Gülmek
-Kendini Tutamamak|Gülmek
-Dikkat Çekmek|Öksürmek
-Uyarmak|Öksürmek
-Boğulmak|Öksürmek
-Tıkanmak|Öksürmek
-Rahatsız Olmak|Hapşırmak
-Kıskanç Olmak|Hapşırmak
-Ani Refleks|Hapşırmak
-Mendile Sığınmak|Hapşırmak
-Can Sıkıntısı|Esnemek
-Umursamazlık|Esnemek
-Monotonluk|Esnemek
-Rehavete Kapılmak|Esnemek
-Özlemek|El Sallamak
-Yardım İstemek|El Sallamak
-Uğurlamak|El Sallamak
-Takdir Etmek|Alkışlamak
-Onaylamak|Alkışlamak
-Hayran Olmak|Alkışlamak
-Teşekkür Etmek|Alkışlamak
-Barışmak|Sarılmak
-Güven Duymak|Sarılmak
-Özlem Gidermek|Sarılmak
-Öfkelenmek|Kavga Etmek
-Rekabet Etmek|Kavga Etmek
-Çatışmak|Kavga Etmek
-Haksızlığa Başkaldırmak|Kavga Etmek
-Meydan Okumak|Boks Yapmak
-Savunma Yapmak|Boks Yapmak
-Mücadele Etmek|Boks Yapmak
-Rövanş Almak|Boks Yapmak
-Takım Ruhu|Futbol Oynamak
-Ofsayt Olmak|Futbol Oynamak
-Kırmızı Kart Görmek|Futbol Oynamak
-Şampiyon Olmak|Futbol Oynamak
-Yokuş Çıkmak|Bisiklete Binmek
-Dengede Kalmak|Bisiklete Binmek
-Rüzgâra Karşı Gitmek|Bisiklete Binmek
-Yolculuğa Çıkmak|Bisiklete Binmek
-İş Birliği Yapmak|Kürek Çekmek
-Akıntıya Direnmek|Kürek Çekmek
-Fırtınada Kalmak|Kürek Çekmek
-Emek Vermek|Kürek Çekmek
-Zirveye Ulaşmak|Tırmanmak
-Kariyer Yapmak|Tırmanmak
-Engeli Aşmak|Tırmanmak
-Yükselmek|Tırmanmak
-Zorluğu Aşmak|İp Atlamak
-Çeviklik Göstermek|İp Atlamak
-Ritim Tutmak|İp Atlamak
-Dayanıklılık|İp Atlamak
-Sabırla Beklemek|Olta Atmak
-Şansını Denemek|Olta Atmak
-Tuzağa Düşürmek|Olta Atmak
-Fırsat Kollamak|Olta Atmak
-Sorumluluk Taşımak|Halter Kaldırmak
-Güç Göstermek|Halter Kaldırmak
-Yükü Omuzlamak|Halter Kaldırmak
-Rekor Kırmak|Halter Kaldırmak
-Serenat Yapmak|Gitar Çalmak
-Nota Okumak|Gitar Çalmak
-Müziğe Dalmak|Gitar Çalmak
-Sahne Almak|Gitar Çalmak
-Gürültü Yapmak|Davul Çalmak
-Duyuru Yapmak|Davul Çalmak
-Coşkuyu Yükseltmek|Davul Çalmak
-Tempo Tutmak|Davul Çalmak
-Titizlik|Diş Fırçalamak
-Düzen Sağlamak|Diş Fırçalamak
-Hijyen Kuralı|Diş Fırçalamak
-Şık Görünmek|Saç Taramak
-Özenmek|Saç Taramak
-Hazırlık Yapmak|Saç Taramak
-Ev İşi Yapmak|Çamaşır Asmak
-Sıra Beklemek|Çamaşır Asmak
-Kurutmak|Çamaşır Asmak
-Kırışıklığı Gidermek|Ütü Yapmak
-Mükemmeliyetçilik|Ütü Yapmak
-Düzeltmek|Ütü Yapmak
-Pisliği Temizlemek|Yer Silmek
-Sorunu Silip Atmak|Yer Silmek
-Dökülen Suyu Silmek|Yer Silmek
-Dedikodu Yapmak|Telefonla Konuşmak
-Haber Beklemek|Telefonla Konuşmak
-Randevu Almak|Telefonla Konuşmak
-Çaresiz Kalmak|Soğuktan Titremek
-Panik Yapmak|Soğuktan Titremek
-Donmak|Soğuktan Titremek
-Cesaretsizlik|Korkmak
-Tehdit Altında Kalmak|Korkmak
-Panik Olmak|Korkmak
-Tükenmek|Yorulmak
-Bıkmak|Yorulmak
-Pes Etmek Üzere Olmak|Yorulmak
-Doğaya Zarar Vermek|Ağaç Kesmek
-Kök Salmak|Ağaç Kesmek
-Kütük Yarmak|Ağaç Kesmek
-Sağlam Yapmak|Çivi Çakmak
-Gürültü Etmek|Çivi Çakmak
-Sabitlemek|Çivi Çakmak
-Sır Saklamak|Kazı Yapmak
-Kök Aramak|Kazı Yapmak
-Gerçeği Ortaya Çıkarmak|Kazı Yapmak
-Hedefi Vurmak|Ok Atmak
-Doğru Tahmin|Ok Atmak
-İsabet Kaydetmek|Ok Atmak
-Sorumluluğu Atmak|Top Fırlatmak
-Fırlatıp Yakalamak|Top Fırlatmak
-Elden Çıkarmak|Top Fırlatmak
-Anı Biriktirmek|Fotoğraf Çekmek
-Hatıra Yaratmak|Fotoğraf Çekmek
-Kare Yakalamak|Fotoğraf Çekmek
-Coşku Paylaşmak|Halay Çekmek
-Birlik Olmak|Halay Çekmek
-Kutlama Yapmak|Halay Çekmek
-Hevesle Gitmek|Koşmak
-Mutluluktan Uçmak|Zıplamak
-Zorlukla İlerlemek|Yüzmek
-Coşku|Dans Etmek
-Hayal Kurmak|Uyumak
-Doyumsuz Olmak|Yemek Yemek
-Dinlenmek İçin Durmak|Su İçmek
-Duygulanmak|Ağlamak
-Neşe Saçmak|Gülmek
-Rahatsız Etmek|Öksürmek
-Ani Tepki|Hapşırmak
-Bıkkınlık|Esnemek
-Selam Göndermek|El Sallamak
-Beğenmek|Alkışlamak
-Yakınlık|Sarılmak
-Savaşmak|Kavga Etmek
-Karşılık Vermek|Boks Yapmak
-Takım Oyunu|Futbol Oynamak
-Özgürlük Hissi|Bisiklete Binmek
-Uyum|Kürek Çekmek
-Hırs|Tırmanmak
-Hareketlenmek|İp Atlamak
-Bekleyiş|Olta Atmak
-Melodi Yaratmak|Gitar Çalmak
-Heyecan Katmak|Davul Çalmak
-Rutin|Diş Fırçalamak
-Özen Göstermek|Saç Taramak
-Sıraya Dizmek|Çamaşır Asmak
-Düzgünleştirmek|Ütü Yapmak
-Bağlantı Kurmak|Telefonla Konuşmak
-Zorda Kalmak|Soğuktan Titremek
-Endişelenmek|Korkmak
-Bıkkınlık Çekmek|Yorulmak
-Doğaya Dokunmak|Ağaç Kesmek
-Güvence Altına Almak|Çivi Çakmak
-Aramak|Kazı Yapmak
-Hedef Belirlemek|Ok Atmak
-Pas Vermek|Top Fırlatmak
-Hatıra Biriktirmek|Fotoğraf Çekmek
-Birlikte Kutlamak|Halay Çekmek
-Peşinden Koşmak|Koşmak
-Yerinde Duramamak|Zıplamak
-Akıntıyı Aşmak|Yüzmek
-Kendinden Geçmek|Dans Etmek
-Dalıp Gitmek|Uyumak
-Tatmak|Yemek Yemek
-Hasretle Beklemek|Su İçmek
-Veda Acısı|Ağlamak
-Şakalaşmak|Gülmek
-Boğaz Yanması|Öksürmek
-Burun Kaşınması|Hapşırmak
-İlgisizlik|Esnemek
-Ayrılık|El Sallamak
-Onay Vermek|Alkışlamak
-Şefkat Göstermek|Sarılmak
-Gerilim|Kavga Etmek
-Hazırlıklı Olmak|Boks Yapmak
-Hücum Etmek|Futbol Oynamak
-Dengeyi Korumak|Bisiklete Binmek
-Ortak Çaba|Kürek Çekmek
-Hedefe Yürümek|Tırmanmak
-Tempo|İp Atlamak
-Zaman Kaybetmemek|Koşmak
-Peşinde Koşmak|Koşmak
-Tavandan Sarkmak|Zıplamak
-Hoplayıp Zıplamak|Zıplamak
-Akıntıya Kürek Çekmek|Yüzmek
-Suya Atlamak|Yüzmek
-Ritim Tutturmak|Dans Etmek
-Sevinçle Oynamak|Dans Etmek
-Derin Uykuya Dalmak|Uyumak
-Nefis Bir Sofra Kurmak|Yemek Yemek
-Obur Gibi Yemek|Yemek Yemek
-Doyasıya Yemek|Yemek Yemek
-Çöl Ortasında Susuz Kalmak|Su İçmek
-Boğazı Kurumak|Su İçmek
-Acı Çekmek|Ağlamak
-Hasret Çekmek|Ağlamak
-Gözyaşlarını Tutamamak|Ağlamak
-Güldürmek|Gülmek
-Keyfi Yerinde Olmak|Gülmek
-Boğazı Yanmak|Öksürmek
-Nefesi Daralmak|Öksürmek
-Aksırıp Tıksırmak|Hapşırmak
-Hapşırınca Kafayı Çarpmak|Hapşırmak
-Kendini Tutmaya Çalışmak|Esnemek
-Uykusu Gelmek|Esnemek
-İlgisiz Kalmak|Esnemek
-Merhaba Demek|El Sallamak
-Hesaplaşmak|Kavga Etmek
-Kafa Tutmak|Kavga Etmek
-Sporcu Olmak|Boks Yapmak
-Direnmek|Boks Yapmak
-Takım Olmak|Futbol Oynamak
-Yenilmek|Futbol Oynamak
-Hızını Artırmak|Bisiklete Binmek
-Uyum Sağlamak|Kürek Çekmek
-Çabalamak|Kürek Çekmek
-Zirveyi Hedeflemek|Tırmanmak
-Basamak Basamak İlerlemek|Tırmanmak
-Kondisyon Kazanmak|İp Atlamak
-Bekleyiş İçinde Olmak|Olta Atmak
-Sabırlı Olmak|Olta Atmak
-Şans Beklemek|Olta Atmak
-Yükü Kaldırmak|Halter Kaldırmak
-Güçlü Olmak|Halter Kaldırmak
-Yük Altında Ezilmek|Halter Kaldırmak
-Müzisyen Olmak|Gitar Çalmak
-Telleri Akort Etmek|Gitar Çalmak
-Ritim Tutmak İçin Vurmak|Davul Çalmak
-Titizlenmek|Diş Fırçalamak
-Temizlik Yapmak|Diş Fırçalamak
-Ağız Bakımı Yapmak|Diş Fırçalamak
-Özenle Hazırlanmak|Saç Taramak
-Hazırlanmak|Saç Taramak
-Güzelleşmek|Saç Taramak
-Havadar Bir Yerde Kurutmak|Çamaşır Asmak
-Düzgün Görünmek|Ütü Yapmak
-Toparlamak|Yer Silmek
-Temiz Tutmak|Yer Silmek
-Hat Meşgul Olmak|Telefonla Konuşmak
-Sohbet Etmek|Telefonla Konuşmak
-Üşümek|Soğuktan Titremek
-Isınmaya Çalışmak|Soğuktan Titremek
+Acele Etmek
+Yarışı Kazanmak
+Teslim Tarihine Yetişmek
+Sınava Geç Kalmak
+Sevinçten Havaya Uçmak
+Heyecanlanmak
+Gol Sevinci
+Müjdeyi Alınca
+Akıntıya Karşı Gitmek
+Dalga Geçmek
+Boğulmak Üzere Olmak
+Nehri Geçmek
+Neşelenmek
+Başarıyı Kutlamak
+Rüzgârda Savrulmak
+Ritme Kapılmak
+Rahatlamak
+Pes Etmek
+Tembellik Yapmak
+Dinlenmek
+Obur Olmak
+Açlıktan Ölmek
+Doymak
+Diyete Başlamak
+Ferahlamak
+Susuzluğu Gidermek
+Şifa Bulmak
+Kana Kana İçmek
+Pişman Olmak
+Hüzünlenmek
+Kaybı Kabullenmek
+Mağdur Olmak
+Alay Etmek
+Eğlenmek
+Mutlu Olmak
+Kendini Tutamamak
+Dikkat Çekmek
+Uyarmak
+Boğulmak
+Tıkanmak
+Rahatsız Olmak
+Kıskanç Olmak
+Ani Refleks
+Mendile Sığınmak
+Can Sıkıntısı
+Umursamazlık
+Monotonluk
+Rehavete Kapılmak
+Özlemek
+Yardım İstemek
+Uğurlamak
+Takdir Etmek
+Onaylamak
+Hayran Olmak
+Teşekkür Etmek
+Barışmak
+Güven Duymak
+Özlem Gidermek
+Öfkelenmek
+Rekabet Etmek
+Çatışmak
+Haksızlığa Başkaldırmak
+Meydan Okumak
+Savunma Yapmak
+Mücadele Etmek
+Rövanş Almak
+Takım Ruhu
+Ofsayt Olmak
+Kırmızı Kart Görmek
+Şampiyon Olmak
+Yokuş Çıkmak
+Dengede Kalmak
+Rüzgâra Karşı Gitmek
+Yolculuğa Çıkmak
+İş Birliği Yapmak
+Akıntıya Direnmek
+Fırtınada Kalmak
+Emek Vermek
+Zirveye Ulaşmak
+Kariyer Yapmak
+Engeli Aşmak
+Yükselmek
+Zorluğu Aşmak
+Çeviklik Göstermek
+Ritim Tutmak
+Dayanıklılık
+Sabırla Beklemek
+Şansını Denemek
+Tuzağa Düşürmek
+Fırsat Kollamak
+Sorumluluk Taşımak
+Güç Göstermek
+Yükü Omuzlamak
+Rekor Kırmak
+Serenat Yapmak
+Nota Okumak
+Müziğe Dalmak
+Sahne Almak
+Gürültü Yapmak
+Duyuru Yapmak
+Coşkuyu Yükseltmek
+Tempo Tutmak
+Titizlik
+Düzen Sağlamak
+Hijyen Kuralı
+Şık Görünmek
+Özenmek
+Hazırlık Yapmak
+Ev İşi Yapmak
+Sıra Beklemek
+Kurutmak
+Kırışıklığı Gidermek
+Mükemmeliyetçilik
+Düzeltmek
+Pisliği Temizlemek
+Sorunu Silip Atmak
+Dökülen Suyu Silmek
+Dedikodu Yapmak
+Haber Beklemek
+Randevu Almak
+Çaresiz Kalmak
+Panik Yapmak
+Donmak
+Cesaretsizlik
+Tehdit Altında Kalmak
+Panik Olmak
+Tükenmek
+Bıkmak
+Pes Etmek Üzere Olmak
+Doğaya Zarar Vermek
+Kök Salmak
+Kütük Yarmak
+Sağlam Yapmak
+Gürültü Etmek
+Sabitlemek
+Sır Saklamak
+Kök Aramak
+Gerçeği Ortaya Çıkarmak
+Hedefi Vurmak
+Doğru Tahmin
+İsabet Kaydetmek
+Sorumluluğu Atmak
+Fırlatıp Yakalamak
+Elden Çıkarmak
+Anı Biriktirmek
+Hatıra Yaratmak
+Kare Yakalamak
+Coşku Paylaşmak
+Birlik Olmak
+Kutlama Yapmak
+Hevesle Gitmek
+Mutluluktan Uçmak
+Zorlukla İlerlemek
+Coşku
+Hayal Kurmak
+Doyumsuz Olmak
+Dinlenmek İçin Durmak
+Duygulanmak
+Neşe Saçmak
+Rahatsız Etmek
+Ani Tepki
+Bıkkınlık
+Selam Göndermek
+Beğenmek
+Yakınlık
+Savaşmak
+Karşılık Vermek
+Takım Oyunu
+Özgürlük Hissi
+Uyum
+Hırs
+Hareketlenmek
+Bekleyiş
+Melodi Yaratmak
+Heyecan Katmak
+Rutin
+Özen Göstermek
+Sıraya Dizmek
+Düzgünleştirmek
+Bağlantı Kurmak
+Zorda Kalmak
+Endişelenmek
+Bıkkınlık Çekmek
+Doğaya Dokunmak
+Güvence Altına Almak
+Aramak
+Hedef Belirlemek
+Pas Vermek
+Hatıra Biriktirmek
+Birlikte Kutlamak
+Peşinden Koşmak
+Yerinde Duramamak
+Akıntıyı Aşmak
+Kendinden Geçmek
+Dalıp Gitmek
+Tatmak
+Hasretle Beklemek
+Veda Acısı
+Şakalaşmak
+Boğaz Yanması
+Burun Kaşınması
+İlgisizlik
+Ayrılık
+Onay Vermek
+Şefkat Göstermek
+Gerilim
+Hazırlıklı Olmak
+Hücum Etmek
+Dengeyi Korumak
+Ortak Çaba
+Hedefe Yürümek
+Tempo
+Zaman Kaybetmemek
+Peşinde Koşmak
+Tavandan Sarkmak
+Hoplayıp Zıplamak
+Akıntıya Kürek Çekmek
+Suya Atlamak
+Ritim Tutturmak
+Sevinçle Oynamak
+Derin Uykuya Dalmak
+Nefis Bir Sofra Kurmak
+Obur Gibi Yemek
+Doyasıya Yemek
+Çöl Ortasında Susuz Kalmak
+Boğazı Kurumak
+Acı Çekmek
+Hasret Çekmek
+Gözyaşlarını Tutamamak
+Güldürmek
+Keyfi Yerinde Olmak
+Boğazı Yanmak
+Nefesi Daralmak
+Aksırıp Tıksırmak
+Hapşırınca Kafayı Çarpmak
+Kendini Tutmaya Çalışmak
+Uykusu Gelmek
+İlgisiz Kalmak
+Merhaba Demek
+Hesaplaşmak
+Kafa Tutmak
+Sporcu Olmak
+Direnmek
+Takım Olmak
+Yenilmek
+Hızını Artırmak
+Uyum Sağlamak
+Çabalamak
+Zirveyi Hedeflemek
+Basamak Basamak İlerlemek
+Kondisyon Kazanmak
+Bekleyiş İçinde Olmak
+Sabırlı Olmak
+Şans Beklemek
+Yükü Kaldırmak
+Güçlü Olmak
+Yük Altında Ezilmek
+Müzisyen Olmak
+Telleri Akort Etmek
+Ritim Tutmak İçin Vurmak
+Titizlenmek
+Temizlik Yapmak
+Ağız Bakımı Yapmak
+Özenle Hazırlanmak
+Hazırlanmak
+Güzelleşmek
+Havadar Bir Yerde Kurutmak
+Düzgün Görünmek
+Toparlamak
+Temiz Tutmak
+Hat Meşgul Olmak
+Sohbet Etmek
+Üşümek
+Isınmaya Çalışmak
 
-Rakibini Geçmeye Çalışmak|Koşmak
-Heyecandan Yerinde Duramamak|Zıplamak
-Dalgalara Karşı Yüzmek|Yüzmek
-Müziğe Kendini Kaptırmak|Dans Etmek
-Susuzluğunu Gidermek|Su İçmek
-Duygulanıp Gözyaşı Dökmek|Ağlamak
-Neşeyle Gülmek|Gülmek
-Boğazını Yakan Öksürük|Öksürmek
-Alerji Nöbeti Geçirmek|Hapşırmak
-Veda Edip Gitmek|El Sallamak
-Beğeniyle Alkışlamak|Alkışlamak
-Özleyip Sarılmak|Sarılmak
-Öfkeyle Tartışmak|Kavga Etmek
-Dayanıklılığını Sınamak|Boks Yapmak
-Takım Ruhuyla Oynamak|Futbol Oynamak
-Dengesini Korumak|Bisiklete Binmek
-Aynı Anda Kürek Çekmek|Kürek Çekmek
-Zirveye Yaklaşmak|Tırmanmak
-Ritim Tutarak Atlamak|İp Atlamak
-Beklemek|Olta Atmak
-Müzisyen Gibi Çalmak|Gitar Çalmak
-Ritmi Tutturmak|Davul Çalmak
-Titizlikle Temizlenmek|Diş Fırçalamak
-Temiz Havada Kurutmak|Çamaşır Asmak
-Düzgün Görünmek İçin Ütülemek|Ütü Yapmak
-Toparlayıp Silmek|Yer Silmek
-Üşüyüp Isınmaya Çalışmak|Soğuktan Titremek
-Ürküp Geri Çekilmek|Korkmak
-Pes Edip Dinlenmek|Yorulmak
-Kökünden Sökmek|Ağaç Kesmek
-Sağlam Çakmak|Çivi Çakmak
-Derin Araştırma Yapmak|Kazı Yapmak
-Hedefi Tutturmak|Ok Atmak
-Anıyı Dondurmak|Fotoğraf Çekmek
-Birlik Olup Oynamak|Halay Çekmek
-Zafere Doğru Koşmak|Koşmak
-Mutluluktan Havalara Uçmak|Zıplamak
-Derin Sulara Dalmak|Yüzmek
-Ritme Ayak Uydurmak|Dans Etmek
-Uykusuz Kalmak|Uyumak
-Lezzetin Tadını Çıkarmak|Yemek Yemek
-Çölde Su Bulmak|Su İçmek
-Hasretle Ağlamak|Ağlamak
-Gülümseyip Geçmek|Gülmek
-Nefessiz Kalıp Öksürmek|Öksürmek
-Burnunu Çekip Hapşırmak|Hapşırmak
-Uykusu Gelip Esnemek|Esnemek
-Dikkat Çekmek İçin El Sallamak|El Sallamak
-Teselli Etmek İçin Sarılmak|Sarılmak
-Rakibe Direnmek|Boks Yapmak
-Gol Atıp Sevinmek|Futbol Oynamak
-Yokuşta Zorlanmak|Bisiklete Binmek
-Uyum Yakalamak|Kürek Çekmek
-Basamak Basamak Çıkmak|Tırmanmak
-Gücünü Göstermek|Halter Kaldırmak
-Kırışıklık Açmak|Ütü Yapmak
-Tir Tir Titremek|Soğuktan Titremek
-Paniğe Kapılmak|Korkmak
-Bitap Düşmek|Yorulmak
-Kışa Hazırlanmak İçin Odun Kesmek|Ağaç Kesmek
-Karar Verip Üstüne Basmak|Çivi Çakmak
-El Ele Tutuşmak|Halay Çekmek
+Rakibini Geçmeye Çalışmak
+Heyecandan Yerinde Duramamak
+Dalgalara Karşı Yüzmek
+Müziğe Kendini Kaptırmak
+Susuzluğunu Gidermek
+Duygulanıp Gözyaşı Dökmek
+Neşeyle Gülmek
+Boğazını Yakan Öksürük
+Alerji Nöbeti Geçirmek
+Veda Edip Gitmek
+Beğeniyle Alkışlamak
+Özleyip Sarılmak
+Öfkeyle Tartışmak
+Dayanıklılığını Sınamak
+Takım Ruhuyla Oynamak
+Dengesini Korumak
+Aynı Anda Kürek Çekmek
+Zirveye Yaklaşmak
+Ritim Tutarak Atlamak
+Beklemek
+Müzisyen Gibi Çalmak
+Ritmi Tutturmak
+Titizlikle Temizlenmek
+Temiz Havada Kurutmak
+Düzgün Görünmek İçin Ütülemek
+Toparlayıp Silmek
+Üşüyüp Isınmaya Çalışmak
+Ürküp Geri Çekilmek
+Pes Edip Dinlenmek
+Kökünden Sökmek
+Sağlam Çakmak
+Derin Araştırma Yapmak
+Hedefi Tutturmak
+Anıyı Dondurmak
+Birlik Olup Oynamak
+Zafere Doğru Koşmak
+Mutluluktan Havalara Uçmak
+Derin Sulara Dalmak
+Ritme Ayak Uydurmak
+Uykusuz Kalmak
+Lezzetin Tadını Çıkarmak
+Çölde Su Bulmak
+Hasretle Ağlamak
+Gülümseyip Geçmek
+Nefessiz Kalıp Öksürmek
+Burnunu Çekip Hapşırmak
+Uykusu Gelip Esnemek
+Dikkat Çekmek İçin El Sallamak
+Teselli Etmek İçin Sarılmak
+Rakibe Direnmek
+Gol Atıp Sevinmek
+Yokuşta Zorlanmak
+Uyum Yakalamak
+Basamak Basamak Çıkmak
+Gücünü Göstermek
+Kırışıklık Açmak
+Tir Tir Titremek
+Paniğe Kapılmak
+Bitap Düşmek
+Kışa Hazırlanmak İçin Odun Kesmek
+Karar Verip Üstüne Basmak
+El Ele Tutuşmak
+# --- yeni eklenenler ---
+Titremek
+Don Gibi Donmak
+Kutup Ayısı Gibi Üşümek
+Kış Akşamı Yürüyüşü
+Kar Altında Kalmak
+Elleri Buz Kesmek
+Kasırgada Kalmak
+Hayalet Görmek
+Yüksekten Korkmak
+Böcekten Korkmak
+Ürpermek
+Tedirgin Olmak
+Kapıda Ses Duymak
+Uykusuzluktan Bitmek
+Çalışmaktan Yorulmak
+Maratondan Sonra Çökmek
+Tükenmişlik
+Hâlsizlik
+Odun Kırmak
+Oduncu
+Baltayı Vurmak
+Kereste Kesmek
+Çivi Çakmak İstemek
+Çekiçle Vurmak
+Marangoz
+Tablo Asmak
+Parmağına Çekiç Vurmak
+Bahçe İşi Yapmak
+Define Avcısı
+Toprağı Eşelemek
+Mezar Kazmak
+Arkeolog
+Okçuluk
+Oyun Kuralı Dışı Atış
+Dart Atmak
+Beyzbol Atmak
+Cirit Atmak
+Kartopu Savurmak
+Gülle Atmak
+Yumurta Atmak
+Çiçek Fırlatmak
+Kalabalıkta Fotoğraf Çekmek
+Hatıra Fotoğrafı
+Aile Fotoğrafı
+Tabak Fotoğrafı
+Gruba Poz Vermek
+Düğünde Halay
+Yöresel Oyun
+Davul Zurna Eşliğinde Oynamak
+Çiftetelli Oynamak
+Halay Başı Olmak
+Dayanışma
+Dostluk
+Misafirperverlik
+Hasret
+Özlem
+Pişmanlık
+Hayal Kırıklığı
+Mutluluk
+Heyecan
+Merak
+Şaşkınlık
+Utanç
+Gurur
+Umutsuzluk
+Sabırsızlık
+Telaş
+Sevinç Çığlığı
+Rahatlama
+Hayranlık
+Kıskançlık
+Nezaket
+Öfke
+Cesaret
+Şaka Yapmak
+Birine Mani Yapmak
+Yalnızlık
+Kahve Molası
+Zaman Kaybetmek
+Düş Görmek
+Uykuyu Bölmek
+Alarm Çalmak
+Şafakta Uyanmak
+Kalın Giyinmek
+Ateşin Başında Isınmak
+Davulu Gümbürdetmek
+Ağzını Çalkalamak
+Sabah Diş Fırçalamak
+Dişi Fırçalamak
+Aynada Saçını Düzeltmek
+Dağınık Saç Toplamak
+Saçı Fırçalamak
+Çamaşırı Sermek
+Makinedeki Çamaşırı Çıkarmak
+İpe Çamaşır Asmak
+Kıyafet Sermek
+Gömleği Düzeltmek
+Pantolon Ütülemek
+Zemini Silmek
+Silerek Parlatmak
+Evi Temizlemek
+Aramaya Cevap Vermek
+Telefonla Konuşarak Yürümek
+Telefonda Tartışmak
+Sevgiliyle Konuşmak
+Çağrı Beklemek
+Rüzgârda Üşümek
+Kutup Soğuğu
+Kar Altında Titremek
+Soğuk Havada Durmak
+Yatağın Altından Korkmak
+Gece Korkmak
+Ürkmek
+Korkuyla Geri Çekilmek
+Köpekten Korkmak
+Yıldırımdan Korkmak
+Bitkin Uzanmak
+Mola Vermek İstemek
+Yorgunluktan Dizleri Titremek
+Uzun Yoldan Gelmek
+Gün Sonunda Yorulmak
+Odun Kesmek
+Kütük Parçalamak
+Çivileri Çakmak
+Çekiçle Çalışmak
+# --- Türkiye özel isimleri (son 20 yıl) ---
+Ekrem İmamoğlu
+Mansur Yavaş
+Kemal Kılıçdaroğlu
+Devlet Bahçeli
+Cüneyt Özdemir
+Okan Bayülgen
+Beyazıt Öztürk
+Ata Demirer
+Yılmaz Erdoğan
+Nuri Bilge Ceylan
+Fatih Akın
+Songül Öden
+Aras Bulut İynemli
+Engin Akyürek
+Beren Saat
+Kerem Bürsin
+Enes Kanter
+Cedi Osman
+Alperen Şengün
+Burak Yılmaz
+Merih Demiral
+İlkay Gündoğan
+Mustafa Sandal
+Murat Boz
+Şebnem Ferah
+Mor ve Ötesi
+Duman
+Manga
+Gülşen
+Hande Yener
+Yıldız Tilbe
+Ebru Gündeş
+Kış Uykusu
+Duvara Karşı
+Kelebeğin Rüyası
+Mucize Doktor
+Hercai
+Kızılcık Şerbeti
+Leyla ile Mecnun
+Fatmagül'ün Suçu Ne
+Soma Faciası
+Van Depremi
+Kahramanmaraş Depremi
+Avrasya Tüneli
+Yavuz Sultan Selim Köprüsü
+Çamlıca Camii
+Kanal İstanbul
+# --- Türkiye özel isimleri 2 ---
+Murat Dalkılıç
+Göksel Kartal
+Zeynep Dizdar
+Norm Ender
+Gazapizm
+Sagopa Kajmer
+Tuğba Ekinci
+Vedat Milor
+Danilo Zanna
+Somer Sivrioğlu
+Mehmet Yalçınkaya
+Kerimcan Durmaz
+Turkish Airlines
+Koç Holding
+Sabancı
+Beko
+Vestel
+Karaca
+Ülker
+Eti

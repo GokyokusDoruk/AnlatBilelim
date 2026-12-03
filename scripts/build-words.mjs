@@ -37,9 +37,6 @@ function checkLevels(mode, lists, key = (x) => x) {
   });
 }
 
-// Kukla klip adları -> index (shared/kukla_words.ts sırası = KUKLA_CLIPS sırası)
-const clipNames = [...readFileSync(dir('../shared/kukla_words.ts'), 'utf8').matchAll(/^\s+'([^']+)',$/gm)].map((m) => m[1]);
-
 const anlatma = LEVELS.map((lv) =>
   readLines(`words_src_anlatma_${lv}.txt`).map((line) => {
     const [word, rest = ''] = line.split('|');
@@ -64,16 +61,8 @@ const onbes = LEVELS.map((lv) => readList(`words_src_onbes_${lv}.txt`));
 checkLevels('cizme', cizme);
 checkLevels('onbes', onbes);
 
-const kukla = LEVELS.map((lv) =>
-  readLines(`words_src_kukla_${lv}.txt`).map((line) => {
-    const [word, clipName = ''] = line.split('|').map((s) => s.trim());
-    const clip = clipNames.indexOf(clipName);
-    if (clip < 0) errors.push(`kukla seviye ${lv}: "${word}" için bilinmeyen klip "${clipName}"`);
-    return { word, clip };
-  }),
-);
-checkLevels('kukla', kukla, (c) => c.word);
-for (const name of clipNames) if (!kukla[0].some((c) => c.word === name)) errors.push(`kukla seviye 1: klip adı "${name}" kelime olarak da bulunmalı`);
+const kukla = LEVELS.map((lv) => readLines(`words_src_kukla_${lv}.txt`));
+checkLevels('kukla', kukla);
 
 if (errors.length) {
   console.error(errors.slice(0, 200).map((e) => '✗ ' + e).join('\n') + (errors.length > 200 ? `\n… +${errors.length - 200} hata` : ''));

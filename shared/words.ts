@@ -4,14 +4,14 @@
  * paketine girmez (kartlar sunucudan gelir), böylece istemci bundle'ı küçük kalır.
  */
 import data from './data/words_tr.json';
-import type { GameMode, KuklaCard, TabuCard, TripleCard, WordLevel } from './types';
+import type { GameMode, TabuCard, TripleCard, WordLevel } from './types';
 
 export interface WordPool {
   /** Her mod için 4 seviye (index 0 = Seviye 1). */
   readonly anlatma: readonly (readonly { word: string; forbidden: readonly string[] }[])[];
   readonly cizme: readonly (readonly string[])[];
-  /** Kukla: kelime + oynatılacak hareket klibinin index'i (`KUKLA_CLIPS`). */
-  readonly kukla: readonly (readonly { word: string; clip: number }[])[];
+  /** Kukla: Anlatıcı kuklayı kendisi oynar; kartta yalnızca kelimeler vardır. */
+  readonly kukla: readonly (readonly string[])[];
   readonly onbes: readonly (readonly string[])[];
 }
 
@@ -79,14 +79,8 @@ export class CardDeck {
     return { kind: 'tabu', word: entry.word, forbidden: entry.forbidden as TabuCard['forbidden'], hit: [false, false, false, false, false, false] };
   }
 
-  /** Kukla: seviyeye ait kelimeden tek kelimelik kart (tekrarsız); animasyon seviyesi kelime seviyesiyle aynıdır. */
-  kuklaCard(level: WordLevel = 1): KuklaCard {
-    const entry = WORDS.kukla[level - 1]![this.bag('kukla', level).next()]!;
-    return { kind: 'kukla', word: entry.word, clip: entry.clip, level };
-  }
-
-  /** 3 farklı kelimelik kart (Çizme / 15 Kelime). */
-  tripleCard(mode: Exclude<GameMode, 'anlatma' | 'kukla'>, level: WordLevel = 1): TripleCard {
+  /** 3 farklı kelimelik kart (Çizme / Kukla / 15 Kelime). */
+  tripleCard(mode: Exclude<GameMode, 'anlatma'>, level: WordLevel = 1): TripleCard {
     const bag = this.bag(mode, level);
     const list = WORDS[mode][level - 1]!;
     return {

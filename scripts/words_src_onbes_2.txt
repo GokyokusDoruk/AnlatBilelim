@@ -48,3 +48,17 @@ Tarçın, Kampanya, Taksit, Sepet, Reyon, Kuyruk, Webcam, Kablo, Fotoğraf, Çer
 Filtre, Flaş, Tripod, Poz, Kutlama, Davet, Mum, Hediye, Konfeti, Müzik
 Dans, Karaoke, İlaç, Reçete, Tahlil, Röntgen, Aşı, Randevu, Sıra, Çiçekçi
 Buket, Saksı
+# --- yeni eklenenler ---
+Düşünmek, Pazarlık, Vitrin, Etiket, Fuar, Gösteri, Köy, Kasaba, Şehir, Semt
+İlçe, Metropol, Kent, Belde, Mezra, Nehir Kenarı, Göl Evi, Yayla Evi, Dağ Evi, Sahil Evi
+Köy Evi, Bağ Evi, Mandıra, Omlet, Poğaça, Açma, Revani, Lokma, Tulumba, Profiterol
+Tiramisu, Cheesecake, Patates Kızartması, Cips, Hot Dog, Sandviç, Nugget, Taco, Sushi, Noodle
+Türk Kahvesi, Nescafe, Bitki Çayı, Ihlamur, Adaçayı, Kuşburnu, Nane Limon, Zencefil, Havlu, Sabun
+Şampuan, Parfüm, Krem, Duş Jeli, Deodorant, Çivi, Ampul, Abajur, Çakmak, Kibrit
+Şömine, Soba, Battaniye, Çarşaf, Örtü, Paspas, Takvim, Alarm, Kronometre, Zamanlayıcı
+Kum Saati, Güneş Saati, Metronom, Banknot, Hazine, Piggy Bank, Posta, Pul, Paket, Kargo
+Telgraf, E-posta, Mesaj, Dergi, Ansiklopedi, Sözlük, Atlas, Çizgi Roman, Kahve Falı, Burç
+Yıldız Haritası, Tarot, Nazar Boncuğu, Muska, Ayna Falı, Rüya Tabiri, El Falı, Yarış Arabası, Pit Stop, Pist
+Şampiyon, Direksiyon, Hız, Lastik, Sprey, Podyum, Gelincik, Lavanta, Kır Çiçeği, Bahçe Gülü
+Kaktüs, Bambu, Eğrelti, Tuzlu Su, Hamam, Kese, Peştamal, Tas, Sabun Köpüğü, Göbek Taşı
+Natır, Sauna, Sinema Perdesi, Fragman, Işık

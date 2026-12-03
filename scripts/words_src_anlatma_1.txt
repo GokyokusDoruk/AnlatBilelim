@@ -679,3 +679,182 @@ Hediye Paketi|kurdele, kâğıt, sürpriz, açmak, doğum günü, kutu
 Kurdele|hediye, bağlamak, saç, kâğıt, renkli, paket
 Sürpriz|beklenmedik, parti, doğum günü, hediye, şaşırmak, saklamak
 Sınıf Başkanı|okul, oy, seçim, öğrenci, temsilci, öğretmen
+# --- yeni eklenenler ---
+Tuvalet Kağıdı|rulo, wc, beyaz, banyo, temizlik, kağıt
+Fırın Eldiveni|sıcak, tepsi, mutfak, tutmak, pişirmek, el
+Dondurma Külahı|külah, soğuk, top, yalamak, yaz, çubuk
+Su|içmek, çeşme, şişe, damla, deniz, susuzluk
+Çimen|yeşil, bahçe, biçmek, park, otlamak, yeşillik
+Yol|araba, asfalt, şerit, kaldırım, gitmek, trafik
+Trafik Lambası|kırmızı, yeşil, sarı, yaya, dur, kavşak
+Motosiklet|kask, iki, tekerlek, gaz, sürücü, egzoz
+Yapıştırıcı|kağıt, tutkal, yapıştırmak, tüp, tutmak, çocuk
+Kanarya|kuş, sarı, kafes, ötmek, evcil, yem
+Çekmece|dolap, masa, açmak, kapamak, saklamak, kulp
+Sehpa|koltuk, salon, masa, alçak, çay, orta
+Vitrin|cam, dükkan, sergilemek, mağaza, bakmak, ürün
+Askılık|ceket, duvar, kapı, asmak, mont, giysi
+Yelek|kolsuz, ceket, giymek, düğme, kumaş, cep
+Hırka|kazak, örgü, düğme, giymek, yün, ince
+Tişört|yaz, kısa kol, baskılı, pamuk, giymek, yuvarlak yaka
+Palto|kış, uzun, mont, giymek, kalın, ceket
+Mont|kış, kalın, fermuar, şişme, giymek, soğuk
+Şal|omuz, kadın, sarmak, ince, örtü, atkı
+Eşarp|baş, kadın, ipek, bağlamak, boyun, desen
+Sucuk|et, baharat, yumurta, kahvaltı, kayseri, dilim
+Pastırma|et, çemen, Kayseri, dilimlemek, kurutulmuş, baharat
+Salam|dilim, sandviç, et, sosisli, kahvaltı, jambon
+Turp|kırmızı, kök, acı, salata, sebze, beyaz
+Pırasa|yeşil, sebze, uzun, yemek, soğan, zeytinyağlı
+Bamya|sebze, yemek, yeşil, sümüksü, tarla, tencere
+Kaşar|peynir, sarı, tost, dilim, rendelemek, süt
+Beyaz Peynir|süt, kahvaltı, tuzlu, dilim, koyun, salamura
+Tahin Helvası|susam, tatlı, dilim, kakaolu, şeker, kahvaltı
+Cips|patates, paket, tuzlu, çıtır, atıştırmak, yağ
+Kraker|tuzlu, bisküvi, çıtır, paket, ince, atıştırmak
+Çubuk Kraker|ince, tuzlu, atıştırmak, paket, uzun, çıtır
+Kuruyemişçi|fındık, çerez, tartmak, dükkan, kavurmak, tezgah
+Leblebi|nohut, kavrulmuş, çerez, tuzlu, sert, kuru
+Çekirdek|ayçiçeği, çıtlatmak, kabuk, tuz, çerez, tüketmek
+Misafir Odası|konuk, salon, koltuk, ev, ağırlamak, takım
+Küllük|sigara, kül, masa, söndürmek, cam, izmarit
+Elbise Fırçası|toz, giysi, temizlemek, ceket, silkelemek, sap
+Bulaşık Süngeri|sünger, köpük, tabak, yıkamak, mutfak, sarı
+Bulaşık Deterjanı|sıvı, köpük, tabak, yıkamak, şişe, limon
+Bez|silmek, toz, temizlik, kumaş, ıslak, mutfak
+Çaydanlık Takımı|çay, demlik, semaver, ocak, bardak, tepsi
+Şekerlik|şeker, küp, çay, kapak, masa, bardak
+Tuzluk|tuz, masa, sofra, serpmek, delik, baharat
+Çatal Bıçak Takımı|yemek, sofra, kaşık, metal, set, masa
+Servis Tabağı|yemek, büyük, masa, sunmak, porselen, tepsi
+Şamdan|mum, ışık, ayakta, gümüş, yakmak, masa
+Fotoğraf Çerçevesi|resim, duvar, cam, anı, asmak, aile
+Albüm Sayfası|fotoğraf, anı, yapıştırmak, kitap, aile, çevirmek
+Kuş Tüyü Yastık|uyku, yumuşak, tüy, yatak, baş, dolgu
+Alarm|çalmak, sabah, kalkmak, uyanmak, saat, ses
+Termos Çay|sıcak, taşımak, tutmak, kapak, piknik, demlik
+Şişe Açacağı|kapak, açmak, kola, metal, ağız, sapı
+Konserve Açacağı|teneke, açmak, metal, kapak, mutfak, bıçak
+Teneke|kutu, metal, konserve, açmak, yuvarlak, çöp
+Ucu Kırık Kalem|yazmak, yontmak, silinmek, uç, kurşun, kalemtıraş
+Dolma Kalem|mürekkep, yazı, uç, şık, imza, doldurmak
+Kurşun Kalem|grafit, uç, silgi, yazmak, ahşap, çizmek
+Keçeli Kalem|renkli, kapak, çizmek, çocuk, boyamak, uç
+Pastel|boya, çocuk, yağlı, çizmek, kağıt, renkli
+Zımba|kağıt, sıkıştırmak, tel, ofis, telli, birleştirmek
+Ataç|kağıt, tutturmak, metal, ofis, küçük, klasör
+Delgeç|kağıt, delik, klasör, ofis, iki, sıkmak
+Bant|yapıştırmak, kağıt, makara, şeffaf, kesmek, tutkal
+Kartonpiyer|tavan, süs, ev, boya, çerçeve, duvar
+Boya Fırçası|duvar, boyamak, kova, ev, sürmek, boyacı
+Rulo Boya|duvar, boyamak, silindir, boyacı, kova, sürmek
+Tutkal|yapıştırmak, ahşap, beyaz, şişe, kağıt, yapışkan
+Zımpara|ahşap, pürüz, ovmak, kağıt, düzeltmek, kum
+Pense|tel, kesmek, tutmak, alet, demir, sıkıştırmak
+Kerpeten|çivi, çekmek, tutmak, alet, demir, sıkmak
+Metre|ölçmek, uzunluk, rulet, terzi, bant, santim
+Su Terazisi|düz, ölçmek, kabarcık, inşaat, alet, yatay
+Çivi Kutusu|çekiç, vida, demir, alet, kutu, çakmak
+Alet Çantası|tamir, çekiç, tornavida, usta, taşımak, set
+Uzatma Kablosu|priz, elektrik, uzun, fiş, çoklu, bağlamak
+Çoklu Priz|elektrik, fiş, kablo, uzatma, düğme, takmak
+Sigorta Kutusu|elektrik, kesmek, ev, açmak, kapatmak, atmak
+Elektrik Sayacı|fatura, okumak, kilovat, bina, ev, tüketim
+Su Sayacı|fatura, okumak, tüketim, ev, metreküp, bina
+Doğalgaz Kombisi|sıcak su, kalorifer, ısıtma, ev, gaz, duvar
+Termostat|sıcaklık, ayar, ısı, oda, derece, kalorifer
+Şofben|sıcak su, banyo, gaz, duş, ısıtmak, küçük
+Banyo Lifi|sabun, köpük, vücut, kese, yıkanmak, duş
+Duş Başlığı|su, yağmur, banyo, musluk, bağlamak, ıslanmak
+Lavabo Tıkacı|su, bırakmak, çıkarmak, banyo, tıkamak, gider
+Tuvalet Fırçası|klozet, temizlemek, sap, banyo, fırça, plastik
+Cımbız|kaş, tüy, almak, küçük, metal, çekmek
+Saç Boyası|renk, kuaför, kök, sürmek, tüp, açmak
+Saç Spreyi|sıkmak, kuaför, tutmak, fön, kalıcı, kokusu
+Saç Düzleştirici|ısı, düz, kuaför, tarak, sıcak, kadın
+Maşa|saç, ısıtmak, kıvırmak, kuaför, sıcak, buklesi
+Ruj Rengi|dudak, makyaj, kırmızı, sürmek, tüp, kadın
+Rimel|kirpik, makyaj, göz, fırça, siyah, sürmek
+Allık|yanak, makyaj, pembe, fırça, kadın, sürmek
+Far|göz, makyaj, renkli, kapak, fırça, sürmek
+Pudra|yüz, makyaj, toz, kapat, fırça, parlak
+Kolonya|limon, el, sıkmak, ferahlatmak, misafir, bayram
+Kapı Kolu|açmak, menteşe, çevirmek, metal, tutmak, kilit
+Eşik|kapı, adım, geçmek, giriş, oda, ev
+Pencere Kanadı|cam, ahşap, açmak, kasa, plastik, sallamak
+Kirli Sepeti|çamaşır, banyo, toplamak, hasır, yıkamak, giysi
+Kurutma Makinesi|ıslak, sıcak, çamaşır, yıkamak, tambur, hava
+Ekmek Kutusu|sofra, bayat, mutfak, saklamak, dilim, plastik
+Pasta Çatalı|tatlı, küçük, kaşık, ince, servis, yemek
+Bardak Altlığı|masa, ıslak, çay, leke, koymak, plastik
+Banyo Paspası|ıslak, kaymaz, ayak, havlu, duş, halı
+Gül Esansı|koku, cilt, kokulu, şişe, serinletmek, sıvı
+Bebek Beşiği|salıncak, uyku, anne, ninni, ahşap, yavru
+Evcil Hayvan|kedi, köpek, besleme, sevimli, kafes, mama
+Kuş Yemi|tohum, kafes, kanarya, tane, saksı, beslemek
+Mama Kabı|kedi, köpek, yemek, plastik, doldurmak, tabak
+Kedi Mamasi|konserve, patili, yemek, paket, besleme, tuna
+Havlama|köpek, ses, bekçi, hırlamak, ısırmak, kuyruk
+Miyavlamak|kedi, ses, süt, tüylü, patili, fare
+Ötmek|kuş, ses, sabah, ağaç, bülbül, şarkı
+Hapşurmak|burun, nezle, mendil, öksürmek, ses, tozlu
+Tükürük|ağız, tükürmek, sıvı, damla, salya, yutmak
+Saç Fırçası|tarak, düzeltmek, taramak, sap, kıl, uç
+Gülümseme|dudak, mutlu, yüz, diş, neşe, gülmek
+Omuz Silkmek|bilmemek, hareket, kaldırmak, fark etmemek, vücut, hayır
+Baş Sallamak|evet, hayır, onay, yukarı aşağı, hareket, boyun
+Parmak Şıklatmak|ses, el, çıtlatmak, çağırmak, hızlı, orta
+Gece Lambası|çocuk, karanlık, küçük, ışık, uyku, priz
+# --- Türkiye özel isimleri (son 20 yıl) ---
+Fatih Terim|teknik direktör, imparator, Galatasaray, Milan, hoca, futbol
+Trabzonspor|bordo mavi, Karadeniz, Avni Aker, futbol, takım, şampiyon
+Acun Ilıcalı|televizyon, yapımcı, iş insanı, program, TV8, yarışma
+Masterchef Türkiye|yarışma, mutfak, şef, önlük, tabak, jüri
+Kıvanç Tatlıtuğ|oyuncu, yakışıklı, Aşk-ı Memnu, dizi, Behlül, manken
+Cumhurbaşkanı Erdoğan|devlet, lider, Saray, AKP, seçim, başkan
+İstanbul Havalimanı|Arnavutköy, uçak, büyük, yeni, THY, terminal
+Yavuz Sultan Selim Köprüsü|üçüncü, Boğaz, İstanbul, asma, Karadeniz, köprü
+15 Temmuz|darbe, gece, direniş, şehit, 2016, millet
+Kahramanmaraş Depremi|6 Şubat, 2023, yıkım, fay, Hatay, enkaz
+Gezi Parkı|Taksim, ağaç, 2013, park, İstanbul, protesto
+Dünya Kupası 2002|üçüncülük, Güney Kore, Japonya, Hakan Şükür, milli, Senegal
+Eurovision 2003|Sertab Erener, Every Way That I Can, Riga, kazanan, Türkiye, İstanbul
+Sertab Erener|Eurovision, şarkıcı, Every Way That I Can, 2003, pop, Türk
+Gülşen|şarkıcı, pop, sahne, Ozan, eğlence, ses
+Hande Yener|şarkıcı, pop, Acele Etme, sahne, dans, kırmızı
+Yıldız Tilbe|şarkıcı, Delikanlım, sahne, kadın, ağır, arabesk
+Ebru Gündeş|şarkıcı, pop, Aşk Mahkûm, sahne, kadın, prenses
+Burak Özçivit|oyuncu, dizi, Kara Para Aşk, Kuruluş Osman, aktör, Fahriye
+Tuba Büyüküstün|oyuncu, dizi, Kuzey Güney, güzel, aktris, sinema
+# --- Türkiye özel isimleri 2 ---
+Hülya Avşar|oyuncu, şarkıcı, sunucu, güzel, Yeşilçam, ünlü
+Demet Akalın|şarkıcı, pop, Kabus, sahne, dans, sarışın
+Ceza|rap, şarkıcı, Suspus, Holocaust, Yeraltı, İstanbul
+Sagopa Kajmer|rap, Bir Pesimistin Gözyaşları, şarkıcı, albüm, müzik, sahne
+Ezhel|rap, Geceler, şarkıcı, genç, müzik, Müptezhel
+Tuğba Ekinci|şarkıcı, pop, sahne, genç, TikTok, hit
+Kenan Imirzalıoğlu|oyuncu, Ezel, dizi, aktör, Sinem Kobal, yakışıklı
+Sinem Kobal|oyuncu, dizi, güzel, Kenan, aktris, Bahar
+Serenay Sarıkaya|oyuncu, Cesur ve Güzel, dizi, güzel, aktris, İstanbul
+Çağatay Ulusoy|oyuncu, dizi, Medcezir, aktör, yakışıklı, Poyraz Karayel
+Meryem Uzerli|oyuncu, Hürrem, Muhteşem Yüzyıl, Almanya, aktris, sarışın
+Halit Ergenç|oyuncu, Kanuni, Muhteşem Yüzyıl, aktör, dizi, Rüya
+Tolga Sarıtaş|oyuncu, dizi, aktör, Bihter, İstanbul, yakışıklı
+Okan Yalabık|oyuncu, Behzat, dizi, Peyman, aktör, tiyatro
+Nurgül Yeşilçay|oyuncu, dizi, aktris, Hayat Bilgisi, Ezel, güzel
+Ahmet Kural|oyuncu, komedyen, Bir Zamanlar, Çok Güzel Hareketler, YouTube, sahne
+Cem Gelinoğlu|stand-up, komedi, sahne, mizah, seyirci, komedyen
+Cengiz Kurtoğlu|oyuncu, dizi, aktör, Kuzey, yakışıklı, TV
+Vodafone Park|stadyum, Beşiktaş, İnönü, futbol, tribün, Dolmabahçe
+Şükrü Saracoğlu Stadyumu|Fenerbahçe, Kadıköy, futbol, tribün, saha, kanarya
+Atatürk Olimpiyat Stadyumu|İstanbul, final, futbol, tribün, Şampiyonlar Ligi, 2005
+İstanbul Mucizesi|Liverpool, Milan, 2005, Şampiyonlar Ligi, final, penaltı
+Süper Lig|futbol, takımlar, şampiyon, Türkiye, puan durumu, kupa
+Anadolu Efes|basketbol, takım, Avrupa, İstanbul, Euroleague, forma
+Melih Gökçek|belediye başkanı, Ankara, eski, siyaset, tweet, AKP
+Aziz Yıldırım|başkan, Fenerbahçe, eski, kulüp, futbol, iş insanı
+Ali Koç|başkan, Fenerbahçe, kulüp, iş insanı, holding, seçim
+Dursun Özbek|başkan, Galatasaray, kulüp, iş insanı, futbol, seçim
+Kadıköy|İstanbul, vapur, Asya, boğa, mahalle, Moda
+Beşiktaş Çarşı|taraftar, grup, Kartal, siyah beyaz, Barış Manço, tribün
+Şeker Bayramı|bayram, harçlık, Ramazan, lokum, ziyaret, tatlı

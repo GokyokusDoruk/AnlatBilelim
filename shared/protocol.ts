@@ -67,7 +67,6 @@ export const BinaryChannel = {
   /** Çizim komutları (Task 6): normalize [x,y] 0..1 -> Uint16 (0..65535). */
   Draw: 1,
   /** Kukla eklem dönüşümleri (Task 7): Float32 [x,y,z,qx,qy,qz,qw] x eklem sayısı + kamera. */
-  Puppet: 2,
 } as const;
 export type BinaryChannel = (typeof BinaryChannel)[keyof typeof BinaryChannel];
 

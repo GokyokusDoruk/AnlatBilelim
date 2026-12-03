@@ -681,3 +681,162 @@ Seramik Atölyesi|çamur, çark, fırın, vazo, boya, kil
 Cam Üfleme|ateş, şekil, usta, sıcak, kırılgan, şişe
 Demirci|ateş, çekiç, metal, örs, kızdırmak, nal
 Çömlekçi|çamur, çark, kil, testi, fırın, vazo
+# --- yeni eklenenler ---
+Parlamento|milletvekili, yasa, meclis, ülke, oturum, seçim
+Başbakan|hükümet, bakan, ülke, yönetmek, meclis, lider
+Cumhurbaşkanı|devlet, ülke, lider, seçim, başkan, saray
+Ateşkes|savaş, anlaşma, barış, durdurmak, silah, taraflar
+İhtilal|devrim, halk, yıkmak, yönetim, değişim, isyan
+İmparatorluk|padişah, geniş, topraklar, tarih, savaş, hükümdar
+Fetih|kuşatma, şehir, Fatih, İstanbul, ordu, zafer
+Kuşatma|kale, ordu, savaş, çevrelemek, şehir, surlar
+Sur|kale, duvar, şehir, yüksek, koruma, savunma
+Altın|değerli, sarı, mücevher, külçe, yüzük, madeni
+Elmas|parlak, değerli, yüzük, taş, sert, kıymetli
+Mücevher|taş, kolye, altın, değerli, yüzük, vitrin
+Ziynet|altın, takı, düğün, bilezik, değerli, kadın
+Fotoğrafçılık|kamera, çekmek, kare, lens, obje, sanat
+Halıcılık|dokumak, halı, düğüm, Anadolu, desen, el
+Aşure|Muharrem, tatlı, tahıl, kuru, kazan, komşu
+Kuruyemiş|fındık, ceviz, kabuklu, bayram, kavrulmuş, çerez
+Baharat|biber, tuz, koku, yemek, aroma, çarşı
+Hurma|tatlı, çöl, Ramazan, palmiye, kuru, meyve
+Ahududu|meyve, kırmızı, orman, tatlı, reçel, dikenli
+Böğürtlen|dikenli, meyve, siyah, çalı, orman, reçel
+Fıstık|Antep, kabuk, yeşil, tatlı, baklava, çerez
+Susam|simit, tohum, küçük, yağ, tahin, ekmek
+Kefir|süt, probiyotik, ekşi, mayalanmış, içecek, bağırsak
+Salgın|virüs, hastalık, yayılmak, hasta, karantina, maske
+Nabız|kalp, atmak, ölçmek, dakika, bilek, doktor
+Şeker Hastalığı|insülin, kan, diyet, tatlı, hasta, ölçmek
+Depresyon|üzüntü, moral, hasta, psikolog, ilaç, mutsuz
+Pilates|egzersiz, mat, esneklik, kas, spor, duruş
+Şampiyona|kupa, takım, final, turnuva, birinci, yarışma
+Turnuva|maç, eleme, final, takım, kupa, oynamak
+Takım Elbise|ceket, pantolon, kravat, gömlek, resmi, iş
+Smokin|resmi, siyah, gece, papyon, düğün, ceket
+Papyon|boyun, smokin, kravat, düğün, resmi, takmak
+Pelerin|omuz, kahraman, örtü, kıyafet, cadı, uzun
+Balon Turu|Kapadokya, gökyüzü, sabah, sepet, yükselmek, manzara
+Peri Bacası|Kapadokya, kaya, koni, tüf, Nevşehir, turist
+Boğaz|İstanbul, köprü, vapur, Asya, Avrupa, deniz
+Martı|deniz, simit, kanat, çığlık, Boğaz, kıyı
+Kuantum Fiziği|atom, parçacık, belirsizlik, fizik, enerji, çok küçük
+Görelilik Kuramı|Einstein, zaman, uzay, fizik, hız, ışık
+Büyük Patlama Kuramı|evren, başlangıç, uzay, kozmoloji, genişleme, bilim
+Yörünge Hareketi|dünya, güneş, gezegen, dönmek, elips, uydu
+Gezegenler Arası|uzay, yolculuk, roket, mesafe, sistem, Mars
+Güneş Fırtınası|uzay, parlama, manyetik, ışık, yıldız, atmosfer
+Kuyruklu Yıldız Geçişi|gökyüzü, kuyruk, buz, dönemsel, uzay, izlemek
+Meteor Yağmuru|gökyüzü, kayan yıldız, gece, uzay, kaya, izlemek
+Atmosfer Tabakası|hava, gaz, dünya, ozon, katman, uzay
+Ozon Deliği|güneş, tabaka, zararlı, atmosfer, sprey, dünya
+Sera Gazı|karbon, ısınma, atmosfer, fabrika, iklim, dünya
+Fosil Yakıtlar|petrol, kömür, enerji, çıkarmak, kirlilik, yakmak
+Güneş Paneli Çatısı|enerji, elektrik, çatı, ışık, ev, yenilenebilir
+Elektrikli Otomobil|şarj, pil, benzin, sessiz, çevre dostu, araç
+Hibrit Motor|benzin, elektrik, araç, iki, tasarruf, otomobil
+Hava Kirliliği|duman, fabrika, egzoz, nefes, şehir, sis
+Su Kıtlığı|susuzluk, kuraklık, baraj, tasarruf, musluk, yağmur
+Plastik Atık|deniz, çevre, poşet, geri dönüşüm, kirlilik, şişe
+Geri Dönüşüm Kutusu|atık, mavi, kağıt, plastik, ayırmak, çöp
+Nesli Tükenmek|hayvan, yok olmak, dinozor, tür, son, koruma
+Yağmur Ormanı Kaybı|ağaç, kesmek, Amazon, iklim, hayvanlar, tahribat
+Mercan Resifi|deniz, balık, renkli, okyanus, kayalık, dalış
+Okyanus Derinlikleri|deniz, karanlık, dip, balık, denizaltı, mavi
+Çukur Dibi|deniz, derin, okyanus, Mariana, karanlık, basınç
+Kutup Buzulları|erimek, ayı, Kuzey, kar, iklim, buz
+Çernobil Kazası|nükleer, radyasyon, santral, Ukrayna, patlama, felaket
+Nükleer Silah|atom, bomba, savaş, patlama, yasak, füze
+Soğuk Savaş Casusu|ajan, Amerika, Rusya, gizli, istihbarat, bilgi
+Berlin Duvarının Yıkılışı|Almanya, doğu, batı, ayrılık, 1989, birleşmek
+Şeker Hastalığı Belirtisi|insülin, kan, susamak, doktor, ölçüm, diyet
+Kolesterol|yağ, kan, kalp, doktor, yüksek, damar
+Tansiyon Hapı|yüksek, doktor, kalp, damar, ilaç, kutu
+Kalp Krizi|göğüs, ağrı, ambulans, damar, ani, acil
+Kalp Nakli|ameliyat, organ, donör, doktor, yeni, bağış
+Organ Bağışı Kartı|ölüm, nakil, hayat, yaşatmak, kart, vermek
+Kök Hücre Tedavisi|doku, yenilenme, hastalık, bilim, bağış, yeni
+Genetik Şifre|DNA, kalıtım, hücre, yapı, ebeveyn, kod
+Klonlanmış Koyun|Dolly, bilim, kopya, genetik, hayvan, aynı
+Yapay Organ|nakil, protez, kalp, vücut, teknoloji, tıp
+Protez Bacak|kayıp, yürümek, takmak, sporcu, metal, ampute
+Tekerlekli Sandalye Rampası|engelli, giriş, bina, eğimli, tekerlek, erişim
+Braille Alfabesi|görme engelli, kabartma, parmak, yazı, okumak, nokta
+İşaret Dili|sağır, el, konuşmak, anlamak, hareket, iletişim
+Engelsiz Yaşam|kolay, erişim, rampa, destek, haklar, özgür
+Dil Öğrenmek|kelime, ders, yabancı, konuşmak, kurs, İngilizce
+Sözlükte Aramak|kelime, anlam, harf, bakmak, kitap, alfabe
+Bilmece Sormak|yanıt, düşünmek, tahmin, şaka, çocuk, çözmek
+Yazım Yanlışı|imla, kelime, hata, harf, düzeltmek, öğretmen
+Noktalama İşareti|virgül, nokta, soru, ünlem, cümle, yazı
+Telaffuz|söylemek, kelime, ağız, aksan, doğru, ses
+Aksan|şive, konuşma, bölge, ses, yabancı, tonlama
+Şive|konuşma, bölge, yöre, ağız, lehçe, aksan
+Lehçe|dil, Türkçe, bölge, konuşma, Azerice, farklı
+Cümle Kurmak|kelime, anlam, yazmak, söylemek, öznesi, dil bilgisi
+Kompozisyon Yazmak|ödev, konu, öğrenci, metin, giriş, sonuç
+Şiir Yazmak|dize, kafiye, hece, şair, duygu, kağıt
+Roman Okumak|kitap, hikâye, sayfa, yazar, karakter, uzun
+Yazar Olmak|kitap, yazmak, roman, yayınevi, kalem, hayal
+Kitap Basmak|matbaa, yayınevi, sayfa, baskı, kapak, yazar
+Sahaf|eski, kitap, ikinci el, dükkan, nadir, tozlu
+Ödünç Kitap Almak|kütüphane, kart, geri vermek, okumak, süre, üye
+Dijital Kitap|ekran, e-kitap, okuyucu, pil, indirmek, kağıt
+Sesli Kitap|dinlemek, anlatıcı, kulaklık, yol, uygulama, okumak
+Podcast Dinlemek|konuşma, program, bölüm, kulaklık, internet, uygulama
+Canlı Yayın|televizyon, internet, izleyici, kamera, gerçek zamanlı, yayıncı
+Sosyal Medya Hesabı|fotoğraf, takipçi, paylaşım, profil, uygulama, kullanıcı adı
+Takipçi Sayısı|beğeni, hesap, sosyal medya, artış, popüler, fenomen
+Fenomen|ünlü, sosyal medya, takipçi, paylaşım, tanınmış, reklam
+Viral Video|izlenme, internet, paylaşım, komik, milyon, yayılmak
+Meme Paylaşmak|komik, resim, internet, espri, gülmek, sosyal medya
+Emoji Göndermek|yüz, mesaj, gülen, telefon, sarı, ifade
+Sesli Mesaj|konuşmak, kaydetmek, gönder, telefon, dinle, yazmak
+Görüntülü Arama|kamera, ekran, yüz, telefon, konuşmak, uzaktan
+Çevrimiçi Toplantı|bilgisayar, kamera, ekran, mikrofon, bağlantı, uzaktan
+Video Konferans|toplantı, ekran, kamera, bağlantı, uzak, iş
+Ekran Paylaşımı|toplantı, bilgisayar, sunum, görmek, göstermek, uzaktan
+Mikrofon Kapalı|ses, toplantı, konuşmak, ekran, uyarı, sessiz
+İnternet Kesintisi|bağlantı, yavaş, modem, çevrimiçi, wifi, sinir
+Şifre Unutmak|hesap, giriş, sıfırlamak, e-posta, hatırlamak, güvenlik
+İki Adımlı Doğrulama|şifre, kod, telefon, güvenlik, hesap, sms
+Dolandırıcı|aldatmak, para, sahte, polis, telefon, mağdur
+Sahte Haber|yalan, internet, yaymak, doğruluk, yanıltıcı, gazete
+Gizlilik Politikası|veri, uygulama, kabul, kullanıcı, kişisel, onay
+Çerez|internet, site, kabul, veri, takip, bilgisayar
+Yazılım Güncellemesi|telefon, yeni sürüm, bildirim, indirmek, uygulama, sistem
+Bilgisayar Virüsü|bulaşmak, antivirüs, dosya, zararlı, yazılım, bozulmak
+# --- Türkiye özel isimleri (son 20 yıl) ---
+Servet Tazegül|tekvando, olimpiyat, madalya, altın, Londra, 2012
+Kaan Kırkpınar|güreşçi, olimpiyat, madalya, Türk, minder, 2008
+Mabel Matiz|şarkıcı, Fena, pop, Yalnızlık, Karakol, sahne
+Zeynep Bastık|şarkıcı, pop, O Ses, genç, hit, TikTok
+Gökhan Türkmen|şarkıcı, Kadir Han, pop, Yeni Türkü, Sultan, sahne
+Cem Adrian|şarkıcı, ses, geniş, Hey, vokal, tiyatro
+Athena|ska, grup, Tüm Gerçekler, punk, Orhan, İstanbul
+Gripin|rock, grup, Dünya Yok Olmadan, Anadolu, Tolga, İstanbul
+Yüksek Sadakat|rock, grup, Kafa, İstanbul, Bu Aşk Biter, Kerem
+Pinhani|grup, pop, Beni Biraz Sev, aşk, rock, Gökçe
+Kıraç|şarkıcı, rock, Yine Seni Yazdım, gökyüzü, kadın, ses
+Hakan Peker|şarkıcı, pop, Karam, Ateşini Yolla Bana, 90, Emrah
+Doktor Sevdalı|dizi, hekim, aşk, hastane, Kanal D, sevda
+Gülizar|dizi, kadın, Kanal D, Selçuk, Bulut, İzmir
+Soma Faciası|madenci, 2014, kömür, ocak, yangın, şehit
+Van Depremi|2011, Doğu, çadır, yıkım, fay, Tabanlı
+Elazığ Depremi|2020, fay, Sivrice, yıkım, Doğu, sarsıntı
+Avrasya Tüneli|Boğaz, altından, İstanbul, otomobil, tünel, geçiş
+Çamlıca Camii|büyük, Üsküdar, minare, İstanbul, tepe, yeni
+Kanal İstanbul|proje, Karadeniz, Marmara, su yolu, tartışma, gemi
+Hepsiburada|alışveriş, internet, kargo, site, sipariş, turuncu
+Trendyol|alışveriş, internet, kargo, site, sipariş, indirim
+Yemeksepeti|sipariş, yemek, kurye, uygulama, motor, restoran
+Getir|kurye, dakika, market, uygulama, sipariş, mor
+e-Devlet|şifre, devlet, internet, kapı, belge, vatandaş
+HES Kodu|pandemi, uygulama, kod, giriş, sağlık, kovid
+Papara|ödeme, uygulama, para, kart, dijital, genç
+Bitcoin|kripto, para, madencilik, borsa, dijital, değer
+Kovid|virüs, salgın, maske, aşı, hastalık, 2020
+Sokağa Çıkma Yasağı|pandemi, hafta sonu, evde kal, polis, kısıtlama, sokak
+Zeugma Mozaiği|Gaziantep, çingene kızı, müze, antik, mozaik, Fırat
+Salda Gölü|Burdur, beyaz kum, turkuaz, Mars, göl, Türkiye'nin Maldivleri

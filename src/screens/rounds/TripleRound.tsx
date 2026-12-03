@@ -19,13 +19,14 @@ const CLUE_TOTAL = MODE_CONFIG.onbes.clueLimit ?? 15;
 export function TripleRound({ round, role }: { round: RoundPublicState; role: Role }) {
   const card = useGameStore((s) => (s.privateData?.card?.kind === 'triple' ? s.privateData.card : null));
   const isClueMode = round.cluesLeft !== null;
+  const stage = round.mode === 'cizme' ? <ListenerDraw /> : null;
 
   if (role === 'listener') {
     return (
       <RoundShell round={round} role={role}>
         <ListenerView round={round}>
           {isClueMode ? <ClueCounter left={round.cluesLeft!} total={CLUE_TOTAL} /> : null}
-          {round.mode === 'cizme' ? <ListenerDraw /> : null}
+          {stage}
         </ListenerView>
       </RoundShell>
     );
@@ -37,7 +38,7 @@ export function TripleRound({ round, role }: { round: RoundPublicState; role: Ro
       <RoundShell round={round} role={role}>
         <ListenerView round={round}>
           {isClueMode ? <ClueCounter left={round.cluesLeft!} total={CLUE_TOTAL} /> : null}
-          {round.mode === 'cizme' ? <ListenerDraw /> : null}
+          {stage}
         </ListenerView>
         {card ? <TripleCardView card={card} /> : <Spinner label="Kart yükleniyor" />}
         <ObserverControls round={round} isClueMode={isClueMode} readOnly />
@@ -58,7 +59,10 @@ export function TripleRound({ round, role }: { round: RoundPublicState; role: Ro
     <RoundShell round={round} role={role}>
       {isClueMode ? <ClueCounter left={round.cluesLeft!} total={CLUE_TOTAL} /> : null}
       {card ? (
-        <TripleCardView card={card} onTick={role === 'observer' ? (index) => sendAction({ t: 'round:correct', index }) : undefined} />
+        <TripleCardView
+          card={card}
+          onTick={role === 'observer' ? (index) => sendAction({ t: 'round:correct', index }) : undefined}
+        />
       ) : (
         <Spinner label="Kart yükleniyor" />
       )}

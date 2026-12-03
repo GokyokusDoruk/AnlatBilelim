@@ -7,15 +7,16 @@ const triple = (solved: [boolean, boolean, boolean]): TripleCard => ({ kind: 'tr
 
 describe('tahta kuralları', () => {
   it('sabit modlu basamaklar ve geri kalan karışık', () => {
-    const fixed: Record<string, number[]> = { cizme: [7, 8, 10, 13, 15, 16, 20, 21, 25, 32, 33, 38], anlatma: [1, 2, 3, 4, 6, 11, 12, 14, 17, 22, 27, 28, 30, 34, 35, 40], onbes: [5, 9, 18, 19, 24, 36, 37, 42] };
+    const fixed: Record<string, number[]> = { cizme: [7, 10, 13, 15, 16, 21, 25, 32], anlatma: [1, 2, 4, 6, 11, 12, 17, 22, 28, 30, 34, 35, 40], onbes: [5, 9, 18, 19, 24, 36, 37], kukla: [3, 8, 14, 20, 27, 33, 38, 42] };
     const all = new Set<number>();
     for (const [mode, steps] of Object.entries(fixed)) for (const st of steps) { expect(stepKind(st)).toBe(mode); all.add(st); }
     for (let i = 1; i <= 45; i++) if (!all.has(i)) expect(stepKind(i)).toBe('karisik');
   });
 
-  it('kukla artık ne tahtada ne çarkta', () => {
-    for (let i = 1; i <= 45; i++) expect(stepKind(i)).not.toBe('kukla');
-    expect(ALL_MODES).toEqual(['anlatma', 'cizme', 'onbes']);
+  it('kukla tahtaya 8 basamak serpiştirilmiş ve çarkta', () => {
+    const n = Array.from({ length: 45 }, (_, i) => stepKind(i + 1)).filter((k) => k === 'kukla').length;
+    expect(n).toBe(8);
+    expect(ALL_MODES).toEqual(['anlatma', 'cizme', 'kukla', 'onbes']);
   });
 
   it('negatif skor geri götürmez, 45 üstü 45e kırpılır', () => {

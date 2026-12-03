@@ -49,3 +49,19 @@ Hayat Çarkı, Kader Çizgisi, Eski Defterleri Karıştırmak, Aklına Esmek, G�
 Tek Yön Biletli, Yolun Sonu, Kafa Karışıklığı, Fikir Ampulü, Beyin Fırtınası, Akıl Almaz, Yaratıcı Düşünce, Sezgi, İlham Perisi, Hayal Dünyası
 Gerçek Dışı, Aklın Yolu, Köprüleri Atmak, Duvar Örmek, Kapıyı Çarpmak, Anahtar Delik, Kilit Vurmak, Zincirleri Kırmak, Pencereyi Açmak, Işığı Söndürmek
 Perdeyi İndirmek, Sınırı Aşmak, Gölgede Kalmak, Işık Tutmak, Kıvılcım Çakmak, Alevlenmek
+# --- yeni eklenenler ---
+Adalet, Özgürlük, Barış, Hafıza, Gerçek, Yalan, Matematik, Mantık, Denklem, Paradoks
+Algoritma, Formül, Kanıt, Teori, Hipotez, Kütle, Enerji, Atom, Molekül, Frekans
+Radyasyon, Manyetik Alan, Evrim, Yağmur Döngüsü, Sindirim Sistemi, Kan Dolaşımı, Solunum, Hücre Bölünmesi, Gen Aktarımı, Ekosistem
+Besin Zinciri, Küreselleşme, Sanayi Devrimi, Fransız İhtilali, Rönesans, Reform, Keşifler Çağı, Soğuk Savaş, Berlin Duvarı, Ay'a İniş
+Teknoloji Devrimi, Demokrasi, Anayasa, Seçim, Referandum, Diktatörlük, Monarşi, Cumhuriyet, Federasyon, Diplomasi
+Karbon Ayak İzi, Sera Etkisi, Ozon Tabakası, Buzulların Erimesi, Yenilenebilir Enerji, Doğa Koruma, Plastik Kirliliği, Yapay Zeka, Robot Uyanışı, Bulut Bilişim
+Blockchain, Sosyal Medya, Siber Saldırı, Bilgisayar Virüsü, Veri Merkezi, Şifreleme, Felsefe, Varoluş, Bilinç, Özgür İrade
+Ahlak, Ölümsüzlük, Gerçeklik, Algı, İnanç, Sosyal Medya Bağımlılığı, Selfie Çubuğu, Takipçi, Beğeni, Paylaşım
+Etiket, Hikâye, Canlı Yayın, Trol, Enflasyon, Zam, Borç, Kriz, Hisse Senedi, Faiz
+Döviz, Vergi, Maaş, Bütçe, Sokrates, Platon, Aristo, Arşimet, Pisagor, Einstein
+Newton, Galileo, Darwin, Tesla, Mona Lisa, Son Akşam Yemeği, Guernica, Davut Heykeli, Kuğu Gölü, Ağlayan Kadın
+Beethoven, Mozart, Bach, Vivaldi, Chopin, Schubert, Verdi, Tchaikovsky, Dede Efendi, Itri
+Hamlet, Romeo ve Juliet, Don Kişot, Suç ve Ceza, Sefiller, Savaş ve Barış, Ulysses, Faust, Karamazov Kardeşler, İnce Memed
+Ayasofya, Süleymaniye, Selimiye, Mimar Sinan, Topkapı Sarayı, Dolmabahçe Sarayı, Galata Kulesi, Rumeli Hisarı, Çanakkale Boğazı, Malazgirt
+Mohaç, Preveze, Çaldıran, Sakarya, İnönü, Dumlupınar, Kut'ül Amare, Gelibolu, Kurtuluş Savaşı, Cumhuriyet Bayramı

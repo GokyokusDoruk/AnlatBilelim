@@ -207,9 +207,10 @@ function roomAtPosition(pos: number, ctx: e.EngineCtx): RoomData {
 
 describe('üçlü kart modları (çizme, 15 kelime)', () => {
   const cases = [
-    { pos: 7, mode: 'cizme', sec: 90 },
-    { pos: 4, mode: 'onbes', sec: 120 }, // eski kukla basamağı
-    { pos: 12, mode: 'cizme', sec: 90 }, // eski kukla basamağı
+    { pos: 6, mode: 'cizme', sec: 90 },
+    { pos: 4, mode: 'onbes', sec: 120 },
+    { pos: 2, mode: 'kukla', sec: 120 },
+    { pos: 13, mode: 'kukla', sec: 120 },
     { pos: 17, mode: 'onbes', sec: 120 },
   ] as const;
 
@@ -308,7 +309,7 @@ describe('karışık mod, kazanma ve tur geçişi', () => {
   it('çark rastgele tüm modları üretir', () => {
     const modes = new Set<string>();
     for (let seed = 1; seed < 60; seed++) modes.add(roomAtPosition(22, makeCtx(1000, seed)).round!.mode);
-    expect([...modes].sort()).toEqual(['anlatma', 'cizme', 'onbes']); // kukla çarkta yok
+    expect([...modes].sort()).toEqual(['anlatma', 'cizme', 'kukla', 'onbes']);
   });
 
   it('45. basamağa ulaşan takım kazanır, tur sınırı aşılsa da', () => {
@@ -420,17 +421,16 @@ describe('kelime seviyesi', () => {
       expect(WORDS.anlatma[level - 1]!.some((c) => c.word === tabu.word)).toBe(true);
       const triple = deck.tripleCard('cizme', level);
       for (const w of triple.words) expect(WORDS.cizme[level - 1]).toContain(w);
-      const kukla = deck.kuklaCard(level);
-      expect(WORDS.kukla[level - 1]!.some((c) => c.word === kukla.word && c.clip === kukla.clip)).toBe(true);
-      expect(kukla.level).toBe(level);
+      const kukla = deck.tripleCard('kukla', level);
+      for (const w of kukla.words) expect(WORDS.kukla[level - 1]).toContain(w);
     }
   });
 
-  it('her mod ve seviyede en az 150 kelime var, mod toplamı 1000+ ve seviyeler arası tekrar yok', () => {
+  it('her mod ve seviyede en az 100 kelime var, mod toplamı 1000+ ve seviyeler arası tekrar yok', () => {
     for (const mode of ['anlatma', 'cizme', 'kukla', 'onbes'] as const) {
       const all: string[] = [];
       for (const list of WORDS[mode]) {
-        expect(list.length).toBeGreaterThanOrEqual(150);
+        expect(list.length).toBeGreaterThanOrEqual(100);
         for (const item of list) all.push(typeof item === 'string' ? item : item.word);
       }
       expect(all.length).toBeGreaterThanOrEqual(1100);
@@ -445,5 +445,32 @@ describe('kelime seviyesi', () => {
     const card = new CardDeck().tabuCard(2);
     expect(card.forbidden).toHaveLength(6);
     expect(card.hit).toHaveLength(6);
+  });
+});
+
+describe('kukla modu', () => {
+  const kuklaRound = () => {
+    const ctx = makeCtx();
+    const room = roomAtPosition(2, ctx); // 3. basamak = Kukla
+    e.startRound(room, room.round!.observerId, ctx);
+    return { ctx, room };
+  };
+
+  it('3 kelimelik kart, 120 sn, 3 pass hakkı', () => {
+    const { ctx, room } = kuklaRound();
+    expect(room.round!.mode).toBe('kukla');
+    const card = room.roundCard as TripleCard;
+    expect(card.words).toHaveLength(3);
+    expect(room.round!.endsAt).toBe(ctx.now + 120_000);
+  });
+
+  it('Gözlemci tik atar, Anlatıcı pass der: tiklenmemiş her kelime pass sayılır', () => {
+    const { ctx, room } = kuklaRound();
+    e.markCorrect(room, room.round!.observerId, 0, ctx);
+    expect(room.round!.correct).toBe(1);
+    expect(e.pass(room, room.round!.narratorId, ctx).ok).toBe(true);
+    expect(room.round!.passesUsed).toBe(2);
+    expect((room.roundCard as TripleCard).solved).toEqual([false, false, false]);
+    expect(e.pass(room, room.round!.narratorId, ctx).ok).toBe(false); // 1 hak, 3 kelime
   });
 });

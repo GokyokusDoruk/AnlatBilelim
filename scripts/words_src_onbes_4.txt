@@ -49,3 +49,17 @@ Ekonomi Teorisi, Arz, Talep, Kâr Marjı, Resesyon, Enflasyon Oranı, Piyasa, Ta
 Dua, Mabet, Vaaz, Dil Bilgisi, Fiil, Sıfat, Zarf, Ünlem, Edat, Bağlaç
 Zamir, Özne, Yüklem, Denklem, Fonksiyon, Limit, Türev, Olasılık, Matris, Vektör
 Kombinasyon, Kuvvet, İvme, Momentum
+# --- yeni eklenenler ---
+Kur, Sanayi, Donanım, Kuyruklu Yıldız, DNA, Elektrik, Ses, Isı, Kütle, Yerçekimi
+Güneş Enerjisi, Rüzgâr Enerjisi, Nükleer Enerji, Biyokütle, Pil, Toplama, Çıkarma, Çarpma, Bölme, Kesir
+Yüzde, Alan, Osmanlı, Selçuklu, Yunan, Pers, Moğol, Aztek, İnka, Fatih
+Kanuni, Yavuz, Abdülhamid, Piri Reis, Evliya Çelebi, Karacaoğlan, Yunus Emre, Mevlana, Diplomat, Sosyolog
+Antropolog, Arkeolog, Jeolog, Biyolog, Kimyager, Fizikçi, Astronom, Meteorolog, Realizm, Leonardo da Vinci
+Picasso, Van Gogh, Michelangelo, Rembrandt, Monet, Dali, Frida Kahlo, Andy Warhol, Banksy, Mozart
+Beethoven, Bach, Chopin, Vivaldi, Tchaikovsky, Verdi, Wagner, Schubert, Haydn, Shakespeare
+Tolstoy, Dostoyevski, Hugo, Orwell, Kafka, Cervantes, Dante, Goethe, Homeros, Nobel
+Oscar, Altın Küre, Palme d'Or, Pulitzer, Grammy, Emmy, Altın Portakal, Booker, Cannes, Sokrates
+Platon, Aristo, Descartes, Kant, Nietzsche, Marx, Spinoza, Hegel, Sartre, Diktatörlük
+Sosyalizm, Liberalizm, Kardeşlik, Dürüstlük, Cesaret, Fedakârlık, Erdem, Namus, Gurur, Kibir
+Haset, Hırs, Tamah, Yenilgi, Beraberlik, Skor, Rövanş, Final, Eleme, Lig
+Küme, Kriz, Fırsat, Tehdit, Risk

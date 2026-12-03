@@ -137,11 +137,8 @@ export function beginTurn(room: RoomData, ctx: EngineCtx): void {
   const mode: GameMode =
     kind === 'karisik' ? ALL_MODES[Math.floor(ctx.rand() * ALL_MODES.length)]! : kind;
 
-  // Kukla turu kimsenin sırasını tüketmez: imleçler ilerlemez, sonraki tur aynı oyuncuyla devam eder.
-  if (mode !== 'kukla') {
-    room.narratorCursor[team]++;
-    room.observerCursor[rival]++;
-  }
+  room.narratorCursor[team]++;
+  room.observerCursor[rival]++;
 
   room.round = {
     mode,
@@ -151,11 +148,9 @@ export function beginTurn(room: RoomData, ctx: EngineCtx): void {
     observerId: observer.id,
     endsAt: null,
     passesUsed: 0,
-    passVotes: [],
     correct: 0,
     forbiddenHits: 0,
     cluesLeft: MODE_CONFIG[mode].clueLimit ?? null,
-    anim: null,
   };
   room.roundCard = null;
 
@@ -185,15 +180,7 @@ export function startRound(room: RoomData, playerId: string, ctx: EngineCtx): Ac
 }
 
 function dealCard(room: RoomData, ctx: EngineCtx): void {
-  room.round = { ...room.round!, passVotes: [] };
-  const mode = room.round.mode;
-  if (mode === 'kukla') {
-    const card = ctx.deck.kuklaCard(room.level);
-    room.roundCard = card;
-    // Animasyon kelimesiz herkese yayınlanır; yeni kelime = yeni başlangıç zamanı.
-    room.round = { ...room.round!, anim: { clip: card.clip, level: card.level, startedAt: ctx.now } };
-    return;
-  }
+  const mode = room.round!.mode;
   room.roundCard = mode === 'anlatma' ? ctx.deck.tabuCard(room.level) : ctx.deck.tripleCard(mode, room.level);
 }
 
@@ -217,7 +204,7 @@ export function markCorrect(room: RoomData, playerId: string, index: number | un
   const card = room.roundCard;
   if (!card) return fail('not_allowed', 'Kart yok.');
 
-  if (card.kind === 'tabu' || card.kind === 'kukla') {
+  if (card.kind === 'tabu') {
     room.round = { ...r, correct: r.correct + 1 };
     dealCard(room, ctx);
     return OK;
@@ -296,35 +283,10 @@ export function pass(room: RoomData, playerId: string, ctx: EngineCtx): ActionRe
   const card = room.roundCard;
   if (!card) return fail('not_allowed', 'Kart yok.');
 
-  if (r.mode === 'kukla') return kuklaPassVote(room, playerId, ctx);
-
   if (r.narratorId !== playerId) return fail('not_allowed', 'Pass yalnızca Anlatıcı içindir.');
   if (!canPass(r.mode, r.passesUsed, card)) return fail('not_allowed', 'Yeterli pass hakkın yok.');
   room.round = { ...r, passesUsed: r.passesUsed + passCost(card) };
   dealCard(room, ctx);
-  return OK;
-}
-
-/**
- * Kukla pass'i oylamadır: oynayan takımın bağlı tüm oyuncuları (anlatıcı + dinleyiciler) basınca kelime geçilir.
- * Aynı oyuncu tekrar basarsa oyunu geri çeker. Gözlemci rakip takımdandır, oy veremez.
- */
-function kuklaPassVote(room: RoomData, playerId: string, ctx: EngineCtx): ActionResult {
-  const r = room.round!;
-  const card = room.roundCard!;
-  const voter = findPlayer(room, playerId);
-  if (!voter || voter.team !== r.team || playerId === r.observerId) return fail('not_allowed', 'Kuklada pass oyunu yalnızca oynayan takımındır.');
-  if (!canPass(r.mode, r.passesUsed, card)) return fail('not_allowed', 'Yeterli pass hakkın yok.');
-
-  const has = r.passVotes.includes(playerId);
-  const votes = has ? r.passVotes.filter((id) => id !== playerId) : [...r.passVotes, playerId];
-  const everyone = room.players.filter((p) => p.team === r.team && p.connected);
-  if (everyone.length > 0 && everyone.every((p) => votes.includes(p.id))) {
-    room.round = { ...r, passesUsed: r.passesUsed + passCost(card) };
-    dealCard(room, ctx);
-    return OK;
-  }
-  room.round = { ...r, passVotes: votes };
   return OK;
 }
 

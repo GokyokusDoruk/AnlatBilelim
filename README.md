@@ -74,7 +74,7 @@ Durable Object sadece I/O yapar: her eylemden sonra durumu kaydeder, herkese yay
 - **Gözlemci:** Anlatma'da Doğru Bilindi (+1), Yasaklı Kelime (−1, kart geçer) ve İptal. Üçlü kartlarda her kelimenin yanında tik ve İptal. Kukla'da başka buton yoktur.
 - **İptal:** Sorunlu kelime yok sayılır: puan yazmaz, pass hakkı harcamaz (`passCost` iptal edilenleri saymaz). Tekrar basınca geri alınır.
 - **Tahta:** Yüksekten eğik bakışlı 3B görünüm (`projection.ts`, saf SVG, canvas yok); piyonlar tek tek zıplayarak yürür, üstte yarış şeridi (`RaceBar`) farkı gösterir.
-- **Tur özeti:** Tur sonunda herkese en az 8 sn harita gösterilir (piyon eski konumdan yeni konuma yürür); oynayan takım ayrıca bir geri / şu an / iki ileri basamağın modlarını görür. "Tamam" 8 sn sonra açılır; bağlı herkes "Tamam" deyince sıradaki tura geçilir (25 sn sonra otomatik; kurucu beklemeden geçebilir).
+- **Tur özeti:** Tur sonunda herkese en az 8 sn harita gösterilir (piyon eski konumdan yeni konuma yürür); oynayan takım ayrıca bir geri / şu an / iki ileri basamağın modlarını görür. Bağlı herkes "Tamam" demeden sıradaki takıma geçilmez (zaman aşımı ve kurucu atlatması yok; bağlantısı kopanlar beklemeyi tıkamaz).
 - Pass kuralı `shared/board.ts` içindeki `passCost` / `canPass` ile sunucuda ve butonun `disabled` durumunda aynı işler.
 
 Yerel geliştirmede `.dev.vars` içine `DEV_TOOLS=1` yazılırsa (gitignore'da), tarayıcı konsolundan

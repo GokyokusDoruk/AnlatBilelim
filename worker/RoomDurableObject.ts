@@ -235,6 +235,8 @@ export class RoomDurableObject extends DurableObject<Env> {
     }
 
     ws.serializeAttachment({ playerId: msg.playerId } satisfies SocketAttachment);
+    // Dönen oyuncu: bekleyen oyun varsa devam ettir, rol/özet durumunu tazele.
+    if (result.reconnected) engine.onRosterChanged(room, this.engineCtx());
     room.lastActivity = this.lastActivityPersistedAt = Date.now();
     await this.persist();
 
@@ -296,7 +298,7 @@ export class RoomDurableObject extends DurableObject<Env> {
         result = engine.ackSummary(room, playerId, ctx);
         break;
       case 'summary:continue':
-        result = engine.continueFromSummary(room, playerId, ctx);
+        result = engine.continueFromSummary(room, playerId);
         break;
       case 'draw:resync':
         this.forwardResync(room, playerId);

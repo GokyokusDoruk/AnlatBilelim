@@ -7,7 +7,7 @@
  * I/O yapar (WebSocket, depolama, alarm).
  */
 import { advance, ALL_MODES, canPass, MODE_CONFIG, nextStepFor, passCost, stepKind, hasWon } from '../../shared/board';
-import { MIN_PLAYERS_PER_TEAM, ROULETTE_MS, SUMMARY_AUTO_MS, SUMMARY_MIN_MS } from '../../shared/constants';
+import { MIN_PLAYERS_PER_TEAM, ROULETTE_MS, SUMMARY_MIN_MS } from '../../shared/constants';
 import type { ErrorCode } from '../../shared/protocol';
 import type { CardDeck } from '../../shared/words';
 import type { GameMode, Player, TeamId, TripleCard } from '../../shared/types';
@@ -146,8 +146,12 @@ export function beginTurn(room: RoomData, ctx: EngineCtx): void {
   const narrator = pickRotating(connectedTeamPlayers(room, team), room.narratorCursor[team]);
   const observer = pickRotating(connectedTeamPlayers(room, rival), room.observerCursor[rival]);
   if (!narrator || !observer) {
-    // Bir takımda bağlı oyuncu kalmadı: oyunu sürdürmek anlamsız.
-    resetToLobby(room);
+    // Bir takımda bağlı oyuncu kalmadı: tahta ve skor korunur, kopanlar dönünce oyun sürer.
+    room.phase = 'waiting';
+    room.round = null;
+    room.roundCard = null;
+    room.roulette = null;
+    room.phaseDeadline = null;
     return;
   }
 
@@ -372,23 +376,21 @@ export function endRound(room: RoomData, ctx: EngineCtx, endedByClueLimit: boole
     room.phaseDeadline = null;
   } else {
     room.phase = 'round_summary';
-    room.phaseDeadline = ctx.now + SUMMARY_AUTO_MS;
+    room.phaseDeadline = null; // zaman aşımı yok: bağlı herkes "Tamam" demeden tur geçilmez
     room.summaryAcks = [];
     room.summaryAt = ctx.now;
   }
 }
 
-/** Özet ekranından sonraki tura geç (kurucu erken geçebilir) / oyun bittiyse lobiye dön. */
-export function continueFromSummary(room: RoomData, playerId: string, ctx: EngineCtx): ActionResult {
+/** Oyun bitti ya da oyuncu beklenirken kurucu lobiye döner. Tur özeti yalnızca herkesin "Tamam"ıyla geçilir. */
+export function continueFromSummary(room: RoomData, playerId: string): ActionResult {
   const p = findPlayer(room, playerId);
   if (!p?.isHost) return fail('not_allowed', 'Bunu yalnızca oda kurucusu yapabilir.');
-  if (room.phase === 'game_over') {
+  if (room.phase === 'game_over' || room.phase === 'waiting') {
     resetToLobby(room);
     return OK;
   }
-  if (room.phase !== 'round_summary') return fail('not_allowed', 'Şu an devam edilemez.');
-  advanceTurn(room, ctx);
-  return OK;
+  return fail('not_allowed', 'Tur özetinde herkes Tamam deyince devam edilir.');
 }
 
 /**
@@ -429,9 +431,6 @@ export function onDeadline(room: RoomData, ctx: EngineCtx): boolean {
     case 'round':
       endRound(room, ctx, false);
       return true;
-    case 'round_summary':
-      advanceTurn(room, ctx);
-      return true;
     default:
       room.phaseDeadline = null;
       return false;
@@ -440,7 +439,7 @@ export function onDeadline(room: RoomData, ctx: EngineCtx): boolean {
 
 /**
  * Oyuncu ayrıldı veya bağlantısı koptu: oyun akışını güvenli tut.
- *  - Bir takımda hiç bağlı oyuncu kalmadıysa lobiye dönülür.
+ *  - Bir takımda hiç bağlı oyuncu kalmadıysa oyun "waiting" durumunda bekler; dönünce kaldığı yerden sürer.
  *  - Tur öncesinde (çark/Tur Başlat bekleme) Anlatıcı veya Gözlemci düştüyse roller yeniden seçilir.
  *  - Tur sürerken süre işlemeye devam eder; rol sahibi dönerse kaldığı yerden devam eder.
  */
@@ -449,10 +448,11 @@ export function onRosterChanged(room: RoomData, ctx: EngineCtx): void {
     return;
   }
   const bothTeamsPresent = connectedTeamPlayers(room, 'A').length > 0 && connectedTeamPlayers(room, 'B').length > 0;
-  if (!bothTeamsPresent) {
-    resetToLobby(room);
+  if (room.phase === 'waiting') {
+    if (bothTeamsPresent) beginTurn(room, ctx); // kopanlar döndü: kaldığı yerden devam
     return;
   }
+  if (room.phase === 'game_over') return;
   if (room.phase === 'round_summary') {
     advanceIfAllAcked(room, ctx); // ayrılan oyuncu beklemeyi tıkamasın
     return;

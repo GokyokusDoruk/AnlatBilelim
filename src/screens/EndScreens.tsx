@@ -1,13 +1,15 @@
 /** Tur özeti ve oyun sonu ekranları. Süsleme sadece CSS'tir (canvas / rAF yok), sızıntı riski taşımaz. */
 import { useEffect, useState } from 'react';
-import { BOARD_STEPS } from '@shared/board';
 import { BOARD_SIZE, SUMMARY_MIN_MS } from '@shared/constants';
 import type { RoundSummary, TeamId } from '@shared/types';
-import { BoardView } from '../components/board/Board';
+import { BoardLegendCompact, BoardView, MAX_WALK_MS, STEP_MS } from '../components/board/Board';
+import { kindOf, STEP_LABEL, stepWindow } from '../components/game/StepBar';
+import { useSteppedValue } from '../hooks/useSteppedValue';
 import { Button, Card, ModeTag } from '../components/ui';
 import { sendAction } from '../net/connection';
 import { useGameStore } from '../store/gameStore';
 import { useTeamName } from '../store/selectors';
+import { useShallow } from 'zustand/react/shallow';
 import './end.css';
 
 
@@ -63,8 +65,7 @@ function SummaryAck() {
   const ready = useMinWait(SUMMARY_MIN_MS);
   const selfId = useGameStore((x) => x.selfId);
   const acks = useGameStore((x) => x.summaryAcks);
-  const connected = useGameStore((x) => x.players.filter((p) => p.connected).length);
-  const isHost = useIsHost();
+  const waitingFor = useGameStore(useShallow((x) => x.players.filter((p) => p.connected && !x.summaryAcks.includes(p.id)).map((p) => p.name)));
   const acked = selfId !== null && acks.includes(selfId);
   return (
     <div className="stack">
@@ -72,35 +73,50 @@ function SummaryAck() {
         {acked ? 'Diğerleri bekleniyor…' : 'Tamam'}
       </Button>
       <span className="muted" style={{ textAlign: 'center' }}>
-        Herkes Tamam deyince devam edilir ({acks.length}/{connected})
+        {waitingFor.length > 0 ? `Herkes Tamam deyince devam edilir. Bekleniyor: ${waitingFor.join(', ')}` : 'Herkes hazır, devam ediliyor…'}
       </span>
-      {isHost ? (
-        <Button variant="ghost" onClick={() => sendAction({ t: 'summary:continue' })}>
-          Beklemeden devam (kurucu)
-        </Button>
-      ) : null}
     </div>
   );
 }
 
-/** Oynayan takımın ilerleme sonrası konumu: bir geri, şu an, iki ileri (hangi modları oynayacakları). */
+/** Takımın canlı konumu: bir geri, şu an, iki ileri basamağın modları. */
 function UpcomingStrip({ position }: { position: number }) {
-  const items = [position - 1, position, position + 1, position + 2].filter((n) => n >= 1 && n <= BOARD_SIZE);
+  const items = stepWindow(position);
   return (
     <div className="upcoming" aria-label="Takımının yaklaşan basamakları">
       <div className="upcoming__title">Takımının yolu</div>
       <div className="upcoming__row">
         {items.map((n) => {
           const role = n < position ? 'back' : n === position ? 'now' : n === position + 1 ? 'next' : 'later';
+          const kind = kindOf(n);
           return (
             <div key={n} className={`upcoming__item upcoming__item--${role}`}>
               <span className="upcoming__tag">{role === 'back' ? 'Geride' : role === 'now' ? 'Şu an' : role === 'next' ? 'Sıradaki' : 'Sonraki'}</span>
-              <span className="upcoming__num">{n === BOARD_SIZE ? '★' : n}</span>
-              {n === BOARD_SIZE ? <span className="mode-tag">Bitiş</span> : <ModeTag kind={BOARD_STEPS[n - 1]!} />}
+              <span className="upcoming__num">{kind === 'finish' ? '★' : n}</span>
+              {kind === 'finish' ? <span className="mode-tag">Bitiş</span> : <ModeTag kind={kind} />}
             </div>
           );
         })}
       </div>
+    </div>
+  );
+}
+
+/** Haritanın üstünde: hangi takımdaysan o takımın canlı basamağı ve sıradaki oyun. */
+function MyProgress({ team, position }: { team: TeamId; position: number }) {
+  const name = useTeamName(team);
+  const nextStep = Math.min(position + 1, BOARD_SIZE);
+  const nextKind = kindOf(nextStep);
+  return (
+    <div className={`myprogress myprogress--${team.toLowerCase()}`} role="status">
+      <div className="myprogress__where">
+        {name}: {position === 0 ? 'Başlangıçtasın' : position >= BOARD_SIZE ? 'Bitiş basamağındasın!' : `${position}. basamaktasın`}
+      </div>
+      {position < BOARD_SIZE ? (
+        <div className="myprogress__next">
+          Sıradaki oyun: <strong>{nextKind === 'finish' ? 'Bitiş' : STEP_LABEL[nextKind]}</strong> ({nextStep}. basamak)
+        </div>
+      ) : null}
     </div>
   );
 }
@@ -110,12 +126,17 @@ export function SummaryView() {
   const positions = useGameStore((x) => x.board.positions);
   const names = useGameStore((x) => x.teamNames);
   const myTeam = useGameStore((x) => x.players.find((p) => p.id === x.selfId)?.team ?? null);
+  const mine: TeamId = myTeam ?? 'A';
+  // Piyonla aynı hızda yürür; yazı ve yol şeridi piyonla birlikte canlı güncellenir.
+  const startPos = s && s.team === mine ? s.newPosition - s.stepsAdvanced : positions[mine];
+  const livePos = useSteppedValue(positions[mine], STEP_MS, MAX_WALK_MS, startPos);
   if (!s) return null;
   const other: TeamId = s.team === 'A' ? 'B' : 'A';
   const from = { ...positions, [s.team]: s.newPosition - s.stepsAdvanced };
   return (
     <Card title="Tur Bitti!" team={s.team}>
       <div className="stack">
+        {myTeam ? <MyProgress team={myTeam} position={livePos} /> : null}
         <div className="row" style={{ justifyContent: 'space-between' }}>
           <ModeTag kind={s.mode} />
           <strong>{summaryHeadline(s)}</strong>
@@ -128,9 +149,10 @@ export function SummaryView() {
           <Stat label="Adım" value={`+${s.stepsAdvanced}`} tone={s.stepsAdvanced ? 'good' : undefined} />
         </div>
         <BoardView positions={positions} turnTeam={null} animateFrom={from} names={names} />
+        <BoardLegendCompact />
         <TeamBar team={s.team} position={s.newPosition} gained={s.stepsAdvanced} />
         <TeamBar team={other} position={positions[other]} gained={0} />
-        {myTeam === s.team ? <UpcomingStrip position={s.newPosition} /> : null}
+        {myTeam ? <UpcomingStrip position={livePos} /> : null}
         <SummaryAck />
       </div>
     </Card>

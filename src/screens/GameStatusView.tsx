@@ -5,6 +5,7 @@ import { Badge, Button, Card, ModeTag } from '../components/ui';
 import { ModeRoulette } from '../components/roulette/ModeRoulette';
 import { GameOverView, SummaryView } from './EndScreens';
 import { RoundScreen } from './rounds/RoundScreen';
+import { useShallow } from 'zustand/react/shallow';
 import { sendAction, serverNow } from '../net/connection';
 import { useGameStore } from '../store/gameStore';
 import { useFocusMode, useMyRole, usePlayerName, usePhase, useRound } from '../store/selectors';
@@ -16,12 +17,14 @@ export function GameStatusView() {
   const focus = useFocusMode();
   return (
     <>
+      <DisconnectNote />
       {focus || phase === 'round_summary' ? null : <ScoreBar />}
       <div className="phase-enter" key={phase}>
         {phase === 'roulette' ? <RouletteInfo /> : null}
         {phase === 'pre_round' ? <PreRound /> : null}
         {phase === 'round' ? <RoundScreen /> : null}
         {phase === 'round_summary' ? <SummaryView /> : null}
+        {phase === 'waiting' ? <WaitingView /> : null}
         {phase === 'game_over' ? <GameOverView /> : null}
       </div>
     </>
@@ -94,5 +97,35 @@ function PreRound() {
         <p className="muted" style={{ textAlign: 'center' }}>Gözlemcinin turu başlatması bekleniyor.</p>
       )}
     </>
+  );
+}
+
+/** Oyun sürerken bağlantısı kopanları gösterir; dönünce kaldıkları yerden devam ederler. */
+function DisconnectNote() {
+  const names = useGameStore(useShallow((s) => s.players.filter((p) => !p.connected && p.team !== null).map((p) => p.name)));
+  const phase = usePhase();
+  if (names.length === 0 || phase === 'waiting') return null;
+  return (
+    <div className="notice" role="status">
+      Bağlantısı kopan: {names.join(', ')}. Oyun devam ediyor, dönünce kaldığı yerden katılır.
+    </div>
+  );
+}
+
+function WaitingView() {
+  const names = useGameStore(useShallow((s) => s.players.filter((p) => !p.connected && p.team !== null).map((p) => p.name)));
+  const isHost = useGameStore((s) => s.players.find((p) => p.id === s.selfId)?.isHost ?? false);
+  return (
+    <Card title="Oyuncu bekleniyor">
+      <div className="stack">
+        <span>Bir takımda bağlı oyuncu kalmadı{names.length ? `: ${names.join(', ')}` : ''}.</span>
+        <span className="muted">Kopan oyuncular geri dönünce oyun kaldığı yerden devam eder. Skorlar korunuyor.</span>
+        {isHost ? (
+          <Button variant="ghost" onClick={() => sendAction({ t: 'summary:continue' })}>
+            Beklemeden lobiye dön (kurucu)
+          </Button>
+        ) : null}
+      </div>
+    </Card>
   );
 }

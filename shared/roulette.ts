@@ -7,11 +7,11 @@
 import { ALL_MODES } from './board';
 import type { GameMode } from './types';
 
-/** Çarkın dönüş süresi (5 sn). Sunucudaki ROULETTE_MS'den kısadır; kalan süre sonuç gösterimidir. */
+/** Çarkın dönüş süresi (6,5 sn, yumuşak yavaşlama). Sunucudaki ROULETTE_MS'den kısadır; kalan süre sonuç gösterimidir. */
 /** Kenardaki çivi aralığı (derece): işaretçi her çivide titrer. */
 export const PEG_DEG = 22.5;
-export const ROULETTE_SPIN_MS = 5_000;
-const FULL_SPINS = 7;
+export const ROULETTE_SPIN_MS = 6_500;
+const FULL_SPINS = 6;
 export const SEGMENT_DEG = 360 / ALL_MODES.length;
 
 /** Küçük, hızlı, tohumlu rastgele sayı üreteci (mulberry32). */
@@ -31,11 +31,12 @@ export function rouletteFinalAngle(result: GameMode, seed: number): number {
   return FULL_SPINS * 360 - (center + jitter);
 }
 
-const easeOutQuart = (p: number) => 1 - Math.pow(1 - p, 4);
+/** Kübik yavaşlama: çark son turlarda da gözle görülür şekilde yavaşlayarak durur (ani kesilmez). */
+const easeOut = (p: number) => 1 - Math.pow(1 - p, 3);
 
 export function rouletteAngle(result: GameMode, seed: number, elapsedMs: number): number {
   const p = Math.min(1, Math.max(0, elapsedMs / ROULETTE_SPIN_MS));
-  return rouletteFinalAngle(result, seed) * easeOutQuart(p);
+  return rouletteFinalAngle(result, seed) * easeOut(p);
 }
 
 /** Çark `angle` derecedeyken işaretçinin altındaki mod. */

@@ -152,3 +152,31 @@
   text-overflow: ellipsis;
   font-size: 11px;
 }
+
+/* Küçük tek satır: ekranda en az yer kaplasın (özellikle Çizme) */
+.stepbar {
+  gap: 2px;
+  padding: 3px 4px calc(3px + env(safe-area-inset-bottom));
+  font-size: 10.5px;
+}
+.stepbar__item {
+  flex-direction: row;
+  justify-content: center;
+  gap: 3px;
+  padding: 2px 3px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.stepbar__item b {
+  font-size: 12px;
+}
+.stepbar__item .legend-dot {
+  width: 7px;
+  height: 7px;
+}
+.stepbar__mode {
+  font-size: 10.5px;
+}
+.stepbar__item--now {
+  outline-width: 1.5px;
+}

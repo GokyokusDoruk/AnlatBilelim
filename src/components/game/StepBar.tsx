@@ -57,11 +57,8 @@ export const StepBar = memo(function StepBar() {
         const role = n < step ? 'back' : n === step ? 'now' : 'ahead';
         return (
           <span key={`${n}-${role}`} className={`stepbar__item stepbar__item--${role}`}>
-            <em>{role === 'now' ? 'Şimdi' : n === step + 1 ? 'Sıradaki' : role === 'back' ? 'Önceki' : 'Sonra'}</em>
-            <span className="stepbar__top">
-              <i className={`legend-dot legend-dot--${kind}`} />
-              <b>{n}</b>
-            </span>
+            <i className={`legend-dot legend-dot--${kind}`} />
+            <b>{n}</b>
             <span className="stepbar__mode">{kind === 'finish' ? 'Bitiş' : STEP_LABEL[kind]}</span>
           </span>
         );

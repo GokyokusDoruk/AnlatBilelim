@@ -10,7 +10,7 @@ export function RoundScreen() {
   if (!round || !role) return null;
   const screen = round.mode === 'anlatma' ? <AnlatmaRound round={round} role={role} /> : <TripleRound round={round} role={role} />;
   return (
-    <div style={role === 'listener' ? { paddingBottom: 56 } : undefined}>
+    <div style={role === 'listener' ? { paddingBottom: 34 } : undefined}>
       {screen}
       {role === 'listener' ? <StepBar /> : null}
     </div>

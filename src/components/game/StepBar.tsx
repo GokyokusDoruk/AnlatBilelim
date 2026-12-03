@@ -1,9 +1,8 @@
-import { memo } from 'react';
+import { memo, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { BOARD_STEPS, MODE_CONFIG } from '@shared/board';
 import { BOARD_SIZE } from '@shared/constants';
 import type { StepKind } from '@shared/types';
-import { advance } from '@shared/board';
 import { useGameStore } from '../../store/gameStore';
 import './stepbar.css';
 
@@ -22,40 +21,48 @@ export function stepWindow(position: number): number[] {
 
 export const kindOf = (step: number): StepKind | 'finish' => (step >= BOARD_SIZE ? 'finish' : BOARD_STEPS[step - 1]!);
 
-/** Takımın şu an oynadığı basamak: konum + tur içi net skor + 1 (en fazla bitiş basamağı). */
+/**
+ * Takımın şu an oynadığı basamak: konum + tur içi net skor + 1. Bilinen kelime ileri, yasaklı kelime
+ * geri götürür; 1..45 aralığında kalır. (Turun sonunda net negatifse oyundaki konum geri gitmez.)
+ */
 export function liveStep(base: number, net: number): number {
-  return Math.min(BOARD_SIZE, advance(base, net) + 1);
+  return Math.max(1, Math.min(BOARD_SIZE, base + net + 1));
 }
 
-/** Şu anki basamak ve ondan sonraki 2 basamak. */
+/** Bir önceki, şu anki ve sonraki 2 basamak (1..45 aralığında). */
 export function barSteps(step: number): number[] {
-  return [step, step + 1, step + 2].filter((n) => n <= BOARD_SIZE);
+  return [step - 1, step, step + 1, step + 2].filter((n) => n >= 1 && n <= BOARD_SIZE);
 }
-
-const BAR_TAG = ['Şimdi', 'Sıradaki', 'Sonra'] as const;
 
 /**
- * Dinleyici ekranının altındaki ince bar (4 oyun modunun hepsinde): takımın oynadığı basamak ve
- * sonraki 2 basamağın oyunu. Takım bir kelime bildikçe (bilinen − yasaklı) bir adım kayar, böylece
- * bildikleri takdirde hangi oyuna geçecekleri önceden görünür.
+ * Dinleyici ekranının altındaki ince bar (4 oyun modunun hepsinde). Takım kelime bildikçe bir adım
+ * ileri, yasaklı kelimede bir adım geri kayar; panel canlı güncellenir ve kayma yönü renkle belirtilir.
  */
 export const StepBar = memo(function StepBar() {
   const step = useGameStore((s) => {
     const r = s.round;
     return r ? liveStep(s.board.positions[r.team], r.correct - r.forbiddenHits) : 1;
   });
+  const prev = useRef(step);
+  const dir = step > prev.current ? 'up' : step < prev.current ? 'down' : 'none';
+  useEffect(() => {
+    prev.current = step;
+  }, [step]);
   const items = barSteps(step);
   // Geçiş animasyonu olan atalarda `fixed` bozulmasın diye doğrudan body'ye çizilir.
   return createPortal(
-    <div className="stepbar" role="status" aria-label={`Takım ${step}. basamakta`}>
-      {items.map((n, i) => {
+    <div className={`stepbar stepbar--${dir}`} role="status" aria-label={`Takım ${step}. basamakta`}>
+      {items.map((n) => {
         const kind = kindOf(n);
+        const role = n < step ? 'back' : n === step ? 'now' : 'ahead';
         return (
-          <span key={n} className={`stepbar__item stepbar__item--${i === 0 ? 'now' : 'ahead'}`}>
-            <em>{BAR_TAG[i]}</em>
-            <i className={`legend-dot legend-dot--${kind}`} />
-            <b>{n}</b>
-            {kind === 'finish' ? 'Bitiş' : STEP_LABEL[kind]}
+          <span key={`${n}-${role}`} className={`stepbar__item stepbar__item--${role}`}>
+            <em>{role === 'now' ? 'Şimdi' : n === step + 1 ? 'Sıradaki' : role === 'back' ? 'Önceki' : 'Sonra'}</em>
+            <span className="stepbar__top">
+              <i className={`legend-dot legend-dot--${kind}`} />
+              <b>{n}</b>
+            </span>
+            <span className="stepbar__mode">{kind === 'finish' ? 'Bitiş' : STEP_LABEL[kind]}</span>
           </span>
         );
       })}

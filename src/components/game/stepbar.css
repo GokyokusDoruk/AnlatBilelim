@@ -90,3 +90,65 @@
   font-size: 10px;
   opacity: 0.8;
 }
+
+.stepbar {
+  gap: 2px;
+  padding-left: 4px;
+  padding-right: 4px;
+  font-size: 11px;
+}
+.stepbar__item {
+  padding: 3px 5px;
+}
+.stepbar__item--now {
+  animation: step-pop 450ms var(--ease-spring);
+}
+.stepbar--up .stepbar__item--now {
+  outline-color: var(--success, #2ed47a);
+  background: rgba(46, 212, 122, 0.22);
+}
+.stepbar--down .stepbar__item--now {
+  outline-color: var(--danger, #ff4d6d);
+  background: rgba(255, 77, 109, 0.22);
+}
+@keyframes step-pop {
+  from {
+    transform: scale(0.75);
+    opacity: 0.4;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stepbar__item--now {
+    animation: none;
+  }
+}
+
+/* Dar ekranlara sığsın: her basamak iki satır, eşit genişlik */
+.stepbar {
+  gap: 4px;
+  justify-content: stretch;
+}
+.stepbar__item {
+  flex: 1 1 0;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  padding: 3px 2px;
+  border-radius: 12px;
+  line-height: 1.15;
+}
+.stepbar__item em {
+  font-size: 9px;
+}
+.stepbar__top {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.stepbar__mode {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 11px;
+}

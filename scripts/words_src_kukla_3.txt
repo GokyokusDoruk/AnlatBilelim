@@ -461,3 +461,51 @@ Odun Kesmek
 Kütük Parçalamak
 Çivileri Çakmak
 Çekiçle Çalışmak
+# --- Türkiye özel isimleri (son 20 yıl) ---
+Ekrem İmamoğlu
+Mansur Yavaş
+Kemal Kılıçdaroğlu
+Devlet Bahçeli
+Cüneyt Özdemir
+Okan Bayülgen
+Beyazıt Öztürk
+Ata Demirer
+Yılmaz Erdoğan
+Nuri Bilge Ceylan
+Fatih Akın
+Songül Öden
+Aras Bulut İynemli
+Engin Akyürek
+Beren Saat
+Kerem Bürsin
+Enes Kanter
+Cedi Osman
+Alperen Şengün
+Burak Yılmaz
+Merih Demiral
+İlkay Gündoğan
+Mustafa Sandal
+Murat Boz
+Şebnem Ferah
+Mor ve Ötesi
+Duman
+Manga
+Gülşen
+Hande Yener
+Yıldız Tilbe
+Ebru Gündeş
+Kış Uykusu
+Duvara Karşı
+Kelebeğin Rüyası
+Mucize Doktor
+Hercai
+Kızılcık Şerbeti
+Leyla ile Mecnun
+Fatmagül'ün Suçu Ne
+Soma Faciası
+Van Depremi
+Kahramanmaraş Depremi
+Avrasya Tüneli
+Yavuz Sultan Selim Köprüsü
+Çamlıca Camii
+Kanal İstanbul

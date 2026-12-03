@@ -460,3 +460,35 @@ Kederlenmek
 Gözleri Dolmak
 Içini Çekmek
 Hüngür Hüngür Ağlamak
+# --- Türkiye özel isimleri (son 20 yıl) ---
+Tarkan
+Cem Yılmaz
+Recep İvedik
+Polat Alemdar
+Kurtlar Vadisi
+Muhteşem Yüzyıl
+Survivor
+Galatasaray
+Fenerbahçe
+Beşiktaş
+Trabzonspor
+Hakan Şükür
+Fatih Terim
+Naim Süleymanoğlu
+Hababam Sınıfı
+Eşkıya
+Orhan Pamuk
+Acun Ilıcalı
+Masterchef
+Diriliş Ertuğrul
+Kuruluş Osman
+Kıvanç Tatlıtuğ
+Hadise
+Ajda Pekkan
+Cumhurbaşkanı Erdoğan
+Togg
+İstanbul Havalimanı
+Marmaray
+Pandemi
+Kovid
+Maske Takmak

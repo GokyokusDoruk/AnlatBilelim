@@ -807,3 +807,36 @@ Gizlilik Politikası|veri, uygulama, kabul, kullanıcı, kişisel, onay
 Çerez|internet, site, kabul, veri, takip, bilgisayar
 Yazılım Güncellemesi|telefon, yeni sürüm, bildirim, indirmek, uygulama, sistem
 Bilgisayar Virüsü|bulaşmak, antivirüs, dosya, zararlı, yazılım, bozulmak
+# --- Türkiye özel isimleri (son 20 yıl) ---
+Servet Tazegül|tekvando, olimpiyat, madalya, altın, Londra, 2012
+Kaan Kırkpınar|güreşçi, olimpiyat, madalya, Türk, minder, 2008
+Mabel Matiz|şarkıcı, Fena, pop, Yalnızlık, Karakol, sahne
+Zeynep Bastık|şarkıcı, pop, O Ses, genç, hit, TikTok
+Gökhan Türkmen|şarkıcı, Kadir Han, pop, Yeni Türkü, Sultan, sahne
+Cem Adrian|şarkıcı, ses, geniş, Hey, vokal, tiyatro
+Athena|ska, grup, Tüm Gerçekler, punk, Orhan, İstanbul
+Gripin|rock, grup, Dünya Yok Olmadan, Anadolu, Tolga, İstanbul
+Yüksek Sadakat|rock, grup, Kafa, İstanbul, Bu Aşk Biter, Kerem
+Pinhani|grup, pop, Beni Biraz Sev, aşk, rock, Gökçe
+Kıraç|şarkıcı, rock, Yine Seni Yazdım, gökyüzü, kadın, ses
+Hakan Peker|şarkıcı, pop, Karam, Ateşini Yolla Bana, 90, Emrah
+Doktor Sevdalı|dizi, hekim, aşk, hastane, Kanal D, sevda
+Gülizar|dizi, kadın, Kanal D, Selçuk, Bulut, İzmir
+Soma Faciası|madenci, 2014, kömür, ocak, yangın, şehit
+Van Depremi|2011, Doğu, çadır, yıkım, fay, Tabanlı
+Elazığ Depremi|2020, fay, Sivrice, yıkım, Doğu, sarsıntı
+Avrasya Tüneli|Boğaz, altından, İstanbul, otomobil, tünel, geçiş
+Çamlıca Camii|büyük, Üsküdar, minare, İstanbul, tepe, yeni
+Kanal İstanbul|proje, Karadeniz, Marmara, su yolu, tartışma, gemi
+Hepsiburada|alışveriş, internet, kargo, site, sipariş, turuncu
+Trendyol|alışveriş, internet, kargo, site, sipariş, indirim
+Yemeksepeti|sipariş, yemek, kurye, uygulama, motor, restoran
+Getir|kurye, dakika, market, uygulama, sipariş, mor
+e-Devlet|şifre, devlet, internet, kapı, belge, vatandaş
+HES Kodu|pandemi, uygulama, kod, giriş, sağlık, kovid
+Papara|ödeme, uygulama, para, kart, dijital, genç
+Bitcoin|kripto, para, madencilik, borsa, dijital, değer
+Kovid|virüs, salgın, maske, aşı, hastalık, 2020
+Sokağa Çıkma Yasağı|pandemi, hafta sonu, evde kal, polis, kısıtlama, sokak
+Zeugma Mozaiği|Gaziantep, çingene kızı, müze, antik, mozaik, Fırat
+Salda Gölü|Burdur, beyaz kum, turkuaz, Mars, göl, Türkiye'nin Maldivleri

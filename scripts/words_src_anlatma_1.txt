@@ -805,3 +805,24 @@ Omuz Silkmek|bilmemek, hareket, kaldırmak, fark etmemek, vücut, hayır
 Baş Sallamak|evet, hayır, onay, yukarı aşağı, hareket, boyun
 Parmak Şıklatmak|ses, el, çıtlatmak, çağırmak, hızlı, orta
 Gece Lambası|çocuk, karanlık, küçük, ışık, uyku, priz
+# --- Türkiye özel isimleri (son 20 yıl) ---
+Fatih Terim|teknik direktör, imparator, Galatasaray, Milan, hoca, futbol
+Trabzonspor|bordo mavi, Karadeniz, Avni Aker, futbol, takım, şampiyon
+Acun Ilıcalı|televizyon, yapımcı, iş insanı, program, TV8, yarışma
+Masterchef Türkiye|yarışma, mutfak, şef, önlük, tabak, jüri
+Kıvanç Tatlıtuğ|oyuncu, yakışıklı, Aşk-ı Memnu, dizi, Behlül, manken
+Cumhurbaşkanı Erdoğan|devlet, lider, Saray, AKP, seçim, başkan
+İstanbul Havalimanı|Arnavutköy, uçak, büyük, yeni, THY, terminal
+Yavuz Sultan Selim Köprüsü|üçüncü, Boğaz, İstanbul, asma, Karadeniz, köprü
+15 Temmuz|darbe, gece, direniş, şehit, 2016, millet
+Kahramanmaraş Depremi|6 Şubat, 2023, yıkım, fay, Hatay, enkaz
+Gezi Parkı|Taksim, ağaç, 2013, park, İstanbul, protesto
+Dünya Kupası 2002|üçüncülük, Güney Kore, Japonya, Hakan Şükür, milli, Senegal
+Eurovision 2003|Sertab Erener, Every Way That I Can, Riga, kazanan, Türkiye, İstanbul
+Sertab Erener|Eurovision, şarkıcı, Every Way That I Can, 2003, pop, Türk
+Gülşen|şarkıcı, pop, sahne, Ozan, eğlence, ses
+Hande Yener|şarkıcı, pop, Acele Etme, sahne, dans, kırmızı
+Yıldız Tilbe|şarkıcı, Delikanlım, sahne, kadın, ağır, arabesk
+Ebru Gündeş|şarkıcı, pop, Aşk Mahkûm, sahne, kadın, prenses
+Burak Özçivit|oyuncu, dizi, Kara Para Aşk, Kuruluş Osman, aktör, Fahriye
+Tuba Büyüküstün|oyuncu, dizi, Kuzey Güney, güzel, aktris, sinema

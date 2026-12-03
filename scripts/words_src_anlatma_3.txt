@@ -801,3 +801,47 @@ Balkon Çiçeği|saksı, sulamak, korkuluk, bahar, bakım, pencere
 Sulama Hortumu|bahçe, çim, su, yeşil, musluk, fışkırmak
 Yaz Akşamı|serin, bahçe, güneş, sıcak, balkon, çay
 Kış Sabahı|soğuk, kalkmak, kar, yatak, buz, cam
+# --- Türkiye özel isimleri (son 20 yıl) ---
+Ekrem İmamoğlu|belediye başkanı, İstanbul, CHP, 2019, seçim, siyaset
+Mansur Yavaş|Ankara, belediye başkanı, siyaset, seçim, başkent, CHP
+Kemal Kılıçdaroğlu|CHP, lider, siyaset, genel başkan, muhalefet, seçim
+Devlet Bahçeli|MHP, lider, siyaset, Türkeş, parti, genel başkan
+Meral Akşener|İYİ Parti, lider, siyaset, kadın, kurucu, parti
+Binali Yıldırım|başbakan, siyaset, AKP, bakan, İzmir, 2018
+Ahmet Davutoğlu|başbakan, dışişleri, siyaset, profesör, Konya, parti
+Selahattin Demirtaş|HDP, siyaset, eş başkan, hukuk, Diyarbakır, siyasetçi
+Cüneyt Özdemir|gazeteci, sunucu, haber, TV, spiker, podcast
+Fatih Altaylı|gazeteci, haber, YouTube, programcı, yorumcu, siyaset
+Ahmet Hakan|gazeteci, yazar, TV, program, tartışma, Hürriyet
+Okan Bayülgen|sunucu, televizyon, komedyen, program, gece, talk show
+Beyazıt Öztürk|sunucu, Beyaz Show, talk show, TV, güldürü, program
+Mehmet Ali Erbil|sunucu, TV, Güldür Güldür, komedi, Show, programcı
+Güldür Güldür Show|program, komedi, Show TV, skeç, Okan Karacan, seyirci
+Ata Demirer|komedyen, Eyvah Eyvah, film, gülmek, sahne, komedi
+Yılmaz Erdoğan|oyuncu, yönetmen, senarist, Vizontele, Organize İşler, Okul
+Nuri Bilge Ceylan|yönetmen, Cannes, film, Kış Uykusu, Altın Palmiye, Anadolu
+Ferzan Özpetek|yönetmen, İtalya, film, Hamam, Cennet, İstanbul
+Fatih Akın|yönetmen, Almanya, Duvara Karşı, film, Altın Ayı, Hamburg
+Songül Öden|oyuncu, dizi, güçlü, Behzat Ç., aktris, mizah
+Aras Bulut İynemli|oyuncu, Çukur, dizi, Yamaç, aktör, İstanbul
+Fatmagül'ün Suçu Ne|dizi, Fatmagül, Kerim, Beren Saat, Engin Altan, Show TV
+Mucize Doktor|dizi, Ali Vefa, hastane, hekim, Taner Ölmez, TRT
+Elif Şafak|yazar, aşk, Baba ve Piç, roman, İstanbul, kadın
+Ahmet Ümit|yazar, polisiye, Başkomiser Nevzat, İstanbul, roman, suç
+İskender Pala|yazar, Divan, Şah ve Sultan, roman, edebiyat, bilim
+Ayşe Kulin|yazar, roman, Türk, kadın, tarih, edebiyat
+Enes Kanter|basketbolcu, NBA, Boston, Oklahoma, Amerika, milli
+Cedi Osman|basketbolcu, NBA, Cleveland, genç, Türk, forma
+Alperen Şengün|basketbolcu, NBA, Houston, Rockets, genç, milli
+Burak Yılmaz|futbolcu, golcü, Lille, 2022, Beşiktaş, Fenerbahçe
+Hamit Altıntop|futbolcu, Bayern, orta saha, 2008, Real Madrid, Galatasaray
+Nihat Kahveci|golcü, Real Sociedad, 2008, futbolcu, Beşiktaş, milli
+Merih Demiral|futbolcu, Juventus, stoper, milli, Euro 2024, kurt
+İlkay Gündoğan|futbolcu, Almanya, Manchester City, orta saha, Türk, Barcelona
+Mustafa Sandal|şarkıcı, Araba, Aya Benzer, pop, 2000, hit
+Murat Boz|şarkıcı, pop, Aşkı Yeniden Keşfet, Gel Gör, sahne, dans
+Sıla|şarkıcı, Sarı Sarı, pop, kadın, Aşkın Olayım, Gazi
+Şebnem Ferah|rock, şarkıcı, Sil Baştan, kadın, sahne, saç
+Teoman|rock, şarkıcı, Paramparça, Mavi Gelecek, İstanbul, Kapak
+Mor ve Ötesi|rock, grup, Bir Derdim Var, Deli, Harun, Eurovision
+Duman|rock, grup, Kağıt Ev, Helal Olsun, Kürşat, İstanbul

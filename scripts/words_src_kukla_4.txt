@@ -464,3 +464,41 @@ Hedefe Ok Atmak
 Oku Fırlatmak
 Yarışmada Ok Atmak
 Kartopu Atmak
+# --- Türkiye özel isimleri (son 20 yıl) ---
+Servet Tazegül
+Kaan Kırkpınar
+Mabel Matiz
+Zeynep Bastık
+Gökhan Türkmen
+Cem Adrian
+Gripin
+Pinhani
+Kıraç
+Hakan Peker
+Papatya
+Gülizar
+Doktor Sevdalı
+Elazığ Depremi
+Papara
+Bitcoin
+HES Kodu
+Göbeklitepe
+Zeugma Mozaiği
+Salda Gölü
+Ahmet Ümit
+İskender Pala
+Ayşe Kulin
+Elif Şafak
+Fatih Altaylı
+Ahmet Hakan
+Meral Akşener
+Binali Yıldırım
+Ahmet Davutoğlu
+Selahattin Demirtaş
+Ferzan Özpetek
+Nihat Kahveci
+Hamit Altıntop
+Athena
+Yüksek Sadakat
+Teoman
+Sıla

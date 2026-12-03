@@ -811,3 +811,33 @@ Dilenci|para, sokak, yardım, istemek, yoksul, el açmak
 Bahşiş Vermek|garson, para, teşekkür, ekstra, restoran, hesap
 Masa Rezervasyonu|restoran, telefon, saat, isim, boş, yer ayırtmak
 Hesap İstemek|garson, restoran, ödemek, yemek, fiş, kart
+# --- Türkiye özel isimleri (son 20 yıl) ---
+Şahan Gökbakar|komedi, Recep İvedik, komedyen, film, taklit, seri
+Fahriye Evcen|oyuncu, dizi, güzel, aktris, Burak, Türk
+Kerem Bürsin|oyuncu, dizi, Sen Çal Kapımı, aktör, Hande, yakışıklı
+Hande Erçel|oyuncu, manken, Sen Çal Kapımı, güzel, dizi, aktris
+Can Yaman|oyuncu, Erkenci Kuş, dizi, İtalya, Can Divit, yakışıklı
+Engin Akyürek|oyuncu, dizi, Kara Sevda, aktör, Kemal, Neslihan
+Beren Saat|oyuncu, dizi, Fatmagül, Aşk-ı Memnu, Kenan Doğulu, aktris
+Masterchef Şefi|mutfak, yarışma, tabak, jüri, önlük, yemek
+Aşk-ı Memnu|dizi, Bihter, Behlül, Adnan Ziyagil, yasak aşk, beyaz
+Çukur|dizi, Yamaç, Koçovalı, Ece, mahalle, Show TV
+Yalı Çapkını|dizi, Ferit, Seyran, Korhan, Show TV, kış
+Kızılcık Şerbeti|dizi, Doğa, Abdullah, aile, Show TV, kız
+Sen Çal Kapımı|dizi, Eda, Serkan, Hande Erçel, romantik, Kerem Bürsin
+Erkenci Kuş|dizi, Can Divit, Sanem, Can Yaman, romantik, Show TV
+Kara Sevda|dizi, Kemal, Nihan, Engin Akyürek, aşk, Star
+Hercai|dizi, Miran, Reyyan, Akın Akınözü, intikam, Mardin
+Avrupa Yakası|dizi, Burhan Altıntop, sitcom, Kanal D, aile, komedi
+Yaprak Dökümü|dizi, Ali Rıza Bey, sonbahar, Çalıkuşu, Kanal D, aile
+Yahşi Batı|film, Cem Yılmaz, kovboy, western, Ali, Şener Şen
+Organize İşler|film, Yılmaz Erdoğan, komedi, kaçırma, Ankara, hırsız
+Eyvah Eyvah|film, Ata Demirer, Hüseyin, komedi, Ayşe, saksafon
+Vizontele|film, Yılmaz Erdoğan, televizyon, köy, Hakkâri, komedi
+Duvara Karşı|film, Fatih Akın, Altın Ayı, Almanya, Sibel, Cahit
+Kelebeğin Rüyası|film, Zonguldak, şair, Mehmet Günsür, sinema, aşk
+Mesut Özil|futbolcu, Almanya, Arsenal, Real Madrid, pas, Türk
+Rüştü Reçber|kaleci, 2002, Barcelona, Fenerbahçe, eldiven, milli
+Hakan Çalhanoğlu|futbolcu, Inter, serbest vuruş, milli, Bayer, Milan
+Arda Güler|futbolcu, Real Madrid, genç, milli, Fenerbahçe, yetenek
+Filenin Sultanları|voleybol, kadın, milli, EuroVolley, Avrupa, takım

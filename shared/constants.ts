@@ -28,7 +28,7 @@ export const PING_INTERVAL_MS = 10_000;
 export const DRAW_FLUSH_INTERVAL_MS = 33;
 
 /** Karışık basamakta çark animasyon süresi; tüm istemciler aynı startedAt'tan oynatır. */
-export const ROULETTE_MS = 7_000;
+export const ROULETTE_MS = 9_000;
 /** Tur özeti ekranının otomatik kapanma süresi (kurucu erken geçebilir). */
 /** Özet ekranı en az bu kadar görünür kalır; "Tamam" bundan önce kabul edilmez. */
 export const SUMMARY_MIN_MS = 8_000;

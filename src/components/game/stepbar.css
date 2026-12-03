@@ -1,0 +1,83 @@
+/* Mod renk noktaları (harita açıklaması ve alt bar ortak) */
+.legend-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex: none;
+}
+.legend-dot--anlatma {
+  background: var(--mode-anlatma);
+}
+.legend-dot--cizme {
+  background: var(--mode-cizme);
+}
+.legend-dot--kukla {
+  background: var(--mode-kukla);
+}
+.legend-dot--onbes {
+  background: var(--mode-onbes);
+}
+.legend-dot--karisik {
+  background: conic-gradient(#ffb020, #2ed47a, #c06bff, #22c3e6, #ffb020);
+}
+.legend-dot--finish {
+  background: var(--accent);
+}
+.legend-compact {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 12px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-dim);
+}
+.legend-compact__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Dinleyici ekranının en altında ince basamak çubuğu */
+.stepbar {
+  position: fixed;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: min(100%, 560px);
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+  background: rgba(20, 16, 42, 0.94);
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  font-weight: 700;
+  z-index: 20;
+}
+.stepbar__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+  padding: 3px 7px;
+  border-radius: 999px;
+  white-space: nowrap;
+  color: var(--text-dim);
+}
+.stepbar__item b {
+  font-family: var(--font-display);
+  font-size: 13px;
+}
+.stepbar__item--back {
+  opacity: 0.55;
+}
+.stepbar__item--now {
+  color: #fff;
+  background: rgba(255, 210, 63, 0.18);
+  outline: 2px solid var(--accent);
+  transition: all 300ms var(--ease-spring);
+}

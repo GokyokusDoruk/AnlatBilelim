@@ -194,8 +194,8 @@ export interface BoardProps {
 }
 
 const DEFAULT_NAMES: Record<TeamId, string> = { A: 'Takım A', B: 'Takım B' };
-const STEP_MS = 420;
-const MAX_WALK_MS = 5600;
+export const STEP_MS = 420;
+export const MAX_WALK_MS = 5600;
 
 /** Saf görünüm: yüksekten bakışlı 3B spiral tahta (45. basamak ortada yıldız), piyonlar tek tek zıplayarak yürür. */
 export const BoardView = memo(function BoardView({ positions, turnTeam, animateFrom, names = DEFAULT_NAMES }: BoardProps) {
@@ -259,6 +259,20 @@ export const BoardView = memo(function BoardView({ positions, turnTeam, animateF
     </svg>
   );
 });
+
+/** Harita renklerinin küçük açıklaması: renkli nokta + mod adı. */
+export function BoardLegendCompact() {
+  return (
+    <div className="legend-compact" aria-label="Harita renkleri">
+      {(['anlatma', 'cizme', 'kukla', 'onbes', 'karisik'] as const).map((k) => (
+        <span key={k} className="legend-compact__item">
+          <i className={`legend-dot legend-dot--${k}`} />
+          {KIND_LABEL[k]}
+        </span>
+      ))}
+    </div>
+  );
+}
 
 export function BoardLegend() {
   return (

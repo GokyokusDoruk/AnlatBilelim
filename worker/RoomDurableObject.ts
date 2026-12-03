@@ -279,6 +279,9 @@ export class RoomDurableObject extends DurableObject<Env> {
       case 'round:pass':
         result = engine.pass(room, playerId, ctx);
         break;
+      case 'round:play':
+        result = engine.playClip(room, playerId, msg.index, ctx);
+        break;
       case 'summary:continue':
         result = engine.continueFromSummary(room, playerId, ctx);
         break;

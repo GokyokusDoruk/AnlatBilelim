@@ -49,3 +49,19 @@ Kurtarma Botu, Can Simidi Atmak, Dalış Tüpü, Yüzücü, Su Topu, Sörf Tahta
 Kamera Arkası, Yönetmen Sandalyesi, Mikrofon Çubuğu, Spot Işığı, Fotoğrafçı Flaşı, Perde Açılışı, Afiş, Yarış Pisti, Bayrak Sallamak, Podyum Töreni
 Şampanya Patlatmak, Kupa Kaldırmak, Madalya Takmak, Start Çizgisi, Pit Stop, Kask Takmak, Formula Aracı, Portmanto, Yorgan, Yatak Odası
 Işık Düğmesi, Direk, Balon Demeti, Konfeti, Piñata, Flama, Pankart, Çelenk, Mantar Evi, Kuş Evi
+# --- yeni eklenenler ---
+Sevgi, Hüzün, Ters Düz, Başaşağı, Dengede, Sallanmak, Asılı, Havada, Kayıp, Dolambaçlı
+Yarım, Çarpık, Polis Kovalamacası, Dedektif İzi, Kayıp Eşya, Yakalanmak, Kaçmak, Gizlenmek, Kırmızı Işık, Hız Kamerası
+Köprü Gişesi, Yol Çalışması, Radar, Sınav Kâğıdı, Zil Çalması, Öğretmen Odası, Mezuniyet, Kopya Çekmek, Sınıf Başkanı, Doğum Günü Pastası
+Sürpriz Parti, Gelinlik, Damat Takımı, Nikâh Masası, Kına Gecesi, Düğün Halayı, Madalya Töreni, Olimpiyat Meşalesi, Futbol Maçı, Kaleci
+Çölde Kayıp, Vaha Serabı, Deve Kervanı, Susuz Kalmak, Kum Tepeleri, Kaktüs Çiçeği, Kızgın Güneş, Çöl Çadırı, Yağmur Ormanı, Anakonda
+Nehir Kıyısı, Orman Yolu, Astronot Ayak İzi, Uzay Kıyafeti, Bayrak Dikmek, Krater, Dünya Doğuşu, Uzay Çöpü, Kutup Ayısı, Eskimo Evi
+Penguen Sürüsü, Kızak Köpeği, Aurora, Buz Balıkçılığı, Kutup Işığı, Su Altı Şehri, Denizkızı, Deniz Feneri Bekçisi, Kayıp Kıta, Su Altı Mağarası
+Dev Ahtapot, Yunus Gösterisi, Deniz Canavarı, Çiftlik Hayatı, Hasat, Buğday Tarlası, Korkuluk, Samanlık, Çoban Kulübesi, Bahçıvan
+Ekmek Fırını, Mutfak Kazası, Yanık Yemek, Taşan Süt, Kırılan Tabak, Ateş Alan Tava, Bulaşık Dağı, Kokan Çöp, Açılmayan Kavanoz, Kesilen Parmak
+Dökülen Un, Fırtınalı Deniz, Gemi Kazası, Cankurtaran Botu, Batan Gemi, Çapa Atmak, Yelken, Hayalet Hikâyesi, Yıldızlar Altında Uyumak, Marshmallow
+Orman Fenerleri, Dağ Yürüyüşü, Gözlük Muayenesi, Diş Çekimi, Aşı Olmak, Hasta Ziyareti, Kas Yapmak, Halter, Ağırlık Çalışmak, Boks Torbası
+Pilates Topu, Spor Çantası, Banka, ATM, Para Yatırmak, Çek Defteri, Kasa Dairesi, Bozuk Para, Para Torbası, Havaalanı
+Check-in, Pasaport Kontrol, Uçak Kapısı, Gümrük, Vize, Çölde Pazar, Baharatçı, Kilim Satıcısı, Çarşı Kapısı, Pazarlık
+Hasır Sepet, Çömlekçi, Bakırcı, Halıcı, Rock Konseri, Elektro Gitar, Bateri, Mikrofon Standı, Sahne Işığı, Kalabalık
+Hayranlar, Stage Dive, Gitar Solosu, Sahne Dumanı, Opera, Bale, Tiyatro Perdesi, Soprano, Orkestra Çukuru, Kostüm

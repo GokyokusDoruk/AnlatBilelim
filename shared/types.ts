@@ -60,17 +60,11 @@ export interface TripleCard {
   readonly words: readonly [string, string, string];
   /** words ile aynı index: gözlemcinin attığı tikler. */
   readonly solved: readonly [boolean, boolean, boolean];
+  /** Sadece Kukla: her kelimenin hareket klibi (`KUKLA_CLIPS` index'i). Anlatıcı kelimeye dokununca klip herkese oynar. */
+  readonly clips?: readonly [number, number, number];
 }
 
-/** Kukla kartı: tek kelime; animasyon herkese `RoundPublicState.anim` ile (kelimesiz) gösterilir. */
-export interface KuklaCard {
-  readonly kind: 'kukla';
-  readonly word: string;
-  readonly clip: number;
-  readonly level: WordLevel;
-}
-
-export type Card = TabuCard | TripleCard | KuklaCard;
+export type Card = TabuCard | TripleCard;
 
 // ---------------------------------------------------------------------------
 // Tur ve tahta
@@ -91,8 +85,6 @@ export interface RoundPublicState {
   /** Sunucu saatine göre (epoch ms) bitiş; null = henüz başlamadı. */
   readonly endsAt: number | null;
   readonly passesUsed: number;
-  /** Sadece Kukla: kelimeyi geçmek için pass'e basan takım oyuncuları. Hepsi basınca kelime geçilir. */
-  readonly passVotes: readonly string[];
   readonly correct: number;
   readonly forbiddenHits: number;
   /** Sadece 15 Kelime modunda; kalan ipucu hakkı. */

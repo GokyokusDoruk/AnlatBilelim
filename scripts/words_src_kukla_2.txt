@@ -338,3 +338,129 @@ Uzun Saçı Taramak|Saç Taramak
 Rüzgarda Çamaşır Asmak|Çamaşır Asmak
 Telefonda Haber Vermek|Telefonla Konuşmak
 Dondurucu Soğukta Beklemek|Soğuktan Titremek
+# --- yeni eklenenler ---
+Tebrik Etmek|Alkışlamak
+Konserde Alkışlamak|Alkışlamak
+Tiyatroda Alkış|Alkışlamak
+Seyirci Olmak|Alkışlamak
+Maçta Tezahürat Yapmak|Alkışlamak
+Bis İstemek|Alkışlamak
+Dostça Kucaklamak|Sarılmak
+Hasret Gidermek|Sarılmak
+Bebeği Kucaklamak|Sarılmak
+Yumruklaşmak|Kavga Etmek
+Dayak Atmak|Kavga Etmek
+Pis Pis Bakışmak|Kavga Etmek
+Sinirlenmek|Kavga Etmek
+Boks Maçı|Boks Yapmak
+Ring Köşesi|Boks Yapmak
+Muhammed Ali|Boks Yapmak
+Antrenman Eldiveni|Boks Yapmak
+Serbest Vuruş|Futbol Oynamak
+Korner Kullanmak|Futbol Oynamak
+Kafa Vuruşu|Futbol Oynamak
+Bisiklet Yarışı|Bisiklete Binmek
+Tur Atmak|Bisiklete Binmek
+Bisikletten Düşmek|Bisiklete Binmek
+Kano Sürmek|Kürek Çekmek
+Sandalda Kürek Çekmek|Kürek Çekmek
+Gölde Gezinti|Kürek Çekmek
+Tekne Yarışı|Kürek Çekmek
+Gondol Kullanmak|Kürek Çekmek
+Dağa Çıkmak|Tırmanmak
+Ağaca Tırmanmak|Tırmanmak
+İpe Tırmanmak|Tırmanmak
+Çatıya Çıkmak|Tırmanmak
+İp Atlama Yarışı|İp Atlamak
+Kondisyon Çalışmak|İp Atlamak
+Boksörün Isınması|İp Atlamak
+Dondurulmuş Gölde Balık Tutmak|Olta Atmak
+Oltayı Savurmak|Olta Atmak
+Rıhtımda Balık Avlamak|Olta Atmak
+Balıkçı|Olta Atmak
+Misina Atmak|Olta Atmak
+Halter Sporcusu|Halter Kaldırmak
+Kas Yapmak|Halter Kaldırmak
+Dambıl Kaldırmak|Halter Kaldırmak
+Ağır Yük Taşımak|Halter Kaldırmak
+Gitar Çalmak İstemek|Gitar Çalmak
+Tel Koparmak|Gitar Çalmak
+Elektro Gitar|Gitar Çalmak
+Sokakta Müzik Yapmak|Gitar Çalmak
+Rock Yıldızı|Gitar Çalmak
+Gitar Solosu|Gitar Çalmak
+Davula Vurmak|Davul Çalmak
+Orkestra Davulcusu|Davul Çalmak
+Sabah Rutini|Diş Fırçalamak
+Diş Macunu Sıkmak|Diş Fırçalamak
+Diş Hekimine Gitmek|Diş Fırçalamak
+Saçlarını Taramak|Saç Taramak
+Aynada Hazırlanmak|Saç Taramak
+Saçı Düzeltmek|Saç Taramak
+Balkonda Çamaşır Sermek|Çamaşır Asmak
+Kıyafet Kurutmak|Çamaşır Asmak
+Mandalla Tutturmak|Çamaşır Asmak
+Ev İşleri|Çamaşır Asmak
+Kıyafet Ütülemek|Ütü Yapmak
+Buharlı Ütü|Ütü Yapmak
+Evde Temizlik|Ütü Yapmak
+Yerleri Silmek|Yer Silmek
+Zemin Temizlemek|Yer Silmek
+Temizlik Görevlisi|Yer Silmek
+Bulaşık Yıkamak|Yer Silmek
+Ev Hanımı|Yer Silmek
+Telefona Cevap Vermek|Telefonla Konuşmak
+Görüntülü Konuşmak|Telefonla Konuşmak
+Sesli Mesaj Bırakmak|Telefonla Konuşmak
+Telefon Çalmak|Telefonla Konuşmak
+Sevgiyle Kucaklamak|Sarılmak
+Dostça Sarılmak|Sarılmak
+Gözyaşlarıyla Sarılmak|Sarılmak
+Birbirine Sarılmak|Sarılmak
+Konuklara Sarılmak|Sarılmak
+Seyirciye Selam Vermek|Alkışlamak
+Maçı Alkışlamak|Alkışlamak
+Şarkıcıyı Alkışlamak|Alkışlamak
+Tek Tek Alkışlamak|Alkışlamak
+Gösteri Sonrası Alkış|Alkışlamak
+Alkış Tutmak|Alkışlamak
+Birbirine Girmek|Kavga Etmek
+Kolundan Çekmek|Kavga Etmek
+Yaka Paça Olmak|Kavga Etmek
+Kapışmak İstemek|Kavga Etmek
+Bağırıp Çağırmak|Kavga Etmek
+Sert Yumruk Atmak|Boks Yapmak
+Köşeye Sıkıştırmak|Boks Yapmak
+Kale Önünde Pozisyon Almak|Futbol Oynamak
+Köşeden Vurmak|Futbol Oynamak
+Topa Vurmak|Futbol Oynamak
+Gole Gitmek|Futbol Oynamak
+Maçı Kazanmak|Futbol Oynamak
+Takımla Antrenman Yapmak|Futbol Oynamak
+Pedalı Çevirmek|Bisiklete Binmek
+Dağda Bisiklet|Bisiklete Binmek
+Küreği Çekmek|Kürek Çekmek
+Nehirde Kano|Kürek Çekmek
+Sandalla Gezinti|Kürek Çekmek
+Yelkenli Tekne Sürmek|Kürek Çekmek
+Kayıkla Geçmek|Kürek Çekmek
+Taşlı Yola Tırmanmak|Tırmanmak
+Kayalığa Tırmanmak|Tırmanmak
+El Ele Tırmanmak|Tırmanmak
+Dağ Yürüyüşü Yapmak|Tırmanmak
+Atlayıp Sıçramak|İp Atlamak
+Çifte İp Atlamak|İp Atlamak
+Gölde Olta Salmak|Olta Atmak
+Oltanın Ucunda Balık|Olta Atmak
+Sabaha Kadar Balık Tutmak|Olta Atmak
+Ağır Kaldırmak|Halter Kaldırmak
+Yük Kaldırmak|Halter Kaldırmak
+Spor Salonunda Çalışmak|Halter Kaldırmak
+Ağırlık Taşımak|Halter Kaldırmak
+Kamyondan Yük İndirmek|Halter Kaldırmak
+Akor Çalmak|Gitar Çalmak
+Sokakta Gitar Çalmak|Gitar Çalmak
+Şarkı Eşliğinde Gitar|Gitar Çalmak
+Kamp Ateşinde Gitar|Gitar Çalmak
+Bandoda Davul|Davul Çalmak
+Marş Eşliğinde Davul|Davul Çalmak

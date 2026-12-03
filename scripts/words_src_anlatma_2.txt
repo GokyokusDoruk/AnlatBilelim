@@ -685,3 +685,129 @@ Yaya Geçidi|çizgi, yürümek, trafik, ışık, kırmızı, karşıya geçmek
 Dönemeç|yol, viraj, araba, keskin, dağ, yavaşlamak
 Hız Kamerası|radar, ceza, yol, sabit, araba, plaka
 Park Sensörü|araba, bip, geri, yaklaşmak, çarpmak, ses
+# --- yeni eklenenler ---
+Ayakkabıcı|boya, tamir, ayakkabı, çivi, topuk, dükkan
+Futbolcu|top, gol, saha, takım, forma, kaleci
+Basketbolcu|pota, top, boy, smaç, saha, takım
+Yüzücü|havuz, kulaç, madalya, mayo, deniz, yüzmek
+Boksör|ring, yumruk, eldiven, boks, kupa, kemer
+Güreşçi|yağlı, pehlivan, minder, kispet, Kırkpınar, tutmak
+Tenisçi|raket, kort, top, file, servis, sayı
+Okçu|ok, yay, hedef, gerilmek, nişan, atış
+Dağcı|zirve, tırmanmak, ip, kamp, kar, bot
+Kraliçe|taç, saray, kral, taht, hükümdar, asalet
+Büyücü|sihir, değnek, sihirli, kehanet, kara, cadı
+Cadı|süpürge, büyü, kazan, şapka, kara, kedi
+Uçan Daire|uzaylı, gökyüzü, UFO, gizem, gezegen, ışık
+Küre|dünya, harita, yuvarlak, ülke, döndürmek, okul
+Vida|tornavida, döndürmek, çivi, demir, sıkmak, somun
+Şişe|su, cam, kapak, içmek, kola, doldurmak
+Kutu|karton, hediye, kapak, paket, içi, koymak
+Afiş|duvar, poster, reklam, yapıştırmak, film, kağıt
+Kamera|çekim, film, kayıt, lens, video, görüntü
+Saz|bağlama, tel, halk, Anadolu, müzik, telli
+Turnike|giriş, metro, kart, geçmek, bariyer, dönmek
+Kart Basmak|turnike, otobüs, bakiye, okutmak, bilet, geçiş
+Ehliyet|sürücü, araba, belge, kart, polis, sınav
+Yedek Anahtar|kapı, kaybetmek, kilit, çilingir, saklamak, cep
+Zil Sesi|telefon, melodi, çalmak, aramak, titreşim, ses
+Mesaj Kutusu|telefon, gelen, yazmak, okunmamış, bildirim, sms
+Akıllı Telefon|ekran, dokunmak, uygulama, kamera, cep, internet
+Ekran Kilidi|şifre, telefon, parmak izi, desen, açmak, güvenlik
+Uygulama|telefon, indirmek, mağaza, program, simge, kurmak
+Şarj Kablosu|telefon, priz, uzun, USB, takmak, bağlamak
+Taşınabilir Şarj|telefon, pil, çanta, yedek, kablo, enerji
+Bluetooth Kulaklık|kablosuz, müzik, kulak, şarj, eşleştirmek, telefon
+Akıllı Televizyon|internet, ekran, uygulama, dizi, kumanda, kanal
+Dizi Maratonu|izlemek, bölüm, sezon, gece, televizyon, bağımlı
+Pop Corn|sinema, mısır, tuzlu, patlamak, kova, tereyağı
+Sinema Koltuğu|salon, film, oturmak, kırmızı, numara, bilet
+Gösterim|film, sinema, salon, seans, bilet, perde
+Seans|film, saat, sinema, bilet, terapi, gösterim
+Bilet Kontrolü|giriş, görevli, yırtmak, kapı, tren, sinema
+Tribün|stadyum, maç, taraftar, oturmak, bağırmak, forma
+Forma|futbolcu, takım, numara, renk, maç, giymek
+Krampon|futbol, çim, ayakkabı, çivi, futbolcu, saha
+Sarı Kart|hakem, futbol, uyarı, faul, oyuncu, cebinden
+Kırmızı Kart|hakem, futbol, atılmak, faul, oyuncu, ceza
+Düdük Çalmak|hakem, maç, ağız, ses, durdurmak, başlatmak
+Maç Bileti|stadyum, gişe, tribün, girmek, taraftar, koltuk
+Tezahürat|taraftar, bağırmak, tribün, şarkı, maç, destek
+Bayrak Sallamak|taraftar, tribün, maç, flama, kutlamak, renk
+Korner|futbol, köşe, kale, atış, hakem, havadan
+Kaleci Eldiveni|eldiven, kale, top, tutmak, kurtarmak, futbol
+Topuk Vuruşu|futbol, topa, arka, hamle, oyuncu, şık
+Smaç|basketbol, pota, zıplamak, top, sayı, atış
+Raketle Vurmak|tenis, top, kort, kol, servis, sayı
+Badminton|raket, tüy, top, file, oyun, servis
+Dart Tahtası|ok, hedef, bar, tahta, atmak, puan
+Bilardo Masası|çubuk, top, çuval, yeşil, kıyıya, sopa
+Langırt|masa, çubuk, top, çevirmek, kale, arkadaş
+Satranç Tahtası|taş, vezir, şah, oyun, kare, hamle
+Şah Mat|satranç, bitmek, kral, oyun, hamle, yenilmek
+Tavla Zarı|oyun, zar, taş, atmak, pul, tahta
+Okey Taşı|oyun, sayı, renk, istika, sıra, joker
+İskambil Kâğıdı|oyun, deste, kupa, maça, papaz, as
+Poker Yüzü|ifade, bluf, kâğıt, belli etmemek, oyun, sakin
+Kumarhane|rulet, para, şans, kaybetmek, poker, oyun
+Çekiliş Kutusu|numara, çekmek, kazanmak, bilet, hediye, şans
+Kazı Kazan|bilet, kazımak, şans, ödül, bozuk para, tutturmak
+Loto|numara, şans, kupon, çekiliş, kazanmak, bahis
+Yatırım Hesabı|banka, para, faiz, birikim, bakiye, hisse
+Maaş Zammı|artmak, ay, patron, ücret, memur, enflasyon
+Aylık Fatura|elektrik, ödemek, su, internet, tutar, son gün
+Kredi Kartı Ekstresi|ay, borç, banka, ödeme, harcama, kart
+Banka Şubesi|müşteri, sıra, vezne, hesap, para, gişe
+Cüzdan Fotoğrafı|vesikalık, kimlik, kart, küçük, saklamak, aile
+Vesikalık|fotoğraf, kimlik, küçük, pasaport, çekmek, ehliyet
+Çekmece Anahtarı|kilit, masa, açmak, saklamak, küçük, yedek
+Kasa Şifresi|banka, kilit, rakam, açmak, sır, para
+Yangın Söndürücü|kırmızı, tüp, köpük, ateş, alev, bina
+Duman Dedektörü|tavan, alarm, yangın, ses, sigara, pil
+İlk Yardım Çantası|bandaj, kırmızı haç, yara, ilaç, kutu, doktor
+Ateş Ölçer|derece, hasta, termometre, alın, koltuk altı, sıcaklık
+Hasta Odası|hastane, yatak, ziyaret, serum, hemşire, doktor
+Serum Askısı|hastane, damla, hasta, kol, sıvı, askı
+Koltuk Değneği Sahibi|kırık, hasta, yürümek, bacak, alçı, doktor
+Ağrı Kesici|ilaç, baş, hap, eczane, aspirin, kutu
+Öksürük Şurubu|ilaç, kaşık, şişe, hasta, boğaz, tat
+Buz Torbası|soğuk, ağrı, şişlik, yara, yaslamak, kompres
+Çocuk Aşısı|iğne, doktor, kol, bebek, ağlamak, sağlık
+Doktor Önlüğü|beyaz, hastane, hekim, giymek, laboratuvar, cep
+Stetoskop Dinlemek|kalp, doktor, nefes, göğüs, hasta, kulaklık
+Ameliyat Maskesi|doktor, ağız, burun, yeşil, hastane, salon
+Cerrah|ameliyat, bıçak, doktor, hastane, salon, narkoz
+Anestezi|uyuşturmak, ameliyat, narkoz, ağrı, diş, doktor
+Kan Tahlili|iğne, kol, laboratuvar, hasta, sonuç, tüp
+İdrar Tahlili|laboratuvar, kap, numune, sonuç, doktor, analiz
+Ultrason|bebek, jel, hamile, görüntü, doktor, ekran
+Hamile|bebek, karın, anne, doğum, bekleyen, hasta
+Doğum Hazırlığı|bebek, anne, hastane, çanta, bekleyiş, valiz
+Oyun Parkı|çocuk, salıncak, kaydırak, tahterevalli, kum, bahçe
+Çocuk Bahçesi|oyun, salıncak, park, mahalle, çimen, kaydırak
+Kaydıraktan Kaymak|park, çocuk, merdiven, oyun, plastik, aşağı
+Salıncakta Sallanmak|park, çocuk, ip, ileri geri, oyun, itmek
+Lunapark Treni|bilet, çocuk, ray, eğlence, hız, vagon
+Pamuk Şekeri|lunapark, pembe, çubuk, tatlı, şeker, yumuşak
+Balon Patlatmak|dart, oyun, panayır, ok, hedef, ödül
+Hayvanat Bahçesi Bileti|giriş, hayvan, çocuk, gezmek, kafes, gişe
+Maymun Kafesi|hayvanat bahçesi, muz, sallanmak, ağaç, sirk, çocuk
+Köpek Maması|kemik, mama, kap, besleme, kuru, kedi
+Akvaryum Balığı|su, cam, yem, tank, evcil, oda
+Yılan Gömleği|deri, değiştirmek, sürüngen, atmak, pul, eski
+Arı Kovanı Balı|petek, bal, arıcı, kovan, tatlı, sarı
+Örümcek Ağı Temizlemek|süpürge, köşe, tavan, tozlu, böcek, bez
+Kapı Zili Çalmak|ziyaret, misafir, düğme, ses, açmak, komşu
+Oturma Odası|salon, koltuk, televizyon, ev, misafir, sehpa
+Anne Kucağı|çocuk, bebek, sıcak, şefkat, sarılmak, oturmak
+Sütanne|bebek, emzirmek, süt, saray, bakım, kadın
+Mahalle Bakkalı|market, veresiye, komşu, tezgâh, ekmek, sigara
+Mahalle Maçı|futbol, çocuk, sokak, kale, top, taş
+Sokak Lambası|ışık, gece, direk, yol, sarı, aydınlatma
+Çöpçü|sokak, süpürmek, atık, belediye, kamyon, sabah
+Sokak Satıcısı|tezgâh, bağırmak, simit, işçi, seyyar, el arabası
+Seyyar Satıcı|tezgâh, sokak, bağıran, ucuz, el arabası, malzeme
+Dilenci|para, sokak, yardım, istemek, yoksul, el açmak
+Bahşiş Vermek|garson, para, teşekkür, ekstra, restoran, hesap
+Masa Rezervasyonu|restoran, telefon, saat, isim, boş, yer ayırtmak
+Hesap İstemek|garson, restoran, ödemek, yemek, fiş, kart

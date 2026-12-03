@@ -26,6 +26,7 @@ export type ClientMessage =
   | { t: 'round:forbidden'; index?: number } // Anlatma: index'li = yasaklı kelimeyi işaretle/geri al; indexsiz = sonraki kart
   | { t: 'round:clueUsed' } // 15 Kelime: -1 ipucu
   | { t: 'round:pass' }
+  | { t: 'round:play'; index: number } // Kukla: Anlatıcı kelimeye dokunur, o kelimenin hareketi oynar
   | { t: 'summary:continue' }
   /** Dinleyici çizimi baştan ister (geç katılma / yeniden bağlanma); sunucu Anlatıcı'ya iletir. */
   | { t: 'draw:resync' }
@@ -114,6 +115,7 @@ const CLIENT_TYPES: ReadonlySet<string> = new Set<ClientMessageType>([
   'round:forbidden',
   'round:clueUsed',
   'round:pass',
+  'round:play',
   'summary:continue',
   'draw:resync',
   'dev:setBoard',

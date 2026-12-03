@@ -48,3 +48,17 @@ Stres, Kalori, Su Tüketimi, Yapay Zeka, Veri Tabanı, Müfredat, Sınav, Burs, 
 Staj, Akademik, Kampüs, Nota, Beste, Söz, Melodi, Ritim, Akor, Dize
 Eleştiri, Cilt, Karakter, Olay Örgüsü, Seyahat, Rezervasyon, Transfer, Bagaj, Döviz Kuru, İş Dünyası
 Toplantı, Sunum
+# --- yeni eklenenler ---
+Piyango, Kumar, Zar, Okey, Dama, Monopoly, Bingo, Ördek, Kaz, Hindi
+Horoz, Güvercin, Leylek, Karga, Sardalya, Levrek, Çipura, Lüfer, Palamut, Somon
+Uskumru, Kalamar, Fındık, Fıstık, Badem, Kaju, Leblebi, Ayçekirdeği, Kabak Çekirdeği, Hurma
+Ahududu, Böğürtlen, Yaban Mersini, Kivi, Ananas, Mango, Avokado, Papaya, Hindistan Cevizi, Karabiber
+Kimyon, Nane, Kekik, Pul Biber, Sumak, Zerdeçal, Safran, Defne, Kasım, Aralık
+Dönence, Gündönümü, Ekinoks, Okul Servisi, Ödev, Kantin, Müdür, Poliklinik, Serum, Hap
+Şurup, Nüfus Müdürlüğü, Emniyet, Hava Durumu, Nem, Basınç, Rüzgâr Hızı, Tahmin, Meteoroloji, Yağış
+Yangın, Hortum, Ordu, Silah, Tank, Siper, Vatan, Millet, Devlet, Atatürk
+Malazgirt, Çanakkale, Sakarya, İnönü, Dumlupınar, İstanbul, Ankara, İzmir, Bursa, Antalya
+Adana, Konya, Trabzon, Gaziantep, Paris, Londra, Roma, Berlin, Madrid, Viyana
+Prag, Amsterdam, Atina, Lizbon, Eyfel Kulesi, Kolezyum, Big Ben, Pisa Kulesi, Çin Seddi, Piramitler
+Taj Mahal, Özgürlük Anıtı, Machu Picchu, Petra, Futbol Sahası, Basketbol Sahası, Tenis Kortu, Yüzme Havuzu, Buz Pateni Pisti, Atletizm Pisti
+Boks Ringi, Golf Sahası, Kayak Pisti, Voleybol Sahası, Tiyatro Oyunu

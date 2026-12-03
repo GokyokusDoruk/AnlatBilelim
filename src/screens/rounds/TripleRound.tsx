@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react';
 import { canPass, MODE_CONFIG, passCost, passesLeft } from '@shared/board';
 import type { Role, RoundPublicState, TripleCard } from '@shared/types';
 import { ActionButton } from '../../components/game/ActionButton';
@@ -10,6 +11,9 @@ import { ListenerDraw } from '../../components/draw/ListenerDraw';
 import { NarratorDraw } from '../../components/draw/NarratorDraw';
 import { ListenerView, PassLine, RoundShell } from './parts';
 
+// Three.js yalnızca Kukla turunda indirilir.
+const KuklaStage = lazy(() => import('../../components/kukla/KuklaStage'));
+
 const CLUE_TOTAL = MODE_CONFIG.onbes.clueLimit ?? 15;
 
 /**
@@ -19,13 +23,21 @@ const CLUE_TOTAL = MODE_CONFIG.onbes.clueLimit ?? 15;
 export function TripleRound({ round, role }: { round: RoundPublicState; role: Role }) {
   const card = useGameStore((s) => (s.privateData?.card?.kind === 'triple' ? s.privateData.card : null));
   const isClueMode = round.cluesLeft !== null;
+  const stage =
+    round.mode === 'cizme' ? (
+      <ListenerDraw />
+    ) : round.mode === 'kukla' ? (
+      <Suspense fallback={<Spinner label="Kukla yükleniyor" />}>
+        <KuklaStage anim={round.anim} />
+      </Suspense>
+    ) : null;
 
   if (role === 'listener') {
     return (
       <RoundShell round={round} role={role}>
         <ListenerView round={round}>
           {isClueMode ? <ClueCounter left={round.cluesLeft!} total={CLUE_TOTAL} /> : null}
-          {round.mode === 'cizme' ? <ListenerDraw /> : null}
+          {stage}
         </ListenerView>
       </RoundShell>
     );
@@ -37,7 +49,7 @@ export function TripleRound({ round, role }: { round: RoundPublicState; role: Ro
       <RoundShell round={round} role={role}>
         <ListenerView round={round}>
           {isClueMode ? <ClueCounter left={round.cluesLeft!} total={CLUE_TOTAL} /> : null}
-          {round.mode === 'cizme' ? <ListenerDraw /> : null}
+          {stage}
         </ListenerView>
         {card ? <TripleCardView card={card} /> : <Spinner label="Kart yükleniyor" />}
         <ObserverControls round={round} isClueMode={isClueMode} readOnly />
@@ -57,8 +69,13 @@ export function TripleRound({ round, role }: { round: RoundPublicState; role: Ro
   return (
     <RoundShell round={round} role={role}>
       {isClueMode ? <ClueCounter left={round.cluesLeft!} total={CLUE_TOTAL} /> : null}
+      {round.mode === 'kukla' && role === 'narrator' ? stage : null}
       {card ? (
-        <TripleCardView card={card} onTick={role === 'observer' ? (index) => sendAction({ t: 'round:correct', index }) : undefined} />
+        <TripleCardView
+          card={card}
+          onTick={role === 'observer' ? (index) => sendAction({ t: 'round:correct', index }) : undefined}
+          onPlay={round.mode === 'kukla' && role === 'narrator' ? (index) => sendAction({ t: 'round:play', index }) : undefined}
+        />
       ) : (
         <Spinner label="Kart yükleniyor" />
       )}

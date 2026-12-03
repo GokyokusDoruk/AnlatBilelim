@@ -335,3 +335,129 @@ Bitap Düşmek|Yorulmak
 Kışa Hazırlanmak İçin Odun Kesmek|Ağaç Kesmek
 Karar Verip Üstüne Basmak|Çivi Çakmak
 El Ele Tutuşmak|Halay Çekmek
+# --- yeni eklenenler ---
+Titremek|Soğuktan Titremek
+Don Gibi Donmak|Soğuktan Titremek
+Kutup Ayısı Gibi Üşümek|Soğuktan Titremek
+Kış Akşamı Yürüyüşü|Soğuktan Titremek
+Kar Altında Kalmak|Soğuktan Titremek
+Elleri Buz Kesmek|Soğuktan Titremek
+Kasırgada Kalmak|Soğuktan Titremek
+Hayalet Görmek|Korkmak
+Yüksekten Korkmak|Korkmak
+Böcekten Korkmak|Korkmak
+Ürpermek|Korkmak
+Tedirgin Olmak|Korkmak
+Kapıda Ses Duymak|Korkmak
+Uykusuzluktan Bitmek|Yorulmak
+Çalışmaktan Yorulmak|Yorulmak
+Maratondan Sonra Çökmek|Yorulmak
+Tükenmişlik|Yorulmak
+Hâlsizlik|Yorulmak
+Odun Kırmak|Ağaç Kesmek
+Oduncu|Ağaç Kesmek
+Baltayı Vurmak|Ağaç Kesmek
+Kereste Kesmek|Ağaç Kesmek
+Çivi Çakmak İstemek|Çivi Çakmak
+Çekiçle Vurmak|Çivi Çakmak
+Marangoz|Çivi Çakmak
+Tablo Asmak|Çivi Çakmak
+Parmağına Çekiç Vurmak|Çivi Çakmak
+Bahçe İşi Yapmak|Kazı Yapmak
+Define Avcısı|Kazı Yapmak
+Toprağı Eşelemek|Kazı Yapmak
+Mezar Kazmak|Kazı Yapmak
+Arkeolog|Kazı Yapmak
+Okçuluk|Ok Atmak
+Oyun Kuralı Dışı Atış|Ok Atmak
+Dart Atmak|Ok Atmak
+Beyzbol Atmak|Top Fırlatmak
+Cirit Atmak|Top Fırlatmak
+Kartopu Savurmak|Top Fırlatmak
+Gülle Atmak|Top Fırlatmak
+Yumurta Atmak|Top Fırlatmak
+Çiçek Fırlatmak|Top Fırlatmak
+Kalabalıkta Fotoğraf Çekmek|Fotoğraf Çekmek
+Hatıra Fotoğrafı|Fotoğraf Çekmek
+Aile Fotoğrafı|Fotoğraf Çekmek
+Tabak Fotoğrafı|Fotoğraf Çekmek
+Gruba Poz Vermek|Fotoğraf Çekmek
+Düğünde Halay|Halay Çekmek
+Yöresel Oyun|Halay Çekmek
+Davul Zurna Eşliğinde Oynamak|Halay Çekmek
+Çiftetelli Oynamak|Halay Çekmek
+Halay Başı Olmak|Halay Çekmek
+Dayanışma|Sarılmak
+Dostluk|Sarılmak
+Misafirperverlik|El Sallamak
+Hasret|Sarılmak
+Özlem|Ağlamak
+Pişmanlık|Ağlamak
+Hayal Kırıklığı|Ağlamak
+Mutluluk|Gülmek
+Heyecan|Zıplamak
+Merak|Korkmak
+Şaşkınlık|Korkmak
+Utanç|Korkmak
+Gurur|Alkışlamak
+Umutsuzluk|Yorulmak
+Sabırsızlık|Koşmak
+Telaş|Koşmak
+Sevinç Çığlığı|Zıplamak
+Rahatlama|Esnemek
+Hayranlık|Alkışlamak
+Kıskançlık|Kavga Etmek
+Nezaket|El Sallamak
+Öfke|Kavga Etmek
+Cesaret|Boks Yapmak
+Şaka Yapmak|Gülmek
+Birine Mani Yapmak|Dans Etmek
+Yalnızlık|Yorulmak
+Kahve Molası|Su İçmek
+Zaman Kaybetmek|Esnemek
+Düş Görmek|Uyumak
+Uykuyu Bölmek|Esnemek
+Alarm Çalmak|Esnemek
+Şafakta Uyanmak|Esnemek
+Kalın Giyinmek|Soğuktan Titremek
+Ateşin Başında Isınmak|Soğuktan Titremek
+Davulu Gümbürdetmek|Davul Çalmak
+Ağzını Çalkalamak|Diş Fırçalamak
+Sabah Diş Fırçalamak|Diş Fırçalamak
+Dişi Fırçalamak|Diş Fırçalamak
+Aynada Saçını Düzeltmek|Saç Taramak
+Dağınık Saç Toplamak|Saç Taramak
+Saçı Fırçalamak|Saç Taramak
+Çamaşırı Sermek|Çamaşır Asmak
+Makinedeki Çamaşırı Çıkarmak|Çamaşır Asmak
+İpe Çamaşır Asmak|Çamaşır Asmak
+Kıyafet Sermek|Çamaşır Asmak
+Gömleği Düzeltmek|Ütü Yapmak
+Pantolon Ütülemek|Ütü Yapmak
+Zemini Silmek|Yer Silmek
+Silerek Parlatmak|Yer Silmek
+Evi Temizlemek|Yer Silmek
+Aramaya Cevap Vermek|Telefonla Konuşmak
+Telefonla Konuşarak Yürümek|Telefonla Konuşmak
+Telefonda Tartışmak|Telefonla Konuşmak
+Sevgiliyle Konuşmak|Telefonla Konuşmak
+Çağrı Beklemek|Telefonla Konuşmak
+Rüzgârda Üşümek|Soğuktan Titremek
+Kutup Soğuğu|Soğuktan Titremek
+Kar Altında Titremek|Soğuktan Titremek
+Soğuk Havada Durmak|Soğuktan Titremek
+Yatağın Altından Korkmak|Korkmak
+Gece Korkmak|Korkmak
+Ürkmek|Korkmak
+Korkuyla Geri Çekilmek|Korkmak
+Köpekten Korkmak|Korkmak
+Yıldırımdan Korkmak|Korkmak
+Bitkin Uzanmak|Yorulmak
+Mola Vermek İstemek|Yorulmak
+Yorgunluktan Dizleri Titremek|Yorulmak
+Uzun Yoldan Gelmek|Yorulmak
+Gün Sonunda Yorulmak|Yorulmak
+Odun Kesmek|Ağaç Kesmek
+Kütük Parçalamak|Ağaç Kesmek
+Çivileri Çakmak|Çivi Çakmak
+Çekiçle Çalışmak|Çivi Çakmak

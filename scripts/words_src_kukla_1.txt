@@ -334,3 +334,129 @@ Dostunu Telefonla Aramak|Telefonla Konuşmak
 Karanlıktan Korkmak|Korkmak
 Yorgunluktan Çökmek|Yorulmak
 Ağacı Devirmek|Ağaç Kesmek
+# --- yeni eklenenler ---
+Yarışa Girmek|Koşmak
+Koşu Bandı|Koşmak
+Yağmurda Koşmak|Koşmak
+Çocukla Kovalamaca|Koşmak
+Sabah Sporu|Koşmak
+Kangurular|Zıplamak
+Çekirge|Zıplamak
+Tavşan Gibi Sıçramak|Zıplamak
+Su Birikintisine Atlamak|Zıplamak
+Dalgaya Atlamak|Zıplamak
+Engel Aşmak|Zıplamak
+Uzun Atlama|Zıplamak
+Yüksek Atlama|Zıplamak
+Sevinçten Havaya Zıplamak|Zıplamak
+Kurbağa|Zıplamak
+Deniz Kenarında Kulaç Atmak|Yüzmek
+Havuza Atlamak|Yüzmek
+Denizkızı|Yüzmek
+Su Altında Nefes Tutmak|Yüzmek
+Halk Oyunu Oynamak|Dans Etmek
+Dans Yarışması|Dans Etmek
+Bale Yapmak|Dans Etmek
+Göbek Atmak|Dans Etmek
+Kestirmek|Uyumak
+Uykuya Dalmak|Uyumak
+Uyurgezerlik|Uyumak
+Derin Uyku|Uyumak
+Gece Uykusu|Uyumak
+Uyku Tulumu|Uyumak
+Beşikte Bebek|Uyumak
+Yastığa Sarılmak|Uyumak
+Ekmek Yemek|Yemek Yemek
+Spagetti Yemek|Yemek Yemek
+Hamburger Yemek|Yemek Yemek
+Pizza Dilimi|Yemek Yemek
+Mısır Yemek|Yemek Yemek
+Çikolata Yemek|Yemek Yemek
+Çiğnemek|Yemek Yemek
+Kahvaltı Hazırlamak|Yemek Yemek
+Acıkmak|Yemek Yemek
+Tabağı Silip Süpürmek|Yemek Yemek
+Bardaktan Su İçmek|Su İçmek
+Kahve İçmek|Su İçmek
+Susuzluktan Kavrulmak|Su İçmek
+Bir Dikişte İçmek|Su İçmek
+Pipetle İçmek|Su İçmek
+Bebek Gibi Ağlamak|Ağlamak
+Hıçkırarak Ağlamak|Ağlamak
+Üzülmek|Ağlamak
+Film İzleyip Ağlamak|Ağlamak
+Gözyaşlarını Silmek|Ağlamak
+Mendille Gözünü Silmek|Ağlamak
+Gülmekten Kırılmak|Gülmek
+Şakaya Gülmek|Gülmek
+Sevinmek|Gülmek
+Komik Bir Şeye Gülmek|Gülmek
+Gülmekten Gözyaşı Dökmek|Gülmek
+Öksürük Krizi|Öksürmek
+Boğazını Temizlemek|Öksürmek
+Hasta Olmak|Öksürmek
+Sigaradan Öksürmek|Öksürmek
+Boğazı Gıcıklanmak|Öksürmek
+Hapşırık Tuttu|Hapşırmak
+Tozdan Hapşırmak|Hapşırmak
+Ders Sırasında Esnemek|Esnemek
+Uzaktan El Sallamak|El Sallamak
+Karşılamak|El Sallamak
+Gemideki Yolcuya El Sallamak|El Sallamak
+Merdivenden Fırlamak|Koşmak
+Koşarak Gelmek|Koşmak
+Hızla Uzaklaşmak|Koşmak
+Yetişmek İçin Koşmak|Koşmak
+Servisi Kaçırmamak|Koşmak
+Nefes Nefese Koşmak|Koşmak
+Yokuş Aşağı Koşmak|Koşmak
+Topun Peşinden Koşmak|Koşmak
+Çocuğunu Aramak|Koşmak
+Yağmurdan Kaçmak|Koşmak
+Işık Yeşile Dönünce Geçmek|Koşmak
+Sevinçle Zıplamak|Zıplamak
+Yerinde Zıplamak|Zıplamak
+Basamakları Atlamak|Zıplamak
+Dereyi Atlamak|Zıplamak
+Taş Üstünde Zıplamak|Zıplamak
+Çiftlikte Zıplamak|Zıplamak
+Lastikle Zıplamak|Zıplamak
+Parkta Koşturmak|Koşmak
+Sahilde Yüzmek|Yüzmek
+Gölde Yüzmek|Yüzmek
+Kollarıyla Kulaç Atmak|Yüzmek
+Su Kayağı|Yüzmek
+Suya Dalmak|Yüzmek
+Dalış Tahtasına Çıkmak|Yüzmek
+Yüzme Havuzunda Çalışmak|Yüzmek
+Müzikle Dans Etmek|Dans Etmek
+Salon Dansı|Dans Etmek
+Çocuklarla Dans|Dans Etmek
+Arkadaşlarla Oynamak|Dans Etmek
+Sahnede Dans Etmek|Dans Etmek
+Dans Pistinde Eğlenmek|Dans Etmek
+Gözlerini Kapatıp Uyumak|Uyumak
+Koltukta Uyumak|Uyumak
+Yolda Uyumak|Uyumak
+Trende Uyuklamak|Uyumak
+Derin Bir Uykuya Dalmak|Uyumak
+Uykuda Konuşmak|Uyumak
+Kahvaltıda Peynir Yemek|Yemek Yemek
+Çorbayı Kaşıklamak|Yemek Yemek
+Eliyle Yemek|Yemek Yemek
+Lokma Atmak|Yemek Yemek
+Yemeğe Davet Etmek|Yemek Yemek
+Sofrada Yemek|Yemek Yemek
+Ağız Dolusu Yemek|Yemek Yemek
+Çatalla Yemek Yemek|Yemek Yemek
+Soda İçmek|Su İçmek
+Süt İçmeye Zorlanmak|Su İçmek
+Termostan Çay İçmek|Su İçmek
+Su Doldurmak|Su İçmek
+Soğuk Su İçmek|Su İçmek
+Matarayla Su İçmek|Su İçmek
+Çayını Karıştırmak|Su İçmek
+Kederlenmek|Ağlamak
+Gözleri Dolmak|Ağlamak
+Içini Çekmek|Ağlamak
+Hüngür Hüngür Ağlamak|Ağlamak

@@ -47,3 +47,19 @@ Tünel, Benzin Pompası, Otopark, Kavşak, Levha, Bebek Arabası, Biberon, Emzik
 Oyuncak Ayı, Def, Kemençe, Zil Takımı, Tren Yolu, İstasyon, Vagon, Lokomotif, Bilet, Valiz
 Harita Çizmek, Pasaport Damgası, Anıt, Sünger, Duş Başlığı, Mop, Faraş, Kova Paspas, Dolap, Çekmece
 Komodin, Askılık
+# --- yeni eklenenler ---
+Yüz, Göz, Burun, Ağız, Kulak, El, Ayak, Saç, Diş, Dil
+Çikolata, Bisküvi, Şeker, Ot, Kütük, Deniz, Kar, Sis, Hortum, Buz
+Damla, Kurabiye, Kum, Yüzme Simidi, Denizanası, Tavus Kuşu, Galaksi, Kraliçe, Büyücü, Nota
+Hoparlör, Kumanda, Ekran, Kerpeten, Makarna, Pilav, Sandviç, Basketbol Potası, Zarf, Paket
+Torba, Sandık, Çuval, Kilise, Heykel, Sarnıç, Saat Kulesi, Okul, Hastane, Market
+Park, Sinema, Tiyatro, Stadyum, Küpe, Bilezik, Toka, Broş, Şampuan, Tuvalet
+Paspas, Çöp Kovası, Elektrik Süpürgesi, Mangal, Ateş, Kamp, Marangoz, Bez, Araba Koltuğu, Puset
+Sınıf, Sirk, Tren Raylar, Zırh, Yay, Define, Kutlama, Dilek, Parti, Armut Ağacı
+Portakal Ağacı, Çilek Tarlası, Buğday, Gül Bahçesi, Yıldız Kayması, Hilal, Sabah, Gece, Şafak, Akşam
+Öğle, Çocuk, Anne, Baba, Dede, Nine, Kardeş, Arkadaş, Komşu, Buz Pateni
+Kartopu, Kış Bere, Sıcak Çikolata, Bukalemun, Iguana, Gekko, Dinozor, Bal, Reçel, Zeytin
+Kahvaltı, Büyüteç, Kelepçe, Şifre, İpucu, Cadı, Canavar, Kurt Adam, İskelet, Balkabağı
+Kağıt, Dosya, Klasör, Pencere Perdesi, Duvar Saati, Tablo, Çarşaf, Yayık, Demlik, Marul
+Turp, Pırasa, Kunduz, Su Samuru, Köstebek, Rakun, Sneaker, Topuklu, Kramponlar, Palet
+Mokosen, Takunya, Tırnak, Parmak, Bilek, Dirsek, Diz, Kaş, Kirpik, Dudak

@@ -675,3 +675,129 @@ Profesör|üniversite, akademik, hoca, ders, doçent, unvan
 Akademisyen|üniversite, ders, makale, araştırma, hoca, öğretim
 Konferans|bildiri, sunum, toplantı, akademik, konuşmacı, salon
 Bilimsel Makale|dergi, araştırma, yayın, akademik, kaynak, bilim
+# --- yeni eklenenler ---
+Anı|geçmiş, hatıra, fotoğraf, hatırlamak, zaman, eski
+Şans|kader, talih, piyango, uğur, kısmet, şanslı
+Talih|şans, kader, kısmet, piyango, uğur, baht
+Sır|saklamak, kimse, gizli, açığa, paylaşmak, öğrenmek
+Gizem|bilinmeyen, esrar, çözülmek, kayıp, dedektif, bulmaca
+Zeka|akıl, beyin, çözmek, yetenek, düşünmek, test
+Dikkat|odaklanmak, uyarı, göz, konsantrasyon, bakmak, tedbir
+Aceleci|hızlı, sabırsız, koşmak, kısa sürede, bekleyememek, telaş
+Telaş|acele, koşuşturmak, heyecan, hızlı, panik, yetişmek
+Panik|korku, kalabalık, kaçmak, heyecan, sakin, telaş
+Tehlike|risk, uyarı, kırmızı, güvenlik, dikkat, korkunç
+Güvenlik|koruma, kapı, kamera, polis, bekçi, hırsız
+Ajan|gizli, casus, görev, silah, 007, istihbarat
+Kahraman|cesur, kurtarmak, hikâye, yiğit, savaşmak, süper
+Çizgi Film|çocuk, televizyon, karakter, animasyon, izlemek, Disney
+Tarih|geçmiş, savaş, yıl, olay, müze, kitap
+Kültür|gelenek, toplum, sanat, ülke, örf, miras
+Doğum|bebek, anne, hastane, yeni, çocuk, kutlamak
+Yaşlılık|kırışık, baston, emekli, ihtiyar, saçlar, dede
+Gençlik|genç, enerji, okul, hayat, yaş, hareket
+Çocukluk|oyun, okul, anne, geçmiş, büyümek, masum
+Ölüm|son, hayat, mezar, can, vefat, yaşam
+Zaman|saat, geçmek, dakika, an, takvim, süre
+Mevsim|yaz, kış, bahar, sonbahar, iklim, hava
+Kartopu|kış, atmak, kar, çocuk, oyun, savaş
+Gök Gürültüsü|yıldırım, şimşek, fırtına, ses, korkmak, bulut
+Yangın|ateş, itfaiye, duman, alev, yanmak, söndürmek
+Kıtlık|açlık, yiyecek, kuraklık, yoksulluk, afet, kıt
+Sipariş|yemek, kurye, adres, uygulama, paket, restoran
+Kalabalık|insan, sokak, yoğun, izdiham, meydan, toplanmak
+Meydan|şehir, kalabalık, çeşme, heykel, toplanmak, büyük
+Çarşı|esnaf, dükkan, tarihi, alışveriş, kapalı, hediyelik
+Vicdan Muhasebesi|hata, düşünmek, geçmiş, utanmak, iç, hesap
+Merhamet Duygusu|acımak, yardım, sevgi, yoksul, şefkat, kalp
+Minnet|teşekkür, borçlu, yardım, şükran, duymak, iyilik
+Nankör|iyilik, unutmak, teşekkür, kötü, vefasız, kıymet
+Cimri Karakter|para, harcamamak, tutumlu, kuruş, eli sıkı, harcamak
+Savurgan|para, harcamak, israf, ölçüsüz, tasarruf, dağıtmak
+Açgözlü|doymamak, para, daha fazla, yemek, hırslı, hırs
+Gösteriş Meraklısı|lüks, para, övünmek, kıyafet, başkasına, araba
+Mütevazı|alçak gönüllü, gösteriş, sade, övünmemek, kibirli, tevazu
+Alçak Gönüllülük|övünmek, mütevazı, sade, saygı, kibir, büyüklük
+Sorumluluk|görev, yüklenmek, üstlenmek, yapmak, ödev, işi
+Güvenilir|inanmak, sır, söz, dürüst, dayanmak, sadık
+Pişmanlık Duymak|keşke, hata, üzülmek, geri almak, yaptığı, affedilmek
+Özür Dilemek|hata, affet, kırmak, pişman, söylemek, kusur
+Af Dilemek|özür, hata, bağışla, pişman, yalvarmak, suç
+Mücadele|savaş, kazanmak, çaba, direnmek, rakip, hayat
+Başarı Hikâyesi|zirve, çalışmak, hedef, kazanmak, ödül, azim
+Azim|kararlı, vazgeçmemek, çaba, hedef, ısrar, sabır
+Hedef Belirlemek|amaç, plan, gelecek, yazmak, ulaşmak, yol
+Dürtü|istek, kontrol, ani, bastırmak, nefsi, yapmak
+Alışkanlık Edinmek|tekrar, günlük, huy, kolay, bırakmak, sürekli
+Hayal Kurmak|gelecek, düşünmek, gözler, gün, isteklerini, uykusuz
+Gün Doğumu|sabah, güneş, ufuk, şafak, sarı, ışık
+Gün Batımı Manzarası|güneş, akşam, kızıl, deniz, ufuk, romantik
+Ay Işığı|gece, gümüş, dolunay, sokak, aydınlık, karanlık
+Yıldızlı Gece|gökyüzü, parlak, açık, karanlık, kamp, teleskop
+Karanlık Oda|ışık, korku, gece, perde, kapalı, kâbus
+Süpersonik|ses, uçak, hız, jet, patlama, hızlı
+Ses Duvarı|uçak, patlama, aşmak, hız, jet, gürültü
+Yankı|dağ, ses, geri dönmek, mağara, bağırmak, tekrar
+Sessizlik|ses, gürültü, sakin, kimse, dinlemek, sus
+Gürültü|ses, kulak, yüksek, rahatsız, patırtı, şikâyet
+Çınlama|kulak, ses, zil, uğultu, çan, tiz
+Kükreme|aslan, yüksek, ses, bağırmak, canavar, orman
+Uğultu|rüzgâr, ses, düşük, derin, kulak, sürekli
+Gıcırtı|kapı, ses, yağlamak, eski, menteşe, tiz
+Vızıltı|sinek, arı, ses, kulak, ince, uçmak
+Çatırtı|kırılmak, ses, ateş, dal, odun, buz
+Çarpışma|kaza, araba, vurmak, ses, hasar, iki
+Patlama|bomba, ses, ateş, gürültü, havai fişek, balon
+Sarsıntı|deprem, titremek, sallanmak, zemin, hafif, şiddet
+Sallanmak|sağa sola, ip, hareket, salıncak, dengesiz, gelmek
+Titreşim|telefon, ses, motor, hafif, sarsıntı, sessiz
+Denge Oyunu|dengede durmak, ip, tahta, düşmek, akrobat, ayak
+Yanılsama|göz, gerçek, sihir, zan, yanlış, algı
+Optik Yanılsama|göz, resim, aldatmak, hareket, bakmak, ışık
+Aynadaki Görüntü|yansıma, kendi, bakmak, cam, ters, sen
+Gölge Oyunu|el, duvar, ışık, karanlık, perde, hayvan
+Karagöz Perdesi|gölge, Hacivat, oyun, ışık, deve derisi, Ramazan
+Kukla Oyunu|ip, kuklacı, çocuk, el, sahne, bebek
+Maryonet|ip, kukla, kuklacı, tahta, hareket, sahne
+Ventrilok|ses, kukla, karnından, konuşmak, sahne, dudak
+Taklitçi|ses, ünlü, benzetmek, gülmek, komedi, sahne
+Karikatürist|çizmek, gazete, mizah, abartı, karikatür, kalem
+Sirk Hayvanı|gösteri, çember, terbiyeci, kafes, hileli, palyaço
+Çadır Sirk|gösteri, trapez, palyaço, arena, bilet, seyirci
+Ateş Çemberi|sirk, atlamak, hayvan, alev, gösteri, çember
+Trapez|sirk, akrobat, havada, sallanmak, ip, yüksek
+İp Cambazı|yüksekte, denge, yürümek, sirk, tel, korkusuz
+Hokkabazlık|top, atmak, yakalamak, sirk, beceri, gösteri
+Göz Boyamak|hile, aldatmak, sihirbaz, gösteri, kandırmak, inandırmak
+El Çabukluğu|sihirbaz, hile, hızlı, kâğıt, para, gözbağcı
+Şapkadan Tavşan|sihirbaz, çıkarmak, gösteri, hile, kulak, silindir
+Büyülü Orman|peri, ağaç, masal, karanlık, hayal, büyü
+Masal Kahramanı|prens, kötü, iyi, hikâye, güzel, çocuk
+Kötü Cadı|masal, büyü, süpürge, kara, elma, kazan
+İyi Peri|masal, değnek, dilek, yardım, kanat, ışık
+Altın Yumurtlayan Tavuk|masal, çiftçi, zenginlik, kümes, mucize, açgözlü
+Üç Dilek|cin, lamba, masal, hak, istemek, balık
+Sihirli Lamba|cin, dilek, Aladdin, ovmak, masal, altın
+Uçan Halı|masal, Aladdin, uçmak, kumaş, gökyüzü, büyü
+Cin Şişesi|lamba, dilek, masal, mavi, büyük, sihirli
+Sihirli Fasulye|ağaç, gökyüzü, masal, dev, büyümek, Jack
+Kırmızı Başlıklı Kız Hikâyesi|kurt, orman, babaanne, masal, sepet, avcı
+Tavşan ve Kaplumbağa|yarış, masal, hız, yavaş, kazanmak, uyumak
+Karıncayla Ağustos Böceği|masal, kış, çalışmak, şarkı, yiyecek, yaz
+Çoban ve Kurt|yalan, masal, köylü, sürü, bağırmak, kurt var
+Tilki ve Karga|peynir, şarkı, masal, ağaç, kurnaz, gaga
+Hansel ve Gretel Evi|şeker, orman, cadı, masal, ekmek kırıntısı, kardeşler
+Pamuk Prenses Elması|zehir, cadı, masal, ısırmak, cüceler, uyku
+Self Servis|tepsi, kendin, restoran, kuyruk, yemekhane, almak
+Açık Büfe Tatili|yemek, otel, sınırsız, tabak, kahvaltı, tatil
+Çay Ocağı|demlik, bardak, çaycı, ocak, işyeri, tepsi
+Çaycı|çay, tepsi, bardak, işyeri, dağıtmak, demlik
+Kahvehane|okey, tavla, çay, erkek, sohbet, mahalle
+Kafe Masası|kahve, sandalye, dışarı, sohbet, garson, menü
+Dondurma Külahı Yalamak|erimek, soğuk, dil, top, yaz, yemek
+Tost Makinesi Sıcak|ekmek, kaşar, ısıtmak, sandviç, mutfak, ezmek
+Balkon Çiçeği|saksı, sulamak, korkuluk, bahar, bakım, pencere
+Çimen Biçmek|makine, bahçe, yeşil, kesmek, yaz, ot
+Sulama Hortumu|bahçe, çim, su, yeşil, musluk, fışkırmak
+Yaz Akşamı|serin, bahçe, güneş, sıcak, balkon, çay
+Kış Sabahı|soğuk, kalkmak, kar, yatak, buz, cam

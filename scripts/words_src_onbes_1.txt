@@ -48,3 +48,17 @@ Balık, Tavşan, Hamster, Kanarya, Muhabbet Kuşu, Kaplan, Zebra, Ayı, Kurt, Ti
 Geyik, Abi, Zil, Teneffüs, Yastık, Yorgan, Gece Lambası, Rüya, Uyku, Horlamak
 Ayak, Kafa, Sokak, Mahalle, Okul Yolu, Tavuk, Güneş, Tren, Uçak, Gemi
 Motor, Gülmek
+# --- yeni eklenenler ---
+Ekmek Arası, Kola, Maden Suyu, Komodin, Gardırop, Kitaplık, Sehpa, Puf, Bıçak, Fincan
+Sürahi, Tepsi, Tişört, Şort, Bere, Makas, Boya, Fırça, Kumanda, Cumartesi
+Şubat, Mart, Nisan, Mayıs, Haziran, Temmuz, Ağustos, Eylül, Ekim, Daire
+Kare, Üçgen, Dikdörtgen, Kalp, Oval, Çizgi, Nokta, Küp, Ayçiçeği, Gergedan
+Su Aygırı, Leopar, Çita, Goril, Vişne, Nar, Karnabahar, Brokoli, Puding, Dakika
+Saniye, Ev, Apartman, Villa, Çadır, Kulübe, Saray, Kasr, Han, Yurt
+Meydan, Cadde, Yol, Kaldırım, Sıvacı, Kunduracı, Saatçi, Gökyüzü, Deniz, Dere
+Gölet, Kıyı, Dalga, Tepe, Ova, Vadi, Yayla, Çıtır, Gıcırdamak, Fısıldamak
+Bağırmak, Mırıldanmak, Gürlemek, Çınlamak, Tıkırdamak, Hışırdamak, Cıvıldamak, Ağlamak, Sevinmek, Üzülmek
+Kızmak, Korkmak, Şaşırmak, Utanmak, Sıkılmak, Heyecanlanmak, Uyumak, Yemek, İçmek, Koşmak
+Yürümek, Oturmak, Kalkmak, Bakmak, Dinlemek, Konuşmak, Yıkamak, Silmek, Süpürmek, Ütülemek
+Katlamak, Asmak, Dikmek, Yırtmak, Boyamak, Kesmek, Okumak, Yazmak, Çizmek, Hesaplamak
+Saymak, Çalışmak, Öğrenmek, Unutmak, Hatırlamak

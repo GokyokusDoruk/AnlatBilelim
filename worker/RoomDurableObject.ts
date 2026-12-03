@@ -67,6 +67,11 @@ export class RoomDurableObject extends DurableObject<Env> {
     // Hibernation sonrası uyanışta durumu tek okuma ile geri yükle.
     ctx.blockConcurrencyWhile(async () => {
       this.room = (await ctx.storage.get<RoomData>(STORAGE_KEY)) ?? null;
+      // Eski sürümden kalan odalarda yeni alanlar eksik olabilir.
+      if (this.room) {
+        this.room.summaryAcks ??= [];
+        this.room.summaryAt ??= null;
+      }
       this.lastActivityPersistedAt = this.room?.lastActivity ?? 0;
     });
   }
@@ -278,6 +283,12 @@ export class RoomDurableObject extends DurableObject<Env> {
         break;
       case 'round:pass':
         result = engine.pass(room, playerId, ctx);
+        break;
+      case 'round:cancel':
+        result = engine.cancelWord(room, playerId, msg.index, ctx);
+        break;
+      case 'summary:ack':
+        result = engine.ackSummary(room, playerId, ctx);
         break;
       case 'summary:continue':
         result = engine.continueFromSummary(room, playerId, ctx);

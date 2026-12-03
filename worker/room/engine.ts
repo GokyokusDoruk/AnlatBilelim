@@ -7,7 +7,7 @@
  * I/O yapar (WebSocket, depolama, alarm).
  */
 import { advance, ALL_MODES, canPass, MODE_CONFIG, nextStepFor, passCost, stepKind, hasWon } from '../../shared/board';
-import { MIN_PLAYERS_PER_TEAM, ROULETTE_MS, SUMMARY_AUTO_MS } from '../../shared/constants';
+import { MIN_PLAYERS_PER_TEAM, ROULETTE_MS, SUMMARY_AUTO_MS, SUMMARY_MIN_MS } from '../../shared/constants';
 import type { ErrorCode } from '../../shared/protocol';
 import type { CardDeck } from '../../shared/words';
 import type { GameMode, Player, TeamId, TripleCard } from '../../shared/types';
@@ -115,6 +115,8 @@ export function resetToLobby(room: RoomData): void {
   room.lastSummary = null;
   room.winner = null;
   room.phaseDeadline = null;
+  room.summaryAcks = [];
+  room.summaryAt = null;
   room.board = { positions: { A: 0, B: 0 } };
   room.turnTeam = 'A';
   for (const p of room.players) p.ready = false;
@@ -213,6 +215,7 @@ export function markCorrect(room: RoomData, playerId: string, index: number | un
   if (index === undefined || !Number.isInteger(index) || index < 0 || index > 2) {
     return fail('bad_message', 'Geçersiz kelime.');
   }
+  if (card.voided[index]) return fail('not_allowed', 'İptal edilen kelimeye tik atılamaz.');
   if (card.solved[index]) {
     // Gözlemci aynı kelimeye tekrar basarsa "bilemedi" olarak geri alınır.
     const undone = card.solved.map((v, i) => (i === index ? false : v)) as unknown as TripleCard['solved'];
@@ -222,7 +225,7 @@ export function markCorrect(room: RoomData, playerId: string, index: number | un
   }
   const solved = card.solved.map((v, i) => (i === index ? true : v)) as unknown as TripleCard['solved'];
   room.round = { ...r, correct: r.correct + 1 };
-  if (solved.every(Boolean)) dealCard(room, ctx); // 3'ü de bilindi: otomatik yeni kart
+  if (solved.every((v, i) => v || card.voided[i])) dealCard(room, ctx); // hepsi bilindi/iptal: otomatik yeni kart
   else room.roundCard = { ...card, solved };
   return OK;
 }
@@ -254,6 +257,43 @@ export function markForbidden(room: RoomData, playerId: string, index: number | 
   const delta = nowAny === anyHit ? 0 : nowAny ? 1 : -1;
   room.round = { ...r, forbiddenHits: r.forbiddenHits + delta };
   room.roundCard = { ...card, hit };
+  return OK;
+}
+
+/**
+ * Gözlemci sorunlu bir kelimeyi iptal eder (anlamsız/yanlış kelime vb.): puan yazmaz, pass hakkı harcamaz.
+ *  - Anlatma: kart geçilir, yeni kart gelir.
+ *  - Üçlü kartlar: `index`teki kelime yok sayılır (tekrar basılırsa geri alınır). Tik atılmışsa tik de geri alınır.
+ *    Kartta iptal edilmemiş her kelime bilindiyse otomatik yeni kart gelir.
+ */
+export function cancelWord(room: RoomData, playerId: string, index: number | undefined, ctx: EngineCtx): ActionResult {
+  const blocked = activeRound(room, ctx);
+  if (blocked) return blocked;
+  const r = room.round!;
+  if (r.observerId !== playerId) return fail('not_allowed', 'Bunu yalnızca Gözlemci yapabilir.');
+  const card = room.roundCard;
+  if (!card) return fail('not_allowed', 'Kart yok.');
+  if (card.kind === 'tabu') {
+    // Kartta yasaklı kelime işareti varsa -1 zaten yazılmıştır; iptal bunu da geri alır.
+    const hits = card.hit.some(Boolean) ? 1 : 0;
+    room.round = { ...r, forbiddenHits: Math.max(0, r.forbiddenHits - hits) };
+    dealCard(room, ctx);
+    return OK;
+  }
+  if (index === undefined || !Number.isInteger(index) || index < 0 || index > 2) return fail('bad_message', 'Geçersiz kelime.');
+  const voided = card.voided.map((v, i) => (i === index ? !v : v)) as unknown as TripleCard['voided'];
+  let solved = card.solved;
+  let correct = r.correct;
+  if (voided[index] && card.solved[index]) {
+    solved = card.solved.map((v, i) => (i === index ? false : v)) as unknown as TripleCard['solved'];
+    correct = Math.max(0, correct - 1);
+  }
+  room.round = { ...r, correct };
+  if (voided[index] && solved.every((v, i) => v || voided[i])) {
+    dealCard(room, ctx);
+  } else {
+    room.roundCard = { ...card, solved, voided };
+  }
   return OK;
 }
 
@@ -316,6 +356,8 @@ export function endRound(room: RoomData, ctx: EngineCtx, endedByClueLimit: boole
   } else {
     room.phase = 'round_summary';
     room.phaseDeadline = ctx.now + SUMMARY_AUTO_MS;
+    room.summaryAcks = [];
+    room.summaryAt = ctx.now;
   }
 }
 
@@ -332,7 +374,28 @@ export function continueFromSummary(room: RoomData, playerId: string, ctx: Engin
   return OK;
 }
 
+/**
+ * Tur özetinde "Tamam": bağlı herkes basınca (ya da süre dolunca) sıradaki tura geçilir.
+ * Özet en az SUMMARY_MIN_MS görünür kalır, daha erken basış reddedilir.
+ */
+export function ackSummary(room: RoomData, playerId: string, ctx: EngineCtx): ActionResult {
+  if (room.phase !== 'round_summary') return fail('not_allowed', 'Şu an onaylanamaz.');
+  if (!findPlayer(room, playerId)) return fail('not_allowed', 'Oyuncu bulunamadı.');
+  if (room.summaryAt !== null && ctx.now < room.summaryAt + SUMMARY_MIN_MS) return fail('not_allowed', 'Biraz bekle.');
+  if (!room.summaryAcks.includes(playerId)) room.summaryAcks = [...room.summaryAcks, playerId];
+  advanceIfAllAcked(room, ctx);
+  return OK;
+}
+
+function advanceIfAllAcked(room: RoomData, ctx: EngineCtx): void {
+  if (room.phase !== 'round_summary') return;
+  const connected = room.players.filter((p) => p.connected);
+  if (connected.length > 0 && connected.every((p) => room.summaryAcks.includes(p.id))) advanceTurn(room, ctx);
+}
+
 function advanceTurn(room: RoomData, ctx: EngineCtx): void {
+  room.summaryAcks = [];
+  room.summaryAt = null;
   room.turnTeam = otherTeam(room.turnTeam);
   room.round = null;
   beginTurn(room, ctx);
@@ -371,6 +434,10 @@ export function onRosterChanged(room: RoomData, ctx: EngineCtx): void {
   const bothTeamsPresent = connectedTeamPlayers(room, 'A').length > 0 && connectedTeamPlayers(room, 'B').length > 0;
   if (!bothTeamsPresent) {
     resetToLobby(room);
+    return;
+  }
+  if (room.phase === 'round_summary') {
+    advanceIfAllAcked(room, ctx); // ayrılan oyuncu beklemeyi tıkamasın
     return;
   }
   if (room.phase === 'pre_round' || room.phase === 'roulette') {

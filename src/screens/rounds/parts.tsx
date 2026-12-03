@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { MODE_CONFIG } from '@shared/board';
 import type { GameMode, Role, RoundPublicState } from '@shared/types';
-import { Badge, ModeTag, TimerBadge } from '../../components/ui';
+import { Badge, BigTimer, ModeTag, TimerBadge } from '../../components/ui';
 import { PassMeter, ScorePill } from '../../components/game/Meters';
 import { usePlayerName } from '../../store/selectors';
 import '../../components/game/game.css';
@@ -17,10 +17,10 @@ export const VERB: Record<GameMode, string> = {
 };
 
 /** Tüm tur ekranlarının ortak çerçevesi: sağ üstte sayaç, altında rol ve mod etiketi. */
-export function RoundShell({ round, role, children }: { round: RoundPublicState; role: Role; children: ReactNode }) {
+export function RoundShell({ round, role, children, hideTimer = false }: { round: RoundPublicState; role: Role; children: ReactNode; hideTimer?: boolean }) {
   return (
     <div className="round">
-      <TimerBadge endsAt={round.endsAt} totalSec={MODE_CONFIG[round.mode].durationSec} />
+      {hideTimer ? null : <TimerBadge endsAt={round.endsAt} totalSec={MODE_CONFIG[round.mode].durationSec} />}
       <div className="round__role">
         <Badge tone={round.team === 'A' ? 'team-a' : 'team-b'}>{ROLE_LABEL[role]}</Badge>
         <ModeTag kind={round.mode} />
@@ -40,7 +40,43 @@ export function PassLine({ round }: { round: RoundPublicState }) {
   );
 }
 
-/** Dinleyici: sadece kim ne yapıyor + anlık skor. Kart verisi bu istemciye hiç gelmez. */
+function BigStat({ label, value, size, low = false }: { label: string; value: number; size: 'third' | 'half'; low?: boolean }) {
+  return (
+    <div className={`big-stat big-stat--${size}${low ? ' big-stat--low' : ''}`}>
+      <span className="big-stat__value" aria-live="polite">{value}</span>
+      <span className="big-stat__label">{label}</span>
+    </div>
+  );
+}
+
+/**
+ * Dinleyici (anlatan takımın diğer üyeleri): kocaman sayaç, altında tur sayıları.
+ *  - Anlatma / Kukla: sayacın 1/3 boyutunda "bilinen kelime".
+ *  - 15 Kelime: sayacın yarısı boyutunda "kalan kelime" ve "bilinen kelime".
+ * Kart verisi bu istemciye hiç gelmez.
+ */
+export function ListenerBig({ round }: { round: RoundPublicState }) {
+  const narrator = usePlayerName(round.narratorId);
+  return (
+    <div className="listener">
+      <div className="listener__headline listener__headline--small">
+        {narrator} {VERB[round.mode]}
+        <span className="listener__dots" aria-hidden />
+      </div>
+      <BigTimer endsAt={round.endsAt} totalSec={MODE_CONFIG[round.mode].durationSec} />
+      {round.cluesLeft !== null ? (
+        <div className="big-stats">
+          <BigStat label="Kalan kelime" value={round.cluesLeft} size="half" low={round.cluesLeft <= 3} />
+          <BigStat label="Bildiniz" value={round.correct} size="half" />
+        </div>
+      ) : (
+        <BigStat label="Bildiniz" value={round.correct} size="third" />
+      )}
+    </div>
+  );
+}
+
+/** Gözlemci'nin takımı için kompakt görünüm (küçük sayaç + skor). */
 export function ListenerView({ round, children }: { round: RoundPublicState; children?: ReactNode }) {
   const narrator = usePlayerName(round.narratorId);
   const net = round.correct - round.forbiddenHits;

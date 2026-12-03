@@ -21,6 +21,9 @@ export interface RoomData {
   lastSummary: RoundSummary | null;
   winner: TeamId | null;
   roulette: { result: GameMode; startedAt: number; seed: number } | null;
+  /** Tur özetinde "Tamam" diyenler ve özetin açıldığı an (en az bekleme için). */
+  summaryAcks: string[];
+  summaryAt: number | null;
 
   // --- Sadece sunucuda tutulan alanlar (snapshot'a girmez) ---
   /** Aktif kart. Yalnızca Anlatıcı ve Gözlemci'ye 'private' mesajıyla gönderilir. */
@@ -46,6 +49,8 @@ export function createRoomData(code: string, now: number): RoomData {
     lastSummary: null,
     winner: null,
     roulette: null,
+    summaryAcks: [],
+    summaryAt: null,
     roundCard: null,
     narratorCursor: { A: 0, B: 0 },
     observerCursor: { A: 0, B: 0 },
@@ -122,5 +127,6 @@ export function toSnapshot(room: RoomData): RoomSnapshot {
     lastSummary: room.lastSummary,
     winner: room.winner,
     roulette: room.roulette,
+    summaryAcks: room.summaryAcks,
   };
 }

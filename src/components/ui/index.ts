@@ -9,3 +9,4 @@ export { Screen, Spinner } from './Screen';
 export { TextInput } from './TextInput';
 export { TimerBadge } from './TimerBadge';
 export { cx } from './cx';
+export { BigTimer } from './BigTimer';

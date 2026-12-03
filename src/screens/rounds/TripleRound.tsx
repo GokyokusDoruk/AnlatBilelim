@@ -8,7 +8,7 @@ import { sendAction } from '../../net/connection';
 import { useGameStore } from '../../store/gameStore';
 import { ListenerDraw } from '../../components/draw/ListenerDraw';
 import { NarratorDraw } from '../../components/draw/NarratorDraw';
-import { ListenerView, PassLine, RoundShell } from './parts';
+import { ListenerBig, ListenerView, PassLine, RoundShell } from './parts';
 
 const CLUE_TOTAL = MODE_CONFIG.onbes.clueLimit ?? 15;
 
@@ -21,13 +21,18 @@ export function TripleRound({ round, role }: { round: RoundPublicState; role: Ro
   const isClueMode = round.cluesLeft !== null;
   const stage = round.mode === 'cizme' ? <ListenerDraw /> : null;
 
+  // Dinleyici: Çizme'de yalnızca çizim ekranı; diğerlerinde kocaman sayaç + sayılar.
   if (role === 'listener') {
+    if (round.mode === 'cizme') {
+      return (
+        <RoundShell round={round} role={role}>
+          <ListenerDraw />
+        </RoundShell>
+      );
+    }
     return (
-      <RoundShell round={round} role={role}>
-        <ListenerView round={round}>
-          {isClueMode ? <ClueCounter left={round.cluesLeft!} total={CLUE_TOTAL} /> : null}
-          {stage}
-        </ListenerView>
+      <RoundShell round={round} role={role} hideTimer>
+        <ListenerBig round={round} />
       </RoundShell>
     );
   }
@@ -62,6 +67,7 @@ export function TripleRound({ round, role }: { round: RoundPublicState; role: Ro
         <TripleCardView
           card={card}
           onTick={role === 'observer' ? (index) => sendAction({ t: 'round:correct', index }) : undefined}
+          onCancel={role === 'observer' ? (index) => sendAction({ t: 'round:cancel', index }) : undefined}
         />
       ) : (
         <Spinner label="Kart yükleniyor" />

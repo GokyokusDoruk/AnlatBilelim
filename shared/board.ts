@@ -69,11 +69,11 @@ export function passesLeft(mode: GameMode, passesUsed: number): number {
 }
 
 /**
- * Pass'in maliyeti: Anlatma'da 1; üçlü kartlarda kartta tik atılmamış kelime sayısı.
+ * Pass'in maliyeti: Anlatma'da 1; üçlü kartlarda tik atılmamış ve iptal edilmemiş kelime sayısı.
  * Sunucu (motor) ve istemci (buton disabled kuralı) aynı fonksiyonu kullanır.
  */
 export function passCost(card: Card): number {
-  return card.kind !== 'triple' ? 1 : card.solved.filter((v) => !v).length;
+  return card.kind !== 'triple' ? 1 : card.solved.filter((v, i) => !v && !card.voided[i]).length;
 }
 
 export function canPass(mode: GameMode, passesUsed: number, card: Card | null): boolean {

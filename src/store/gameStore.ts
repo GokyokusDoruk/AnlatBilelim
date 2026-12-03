@@ -50,6 +50,7 @@ const initialState: GameState = {
   lastSummary: null,
   winner: null,
   roulette: null,
+  summaryAcks: [],
 };
 
 /** JSON eşitliği küçük nesnelerde ucuzdur; değişmemiş dilimin referansını korur. */
@@ -71,6 +72,7 @@ function mergeSnapshot(state: GameState, s: RoomSnapshot): Partial<GameState> {
     round: keep(state.round, s.round),
     lastSummary: keep(state.lastSummary, s.lastSummary),
     roulette: keep(state.roulette, s.roulette),
+    summaryAcks: keep(state.summaryAcks, s.summaryAcks ?? []),
     // Tur aktif değilse özel kart verisini bellekte tutma.
     privateData: s.phase === 'round' ? state.privateData : null,
   };

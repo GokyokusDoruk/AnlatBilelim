@@ -68,10 +68,13 @@ Durable Object sadece I/O yapar: her eylemden sonra durumu kaydeder, herkese yay
 
 ## Tur ekranları
 
-`src/screens/rounds/`: Anlatma (`AnlatmaRound`) ve üçlü kart modları (`TripleRound`: 15 Kelime, ayrıca Çizme için kart + tik + pass çerçevesi).
-Anlatıcı ve Gözlemci tur sırasında yalnızca kartına odaklanır (tahta gizlenir), Dinleyici tahtayı ve anlık skoru görür.
-Pass kuralı `shared/board.ts` içindeki `passCost` / `canPass` ile hem sunucuda hem butonun `disabled` durumunda aynı şekilde işler.
-Eylem butonları kısa süre kendini kilitler (çift dokunuş çift puan yazmasın).
+`src/screens/rounds/`: Anlatma (`AnlatmaRound`) ve üçlü kart modları (`TripleRound`: 15 Kelime, Çizme, Kukla). Anlatıcı ve Gözlemci yalnızca kartına odaklanır; anlatan takımın Dinleyicileri de tahtasız, yalnızca kendi ekranını görür.
+
+- **Dinleyici:** Anlatma ve Kukla'da kocaman sayaç, altında 1/3 boyutunda "Bildiniz"; 15 Kelime'de sayaç + yarı boyutta "Kalan kelime" ve "Bildiniz"; Çizme'de yalnızca çizim ekranı.
+- **Gözlemci:** Anlatma'da Doğru Bilindi (+1), Yasaklı Kelime (−1, kart geçer) ve İptal. Üçlü kartlarda her kelimenin yanında tik ve İptal. Kukla'da başka buton yoktur.
+- **İptal:** Sorunlu kelime yok sayılır: puan yazmaz, pass hakkı harcamaz (`passCost` iptal edilenleri saymaz). Tekrar basınca geri alınır.
+- **Tur özeti:** En az 2 sn görünür; bağlı herkes "Tamam" deyince sıradaki tura geçilir (25 sn sonra otomatik; kurucu beklemeden geçebilir).
+- Pass kuralı `shared/board.ts` içindeki `passCost` / `canPass` ile sunucuda ve butonun `disabled` durumunda aynı işler.
 
 Yerel geliştirmede `.dev.vars` içine `DEV_TOOLS=1` yazılırsa (gitignore'da), tarayıcı konsolundan
 `__tabuSend({ t: 'dev:setBoard', a: 25, b: 0 })` ile tahta konumu ayarlanıp ileri modlar hızlıca denenebilir. Üretimde bu değişken yoktur, mesaj reddedilir.

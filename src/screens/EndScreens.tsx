@@ -8,6 +8,7 @@ import { Button, Card, ModeTag } from '../components/ui';
 import { sendAction } from '../net/connection';
 import { useGameStore } from '../store/gameStore';
 import { useTeamName } from '../store/selectors';
+import { useShallow } from 'zustand/react/shallow';
 import './end.css';
 
 
@@ -63,8 +64,7 @@ function SummaryAck() {
   const ready = useMinWait(SUMMARY_MIN_MS);
   const selfId = useGameStore((x) => x.selfId);
   const acks = useGameStore((x) => x.summaryAcks);
-  const connected = useGameStore((x) => x.players.filter((p) => p.connected).length);
-  const isHost = useIsHost();
+  const waitingFor = useGameStore(useShallow((x) => x.players.filter((p) => p.connected && !x.summaryAcks.includes(p.id)).map((p) => p.name)));
   const acked = selfId !== null && acks.includes(selfId);
   return (
     <div className="stack">
@@ -72,13 +72,8 @@ function SummaryAck() {
         {acked ? 'Diğerleri bekleniyor…' : 'Tamam'}
       </Button>
       <span className="muted" style={{ textAlign: 'center' }}>
-        Herkes Tamam deyince devam edilir ({acks.length}/{connected})
+        {waitingFor.length > 0 ? `Herkes Tamam deyince devam edilir. Bekleniyor: ${waitingFor.join(', ')}` : 'Herkes hazır, devam ediliyor…'}
       </span>
-      {isHost ? (
-        <Button variant="ghost" onClick={() => sendAction({ t: 'summary:continue' })}>
-          Beklemeden devam (kurucu)
-        </Button>
-      ) : null}
     </div>
   );
 }

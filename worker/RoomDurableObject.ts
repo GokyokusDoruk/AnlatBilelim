@@ -298,7 +298,7 @@ export class RoomDurableObject extends DurableObject<Env> {
         result = engine.ackSummary(room, playerId, ctx);
         break;
       case 'summary:continue':
-        result = engine.continueFromSummary(room, playerId, ctx);
+        result = engine.continueFromSummary(room, playerId);
         break;
       case 'draw:resync':
         this.forwardResync(room, playerId);

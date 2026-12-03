@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { BOARD_SIZE, SUMMARY_AUTO_MS, SUMMARY_MIN_MS, ROULETTE_MS } from '../../shared/constants';
+import { BOARD_SIZE, SUMMARY_MIN_MS, ROULETTE_MS } from '../../shared/constants';
 import { CardDeck, WORDS } from '../../shared/words';
 import type { TabuCard, TripleCard } from '../../shared/types';
 import * as e from './engine';
@@ -28,6 +28,12 @@ function lobby(): RoomData {
   for (let i = 1; i <= 4; i++) joinPlayer(room, uid(i), `P${i}`, i);
   for (let i = 1; i <= 4; i++) e.setTeam(room, uid(i), i <= 2 ? 'A' : 'B');
   return room;
+}
+
+/** Tur özetinde bağlı herkes Tamam der (en az bekleme geçtikten sonra). */
+function finishSummary(room: RoomData, ctx: e.EngineCtx): void {
+  const later = { ...ctx, now: (room.summaryAt ?? ctx.now) + SUMMARY_MIN_MS + 1 };
+  for (const p of room.players.filter((x) => x.connected)) e.ackSummary(room, p.id, later);
 }
 
 function started(ctx = makeCtx()): RoomData {
@@ -105,7 +111,7 @@ describe('rol rotasyonu', () => {
       observers.push(r.observerId);
       playRoundAt(room, ctx);
       e.endRound(room, ctx, false);
-      e.continueFromSummary(room, uid(1), ctx);
+      finishSummary(room, ctx);
     }
     // A takımı sırayla p1, p2; B takımı p3, p4 anlatıcı olur.
     expect(narrators).toEqual([uid(1), uid(3), uid(2), uid(4)]);
@@ -122,7 +128,7 @@ describe('rol rotasyonu', () => {
       expect(room.round!.observerId).not.toBe(uid(2));
       playRoundAt(room, ctx);
       e.endRound(room, ctx, false);
-      e.continueFromSummary(room, uid(1), ctx);
+      finishSummary(room, ctx);
     }
   });
 
@@ -145,7 +151,7 @@ describe('rol rotasyonu', () => {
     const room = started(ctx);
     for (const id of [uid(3), uid(4)]) room.players.find((p) => p.id === id)!.connected = false;
     e.onRosterChanged(room, ctx);
-    expect(e.continueFromSummary(room, uid(1), ctx).ok).toBe(true);
+    expect(e.continueFromSummary(room, uid(1)).ok).toBe(true);
     expect(room.phase).toBe('lobby');
   });
 
@@ -203,7 +209,7 @@ describe('anlatma modu', () => {
     expect(room.board.positions.A).toBe(15);
 
     // B takımı net negatif oynar
-    e.continueFromSummary(room, uid(1), ctx);
+    finishSummary(room, ctx);
     const r2 = playRoundAt(room, ctx);
     e.markForbidden(room, r2.observerId, undefined, ctx);
     e.onDeadline(room, { ...ctx, now: room.round!.endsAt! });
@@ -352,14 +358,16 @@ describe('karışık mod, kazanma ve tur geçişi', () => {
     expect(room.board.positions.A).toBe(BOARD_SIZE);
   });
 
-  it('özet sonrası sıra diğer takıma geçer; otomatik de geçer', () => {
+  it('özet zaman aşımıyla ya da kurucuyla geçilmez; herkes Tamam deyince sıra diğer takıma geçer', () => {
     const ctx = makeCtx();
     const room = started(ctx);
     playRoundAt(room, ctx);
     e.endRound(room, ctx, false);
-    expect(room.phaseDeadline).toBe(ctx.now + SUMMARY_AUTO_MS);
-    expect(e.continueFromSummary(room, uid(3), ctx).ok).toBe(false); // kurucu değil
-    e.onDeadline(room, { ...ctx, now: room.phaseDeadline! });
+    expect(room.phaseDeadline).toBeNull();
+    expect(e.continueFromSummary(room, uid(1)).ok).toBe(false); // kurucu bile atlatamaz
+    expect(e.onDeadline(room, { ...ctx, now: ctx.now + 10 * 60_000 })).toBe(false);
+    expect(room.phase).toBe('round_summary');
+    finishSummary(room, ctx);
     expect(room.phase).toBe('pre_round');
     expect(room.turnTeam).toBe('B');
   });
@@ -373,7 +381,7 @@ describe('karışık mod, kazanma ve tur geçişi', () => {
     else e.markCorrect(room, room.round!.observerId, 0, ctx);
     e.onDeadline(room, { ...ctx, now: room.round!.endsAt! });
     expect(room.phase).toBe('game_over');
-    e.continueFromSummary(room, uid(1), ctx);
+    e.continueFromSummary(room, uid(1));
     expect(room.phase).toBe('lobby');
     expect(room.board.positions).toEqual({ A: 0, B: 0 });
     expect(room.players.every((p) => !p.ready)).toBe(true);

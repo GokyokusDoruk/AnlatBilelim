@@ -7,7 +7,7 @@
  * I/O yapar (WebSocket, depolama, alarm).
  */
 import { advance, ALL_MODES, canPass, MODE_CONFIG, nextStepFor, passCost, stepKind, hasWon } from '../../shared/board';
-import { MIN_PLAYERS_PER_TEAM, ROULETTE_MS, SUMMARY_AUTO_MS, SUMMARY_MIN_MS } from '../../shared/constants';
+import { MIN_PLAYERS_PER_TEAM, ROULETTE_MS, SUMMARY_MIN_MS } from '../../shared/constants';
 import type { ErrorCode } from '../../shared/protocol';
 import type { CardDeck } from '../../shared/words';
 import type { GameMode, Player, TeamId, TripleCard } from '../../shared/types';
@@ -376,23 +376,21 @@ export function endRound(room: RoomData, ctx: EngineCtx, endedByClueLimit: boole
     room.phaseDeadline = null;
   } else {
     room.phase = 'round_summary';
-    room.phaseDeadline = ctx.now + SUMMARY_AUTO_MS;
+    room.phaseDeadline = null; // zaman aşımı yok: bağlı herkes "Tamam" demeden tur geçilmez
     room.summaryAcks = [];
     room.summaryAt = ctx.now;
   }
 }
 
-/** Özet ekranından sonraki tura geç (kurucu erken geçebilir) / oyun bittiyse lobiye dön. */
-export function continueFromSummary(room: RoomData, playerId: string, ctx: EngineCtx): ActionResult {
+/** Oyun bitti ya da oyuncu beklenirken kurucu lobiye döner. Tur özeti yalnızca herkesin "Tamam"ıyla geçilir. */
+export function continueFromSummary(room: RoomData, playerId: string): ActionResult {
   const p = findPlayer(room, playerId);
   if (!p?.isHost) return fail('not_allowed', 'Bunu yalnızca oda kurucusu yapabilir.');
   if (room.phase === 'game_over' || room.phase === 'waiting') {
     resetToLobby(room);
     return OK;
   }
-  if (room.phase !== 'round_summary') return fail('not_allowed', 'Şu an devam edilemez.');
-  advanceTurn(room, ctx);
-  return OK;
+  return fail('not_allowed', 'Tur özetinde herkes Tamam deyince devam edilir.');
 }
 
 /**
@@ -432,9 +430,6 @@ export function onDeadline(room: RoomData, ctx: EngineCtx): boolean {
       return true;
     case 'round':
       endRound(room, ctx, false);
-      return true;
-    case 'round_summary':
-      advanceTurn(room, ctx);
       return true;
     default:
       room.phaseDeadline = null;

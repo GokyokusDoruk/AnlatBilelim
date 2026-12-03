@@ -310,21 +310,3 @@
   }
 }
 
-/* Kukla: Anlatıcı kelimeye dokunarak hareketi oynatır */
-.triple-word__play {
-  all: unset;
-  flex: 1;
-  cursor: pointer;
-  font: inherit;
-  text-align: left;
-}
-.triple-word__play:focus-visible {
-  outline: 2px solid var(--mode-kukla, #c06bff);
-  outline-offset: 2px;
-  border-radius: 6px;
-}
-.triple-word__play span {
-  opacity: 0.6;
-  font-size: 0.8em;
-  margin-left: 0.35em;
-}

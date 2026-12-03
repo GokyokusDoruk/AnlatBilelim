@@ -40,33 +40,17 @@ interface TripleCardViewProps {
   card: TripleCard;
   /** Verilirse her kelimenin sağında dokunulabilir tik kutusu çıkar (Gözlemci). */
   onTick?: (index: number) => void;
-  /** Verilirse kelimeye dokunmak o kelimenin kukla hareketini oynatır (Kukla Anlatıcısı). */
-  onPlay?: (index: number) => void;
 }
 
 /** 3 kelimelik kart. Gözlemci tik atar; Anlatıcı bilinenleri salt okunur görür. */
-export const TripleCardView = memo(function TripleCardView({ card, onTick, onPlay }: TripleCardViewProps) {
+export const TripleCardView = memo(function TripleCardView({ card, onTick }: TripleCardViewProps) {
   return (
     <div className="triple-card" key={card.words.join('|')}>
       {card.words.map((word, i) => {
         const solved = card.solved[i] === true;
         return (
           <div key={word} className={cx('triple-word', solved && 'triple-word--solved')} style={{ '--i': i } as CSSProperties}>
-            {onPlay ? (
-              <button
-                type="button"
-                className="triple-word__text triple-word__play"
-                aria-label={`${word} hareketini oynat`}
-                onClick={() => {
-                  navigator.vibrate?.(15);
-                  onPlay(i);
-                }}
-              >
-                {word} <span aria-hidden>▶</span>
-              </button>
-            ) : (
-              <span className="triple-word__text">{word}</span>
-            )}
+            <span className="triple-word__text">{word}</span>
             {onTick ? (
               <button
                 type="button"

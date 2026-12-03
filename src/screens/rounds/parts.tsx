@@ -12,7 +12,7 @@ export const ROLE_LABEL: Record<Role, string> = { narrator: 'Anlatıcı', observ
 export const VERB: Record<GameMode, string> = {
   anlatma: 'anlatıyor',
   cizme: 'çiziyor',
-  kukla: 'kuklayı oynatıyor',
+  kukla: 'kukla oluyor',
   onbes: 'anlatıyor',
 };
 

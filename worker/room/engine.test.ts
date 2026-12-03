@@ -421,9 +421,8 @@ describe('kelime seviyesi', () => {
       expect(WORDS.anlatma[level - 1]!.some((c) => c.word === tabu.word)).toBe(true);
       const triple = deck.tripleCard('cizme', level);
       for (const w of triple.words) expect(WORDS.cizme[level - 1]).toContain(w);
-      const kukla = deck.kuklaCard(level);
-      expect(kukla.words).toHaveLength(3);
-      kukla.words.forEach((w, i) => expect(WORDS.kukla[level - 1]!.some((c) => c.word === w && c.clip === kukla.clips![i])).toBe(true));
+      const kukla = deck.tripleCard('kukla', level);
+      for (const w of kukla.words) expect(WORDS.kukla[level - 1]).toContain(w);
     }
   });
 
@@ -462,7 +461,6 @@ describe('kukla modu', () => {
     expect(room.round!.mode).toBe('kukla');
     const card = room.roundCard as TripleCard;
     expect(card.words).toHaveLength(3);
-    expect(card.clips).toHaveLength(3);
     expect(room.round!.endsAt).toBe(ctx.now + 120_000);
   });
 
@@ -474,14 +472,5 @@ describe('kukla modu', () => {
     expect(room.round!.passesUsed).toBe(2);
     expect((room.roundCard as TripleCard).solved).toEqual([false, false, false]);
     expect(e.pass(room, room.round!.narratorId, ctx).ok).toBe(false); // 1 hak, 3 kelime
-  });
-
-  it('yalnızca Anlatıcı kelimeye dokunup hareketi oynatır', () => {
-    const { ctx, room } = kuklaRound();
-    const card = room.roundCard as TripleCard;
-    expect(e.playClip(room, room.round!.observerId, 1, ctx).ok).toBe(false);
-    expect(e.playClip(room, room.round!.narratorId, 5, ctx).ok).toBe(false);
-    expect(e.playClip(room, room.round!.narratorId, 1, ctx).ok).toBe(true);
-    expect(room.round!.anim).toMatchObject({ clip: card.clips![1], startedAt: ctx.now });
   });
 });

@@ -151,7 +151,6 @@ export function beginTurn(room: RoomData, ctx: EngineCtx): void {
     correct: 0,
     forbiddenHits: 0,
     cluesLeft: MODE_CONFIG[mode].clueLimit ?? null,
-    anim: null,
   };
   room.roundCard = null;
 
@@ -182,29 +181,7 @@ export function startRound(room: RoomData, playerId: string, ctx: EngineCtx): Ac
 
 function dealCard(room: RoomData, ctx: EngineCtx): void {
   const mode = room.round!.mode;
-  if (mode === 'kukla') {
-    room.roundCard = ctx.deck.kuklaCard(room.level);
-    room.round = { ...room.round!, anim: null }; // yeni kart: sahne boşa döner, Anlatıcı kelimeye dokununca oynar
-    return;
-  }
   room.roundCard = mode === 'anlatma' ? ctx.deck.tabuCard(room.level) : ctx.deck.tripleCard(mode, room.level);
-}
-
-/**
- * Kukla: Anlatıcı kartta bir kelimeye dokunur, o kelimenin hareketi herkese (kelimesiz, sadece klip index'i) oynar.
- * Gözlemci ve Gözlemci takımı kuklayı görmez; yalnızca anlatan takım izler.
- */
-export function playClip(room: RoomData, playerId: string, index: number | undefined, ctx: EngineCtx): ActionResult {
-  const blocked = activeRound(room, ctx);
-  if (blocked) return blocked;
-  const r = room.round!;
-  if (r.mode !== 'kukla') return fail('not_allowed', 'Bu modda kukla yok.');
-  if (r.narratorId !== playerId) return fail('not_allowed', 'Kuklayı yalnızca Anlatıcı oynatır.');
-  const card = room.roundCard;
-  if (!card || card.kind !== 'triple' || !card.clips) return fail('not_allowed', 'Kart yok.');
-  if (index === undefined || !Number.isInteger(index) || index < 0 || index > 2) return fail('bad_message', 'Geçersiz kelime.');
-  room.round = { ...r, anim: { clip: card.clips[index]!, level: room.level, startedAt: ctx.now } };
-  return OK;
 }
 
 /** Aktif tur için ortak kontrol; süre dolmuşsa turu kapatır. */

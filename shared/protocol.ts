@@ -26,7 +26,6 @@ export type ClientMessage =
   | { t: 'round:forbidden'; index?: number } // Anlatma: index'li = yasaklı kelimeyi işaretle/geri al; indexsiz = sonraki kart
   | { t: 'round:clueUsed' } // 15 Kelime: -1 ipucu
   | { t: 'round:pass' }
-  | { t: 'round:play'; index: number } // Kukla: Anlatıcı kelimeye dokunur, o kelimenin hareketi oynar
   | { t: 'summary:continue' }
   /** Dinleyici çizimi baştan ister (geç katılma / yeniden bağlanma); sunucu Anlatıcı'ya iletir. */
   | { t: 'draw:resync' }
@@ -68,7 +67,6 @@ export const BinaryChannel = {
   /** Çizim komutları (Task 6): normalize [x,y] 0..1 -> Uint16 (0..65535). */
   Draw: 1,
   /** Kukla eklem dönüşümleri (Task 7): Float32 [x,y,z,qx,qy,qz,qw] x eklem sayısı + kamera. */
-  Puppet: 2,
 } as const;
 export type BinaryChannel = (typeof BinaryChannel)[keyof typeof BinaryChannel];
 
@@ -115,7 +113,6 @@ const CLIENT_TYPES: ReadonlySet<string> = new Set<ClientMessageType>([
   'round:forbidden',
   'round:clueUsed',
   'round:pass',
-  'round:play',
   'summary:continue',
   'draw:resync',
   'dev:setBoard',

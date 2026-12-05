@@ -6,7 +6,7 @@
  * bu yüzden vitest ile deterministik test edilebilir. Durable Object yalnızca
  * I/O yapar (WebSocket, depolama, alarm).
  */
-import { advance, ALL_MODES, canPass, MODE_CONFIG, nextStepFor, passCost, stepKind, hasWon } from '../../shared/board';
+import { advance, ALL_MODES, canPass, MODE_CONFIG, nextStepFor, passCost, roundDurationSec, stepKind, hasWon } from '../../shared/board';
 import { MIN_PLAYERS_PER_TEAM, ROULETTE_MS, SUMMARY_MIN_MS } from '../../shared/constants';
 import type { ErrorCode } from '../../shared/protocol';
 import type { CardDeck } from '../../shared/words';
@@ -170,6 +170,7 @@ export function beginTurn(room: RoomData, ctx: EngineCtx): void {
     narratorId: narrator.id,
     observerId: observer.id,
     endsAt: null,
+    durationSec: roundDurationSec(mode, narrator.name),
     passesUsed: 0,
     correct: 0,
     forbiddenHits: 0,
@@ -193,7 +194,7 @@ export function startRound(room: RoomData, playerId: string, ctx: EngineCtx): Ac
   const r = room.round;
   if (room.phase !== 'pre_round' || !r) return fail('not_allowed', 'Şu an tur başlatılamaz.');
   if (r.observerId !== playerId) return fail('not_allowed', 'Turu yalnızca Gözlemci başlatabilir.');
-  const endsAt = ctx.now + MODE_CONFIG[r.mode].durationSec * 1000;
+  const endsAt = ctx.now + (r.durationSec ?? MODE_CONFIG[r.mode].durationSec) * 1000;
   room.round = { ...r, endsAt };
   room.phase = 'round';
   room.phaseDeadline = endsAt;

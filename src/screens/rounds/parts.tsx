@@ -20,7 +20,7 @@ export const VERB: Record<GameMode, string> = {
 export function RoundShell({ round, role, children, hideTimer = false }: { round: RoundPublicState; role: Role; children: ReactNode; hideTimer?: boolean }) {
   return (
     <div className="round">
-      {hideTimer ? null : <TimerBadge endsAt={round.endsAt} totalSec={MODE_CONFIG[round.mode].durationSec} />}
+      {hideTimer ? null : <TimerBadge endsAt={round.endsAt} totalSec={round.durationSec} />}
       <div className="round__role">
         <Badge tone={round.team === 'A' ? 'team-a' : 'team-b'}>{ROLE_LABEL[role]}</Badge>
         <ModeTag kind={round.mode} />
@@ -63,7 +63,7 @@ export function ListenerBig({ round }: { round: RoundPublicState }) {
         {narrator} {VERB[round.mode]}
         <span className="listener__dots" aria-hidden />
       </div>
-      <BigTimer endsAt={round.endsAt} totalSec={MODE_CONFIG[round.mode].durationSec} />
+      <BigTimer endsAt={round.endsAt} totalSec={round.durationSec} />
       {round.cluesLeft !== null ? (
         <div className="big-stats">
           <BigStat label="Kalan kelime" value={round.cluesLeft} size="half" low={round.cluesLeft <= 3} />

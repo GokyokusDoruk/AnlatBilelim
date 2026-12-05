@@ -153,30 +153,57 @@
   font-size: 11px;
 }
 
-/* Küçük tek satır: ekranda en az yer kaplasın (özellikle Çizme) */
+/* Okunaklı ama ince: iki satır (başlık + basamak/mod), ~42px */
 .stepbar {
-  gap: 2px;
-  padding: 3px 4px calc(3px + env(safe-area-inset-bottom));
-  font-size: 10.5px;
+  gap: 4px;
+  padding: 5px 6px calc(5px + env(safe-area-inset-bottom));
+  background: rgba(24, 19, 52, 0.97);
+  border-top: 2px solid var(--border);
 }
 .stepbar__item {
-  flex-direction: row;
+  flex: 1 1 0;
+  flex-direction: column;
   justify-content: center;
-  gap: 3px;
-  padding: 2px 3px;
-  border-radius: 999px;
+  gap: 1px;
+  padding: 3px 2px;
+  border-radius: 10px;
+  line-height: 1.15;
+  background: rgba(255, 255, 255, 0.06);
   white-space: nowrap;
 }
+.stepbar__cap {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+.stepbar__top {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
 .stepbar__item b {
-  font-size: 12px;
+  font-size: 14px;
 }
 .stepbar__item .legend-dot {
-  width: 7px;
-  height: 7px;
+  width: 9px;
+  height: 9px;
 }
 .stepbar__mode {
-  font-size: 10.5px;
+  font-size: 12px;
+  color: #fff;
+}
+.stepbar__item--back {
+  opacity: 0.8;
 }
 .stepbar__item--now {
-  outline-width: 1.5px;
+  outline-width: 2px;
+  background: rgba(255, 210, 63, 0.22);
+}
+.stepbar--up .stepbar__item--now {
+  background: rgba(46, 212, 122, 0.28);
+}
+.stepbar--down .stepbar__item--now {
+  background: rgba(255, 77, 109, 0.28);
 }

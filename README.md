@@ -98,7 +98,7 @@ Kukla modu geri döndü ve tahtaya 8 basamak serpiştirildi (3, 8, 14, 20, 27, 3
 
 ## Kelime havuzu
 
-`shared/data/words_tr.json`: 4 mod × 4 seviye, her seviyede en az 450 kelime (Anlatma ~800, Çizme ~570, Kukla ~460, 15 Kelime ~550; mod başına 1800-3200) (1 Kolay, 2 Orta, 3 Zor, 4 Çok Zor). Anlatma kartı = kelime + 6 yasaklı; Kukla kartı 15 Kelime gibi 3 kelime çeker (`Kelime|Klip Adı`). Seviyeyi oda kurucusu lobide seçer.
+`shared/data/words_tr.json`: 4 mod × 4 seviye, her seviyede en az 450 kelime (Anlatma ~1350, Çizme ~570, Kukla ~520, 15 Kelime ~550) (1 Kolay, 2 Orta, 3 Zor, 4 Çok Zor). Anlatma kartı = kelime + 6 yasaklı; Kukla kartı 15 Kelime gibi 3 kelime çeker (`Kelime|Klip Adı`). Seviyeyi oda kurucusu lobide seçer.
 Kaynaklar `scripts/words_src_<mod>_<seviye>.txt` dosyalarındadır; düzenledikten sonra `npm run words:build` çalıştır.
 `npm run build` önce `words:check` ile her dosyada en az 150 kelime, mod içinde seviyeler arası tekrar olmaması ve her kartta tam 6 yasaklı kelime olmasını doğrular.
 Kartlar `shared/words.ts` içindeki `CardDeck` ile çekilir: havuz tükenmeden aynı kelime tekrar gelmez.

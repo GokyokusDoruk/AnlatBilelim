@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ALL_MODES, advance, canPass, passCost, passesLeft, stepKind } from './board';
+import { ALL_MODES, advance, bonusSecondsFor, canPass, passCost, passesLeft, roundDurationSec, stepKind } from './board';
 import type { TabuCard, TripleCard } from './types';
 
 const tabu: TabuCard = { kind: 'tabu', word: 'x', forbidden: ['a', 'b', 'c', 'd', 'e', 'f'], hit: [false, false, false, false, false, false] };
@@ -38,5 +38,15 @@ describe('tahta kuralları', () => {
     expect(canPass('anlatma', 2, tabu)).toBe(true);
     expect(canPass('anlatma', 3, tabu)).toBe(false);
     expect(canPass('anlatma', 0, null)).toBe(false);
+  });
+});
+
+describe('Yujin ek süresi', () => {
+  it('büyük/küçük harf ve Türkçe i fark etmez', () => {
+    for (const n of ['Yujin', 'yujin', 'YUJIN', 'YUJİN', ' yujın ']) expect(bonusSecondsFor(n)).toBe(15);
+    for (const n of ['Yujin2', 'Yu jin', 'Ali', '']) expect(bonusSecondsFor(n)).toBe(0);
+  });
+  it('tüm modların süresine +15 sn eklenir', () => {
+    for (const m of ALL_MODES) expect(roundDurationSec(m, 'YUJIN')).toBe(roundDurationSec(m, 'Ali') + 15);
   });
 });

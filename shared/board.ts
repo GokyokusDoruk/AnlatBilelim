@@ -79,3 +79,18 @@ export function passCost(card: Card): number {
 export function canPass(mode: GameMode, passesUsed: number, card: Card | null): boolean {
   return card !== null && passesLeft(mode, passesUsed) >= passCost(card);
 }
+
+/** Bu isimle (büyük/küçük harf, Türkçe i/ı fark etmez) oynayan Anlatıcı'nın turlarına ek süre verilir. */
+export const BONUS_NAME = 'yujin';
+export const BONUS_SECONDS = 15;
+
+const foldName = (s: string): string => s.trim().replace(/[İIı]/g, 'i').toLowerCase();
+
+export function bonusSecondsFor(name: string): number {
+  return foldName(name) === BONUS_NAME ? BONUS_SECONDS : 0;
+}
+
+/** Turun toplam süresi (sn): mod süresi + Anlatıcı'ya özel ek süre. */
+export function roundDurationSec(mode: GameMode, narratorName: string): number {
+  return MODE_CONFIG[mode].durationSec + bonusSecondsFor(narratorName);
+}

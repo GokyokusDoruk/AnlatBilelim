@@ -649,4 +649,23 @@ describe('kaptanlık hakkı kaybı', () => {
     e.setTeam(room, uid(1), 'B');
     expect(captainOf(room, 'B')).toBe(uid(1));
   });
+
+  it('Anlatıcı Yujin ise tur süresi +15 sn uzar', () => {
+    const ctx = makeCtx();
+    const room = lobby();
+    for (const p of room.players) p.name = 'YUJİN';
+    room.board.positions.A = 11;
+    room.board.positions.B = 11;
+    room.turnTeam = 'A';
+    for (let i = 1; i <= 4; i++) e.setReady(room, uid(i), true, ctx);
+    e.beginTurn(room, ctx);
+    expect(room.round!.durationSec).toBe(75);
+    e.startRound(room, room.round!.observerId, ctx);
+    expect(room.round!.endsAt).toBe(ctx.now + 75_000);
+  });
+
+  it('Yujin dışındaki Anlatıcıda süre değişmez', () => {
+    const room = started();
+    expect(room.round!.durationSec).toBe(60);
+  });
 });

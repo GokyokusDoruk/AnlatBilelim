@@ -668,4 +668,23 @@ describe('kaptanlık hakkı kaybı', () => {
     const room = started();
     expect(room.round!.durationSec).toBe(60);
   });
+
+  it('deste durumu saklanıp geri yüklenince çıkan kelimeler tekrar gelmez', () => {
+    const first = new CardDeck(rng(7));
+    const seen = new Set<string>();
+    for (let i = 0; i < 40; i++) seen.add(first.tabuCard(2).word);
+    expect(seen.size).toBe(40);
+    // Durable Object uyudu: yeni örnek, saklanan durumdan devam eder.
+    const resumed = new CardDeck(rng(99), JSON.parse(JSON.stringify(first.snapshot())));
+    for (let i = 0; i < 200; i++) {
+      const w = resumed.tabuCard(2).word;
+      expect(seen.has(w)).toBe(false);
+      seen.add(w);
+    }
+  });
+
+  it('havuz boyutu değişirse eski deste durumu yok sayılır', () => {
+    const d = new CardDeck(rng(3), { 'anlatma:1': { size: 5, seed: 1, cursor: 3 } });
+    expect(() => d.tabuCard(1)).not.toThrow();
+  });
 });

@@ -7,6 +7,8 @@ import { MAX_PLAYERS_PER_ROOM } from '../../shared/constants';
 import type { BoardState, Card, GameMode, Player, RoomPhase, RoomSnapshot, RoundPublicState, RoundSummary, TeamId, WordLevel } from '../../shared/types';
 
 export interface RoomData {
+  /** Kart destesi durumu (çekilmiş kelimeler uyku sonrası tekrar gelmesin). */
+  deckState?: Record<string, import('../../shared/words').BagState>;
   code: string;
   createdAt: number;
   /** Son anlamlı oyuncu etkileşimi (ping sayılmaz). TTL bunu baz alır. */

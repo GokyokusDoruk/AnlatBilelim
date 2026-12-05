@@ -2,16 +2,16 @@ import { describe, expect, it } from 'vitest';
 import { barSteps, liveStep } from './StepBar';
 
 describe('dinleyici alt çubuğu', () => {
-  it('tur başında oynanan basamak konum+1; bir önceki ve sonraki iki basamak gösterilir', () => {
-    expect(liveStep(14, 0)).toBe(15);
-    expect(barSteps(15)).toEqual([14, 15, 16, 17]);
+  it('tur başında oynanan basamak piyonun bulunduğu basamak; bir önceki ve sonraki iki basamak gösterilir', () => {
+    expect(liveStep(14, 0)).toBe(14);
+    expect(barSteps(14)).toEqual([13, 14, 15, 16]);
   });
 
   it('kelime bilindikçe ileri, yasaklı kelimede geri kayar', () => {
-    expect(liveStep(14, 1)).toBe(16);
-    expect(liveStep(14, 3)).toBe(18);
-    expect(liveStep(14, -1)).toBe(14);
-    expect(liveStep(14, -2)).toBe(13);
+    expect(liveStep(14, 1)).toBe(15);
+    expect(liveStep(14, 3)).toBe(17);
+    expect(liveStep(14, -1)).toBe(13);
+    expect(liveStep(14, -2)).toBe(12);
   });
 
   it('başlangıç ve bitiş sınırlarında taşmaz', () => {

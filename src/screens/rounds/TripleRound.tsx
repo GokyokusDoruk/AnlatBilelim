@@ -119,7 +119,7 @@ function ObserverControls({ round, isClueMode, readOnly = false }: { round: Roun
             </ActionButton>
           )}
           <ActionButton
-            variant="secondary"
+            variant="ghost"
             size="md"
             block
             disabled={readOnly || (round.cluesLeft ?? 0) >= CLUE_TOTAL}

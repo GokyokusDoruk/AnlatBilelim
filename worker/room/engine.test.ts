@@ -39,9 +39,9 @@ function finishSummary(room: RoomData, ctx: e.EngineCtx): void {
 function started(ctx = makeCtx()): RoomData {
   const room = lobby();
   for (let i = 1; i <= 4; i++) e.setReady(room, uid(i), true, ctx);
-  // 1. basamak karışıktır (çark); bu yardımcı testlerde düz Anlatma turları bekler: iki takım da 12. basamağın önünde.
-  room.board.positions.A = 11;
-  room.board.positions.B = 11;
+  // 1. basamak karışıktır (çark); bu yardımcı testlerde düz Anlatma turları bekler: iki takım da 12. basamakta.
+  room.board.positions.A = 12;
+  room.board.positions.B = 12;
   room.round = null;
   room.turnTeam = 'A';
   room.narratorCursor = { A: 0, B: 0 };
@@ -135,11 +135,11 @@ describe('rol rotasyonu', () => {
   it('bir takımın tamamı kopunca oyun bekler, dönünce kaldığı yerden sürer', () => {
     const ctx = makeCtx();
     const room = started(ctx);
-    room.board.positions.A = 11;
+    room.board.positions.A = 12;
     for (const id of [uid(3), uid(4)]) room.players.find((p) => p.id === id)!.connected = false;
     e.onRosterChanged(room, ctx);
     expect(room.phase).toBe('waiting');
-    expect(room.board.positions.A).toBe(11); // skor korunur
+    expect(room.board.positions.A).toBe(12); // skor korunur
     room.players.find((p) => p.id === uid(3))!.connected = true;
     e.onRosterChanged(room, ctx);
     expect(room.phase).toBe('pre_round');
@@ -205,8 +205,8 @@ describe('anlatma modu', () => {
     e.markForbidden(room, r.observerId, undefined, ctx);
     e.onDeadline(room, { ...ctx, now: room.round!.endsAt! });
     expect(room.phase).toBe('round_summary');
-    expect(room.lastSummary).toMatchObject({ correct: 5, forbiddenHits: 1, stepsAdvanced: 4, newPosition: 15 });
-    expect(room.board.positions.A).toBe(15);
+    expect(room.lastSummary).toMatchObject({ correct: 5, forbiddenHits: 1, stepsAdvanced: 4, newPosition: 16 });
+    expect(room.board.positions.A).toBe(16);
 
     // B takımı net negatif oynar
     finishSummary(room, ctx);
@@ -214,7 +214,7 @@ describe('anlatma modu', () => {
     e.markForbidden(room, r2.observerId, undefined, ctx);
     e.onDeadline(room, { ...ctx, now: room.round!.endsAt! });
     expect(room.lastSummary!.stepsAdvanced).toBe(0);
-    expect(room.board.positions.B).toBe(11);
+    expect(room.board.positions.B).toBe(12);
   });
 
   it('süre bittikten sonra gelen eylem reddedilir ve turu kapatır', () => {
@@ -230,7 +230,7 @@ describe('anlatma modu', () => {
 /** Tahtayı belirli konuma getirip o basamağın modunda tur başlatır. */
 function roomAtPosition(pos: number, ctx: e.EngineCtx): RoomData {
   const room = started(ctx);
-  room.board.positions.A = pos;
+  room.board.positions.A = pos + 1;
   room.round = null;
   room.turnTeam = 'A';
   e.beginTurn(room, ctx);
@@ -680,8 +680,8 @@ describe('kaptanlık hakkı kaybı', () => {
     const ctx = makeCtx();
     const room = lobby();
     for (const p of room.players) p.name = 'YUJİN';
-    room.board.positions.A = 11;
-    room.board.positions.B = 11;
+    room.board.positions.A = 12;
+    room.board.positions.B = 12;
     room.turnTeam = 'A';
     for (let i = 1; i <= 4; i++) e.setReady(room, uid(i), true, ctx);
     e.beginTurn(room, ctx);

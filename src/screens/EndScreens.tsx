@@ -81,13 +81,14 @@ function SummaryAck() {
 
 /** Takımın canlı konumu: bir geri, şu an, iki ileri basamağın modları. */
 function UpcomingStrip({ position }: { position: number }) {
-  const items = stepWindow(position);
+  const here = Math.max(1, position);
+  const items = stepWindow(here);
   return (
     <div className="upcoming" aria-label="Takımının yaklaşan basamakları">
       <div className="upcoming__title">Takımının yolu</div>
       <div className="upcoming__row">
         {items.map((n) => {
-          const role = n < position ? 'back' : n === position ? 'now' : n === position + 1 ? 'next' : 'later';
+          const role = n < here ? 'back' : n === here ? 'now' : n === here + 1 ? 'next' : 'later';
           const kind = kindOf(n);
           return (
             <div key={n} className={`upcoming__item upcoming__item--${role}`}>
@@ -105,7 +106,7 @@ function UpcomingStrip({ position }: { position: number }) {
 /** Haritanın üstünde: hangi takımdaysan o takımın canlı basamağı ve sıradaki oyun. */
 function MyProgress({ team, position }: { team: TeamId; position: number }) {
   const name = useTeamName(team);
-  const nextStep = Math.min(position + 1, BOARD_SIZE);
+  const nextStep = Math.min(Math.max(position, 1), BOARD_SIZE);
   const nextKind = kindOf(nextStep);
   return (
     <div className={`myprogress myprogress--${team.toLowerCase()}`} role="status">

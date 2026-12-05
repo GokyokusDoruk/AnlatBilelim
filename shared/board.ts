@@ -47,11 +47,11 @@ export const BOARD_STEPS: readonly StepKind[] = Object.freeze(
 );
 
 /**
- * Takımın oynayacağı basamak: tahtadaki konumunun bir sonraki basamağı.
- * Konum 0 = başlangıç (henüz tahtaya çıkmamış).
+ * Takımın oynayacağı basamak: piyonun üstünde durduğu basamak (ör. 3 kelime bilince 3. basamakta
+ * durur, sonraki tur o basamağın modunda başlar). Konum 0 = başlangıç → 1. basamak.
  */
 export function nextStepFor(position: number): number {
-  return Math.min(position + 1, BOARD_SIZE);
+  return Math.min(Math.max(position, 1), BOARD_SIZE);
 }
 
 /** Tur net skoru adım olarak uygulanır; negatif skor geri götürmez. */

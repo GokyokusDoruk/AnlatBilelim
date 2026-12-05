@@ -22,11 +22,11 @@ export function stepWindow(position: number): number[] {
 export const kindOf = (step: number): StepKind | 'finish' => (step >= BOARD_SIZE ? 'finish' : BOARD_STEPS[step - 1]!);
 
 /**
- * Takımın şu an oynadığı basamak: konum + tur içi net skor + 1. Bilinen kelime ileri, yasaklı kelime
+ * Takımın şu an oynadığı basamak: konum + tur içi net skor (piyon bulunduğu basamağın modunu oynar; başlangıçta 1. basamak). Bilinen kelime ileri, yasaklı kelime
  * geri götürür; 1..45 aralığında kalır. (Turun sonunda net negatifse oyundaki konum geri gitmez.)
  */
 export function liveStep(base: number, net: number): number {
-  return Math.max(1, Math.min(BOARD_SIZE, base + net + 1));
+  return Math.max(1, Math.min(BOARD_SIZE, base + net));
 }
 
 /** Bir önceki, şu anki ve sonraki 2 basamak (1..45 aralığında). */

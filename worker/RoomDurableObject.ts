@@ -59,7 +59,7 @@ const CloseCode = {
 export class RoomDurableObject extends DurableObject<Env> {
   private room: RoomData | null = null;
   private lastActivityPersistedAt = 0;
-  /** Kart destesi RAM'de tutulur (birkaç yüz bayt); hibernation sonrası yeniden karılır. */
+  /** Kart destesi; durumu odayla birlikte saklanır, hibernation sonrası kaldığı yerden devam eder. */
   private deck = new CardDeck();
 
   constructor(ctx: DurableObjectState, env: Env) {
@@ -74,6 +74,7 @@ export class RoomDurableObject extends DurableObject<Env> {
         this.room.teamNames ??= { A: 'Takım A', B: 'Takım B' };
         this.room.teamCaptainIds ??= { A: null, B: null };
       }
+      if (this.room?.deckState) this.deck = new CardDeck(undefined, this.room.deckState);
       this.lastActivityPersistedAt = this.room?.lastActivity ?? 0;
     });
   }
@@ -288,6 +289,15 @@ export class RoomDurableObject extends DurableObject<Env> {
       case 'round:clueUsed':
         result = engine.useClue(room, playerId, ctx);
         break;
+      case 'round:clueRefund':
+        result = engine.refundClue(room, playerId, ctx);
+        break;
+      case 'round:finish':
+        result = engine.finishRound(room, playerId, ctx);
+        break;
+      case 'round:togglePause':
+        result = engine.togglePause(room, playerId, ctx);
+        break;
       case 'round:pass':
         result = engine.pass(room, playerId, ctx);
         break;
@@ -389,7 +399,10 @@ export class RoomDurableObject extends DurableObject<Env> {
   }
 
   private async persist(): Promise<void> {
-    if (this.room) await this.ctx.storage.put(STORAGE_KEY, this.room);
+    if (this.room) {
+      this.room.deckState = this.deck.snapshot();
+      await this.ctx.storage.put(STORAGE_KEY, this.room);
+    }
   }
 
   private sendTo(ws: WebSocket, msg: ServerMessage): void {

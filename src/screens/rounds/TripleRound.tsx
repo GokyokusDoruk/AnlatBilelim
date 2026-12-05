@@ -108,9 +108,26 @@ function ObserverControls({ round, isClueMode, readOnly = false }: { round: Roun
   return (
     <>
       {isClueMode ? (
-        <ActionButton variant="danger" size="lg" block disabled={readOnly} onClick={() => sendAction({ t: 'round:clueUsed' })}>
-          Kelime Kullanıldı (−1)
-        </ActionButton>
+        <>
+          {round.cluesLeft === 0 ? (
+            <ActionButton variant="primary" size="lg" block disabled={readOnly} onClick={() => sendAction({ t: 'round:finish' })}>
+              Turu Bitir
+            </ActionButton>
+          ) : (
+            <ActionButton variant="danger" size="lg" block disabled={readOnly} onClick={() => sendAction({ t: 'round:clueUsed' })}>
+              Kelime Kullanıldı (−1)
+            </ActionButton>
+          )}
+          <ActionButton
+            variant="ghost"
+            size="md"
+            block
+            disabled={readOnly || (round.cluesLeft ?? 0) >= CLUE_TOTAL}
+            onClick={() => sendAction({ t: 'round:clueRefund' })}
+          >
+            Kelime İade Edildi (+1)
+          </ActionButton>
+        </>
       ) : null}
       <div className="row" style={{ justifyContent: 'space-between' }}>
         {readOnly ? <span className="muted" style={{ fontSize: 13 }}>Tikleri ve butonu yalnızca Gözlemci kullanır</span> : <ScorePill label="Bilinen" value={round.correct} />}

@@ -3,6 +3,7 @@ import { MODE_CONFIG } from '@shared/board';
 import type { GameMode, Role, RoundPublicState } from '@shared/types';
 import { Badge, BigTimer, ModeTag, TimerBadge } from '../../components/ui';
 import { PassMeter, ScorePill } from '../../components/game/Meters';
+import { sendAction } from '../../net/connection';
 import { usePlayerName } from '../../store/selectors';
 import '../../components/game/game.css';
 
@@ -20,7 +21,14 @@ export const VERB: Record<GameMode, string> = {
 export function RoundShell({ round, role, children, hideTimer = false }: { round: RoundPublicState; role: Role; children: ReactNode; hideTimer?: boolean }) {
   return (
     <div className="round">
-      {hideTimer ? null : <TimerBadge endsAt={round.endsAt} totalSec={round.durationSec} />}
+      {hideTimer ? null : (
+        <TimerBadge
+          endsAt={round.endsAt}
+          totalSec={round.durationSec}
+          pausedLeftMs={round.pausedLeftMs}
+          onToggle={role === 'observer' && round.endsAt !== null ? () => sendAction({ t: 'round:togglePause' }) : undefined}
+        />
+      )}
       <div className="round__role">
         <Badge tone={round.team === 'A' ? 'team-a' : 'team-b'}>{ROLE_LABEL[role]}</Badge>
         <ModeTag kind={round.mode} />
@@ -63,7 +71,7 @@ export function ListenerBig({ round }: { round: RoundPublicState }) {
         {narrator} {VERB[round.mode]}
         <span className="listener__dots" aria-hidden />
       </div>
-      <BigTimer endsAt={round.endsAt} totalSec={round.durationSec} />
+      <BigTimer endsAt={round.endsAt} totalSec={round.durationSec} pausedLeftMs={round.pausedLeftMs} />
       {round.cluesLeft !== null ? (
         <div className="big-stats">
           <BigStat label="Kalan kelime" value={round.cluesLeft} size="half" low={round.cluesLeft <= 3} />

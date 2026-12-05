@@ -87,6 +87,8 @@ export interface RoundPublicState {
   readonly endsAt: number | null;
   /** Bu turun toplam süresi (sn); Anlatıcı'ya özel ek süre dahil. */
   readonly durationSec: number;
+  /** Gözlemci süreyi durdurduysa kalan süre (ms); null = süre akıyor. */
+  readonly pausedLeftMs: number | null;
   readonly passesUsed: number;
   readonly correct: number;
   readonly forbiddenHits: number;

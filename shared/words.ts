@@ -21,32 +21,67 @@ export function poolSize(mode: GameMode, level: WordLevel): number {
   return WORDS[mode][level - 1]!.length;
 }
 
+/** Saklanabilir deste durumu: sıra `seed`'den yeniden üretilir, `cursor` kaç kartın çekildiğini söyler. */
+export interface BagState {
+  readonly size: number;
+  readonly seed: number;
+  readonly cursor: number;
+}
+
+function mulberry32(seed: number): () => number {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
 /**
  * Tekrarsız çekiliş: havuz tükenene kadar aynı öğe gelmez, tükenince yeniden karılır.
- * Sadece index dizisi tutar (Uint16Array), kelimeleri kopyalamaz; oda başına birkaç yüz bayt.
- * `rand` enjekte edilebilir (test için); varsayılan crypto tabanlıdır.
+ * Sıra tek bir `seed`'den üretilir; durum ({seed, cursor}) saklanıp geri yüklenebilir, böylece
+ * Durable Object uyuyup uyansa bile çıkan kelimeler tekrar gelmez.
+ * `rand` enjekte edilebilir (test için): yalnızca ilk `seed`'i üretir.
  */
 export class ShuffleBag {
   private order: Uint16Array;
   private cursor = 0;
+  private seed: number;
 
   constructor(
     private readonly size: number,
-    private readonly rand: () => number = secureRandom,
+    rand: () => number = secureRandom,
+    restore?: BagState,
   ) {
     this.order = new Uint16Array(size);
-    this.refill();
+    if (restore && restore.size === size && restore.cursor <= size) {
+      this.seed = restore.seed;
+      this.shuffle();
+      this.cursor = restore.cursor;
+    } else {
+      this.seed = Math.floor(rand() * 0x1_0000_0000) >>> 0;
+      this.shuffle();
+    }
   }
 
   next(): number {
-    if (this.cursor >= this.size) this.refill();
+    if (this.cursor >= this.size) {
+      this.seed = (Math.imul(this.seed, 1664525) + 1013904223) >>> 0;
+      this.shuffle();
+    }
     return this.order[this.cursor++]!;
   }
 
-  private refill(): void {
+  state(): BagState {
+    return { size: this.size, seed: this.seed, cursor: this.cursor };
+  }
+
+  private shuffle(): void {
+    const rand = mulberry32(this.seed);
     for (let i = 0; i < this.size; i++) this.order[i] = i;
     for (let i = this.size - 1; i > 0; i--) {
-      const j = Math.floor(this.rand() * (i + 1));
+      const j = Math.floor(rand() * (i + 1));
       const tmp = this.order[i]!;
       this.order[i] = this.order[j]!;
       this.order[j] = tmp;
@@ -65,13 +100,23 @@ function secureRandom(): number {
 export class CardDeck {
   private readonly bags = new Map<string, ShuffleBag>();
 
-  constructor(private readonly rand?: () => number) {}
+  constructor(
+    private readonly rand?: () => number,
+    private restored: Record<string, BagState> = {},
+  ) {}
 
   private bag(mode: GameMode, level: WordLevel): ShuffleBag {
     const key = `${mode}:${level}`;
     let b = this.bags.get(key);
-    if (!b) this.bags.set(key, (b = new ShuffleBag(poolSize(mode, level), this.rand)));
+    if (!b) this.bags.set(key, (b = new ShuffleBag(poolSize(mode, level), this.rand, this.restored[key])));
     return b;
+  }
+
+  /** Çekilen kartların durumu; odayla birlikte saklanır, uyanınca `new CardDeck(rand, state)` ile döner. */
+  snapshot(): Record<string, BagState> {
+    const out: Record<string, BagState> = { ...this.restored };
+    for (const [k, b] of this.bags) out[k] = b.state();
+    return out;
   }
 
   tabuCard(level: WordLevel = 1): TabuCard {

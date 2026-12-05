@@ -1084,3 +1084,255 @@ Gözetmen|sınav, sınıf, kontrol, kopya, salon, sessizlik
 Bagajcı|otel, valiz, taşımak, kapı, bahşiş, resepsiyon
 Balerin|bale, dans, sahne, uçlar, tütü, zarif
 Kütüphaneci|kitap, kayıt, ödünç, sessiz, raf, okuma
+Tchaikovsky|besteci, Rus, Kuğu Gölü, bale, romantik, Fındıkkıran
+Verdi|besteci, İtalyan, opera, La Traviata, klasik, Aida
+Wagner|besteci, Alman, opera, Valkyrie, romantik, uzun
+Brahms|besteci, Alman, romantik, ninni, klasik, senfoni
+Schubert|besteci, Avusturyalı, romantik, şarkı, klasik, genç
+Liszt|besteci, Macar, piyano, romantik, virtüöz, klasik
+Paganini|keman, İtalyan, virtüöz, besteci, şeytan, klasik
+Ravel|besteci, Fransız, Bolero, klasik, modern, orkestra
+Debussy|besteci, Fransız, Ay Işığı, izlenimci, piyano, klasik
+Bob Dylan|şarkıcı, Amerikan, Nobel, gitar, folk, söz
+Jimi Hendrix|gitarist, Amerikan, rock, Woodstock, solak, efsane
+Kurt Cobain|Nirvana, grunge, gitar, şarkıcı, genç, Seattle
+Jim Morrison|The Doors, şarkıcı, rock, Paris, şair, efsane
+Janis Joplin|rock, blues, kadın, şarkıcı, Woodstock, ses
+David Bowie|şarkıcı, İngiliz, Ziggy Stardust, rock, renkli göz, efsane
+Prince|şarkıcı, Amerikan, mor, Purple Rain, gitar, sembol
+Whitney Houston|şarkıcı, Amerikan, ses, Bodyguard, soul, I Will Always Love You
+Beyonce|şarkıcı, Amerikan, pop, kadın, Destiny's Child, sahne
+Rihanna|şarkıcı, Barbadoslu, pop, Umbrella, kadın, moda
+Lady Gaga|şarkıcı, Amerikan, pop, garip, kostüm, Joker
+Taylor Swift|şarkıcı, Amerikan, pop, country, albüm, Eras
+Adele|şarkıcı, İngiliz, balad, kadın, Hello, albüm
+Ed Sheeran|şarkıcı, İngiliz, gitar, kızıl, Shape of You, pop
+Justin Bieber|şarkıcı, Kanadalı, pop, Baby, genç, Believe
+Britney Spears|şarkıcı, Amerikan, pop, Oops, kadın, dans
+Shakira|şarkıcı, Kolombiyalı, kalça, Waka Waka, kadın, pop
+Jennifer Lopez|şarkıcı, Amerikan, oyuncu, Latin, kadın, dans
+Celine Dion|şarkıcı, Kanadalı, ses, Titanic, balad, kadın
+Mariah Carey|şarkıcı, Amerikan, ses, Noel, kadın, yüksek nota
+Eminem|rapçi, Amerikan, beyaz, Detroit, Slim Shady, söz
+Snoop Dogg|rapçi, Amerikan, uzun, Kaliforniya, rap, esrar
+Jay-Z|rapçi, Amerikan, Beyonce, iş adamı, rap, New York
+Kanye West|rapçi, Amerikan, prodüktör, moda, tartışmalı, rap
+Drake|rapçi, Kanadalı, Toronto, rap, albüm, şarkıcı
+The Weeknd|şarkıcı, Kanadalı, Blinding Lights, pop, sahne, kırmızı
+Billie Eilish|şarkıcı, Amerikan, genç, yeşil, pop, Grammy
+Dua Lipa|şarkıcı, İngiliz, pop, kadın, Dance, Arnavut
+Harry Styles|şarkıcı, İngiliz, One Direction, pop, moda, oyuncu
+Coldplay|grup, İngiliz, Chris Martin, rock, Yellow, konser
+U2|grup, İrlandalı, Bono, rock, Dublin, konser
+Metallica|grup, Amerikan, ağır müzik, gitar, Enter Sandman, ağır
+Pink Floyd|grup, İngiliz, The Wall, rock, albüm, prizma
+Led Zeppelin|grup, İngiliz, rock, gitar, Stairway, efsane
+Rolling Stones|grup, İngiliz, rock, Mick Jagger, dil, Satisfaction
+ABBA|grup, İsveçli, Dancing Queen, pop, Mamma Mia, dört
+Bee Gees|grup, kardeşler, disko, Stayin' Alive, falsetto, 70ler
+Scorpions|grup, Alman, rock, Wind of Change, gitar, metal
+Rammstein|grup, Alman, metal, ateş, sahne, Almanca
+Imagine Dragons|grup, Amerikan, Believer, rock, davul, pop
+Maroon 5|grup, Amerikan, pop, Adam Levine, Sugar, rock
+Linkin Park|grup, Amerikan, rock, Chester, rap, Numb
+Guns N' Roses|grup, Amerikan, rock, Sweet Child, Slash, gitar
+AC/DC|grup, Avustralyalı, rock, gitar, Highway to Hell, okul üniformalı
+Sting|şarkıcı, İngiliz, Police, bas, Englishman, rock
+Phil Collins|şarkıcı, İngiliz, davul, Genesis, pop, kel
+Elton John|şarkıcı, İngiliz, piyano, gözlük, Rocket Man, pop
+Stevie Wonder|şarkıcı, Amerikan, kör, soul, piyano, efsane
+Ray Charles|şarkıcı, Amerikan, kör, soul, piyano, blues
+Louis Armstrong|trompet, Amerikan, caz, What a Wonderful World, ses, Satchmo
+Frank Sinatra|şarkıcı, Amerikan, New York, caz, şapka, My Way
+Edith Piaf|şarkıcı, Fransız, La Vie en Rose, Paris, kadın, serçe
+Jean Michel Jarre|besteci, Fransız, elektronik, lazer, konser, sentezleyici
+Vangelis|besteci, Yunan, elektronik, Ateş Arabaları, film, müzik
+Ennio Morricone|besteci, İtalyan, western, film, müzik, usta
+Hans Zimmer|besteci, Alman, film, Inception, müzik, Aslan Kral
+John Williams|besteci, Amerikan, film, Yıldız Savaşları, müzik, Spielberg
+Wright Kardeşler|uçak, mucit, Amerikan, ilk, 1903, Kittyhawk
+Pasteur|bilim, Fransız, aşı, kuduz, süt, mikrop
+Mendel|bilim, keşiş, bezelye, genetik, kalıtım, Avusturya
+Pavlov|bilim, Rus, köpek, refleks, zil, şartlanma
+Hawking|bilim, İngiliz, karadelik, tekerlekli sandalye, kozmoloji, ses
+Turing|matematikçi, İngiliz, bilgisayar, Enigma, test, yapay zeka
+Archimedes|bilim, Yunan, Evreka, banyo, kaldırma, kaldıraç
+Öklid|matematik, Yunan, geometri, çizgi, açı, eskiçağ
+Aristo|filozof, Yunan, İskender, mantık, öğrenci, Platon
+Marx|filozof, Alman, komünizm, Kapital, işçi, ekonomi
+Hegel|filozof, Alman, diyalektik, tarih, idealizm, Berlin
+Rousseau|filozof, Fransız, toplum sözleşmesi, Aydınlanma, doğa, eğitim
+Voltaire|filozof, Fransız, Aydınlanma, hiciv, Candide, özgür düşünce
+Montesquieu|filozof, Fransız, kuvvetler ayrılığı, yasa, Aydınlanma, devlet
+Machiavelli|yazar, İtalyan, Prens, siyaset, hile, Floransa
+Konfüçyüs|filozof, Çin, bilge, ahlak, öğretmen, öğüt
+Buda|din, Hint, öğreti, meditasyon, Siddharta, aydınlanma
+Zerdüşt|din, Pers, ateş, peygamber, İran, Avesta
+Neron|Roma, imparator, Roma'yı yaktı, keman, çılgın, zorba
+Augustus|Roma, ilk imparator, Octavianus, imparatorluk, barış, ay
+Hitler|Nazi, Alman, savaş, diktatör, Holokost, Führer
+Mussolini|faşist, İtalyan, diktatör, savaş, Roma, Duce
+Stalin|Sovyet, diktatör, Rus, komünist, bıyık, savaş
+Lenin|Sovyet, devrim, Rus, komünist, Bolşevik, Moskova
+Churchill|İngiliz, başbakan, savaş, puro, ikinci dünya savaşı, şapka
+Roosevelt|Amerikan, başkan, savaş, tekerlekli sandalye, yeni düzen, New Deal
+Lincoln|Amerikan, başkan, köleliği kaldırmak, silindir şapka, suikast, ABD
+Kennedy|Amerikan, başkan, suikast, Dallas, Jackie, ABD
+Obama|Amerikan, başkan, ilk siyahi, Beyaz Saray, demokrat, ABD
+Trump|Amerikan, başkan, iş adamı, kule, sarı saç, ABD
+Putin|Rus, başkan, Moskova, Kremlin, uzun, devlet
+Merkel|Alman, başbakan, kadın, Almanya, Avrupa, uzun süre
+Mandela|Güney Afrika, başkan, hapis, apartheid, Nobel, barış
+Fidel Castro|Küba, lider, puro, devrim, komünist, sakal
+Mao|Çin, komünist, lider, Kızıl Kitap, devrim, büyük atılım
+Jeanne d'Arc|Fransız, kadın, yakıldı, savaş, İngiliz, kahraman
+Henry VIII|İngiltere, kral, altı eş, kilise, kafa kestirmek, Tudor
+Louis XIV|Fransa, güneş kral, Versailles, saray, peruk, mutlak
+Marie Antoinette|Fransa, kraliçe, giyotin, kek, saray, devrim
+Vasco da Gama|Portekiz, gezgin, Hindistan, deniz yolu, keşif, gemi
+Amerigo Vespucci|İtalyan, gezgin, Yeni Dünya, isim, keşif, harita
+Hernan Cortes|İspanyol, fatih, Aztek, Meksika, altın, asker
+Cook|İngiliz, kaptan, keşif, Pasifik, Avustralya, gemi
+Livingstone|İskoç, misyoner, Afrika, kaşif, Victoria Şelalesi, doktor
+Amundsen|Norveçli, kaşif, Güney Kutbu, kutup, ilk, Scott
+Edmund Hillary|Yeni Zelandalı, Everest, ilk, dağcı, şerpa, zirve
+Jacques Cousteau|Fransız, deniz, denizci, belgesel, Calypso, kırmızı bere
+Ibn-i Sina|bilim, hekim, Türk, tıp, kanun, Buhara
+Ibn Haldun|tarihçi, Kuzey Afrika, sosyoloji, Mukaddime, İslam, düşünür
+Şeyh Bedreddin|Osmanlı, isyan, mutasavvıf, Simavne, idam, Edirne
+Pir Sultan Abdal|Alevi, ozan, Sivas, şiir, idam, saz
+Cemal Süreya|şair, Türk, İkinci Yeni, Üvercinka, aşk, şiir
+Ahmet Haşim|şair, Türk, sembolist, Göl Saatleri, Piyale, şiir
+Necip Fazıl|şair, Türk, Büyük Doğu, düşünür, Kaldırımlar, şiir
+Orhan Veli|şair, Türk, Garip, Kanık, şiir, sade
+Ömer Seyfettin|yazar, Türk, hikâye, Kaşağı, Bomba, öykü
+Halide Edib|yazar, Türk, kadın, Sinekli Bakkal, Kurtuluş, roman
+Peyami Safa|yazar, Türk, Dokuzuncu Hariciye, roman, Fatih Harbiye, edebiyat
+Ahmet Hamdi Tanpınar|yazar, Türk, Huzur, roman, şair, zaman
+Oğuz Atay|yazar, Türk, Tutunamayanlar, roman, mühendis, Selim
+İlber Ortaylı|tarihçi, Türk, profesör, Osmanlı, hoca, anlatmak
+Sultan Abdülhamid|padişah, Osmanlı, Yıldız Sarayı, tahttan indirilmek, son, II.
+Sultan Reşad|padişah, Osmanlı, V. Mehmed, cihat, son dönem, İstanbul
+Vahdettin|padişah, Osmanlı, son, İstanbul, Malta, sürgün
+Sultan Abdülmecid|padişah, Osmanlı, Dolmabahçe, Tanzimat, Gülhane, yenilik
+Mahidevran|Osmanlı, kadın, Kanuni, saray, Mustafa, rakip
+Şehzade Mustafa|Osmanlı, Kanuni, oğul, boğdurulmak, tahta, Amasya
+Çelebi Mehmed|Osmanlı, padişah, fetret, kardeşler, yeniden birleştirme, Bursa
+II. Murad|Osmanlı, padişah, Varna, Fatih'in babası, Edirne, çekilmek
+Barbaros|amiral, Osmanlı, deniz, kızıl sakal, Preveze, Cezayir
+Turgut Reis|amiral, Osmanlı, deniz, Trablus, Malta, korsan
+Piyale Paşa|amiral, Osmanlı, deniz, Hırvat, Cerbe, Kanuni
+Hayreddin Paşa|Osmanlı, vezir, amiral, Cezayir, Preveze, korsan
+Sokullu Mehmet Paşa|Osmanlı, vezir, sadrazam, Sırp, Kanuni, Lepanto
+Piri Reis Haritası|çizim, Osmanlı, Amerika, eski, kaptan, geyik derisi
+Yüz Yıl Savaşları|Fransa, İngiltere, Jeanne d'Arc, Orta Çağ, uzun, kral
+Kara Veba|salgın, Avrupa, fare, ölüm, Orta Çağ, hastalık
+Büyük Yangın|Londra, 1666, ev, ateş, şehir, tahta
+Büyük Buhran|1929, ekonomi, Amerika, işsizlik, borsa, kriz
+Vietnam Savaşı|Amerika, Asya, orman, Kuzey, helikopter, 1960ar
+Körfez Savaşı|Irak, Kuveyt, petrol, Amerika, çöl, Saddam
+Kore Savaşı|Asya, Kuzey, Güney, Türk askeri, 1950, Kunuri
+Birinci Dünya Savaşı|1914, siper, Osmanlı, Avrupa, suikast, Saraybosna
+İkinci Dünya Savaşı|1939, Hitler, Nazi, Avrupa, bomba, Müttefik
+Pearl Harbor|Japonya, Amerika, saldırı, 1941, Hawaii, gemi
+Nagazaki|Japonya, atom bombası, 1945, Amerika, şehir, ikinci
+Holokost|Nazi, Yahudi, katliam, kamp, ikinci dünya savaşı, Auschwitz
+Normandiya Çıkarması|1944, Müttefik, sahil, D-Day, Fransa, asker
+Stalingrad|Rusya, savaş, kış, Nazi, kuşatma, Volga
+Waterloo|Napolyon, savaş, Belçika, yenilgi, 1815, Wellington
+Troya Savaşı|Yunan, Helen, at, Homeros, Paris, Truva
+Kadeş|Mısır, Hitit, savaş, antlaşma, firavun, Ramses
+Marathon|Yunan, savaş, Pers, koşu, haber, Atina
+Salamis|Yunan, deniz, savaş, Pers, Themistokles, gemi
+Kanlı Pazar|Rusya, 1905, çar, grev, işçi, Petersburg
+Titanik Faciası|gemi, buzdağı, 1912, Atlantik, boğulmak, İngiliz
+Hindenburg|zeplin, yangın, 1937, Alman, havada, felaket
+Challenger|uzay, mekik, patlama, 1986, Amerika, felaket
+Apollo 13|uzay, Ay, sorun, Houston, film, Tom Hanks
+Sputnik|uydu, Sovyet, uzay, ilk, 1957, Rus
+Voyager|uzay, sonda, NASA, uzak, plak, Güneş sistemi
+Magna Carta|İngiltere, kral, 1215, haklar, belge, özgürlük
+Bastille|Fransa, hapishane, 14 Temmuz, devrim, Paris, kale
+Mayflower|gemi, Pilgrim, Amerika, İngiltere, 1620, göç
+Altın Çağ|zenginlik, sanat, bilim, uygarlık, parlak, dönem
+Kölelik|zincir, esir, zorla çalıştırma, Afrika, plantasyon, özgürlük
+Mısır Medeniyeti|Nil, piramit, firavun, hiyeroglif, mumya, antik
+Sümerler|Mezopotamya, çivi yazısı, ilk, uygarlık, tablet, Dicle
+Babil|Mezopotamya, Hammurabi, asma bahçeler, kule, antik, Irak
+Asur|Mezopotamya, imparatorluk, antik, Ninova, savaş, Irak
+Hititler|Anadolu, Hattuşa, antik, demir, Çorum, imparatorluk
+Frigler|Anadolu, Midas, antik, Gordion, Eskişehir, krallık
+Lidyalılar|Anadolu, para, Karun, antik, Sardes, altın
+Persler|İran, imparatorluk, antik, Dara, Kyros, Yunan
+Romalılar|İtalya, imparatorluk, Sezar, gladyatör, antik, lejyon
+Bizanslılar|İstanbul, imparatorluk, Doğu Roma, Konstantin, Hristiyan, Ayasofya
+Vikingler|Kuzey, savaşçı, gemi, boynuzlu kask, kaşif, İskandinav
+Aztekler|Meksika, piramit, antik, Tenochtitlan, kurban, imparatorluk
+Mayalar|Meksika, piramit, takvim, antik, Orta Amerika, Chichen Itza
+İnkalar|Peru, Machu Picchu, antik, And, imparatorluk, altın
+Mongollar|Cengiz, bozkır, at, imparatorluk, fetih, Asya
+Samuraylar|Japon, kılıç, savaşçı, katana, onur, şogun
+Şogunlar|Japon, askeri lider, Edo, samuray, feodal, imparator
+Ninjalar|Japon, gizli, suikast, kara, casus, shuriken
+Gladyatörler|Roma, arena, kılıç, kolezyum, dövüşmek, seyirci
+Atinalılar|Yunan, demokrasi, felsefe, antik, şehir devlet, Akropolis
+Amazonlar|kadın, savaşçı, mitoloji, Yunan, ok, Karadeniz
+Selçuklular|Türk, Anadolu, Malazgirt, devlet, Konya, Alparslan
+Osmanlılar|Türk, imparatorluk, padişah, İstanbul, Fatih, 600 yıl
+Karamanoğulları|Türk, Beylik, Konya, Anadolu, Türkçe, Osmanlı rakip
+Gazneliler|Türk, devlet, Mahmud, Afganistan, Hindistan, hükümdar
+Kıpçaklar|Türk, bozkır, Rusya, boy, göçebe, Karadeniz
+Hunlar|Türk, Attila, atlı, Asya, imparatorluk, bozkır
+Göktürkler|Türk, Orhun, kağan, yazıt, devlet, Bilge
+Uygurlar|Türk, Çin, devlet, alfabe, Doğu Türkistan, ipek yolu
+Kırım Savaşı|Rusya, Osmanlı, 1853, Sivastopol, Florence Nightingale, İngiliz
+Balkan Savaşları|1912, Osmanlı, toprak, Bulgar, Sırp, Yunan
+Sakarya Savaşı|Kurtuluş, Atatürk, Polatlı, 1921, Yunan, nehir
+Sevr|antlaşma, Osmanlı, bölünmek, 1920, Türkiye, kabul edilmedi
+Mudanya|ateşkes, 1922, Kurtuluş, Bursa, antlaşma, İngiliz
+Kadınlara Seçme Hakkı|Türkiye, oy, 1934, bayan, Atatürk, seçilmek
+Tevhid-i Tedrisat|Atatürk, eğitim, 1924, okul, birleştirme, medrese
+Saltanatın Kaldırılması|1922, Osmanlı, padişah, Meclis, Türkiye, Atatürk
+Halifeliğin Kaldırılması|1924, Osmanlı, hilafet, Türkiye, Atatürk, Meclis
+Cumhuriyetin İlanı|29 Ekim, 1923, Atatürk, Türkiye, Meclis, bayram
+Kuvayi Milliye|Kurtuluş, direniş, Anadolu, gönüllü, milis, halk
+Kocatepe|Afyon, Kurtuluş, tepe, 1922, Atatürk, savaş
+Tekâlif-i Milliye|Kurtuluş, Sakarya, emir, Atatürk, halk, ordu
+Fındık Toplamak|Karadeniz, ağustos, dal, kabuk, sepet, işçi
+Çay Toplamak|Rize, yaprak, sepet, tarla, kadın, yamaç
+Zeytin Silkelemek|ağaç, ağ, hasat, tarla, Ege, sonbahar
+Pamuk Toplamak|tarla, çuval, hasat, Çukurova, işçi, beyaz
+Buğday Biçmek|tırpan, tarla, hasat, harman, yaz, başak
+Ot Biçmek|tırpan, yaz, tarla, hayvan, kuru, kış
+Harman Dövmek|buğday, tarla, eski, köy, hayvan, savurmak
+Koyun Kırkmak|yün, makas, çoban, bahar, hayvan, çiftlik
+İnek Sağmak|süt, kova, sabah, çiftlik, meme, köy
+Yumurta Toplamak|kümes, tavuk, sepet, sabah, çiftlik, taze
+Kümes Temizlemek|tavuk, tezek, kokmak, çiftlik, kürek, bahçe
+Arı Kovanı Açmak|bal, petek, koruyucu, duman, arıcı, kıyafet
+Bal Süzmek|petek, arı, kavanoz, tatlı, arıcı, sıvı
+Tarla Sürmek|traktör, toprak, çiftçi, saban, ekin, bahar
+Fidan Dikmek|ağaç, toprak, kürek, çukur, su, büyütmek
+Bahçe Sulamak|hortum, çiçek, su, yaz, akşam, fıskiye
+Çiçek Koklamak|burun, bahçe, güzel, koku, bahar, gül
+Çiçek Dikmek|saksı, toprak, bahçe, bahar, tohum, sulamak
+Ağaç Dikmek|fidan, orman, toprak, çevre, kürek, gelecek
+Ağaç Budamak|makas, dal, bahçe, kesmek, meyve, kış
+Yaprak Toplamak|sonbahar, tırmık, bahçe, kuru, çöp, yığın
+Kuş Gözlemlemek|dürbün, doğa, gökyüzü, hobi, tür, sessiz
+Kuş Yemlemek|park, ekmek, güvercin, kırıntı, kış, yem
+Balık Beslemek|akvaryum, yem, kase, evcil, su, sabah
+Köpek Gezdirmek|tasma, sokak, park, sabah, akşam, yürüyüş
+Kedi Sevmek|tüy, mırlamak, evcil, kucak, okşamak, yumuşak
+Deve Binmek|çöl, hörgüç, turist, kervan, eğilmek, Mısır
+Fil Binmek|Asya, hortum, turist, tehlikeli, Tayland, büyük
+Dev Dalgalar|okyanus, sörf, fırtına, deniz, yüksek, korku
+Balon Uçurmak|helyum, ip, doğum günü, gökyüzü, çocuk, bırakmak
+Konfeti Atmak|kutlama, parti, renkli, havaya, düğün, kağıt
+Sabun Köpüğü|banyo, balon, çocuk, yıkamak, beyaz, uçmak
+Sabun Baloncuğu|çocuk, üflemek, renkli, kaybolmak, oyun, halka
+Karagöz Oyunu|perde, gölge, Hacivat, gelenek, kukla, komik
+Orta Oyunu|geleneksel, tiyatro, Pişekar, meydan, komedi, Osmanlı
+Kuklacı|ip, el, perde, çocuk, tiyatro, gösteri
+Köy Düğünü|halay, davul, kasaba, kına, geleneksel, mahalle
+Yayla Evi|dağ, yaz, ahşap, hayvan, serin, çoban

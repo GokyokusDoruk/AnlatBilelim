@@ -1123,3 +1123,253 @@ Flintstones|çizgi film, taş devri, Fred, mağara, ayak, araba
 Pink Panther|pembe, çizgi film, panter, dedektif, müzik, Inspector
 Bugs Bunny|tavşan, havuç, çizgi film, Looney Tunes, komik, Elmer
 Daffy Duck|ördek, siyah, çizgi film, Looney Tunes, komik, Bugs
+Kaş Çatmak|kızgın, yüz, ifade, düşünmek, sinirli, alın
+Dudak Bükmek|beğenmemek, ifade, yüz, küçümsemek, kıvırmak, kızgın
+Göz Devirmek|sıkılmak, bıkmak, ifade, yukarı bakmak, küçümsemek, sinir
+Başını Sallamak|evet, hayır, onay, kafa, aşağı yukarı, anlamak
+Parmak Sallamak|uyarmak, hayır, azarlamak, işaret, kızmak, el
+Parmakla Göstermek|işaret, yön, şu, uzatmak, bakmak, seçmek
+El Sallamak|veda, selam, uzaktan, merhaba, görmek, kol
+Çaktırmadan Bakmak|gizli, göz ucu, kimse, bakış, dikkat çekmemek, yan
+Gizlice Dinlemek|duvar, kulak, sır, kapı, çaktırmamak, konuşma
+Kapıdan Bakmak|aralık, gözetlemek, eşik, merak, kafa, dışarıyı
+Saklambaç Oynamak|saymak, aramak, bulmak, çocuk, ebe, gizlenmek
+Körebe Oynamak|göz bağı, yakalamak, çocuk, ebe, kıyafet, bulmak
+Yakalamaca|ebe, koşmak, çocuk, kaçmak, oyun, dokunmak
+Misket Oynamak|cam, çocuk, delik, yere, atmak, vurmak
+Bilye|cam, oyun, yuvarlak, çocuk, atmak, renkli
+Topaç Çevirmek|ip, dönmek, oyun, çocuk, ahşap, sarmak
+Uçurtma Uçurmak|ip, rüzgar, gökyüzü, tepe, çocuk, kuyruk
+Halat Çekmek|takım, güç, ip, yarış, oyun, iki taraf
+İp Atlamak|zıplamak, çocuk, spor, sıçrama, oyun, saymak
+Çuval Yarışı|zıplamak, çocuk, piknik, bez, koşu, bitiş
+Yumurta Taşıma Yarışı|kaşık, dengeli, çocuk, piknik, koşu, yavaş
+Dondurma Kamyonu|ses, mahalle, çocuk, yaz, melodi, külah
+Elektrik Süpürgesi Sesi|gürültü, ev, uyku, temizlik, toz, hortum
+Duş Perdesi|banyo, ıslanmak, plastik, çekmek, ray, su
+Banyo Dolabı|ayna, havlu, sabun, raf, aynalı, diş fırçası
+Çamaşır Sepeti|kirli, giysi, banyo, plastik, doldurmak, yıkamak
+Ütü Masası|katlanır, ütülemek, kumaş, ev, gömlek, uzun
+Portmanto|kapı, şapka, ceket, asmak, hol, ayakta
+Şifonyer|çekmece, oda, mobilya, ayna, giysi, yatak odası
+Kitaplık|raf, roman, düzenlemek, oda, ahşap, okumak
+Puf|yumuşak, oturmak, ayak, oda, kare, minder
+Berjer|koltuk, tek kişilik, yaşlı, kollu, kitap, rahat
+Sedir|oturmak, minder, köy, ahşap, geleneksel, duvar
+Hasır Sandalye|bahçe, örgü, otur, bambu, yazlık, kamış
+Salıncaklı Sandalye|sallanmak, yaşlı, dede, ahşap, oturmak, ileri geri
+Bahçe Masası|dışarı, sandalye, çay, yaz, plastik, yemek
+Paspas Kovası|sıkmak, temizlik, yer, su, sıkma, tekerlek
+Süpürge Sapı|temizlik, uzun, ahşap, yer, fırça, tutmak
+Bulaşık Teli|ovmak, kir, tencere, mutfak, metal, parlatmak
+Yumuşatıcı|çamaşır, koku, makine, kokulu, mavi, şişe
+Leke Çıkarıcı|çamaşır, kir, sprey, temizlik, beyaz, kumaş
+Oda Spreyi|koku, ev, sıkmak, parfüm, ferahlatmak, tuvalet
+Hava Temizleyici|toz, filtre, ev, nefes, alerji, makine
+Nemlendirici|hava, buhar, oda, kuru, su, makine
+Isıtıcı|kış, elektrik, oda, sıcak, kablo, ısınmak
+Su Isıtıcısı|kaynatmak, çay, elektrik, kettle, hızlı, sıcak
+Kahve Makinesi|filtre, fincan, sabah, damlamak, elektrik, süt
+Yoğurt Makinesi|süt, mayalamak, ev, kavanoz, fermente, beyaz
+Dondurma Makinesi|süt, soğuk, ev, çevirmek, külah, yapmak
+Meyve Sıkacağı|portakal, sıkmak, elektrikli, bardak, taze, sebze
+Doğrayıcı|sebze, bıçak, mutfak, elektrik, çırpmak, hızlı
+Et Çekme Makinesi|kıyma, kasap, ağız, mutfak, sosis, çevirmek
+Hava Fritözü|yağsız, kızartma, mutfak, sağlıklı, patates, çıtır
+Düdüklü Tencere|fasulye, buhar, basınç, hızlı, kapak, mutfak
+Wok|Çin, tava, karıştırmak, derin, yuvarlak, Asya
+Güveç|toprak, fırın, et, sebze, yemek, kapaklı
+Saç Kızartma|tava, kemer, geleneksel, yemek, Doğu, metal
+Sac|yufka, geleneksel, kırsal, ateş, tava, ekmek
+Rende Aleti|peynir, sebze, mutfak, kesmek, ince, metal
+Soyacak|patates, kabuk, mutfak, bıçak, elma, havuç
+Açacak|konserve, kapak, metal, mutfak, şişe, kutu
+Tirbuşon|şarap, mantar, şişe, çekmek, kıvrık, açmak
+Tepsi Seti|servis, çay, sunmak, metal, mutfak, misafir
+Çay Takımı|bardak, tabak, servis, misafir, cam, kaşık
+Fincan Takımı|kahve, porselen, altı, servis, misafir, tabak
+Yemek Takımı|tabak, porselen, altı, sofra, düğün, çeyiz
+Sosluk|sos, küçük, sofra, porselen, kaşık, salata
+Biberlik|sofra, biber, masa, baharat, cam, öğütmek
+Peçetelik|masa, kağıt, sofra, restoran, silmek, düzgün
+Ekmek Sepeti|sofra, dilim, hasır, bez, kahvaltı, düzgün
+Meyve Tabağı|tatlı, yuvarlak, masa, ikram, dilim, misafir
+Pasta Standı|katlı, kek, kafe, kapak, doğum günü, cam
+Termos Matara|su, sıcak, yolculuk, çay, metal, kapak
+Buzdolabı Mıknatısı|hatıra, turist, kapı, yapışmak, küçük, süs
+Kavanoz Kapağı|turşu, cam, metal, yuvarlak, çevirmek, açmak
+Saklama Kabı|mutfak, plastik, yemek, kapaklı, buzdolabı, artan
+Streç Film|saran, plastik, yemek, ince, buzdolabı, rulo
+Alüminyum Folyo|parlak, fırın, sarmak, mutfak, ince, rulo
+Yağlı Kağıt|fırın, kek, tepsi, mutfak, ince, kurabiye
+Valiz Etiketi|ad, bagaj, adres, havaalanı, kayıp, bağlamak
+Uyku Maskesi|göz, uçak, karanlık, yolculuk, siyah, uyumak
+Seyahat Adaptörü|priz, yurt dışı, şarj, çevirici, fiş, elektrik
+Drone Kamera|havadan, çekim, uçmak, pervane, görüntü, uzaktan
+Aksiyon Kamerası|spor, su geçirmez, kask, GoPro, çekmek, küçük
+GoPro|aksiyon, kamera, spor, kask, su geçirmez, çekmek
+Gimbal|stabilize, kamera, titreme, telefon, çekim, sallantı
+Kamera Çantası|lens, taşımak, fotoğrafçı, sırt, koruma, bölme
+Kitap Okuyucu|e-kitap, ekran, Kindle, taşımak, dijital, ışık
+Akıllı Bileklik|adım, spor, nabız, takmak, uyku, ölçmek
+Kablosuz Mouse|tık, bilgisayar, pil, imleç, sensör, masa
+Mekanik Klavye|tuş, ses, oyun, bilgisayar, tıklamak, tık
+Monitör|ekran, bilgisayar, masa, görüntü, çözünürlük, geniş
+Webcam|kamera, bilgisayar, toplantı, görüntülü, internet, yüz
+Projektör|slayt, perde, sunum, ışık, sinema, ekran
+Perde Projeksiyon|beyaz, sinema, yansıtmak, toplantı, sunum, açılır
+Lazer Işaretçi|sunum, kırmızı, nokta, toplantı, kalem, gösteri
+Flipchart|toplantı, kağıt, sehpa, marker, ofis, sayfa
+Broşür|tanıtım, kağıt, katlanır, reklam, bilgi, dağıtmak
+Kartvizit|isim, telefon, iş, küçük, tanıtım, firma
+Rozet|yaka, madeni, toplum, takmak, renkli, iğne
+Yaka Kartı|çalışmak, ofis, isim, boyun, bant, kimlik
+Üniforma|okul, asker, polis, kıyafet, aynı, takım
+Eldiven Çifti|el, kış, parmak, yün, soğuk, iki
+Şemsiye Kılıfı|yağmur, ıslak, uzun, çanta, kapalı, sap
+Telefon Tutucu|araba, navigasyon, stand, mıknatıs, tutmak, ekran
+Araç Şarjı|araba, çakmak, telefon, kablo, USB, yolculuk
+Oto Paspas|araba, kauçuk, ayak, kirli, siyah, zemin
+Kar Zinciri|lastik, araba, kış, buz, kaymak, metal
+Stepne|yedek, lastik, araba, bagaj, tekerlek, patlak
+Kriko|araba, kaldırmak, tekerlek, lastik, metal, değiştirmek
+Çekme Halatı|araba, yol, bozulmak, yardım, kalın, bağlamak
+Reflektör|yol, ışık, yansıtmak, kırmızı, araba, güvenlik
+Yangın Tüpü|söndürmek, kırmızı, ateş, güvenlik, köpük, bina
+Hız Sınırı Tabelası|trafik, yol, rakam, kırmızı daire, işaret, kilometre
+Dur Tabelası|trafik, kırmızı, sekizgen, kavşak, işaret, durmak
+Çevre Yolu|şehir, otoyol, trafik, araba, hızlı, geçmek
+Köprü Geçişi|ücret, araba, HGS, boğaz, otoyol, gişe
+HGS|etiket, araba, otoyol, geçiş, ücret, otomatik
+Rampa|yokuş, yükseklik, tekerlekli sandalye, otopark, eğim, yol
+Viyadük|köprü, yüksek, vadi, yol, tren, uzun
+Alt Geçit|yaya, yol, karşıya geçmek, tünel, kavşak, aşağı
+Üst Geçit|yaya, yol, karşıya geçmek, köprü, merdiven, yüksek
+Döner Kavşak|dairesel, yol, araba, trafik, girmek, merkez
+Hemzemin Geçit|tren, yol, bariyer, çan, kaza, araba
+Rıhtım|gemi, liman, yanaşmak, deniz, balıkçı, iskele
+Mendirek|dalga, liman, kıyı, taş, deniz, beton
+Fener Kulesi|deniz, ışık, gemi, yol göstermek, kıyı, gece
+Dalgakıran|liman, taş, dalgalı, kıyı, deniz, koruma
+Marina|yat, liman, tekne, deniz, park, lüks
+Tersane|gemi, yapmak, kızak, liman, işçi, tamir
+Depo|mal, stok, raf, büyük, ürün, kapalı
+Antrepo|gümrük, mal, depo, ithalat, vergi, liman
+Lojistik|taşıma, nakliye, depo, kargo, tedarik, dağıtım
+Tır|kamyon, dorse, otoyol, uzun yol, yük, şoför
+Kamyonet|küçük, yük, kasa, araba, taşımak, pikap
+Minibüs|yolcu, ücret, durak, şoför, küçük, kapı
+Midibüs|otobüs, orta, yolcu, belediye, şehir, durak
+Troleybüs|elektrik, tel, otobüs, şehir, kablo, yolcu
+Teleferik Kabini|dağ, yukarı, tel, kar, manzara, taşımak
+Füniküler|dağ, rayların, tırmanış, kısa, şehir, vagon
+Hızlı Tren|ray, hız, kilometre, Ankara, konforlu, YHT
+Yük Treni|ray, vagon, mal, uzun, demiryolu, lokomotif
+Buharlı Tren|kömür, nostaljik, ray, siyah, duman, lokomotif
+Nostaljik Tramvay|İstiklal, kırmızı, eski, Taksim, şehir, ray
+Atlı Araba|at, fayton, eski, tekerlek, kasaba, ahşap
+Faytonlar|at, Büyükada, turist, araba, ahşap, adalar
+Yaya Yolu|kaldırım, yürümek, cadde, taş, araç yok, tabela
+Kaldırım Taşı|yol, kenar, yürümek, taş, bordür, sokak
+Kedi Gözü|yol, ışık, yansıtmak, otoyol, gece, çizgi
+Arjantin|Buenos Aires, tango, Messi, Maradona, güney Amerika, et
+Şili|Santiago, And Dağları, Güney Amerika, uzun, ince, bakır
+Peru|Lima, Machu Picchu, İnka, lama, And, Güney Amerika
+Kolombiya|Bogota, kahve, Pablo Escobar, Shakira, Güney Amerika, zümrüt
+Venezuela|Karakas, petrol, Güney Amerika, Maduro, Angel Şelalesi, Bolivar
+Küba|Havana, puro, Fidel Castro, rom, ada, eski araba
+Jamaika|Bob Marley, reggae, Usain Bolt, Karayip, ada, rasta
+Norveç|Oslo, fiyort, Viking, kuzey ışıkları, Kuzey Avrupa, balık
+İsveç|Stockholm, ABBA, IKEA, Nobel, Kuzey Avrupa, sarışın
+Finlandiya|sauna, Helsinki, Noel Baba, göl, Kuzey Avrupa, Nokia
+Danimarka|Kopenhag, LEGO, Viking, Kuzey Avrupa, Andersen, krallık
+İzlanda|Reykjavik, volkan, gayzer, buzul, ada, kuzey ışıkları
+İrlanda|Dublin, yonca, Guinness, İrlandaca, yeşil ada, viski
+İskoçya|Edinburgh, kilt, gayda, viski, Loch Ness, Birleşik Krallık
+Galler|Cardiff, ejderha, Birleşik Krallık, koyun, Gareth Bale, kale
+Portekiz|Lizbon, Ronaldo, fado, Avrupa, tramvay, bakalao
+Bulgaristan|Sofya, gül, yoğurt, Balkan, komşu, Avrupa
+Romanya|Bükreş, Drakula, Transilvanya, Balkan, Avrupa, Karpat
+Macaristan|Budapeşte, Tuna, gulaş, Avrupa, Orta Avrupa, termal
+Polonya|Varşova, Avrupa, Chopin, Krakov, Lehistan, Wisla
+Ukrayna|Kiev, savaş, Rusya, buğday, Karadeniz, Zelenski
+Gürcistan|Tiflis, Karadeniz, Batum, Kafkas, komşu, hacapuri
+Azerbaycan|Bakü, petrol, Kafkas, kardeş, Hazar, Aliyev
+Ermenistan|Erivan, Kafkas, komşu, Ağrı, Hayk, dağ
+İran|Tahran, Pers, halı, Şii, komşu, safran
+Irak|Bağdat, Dicle, Fırat, petrol, komşu, Basra
+Suriye|Şam, Halep, komşu, savaş, mülteci, Arap
+Lübnan|Beyrut, sedir, Akdeniz, Arap, Orta Doğu, ağaç
+İsrail|Kudüs, Tel Aviv, Yahudi, Filistin, savaş, Orta Doğu
+Ürdün|Amman, Petra, Ölü Deniz, Orta Doğu, Arap, krallık
+Suudi Arabistan|Riyad, Mekke, Medine, petrol, çöl, Arap
+Katar|Doha, Dünya Kupası, petrol, Körfez, zengin, 2022
+Kuveyt|petrol, Körfez, Arap, zengin, dinar, çöl
+Umman|Maskat, Arap, Körfez, sultan, çöl, tütsü
+Yemen|Sana, Arap, savaş, kahve, çöl, Aden
+Pakistan|İslamabad, Hindistan, kriket, komşu, Karaçi, Asya
+Bangladeş|Dakka, nehir, Asya, kalabalık, sel, Hindistan
+Nepal|Katmandu, Everest, Himalaya, Asya, dağ, şerpa
+Tibet|Dalay Lama, dağ, Çin, Budist, manastır, yüksek
+Moğolistan|Cengiz Han, bozkır, at, yurt, Asya, soğuk
+Kazakistan|Astana, Orta Asya, bozkır, Türk, Almatı, büyük
+Özbekistan|Taşkent, Semerkant, Orta Asya, Türk, pamuk, Buhara
+Türkmenistan|Aşkabat, Orta Asya, Hazar, halı, gaz, çöl
+Kırgızistan|Bişkek, Orta Asya, Türk, dağ, Manas, yurt
+Tayland|Bangkok, Asya, fil, plaj, Budist, masaj
+Vietnam|Hanoi, Asya, savaş, pirinç, motosiklet, pho
+Kamboçya|Angkor Wat, Asya, tapınak, Pnomh Penh, Khmer, tarih
+Endonezya|Cakarta, Bali, ada, volkan, Asya, Müslüman
+Malezya|Kuala Lumpur, Petronas, Asya, Müslüman, Boğaz, palmiye
+Singapur|şehir devlet, Asya, zengin, temiz, gökdelen, ada
+Filipinler|Manila, ada, Asya, tayfun, muz, Pasifik
+Güney Kore|Seul, K-pop, Samsung, Asya, kimchi, dizi
+Kuzey Kore|Pyongyang, Kim, Asya, komünist, kapalı, füze
+Tayvan|Taipei, Çin, ada, Asya, çip, bubble tea
+Hong Kong|Çin, Asya, gökdelen, liman, İngiliz, ticaret
+Yeni Zelanda|Auckland, kivi, koyun, Okyanusya, Maori, ada
+Fiji|ada, Pasifik, tatil, adalar, plaj, tropik
+Kenya|Nairobi, safari, Afrika, aslan, Masai, koşucu
+Tanzanya|Kilimanjaro, Serengeti, Afrika, safari, Zanzibar, dağ
+Etiyopya|Addis Ababa, Afrika, kahve, kıtlık, Habeş, koşucu
+Nijerya|Lagos, Afrika, petrol, kalabalık, Nollywood, ülke
+Gana|Afrika, kakao, altın, Accra, futbol, ülke
+Senegal|Dakar, Afrika, futbol, ülke, Batı Afrika, kum
+Fas|Rabat, Marakeş, Afrika, Kazablanka, Berberi, çöl
+Cezayir|Afrika, Sahra, ülke, Kuzey Afrika, Arap, Fransız
+Tunus|Kartaca, Afrika, Kuzey Afrika, Akdeniz, Arap, ülke
+Libya|Trablus, petrol, Afrika, Kaddafi, ülke, Sahra
+Mozambik|Afrika, Hint Okyanusu, kıyı, ülke, Maputo, uzun
+Zimbabve|Victoria Şelalesi, Afrika, ülke, Harare, enflasyon, Mugabe
+Botsvana|Afrika, elmas, Okavango, ülke, safari, çöl
+Namibya|Afrika, çöl, kum, Windhoek, ülke, kıyı
+Lüksemburg|Avrupa, küçük, zengin, banka, ülke, Benelüks
+Belçika|Brüksel, çikolata, waffle, Avrupa, bira, NATO
+İsviçre|Bern, saat, çikolata, bankalar, Alp, tarafsız
+Avusturya|Viyana, Mozart, Alp, Avrupa, kayak, vals
+Slovenya|Ljubljana, Avrupa, Balkan, Alp, göl, küçük
+Hırvatistan|Zagreb, Dubrovnik, Balkan, Avrupa, Adriyatik, Modric
+Sırbistan|Belgrad, Balkan, Avrupa, Novak, Sava, komşu
+Bosna Hersek|Saraybosna, Balkan, Müslüman, savaş, köprü, Mostar
+Karadağ|Podgorica, Balkan, Adriyatik, küçük, dağ, ülke
+Arnavutluk|Tiran, Balkan, Avrupa, komşu, Adriyatik, dağ
+Makedonya|Üsküp, Balkan, Büyük İskender, Avrupa, göl, ülke
+Estonya|Tallinn, Baltık, Avrupa, dijital, küçük, ülke
+Letonya|Riga, Baltık, Avrupa, küçük, ülke, Sovyet
+Litvanya|Vilnius, Baltık, Avrupa, basketbol, ülke, Sovyet
+Moldova|Kişinev, Avrupa, şarap, Romanya, ülke, Sovyet
+Malta|ada, Akdeniz, Avrupa, Valletta, küçük, şövalye
+Monako|Formula 1, kumar, küçük, Avrupa, prenslik, Riviera
+Vatikan|papa, Roma, küçük, Katolik, devlet, Aziz Petrus
+Andorra|Pireneler, küçük, Avrupa, ülke, kayak, vergi
+Liechtenstein|küçük, Avrupa, prenslik, ülke, İsviçre, zengin
+Buenos Aires|Arjantin, tango, başkent, şehir, Plaza, Güney Amerika
+Santiago|Şili, başkent, And, şehir, deprem, Güney Amerika
+Lima|Peru, başkent, şehir, Güney Amerika, okyanus, kalabalık
+Bogota|Kolombiya, başkent, şehir, And, Güney Amerika, yüksek
+Havana|Küba, başkent, eski araba, puro, şehir, Karayip
+Toronto|Kanada, şehir, CN Kulesi, göl, büyük, Ontario
+Vancouver|Kanada, şehir, Pasifik, dağ, liman, Batı
+Montreal|Kanada, Fransızca, şehir, Quebec, buz, hokey
+Oslo|Norveç, başkent, şehir, fiyort, Nobel, Viking
+Stockholm|İsveç, başkent, şehir, Nobel, ada, kuzey

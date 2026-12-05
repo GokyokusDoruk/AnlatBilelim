@@ -1094,4 +1094,254 @@ Karşıyaka|futbol, İzmir, takım, kırmızı yeşil, basketbol, Bostanlı
 Altay|futbol, İzmir, takım, siyah beyaz, Alsancak, eski
 Adanaspor|futbol, Adana, takım, turuncu, Çukurova, Demirspor
 Eskişehirspor|futbol, Eskişehir, takım, kırmızı siyah, Porsuk, Anadolu
-Kayserispor|futbol, Kayseri, takım, sarı kırmızı, Anadolu, Erciyes
+Kayserispor|futbol, Kapadokya, takım, sarı kırmızı, Anadolu, Erciyes
+Helsinki|Finlandiya, başkent, şehir, kuzey, sauna, liman
+Kopenhag|Danimarka, başkent, şehir, Küçük Deniz Kızı, bisiklet, kuzey
+Reykjavik|İzlanda, başkent, şehir, kuzey, volkan, soğuk
+Dublin|İrlanda, başkent, şehir, Guinness, yeşil, pub
+Edinburgh|İskoçya, kale, başkent, şehir, festival, eski
+Lizbon|Portekiz, başkent, şehir, tramvay, fado, Atlantik
+Atina|Yunanistan, başkent, şehir, Akropolis, antik, olimpiyat
+Sofya|Bulgaristan, başkent, şehir, Balkan, komşu, Vitosha
+Bükreş|Romanya, başkent, şehir, Balkan, parlamento, kalabalık
+Budapeşte|Macaristan, başkent, şehir, Tuna, termal, köprü
+Varşova|Polonya, başkent, şehir, savaş, Vistül, Avrupa
+Krakow|Polonya, şehir, Wawel, antik, Avrupa, Auschwitz
+Kiev|Ukrayna, başkent, şehir, Dinyeper, savaş, Avrupa
+Petersburg|Rusya, şehir, Çar, kanal, Hermitage, Neva
+Tiflis|Gürcistan, başkent, şehir, Kafkas, hamam, Kura
+Bakü|Azerbaycan, başkent, şehir, Hazar, alev kuleleri, petrol
+Erivan|Ermenistan, başkent, şehir, Ağrı, Kafkas, pembe
+Tahran|İran, başkent, şehir, Pers, kalabalık, Elburz
+Bağdat|Irak, başkent, şehir, Dicle, Abbasi, tarih
+Şam|Suriye, başkent, şehir, Emevi, eski, Arap
+Beyrut|Lübnan, başkent, şehir, Akdeniz, liman, patlama
+Amman|Ürdün, başkent, şehir, Petra, Arap, çöl
+Riyad|Suudi Arabistan, başkent, şehir, çöl, petrol, Arap
+Doha|Katar, başkent, şehir, Körfez, Dünya Kupası, petrol
+Abu Dabi|BAE, başkent, şehir, Körfez, petrol, cami
+Kabil|Afganistan, başkent, şehir, dağ, Taliban, savaş
+Delhi|Hindistan, başkent, şehir, kalabalık, Kızıl Kale, kari
+Mumbai|Hindistan, Bollywood, şehir, liman, kalabalık, Asya
+Kalküta|Hindistan, şehir, Teresa, Asya, kalabalık, nehir
+Katmandu|Nepal, başkent, şehir, Himalaya, tapınak, Everest
+Bangkok|Tayland, başkent, şehir, tapınak, tuk tuk, Asya
+Hanoi|Vietnam, başkent, şehir, Asya, motosiklet, göl
+Saygon|Vietnam, şehir, Asya, motosiklet, savaş, kalabalık
+Cakarta|Endonezya, başkent, şehir, kalabalık, Asya, ada
+Kuala Lumpur|Malezya, başkent, şehir, Petronas, Asya, kule
+Manila|Filipinler, başkent, şehir, Asya, ada, kalabalık
+Seul|Güney Kore, başkent, şehir, K-pop, Asya, Han Nehri
+Şanghay|Çin, şehir, gökdelen, Asya, liman, Bund
+Melbourne|Avustralya, şehir, kahve, tenis, Okyanusya, kültür
+Auckland|Yeni Zelanda, şehir, yelken, Okyanusya, liman, büyük
+Nairobi|Kenya, başkent, şehir, Afrika, safari, park
+Lagos|Nijerya, şehir, Afrika, kalabalık, liman, Batı Afrika
+Kazablanka|Fas, şehir, Afrika, film, liman, cami
+Marakeş|Fas, şehir, Afrika, çarşı, kırmızı, Berberi
+Cape Town|Güney Afrika, şehir, Masa Dağı, Afrika, liman, Atlantik
+Zürih|İsviçre, şehir, banka, göl, Alp, zengin
+Cenevre|İsviçre, şehir, BM, göl, saat, Fransız
+Brüksel|Belçika, başkent, şehir, AB, çikolata, waffle
+Salzburg|Avusturya, Mozart, şehir, müzik, Alp, kale
+Floransa|İtalya, şehir, Rönesans, Medici, sanat, Uffizi
+Napoli|İtalya, pizza, şehir, Vezüv, Maradona, güney
+Milano|İtalya, moda, şehir, Duomo, Inter, kuzey
+Pompeii|İtalya, antik, kül, Vezüv, yok olmak, mumya
+Capri|İtalya, ada, tatil, mavi, Napoli, lüks
+Santorini|Yunan, ada, beyaz, mavi, tatil, volkan
+Mikonos|Yunan, ada, tatil, rüzgar, değirmen, parti
+Girit|Yunan, ada, Minos, Akdeniz, büyük, tarihi
+Rodos|Yunan, ada, Ege, şövalye, tatil, Güneş heykeli
+Dubrovnik|Hırvatistan, Adriyatik, sur, şehir, Taht Oyunları, kızıl çatı
+Split|Hırvatistan, şehir, Adriyatik, Diocletian, liman, Balkan
+Saraybosna|Bosna, başkent, şehir, Balkan, savaş, Başçarşı
+Belgrad|Sırbistan, başkent, şehir, Tuna, Balkan, kale
+Üsküp|Makedonya, başkent, şehir, Balkan, taş köprü, Vardar
+Tiran|Arnavutluk, başkent, şehir, Balkan, renkli, Avrupa
+Münih|Almanya, Bayern, şehir, bira, Oktoberfest, Alp
+Hamburg|Almanya, liman, şehir, Elbe, kuzey, Beatles
+Frankfurt|Almanya, şehir, banka, Main, borsa, havalimanı
+Köln|Almanya, katedral, şehir, Ren, parfüm, karnaval
+Heidelberg|Almanya, şehir, kale, üniversite, Neckar, romantik
+Nice|Fransa, şehir, Riviera, plaj, Akdeniz, Fransız
+Bordeaux|Fransa, şarap, şehir, bağ, Garonne, Fransız
+Versailles|Fransa, saray, XIV. Louis, Paris, bahçe, ayna salonu
+Normandiya|Fransa, çıkarma, bölge, 1944, sahil, peynir
+Chicago|Amerika, şehir, rüzgar, gökdelen, Bulls, Michigan
+Boston|Amerika, şehir, Celtics, maraton, Harvard, Çay Partisi
+Las Vegas|Amerika, kumarhane, çöl, ışık, Nevada, şehir
+Los Angeles|Amerika, Hollywood, şehir, Kaliforniya, plaj, film
+San Francisco|Amerika, köprü, Kaliforniya, şehir, tramvay, sis
+Miami|Amerika, plaj, Florida, şehir, sıcak, Latin
+Seattle|Amerika, şehir, Starbucks, yağmur, Space Needle, Microsoft
+Washington|Amerika, başkent, Beyaz Saray, şehir, Kongre, anıt
+Texas|Amerika, eyalet, kovboy, petrol, büyük, Houston
+Alaska|Amerika, eyalet, buz, soğuk, kutup, Kuzey
+Hawaii|Amerika, ada, volkan, plaj, sörf, çelenk
+Kaliforniya|Amerika, eyalet, güneş, Hollywood, Silikon Vadisi, Pasifik
+Florida|Amerika, eyalet, Disneyland, Miami, plaj, sıcak
+Grönland|ada, buz, Danimarka, büyük, soğuk, kutup
+Dilinin Ucunda|hatırlamak, kelime, unutmak, söyleyememek, isim, çıkaramamak
+Ağzı Kulaklarında|gülmek, mutlu, sevinç, geniş, yüz, neşe
+Kulak Misafiri Olmak|dinlemek, duymak, konuşma, gizlice, sohbet, istemeden
+Gözü Yükseklerde|hırslı, büyük hayal, tırmanmak, hedef, hevesli, iddialı
+Elinin Hamuruyla|zahmetsiz, kolay, iş, yapmak, yoğurmak, çabasız
+Yüzü Kızarmak|utanmak, mahcup, ten, kan, rezil, heyecan
+Saç Baş Yolmak|çaresiz, üzüntü, sinir, deli, tutmak, öfke
+Burnundan Solumak|öfke, kızgın, nefes, boğa, sinir, hırıldamak
+Ağzından Kaçırmak|sır, söylemek, istemeden, gizli, dil, haber
+Gözü Dönmek|kızgın, kontrolü kaybetmek, öfke, kör, deli, saldırmak
+Kafayı Yemek|deli, çıldırmak, düşünmek, baş, saçmalamak, dengesiz
+İçini Dökmek|derdini anlatmak, rahatlamak, dinlemek, arkadaş, konuşmak, üzüntü
+Dört Gözle Beklemek|sabırsızlık, heyecan, gelmek, özlemek, umut, ışık
+Yüreği Ağzına Gelmek|korku, kalp, ürpermek, şok, ani, çarpıntı
+Ayağını Denk Almak|dikkat etmek, uyarı, temkin, adım, tedbir, hareket
+Etekleri Zil Çalmak|çok mutlu, sevinç, kutlamak, yırtınmak, neşe, oynamak
+Çam Devirmek|gaf yapmak, yanlış söylemek, utanç, rezil, hata, laf
+Ateş Pahası|çok pahalı, fiyat, enflasyon, yüksek, zam, hayat
+Kuş Beyinli|aptal, düşüncesiz, akılsız, küçük, hafif, unutkan
+Kediyle Köpek Gibi|kavga, geçimsiz, hiç anlaşmamak, düşman, tartışma, kardeş
+Su Gibi Gitmek|çabuk geçmek, para, zaman, hızlı, yok olmak, akmak
+Su Gibi Bilmek|çok iyi, tanımak, ezbere, konu, usta, akıcı
+Taş Çatlasa|ne olursa olsun, kesin, mutlaka, sonuç, yine de, ihtimal
+Etekleri Tutuşmak|korkmak, kaçmak, acele, panik, ateş, endişe
+Dilinden Düşürmemek|sürekli söylemek, tekrar, övmek, anmak, ağız, hiç
+Kulağına Küpe Olmak|ders almak, hatırlamak, öğüt, tecrübe, unutmamak, acı
+Başının Etini Yemek|sürekli ısrar, rahatsız etmek, huzur vermemek, can sıkmak, şikayet, ısrarla
+Kırk Yılda Bir|nadiren, çok seyrek, ender, bir kere, sık değil, uzun süre
+Akla Karayı Seçmek|zorlanmak, çok uğraşmak, güçlükle, terlemek, çaba, bitmek
+Sırtını Yere Getirmek|yenmek, güreş, ezmek, minder, kazanmak, rakip
+Bin Pişman Olmak|çok üzülmek, yapmamalıydı, geri dönmek, keşke, ders, hata
+Beş Parasız|fakir, yoksul, cebinde, çıplak, iflas, borç
+Meydan Okumak|rakibe, dövüş, cesaret, kafa tutmak, davet etmek, tehdit
+Ters Köşe Yapmak|şaşırtmak, hamle, beklenmedik, rakip, yanıltmak, futbol
+Çuvaldızı Kendine Batırmak|eleştirmek, önce kendine, iğne, atasözü, önce, yanlış
+Elini Taşın Altına Koymak|sorumluluk, risk, cesaret, üstlenmek, çabalamak, katılmak
+Eşek Cennetten Düşmüş|kalın kafalı, şapşal, ironik, ahmak, atasözü, hayvan
+Lafı Dolandırmak|doğrudan söylememek, dolambaçlı, uzatmak, açık konuşmamak, kıvırmak, anlatmak
+Gözünü Budaktan Esirgememek|korkusuzca, cesurca, atılmak, tereddüt etmemek, yılmamak, risk
+Havanda Su Dövmek|boş iş, faydasız, uğraşmak, beyhude, boşuna, tokmak
+Lafı Ağzında Geveleyip|net söylememek, anlaşılmaz, mırıldanmak, yutkunmak, belirsiz, kem küm
+Bir Taşla İki Kuş|iki fayda, tek hamle, verimli, avlamak, atasözü, çifte
+Yüz Yüze Gelmek|karşılaşmak, buluşmak, bakışmak, görüşmek, kapıda, yakın
+Baş Başa Kalmak|iki kişi, yalnız, sohbet, yalnızlık, özel, sessizlik
+Ağzını Bıçak Açmamak|susmak, konuşmamak, sessiz, ketum, söylememek, sabır
+Gözünü Kırpmadan|cesur, korkmadan, şaşırmadan, inatla, bakmak, yüzü değişmeden
+Üstüne Alınmak|kendine yorumlamak, gücenmek, sanmak, söz, kırılmak, sezmek
+Yıldızı Parlamak|başarılı olmak, şöhret, yükselmek, ünlü, şans, gökyüzü
+Sabrın Sonu Selamettir|atasözü, bekleyiş, dayanmak, iyi son, umut, sakin
+Damlaya Damlaya Göl Olur|atasözü, birikim, biriktirmek, küçük, tasarruf, zamanla
+Ağaç Yaşken Eğilir|atasözü, çocuk, terbiye, eğitim, genç, öğreti
+Komşu Komşunun Külüne Muhtaç|atasözü, yardımlaşma, mahalle, kül, ihtiyaç, dayanışma
+Gülü Seven Dikenine Katlanır|atasözü, zorluk, sevgi, çiçek, sabır, iyilik
+Üzüm Üzüme Baka Baka Kararır|atasözü, taklit, arkadaşlık, etki, bağ, benzemek
+Bir Elin Nesi Var İki Elin Sesi Var|atasözü, ortaklık, birlikte, el, yardım, güç
+Dost Acı Söyler|atasözü, gerçek, nasihat, arkadaş, doğruluk, uyarı
+Yalancının Mumu Yatsıya Kadar Yanar|atasözü, doğru söylemek, ortaya çıkmak, kısa ömürlü, ışık, dürüstlük
+Ne Ekersen Onu Biçersin|atasözü, sonuç, davranış, çiftçi, mahsul, tarla
+Sütten Ağzı Yanan Yoğurdu Üfleyerek Yer|atasözü, temkinli, deneyim, korku, sıcak, üflemek
+Damdan Düşer Gibi|aniden, habersiz, birden, şok, söylemek, beklenmedik
+Yağmurdan Kaçarken Doluya Tutulmak|atasözü, kötüden kötüye, kaçınmak, felaket, şanssız, bela
+Dereyi Görmeden Paçaları Sıvamak|erken davranmak, hazırlık, acele, atasözü, ıslanmak, kıyafet
+Her Koyun Kendi Bacağından Asılır|atasözü, sorumluluk, asmak, hesap, ceza, birey
+Kervan Yolda Düzülür|atasözü, başla, sonra çözülür, ihtiyaç, deve, plan
+Mum Dibine Işık Vermez|atasözü, yakın, bilmemek, aydınlık, tanımak, çevre
+Üzüm Yemek|atasözü, bağ, tatlı, salkım, yaz, bağbozumu
+Ayakkabı Boyamak|fırça, cila, parlak, sokak, usta, kutu
+Diş Teli Taktırmak|çocuk, doktor, tel, düzgün, ağız, ortodonti
+Kaş Aldırmak|kuaför, cımbız, yüz, ince, kadın, makyaj
+Kirpik Boyamak|maskara, göz, makyaj, kadın, siyah, fırça
+Elini Yüzünü Yıkamak|sabah, su, sabun, banyo, temizlenmek, havlu
+Yastık Kavgası|çocuk, tüy, gece, yatak, oyun, güldürü
+Çıra|ateş, odun, yakmak, ince, reçine, kibrit
+Odun Kırmak|balta, kütük, sobayı, kış, kesmek, ağaç
+Kuyudan Su Çekmek|kova, halat, köy, derin, çıkmak, çıkrık
+Sebil|su, ikram, Osmanlı, sokak, hayır, çeşme
+Çınar Altında Çay İçmek|gölge, köy, dinlenmek, sohbet, serin, kahvehane
+Berber Dükkanı|saç, koltuk, ayna, tıraş, makas, erkek
+Kapıcı Dairesi|apartman, bina, zemin kat, kömür, çöp, odası
+Site Güvenliği|kapı, bariyer, bekçi, ziyaretçi, koruma, kamera
+Asansör Müziği|bekleme, bina, sessizlik, ürkütücü, kat, yavaş
+Park Yeri Kavgası|araba, yer, komşu, tartışma, sokak, otopark
+Komşu Gürültüsü|duvar, tadilat, matkap, şikayet, ses, apartman
+Üst Kat Komşusu|tavan, ayak sesi, gürültü, oturmak, bina, yukarıda
+Alt Kat Komşusu|zemin, su damlamak, aşağıdaki, bina, ses, yan daire
+Kapı Komşusu|aynı kat, zil, çay, apartman, yan, yakın
+Doğum Günü Şarkısı|iyi ki doğdun, söylemek, mum, pasta, kutlamak, alkış
+Pasta Kesmek|bıçak, doğum günü, dilim, kutlama, mum, çatal
+Konfeti Patlatmak|kutlama, parti, renkli, kağıt, yılbaşı, saçılmak
+Sümbül Dikmek|bahar, soğan, çiçek, saksı, bahçe, koku
+Yılbaşı Çekilişi|hediye, çekmek, isim, ağaç, kutlamak, gizli
+Hediye Paketi Yapmak|kağıt, kurdele, kutu, sarmak, bant, süslemek
+Davetiye Hazırlamak|düğün, kart, isim, adres, göndermek, kağıt
+Çeyiz Sandığı|gelin, ahşap, kumaş, hazırlık, evlilik, kutu
+Nikah Şekeri|düğün, ikram, küçük, tatlı, hediye, davetli
+Yüzük Takmak|nişan, parmak, nikah, evlilik, söz, alyans
+Gelin Çiçeği|düğün, buket, atmak, kadın, beyaz, gül
+Damat Traşı|düğün, gün, berber, tıraş, sakal, hazırlık
+Davul Zurna|düğün, halay, ses, köy, ritim, eğlence
+Düğün Konvoyu|araba, korna, gelin, yol, kutlama, dolaşmak
+Kız Kaçırmak|evlilik, gelin, sevgili, gizlice, aile, kaçmak
+Beşik Kertmesi|erken söz, bebek, evlilik, geleneksel, aile, nişan
+Mehir|evlilik, gelin, para, İslam, söz, nikâh
+Başlık Parası|gelin, aile, gelenek, evlilik, ödemek, köy
+Sünnet Düğünü|çocuk, erkek, kıyafet, tören, davul, parti
+Hıdırellez Ateşi|bahar, atlamak, dilek, kutlama, gece, yakmak
+Mevlit Okutmak|dua, ölü, dini, ev, kandil, helva
+Lokma Dökmek|şerbet, ölü, hayır, sokak, ikram, tatlı
+Helva Kavurmak|irmik, un, tereyağı, ölü, tatlı, kaşık
+Kurban Kesmek|bayram, koyun, bıçak, et, dağıtmak, Müslüman
+Harçlık Almak|çocuk, para, aile, bayram, bozuk, cep
+Bayram Elbisesi|yeni, çocuk, giymek, kutlama, kıyafet, harçlık
+El Öpmek|bayram, büyük, saygı, alın, eğilmek, aile
+Bayram Sabahı|namaz, cami, kutlama, şeker, kahvaltı, erken
+Bayramlaşma|ziyaret, el öpmek, kutlama, aile, akraba, şeker
+Telefon Kulübesi|jeton, eski, ankesörlü, sokak, cam, kart
+Jeton|ankesörlü, telefon, eski, para, metal, oyun
+Walkman|kaset, müzik, kulaklık, eski, taşınabilir, 90lar
+Plak|siyah, gramofon, müzik, iğne, eski, dönmek
+Gramofon|plak, iğne, müzik, eski, boru, döndürmek
+Daktilo|yazı, tuş, kağıt, eski, ses, klavye
+Fotoğraf Filmi|makara, kamera, banyo, 36 kare, eski, siyah beyaz
+Polaroid|anında, fotoğraf, çıktı, kare, eski, kamera
+Süper 8|film, eski, kamera, ev videosu, makara, nostalji
+VHS|kaset, video, eski, film, oynatıcı, kiralık
+CD Çalar|disk, müzik, eski, araba, lazer, albüm
+Atari Salonu|oyun, jeton, eski, çocuk, makine, mahalle
+Langırt Masası|top, çubuk, çevirmek, takım, kahvehane, gol
+Langırt Topu|beyaz, küçük, plastik, masa, çubuk, kale
+Piyango Bileti|şans, ikramiye, çekiliş, kağıt, numara, kazıma
+Bingo|tombala, numara, kart, oyun, çekiliş, topu
+Tombala|numara, kart, ev, oyun, çinko, kutu
+Çinko|tombala, satır, oyun, kart, numara, kazanmak
+Hafıza Oyunu|kart, eşleştirmek, çocuk, hatırlamak, masa, dikkat
+Yapboz Yapmak|parça, resim, masa, kutu, tamamlamak, sabır
+Sudoku|rakam, kare, bulmaca, mantık, 9, gazete
+Çapraz Bulmaca|harf, kare, gazete, kelime, ipucu, doldurmak
+Zeka Küpü|Rubik, renk, çevirmek, kare, bulmaca, çözmek
+Rubik|küp, renk, çevirmek, bulmaca, kare, mucit
+Mangala|taş, çukur, oyun, ahşap, Afrika, strateji
+Mühür Oyunu|renk, taş, strateji, çocuk, masa, eğlence
+Dama|taş, kare, tahta, hamle, siyah beyaz, yemek
+Go Oyunu|Asya, taş, tahta, strateji, Çin, siyah beyaz
+Monet|ressam, Fransız, İzlenimcilik, nilüfer, tablo, bahçe
+Renoir|ressam, Fransız, İzlenimcilik, tablo, dans, ışık
+Cezanne|ressam, Fransız, elma, tablo, doğa, modern
+Gauguin|ressam, Fransız, Tahiti, tablo, renk, ada
+Dali|ressam, İspanyol, bıyık, eriyen saat, sürrealizm, tablo
+Rafael|ressam, İtalyan, Rönesans, Atina Okulu, tablo, Madonna
+Botticelli|ressam, İtalyan, Venüs'ün Doğuşu, Rönesans, Floransa, tablo
+Caravaggio|ressam, İtalyan, ışık gölge, barok, tablo, dramatik
+Edvard Munch|ressam, Norveçli, Çığlık, tablo, korku, ifade
+Klimt|ressam, Avusturyalı, altın, Öpücük, tablo, Viyana
+Andy Warhol|sanatçı, Amerikan, Marilyn, pop art, konserve, renkli
+Banksy|sokak sanatı, İngiliz, duvar, gizemli, grafiti, politik
+Kandinsky|ressam, Rus, soyut, renk, sanat, tablo
+Matisse|ressam, Fransız, renk, kesme, sanat, Fauvizm
+Miro|ressam, İspanyol, soyut, renk, sürrealizm, Katalan
+Magritte|ressam, Belçikalı, elma, melon şapka, sürrealizm, pipo
+Escher|grafik, Hollandalı, merdiven, sonsuz, illüzyon, matematik
+Bach|besteci, Alman, org, barok, klasik, fügü
+Chopin|besteci, Polonyalı, piyano, romantik, nocturne, Varşova
+Vivaldi|besteci, İtalyan, Dört Mevsim, keman, barok, Venedik

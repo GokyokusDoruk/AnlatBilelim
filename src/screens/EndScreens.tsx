@@ -91,7 +91,7 @@ function UpcomingStrip({ position }: { position: number }) {
           const kind = kindOf(n);
           return (
             <div key={n} className={`upcoming__item upcoming__item--${role}`}>
-              <span className="upcoming__tag">{role === 'back' ? 'Geride' : role === 'now' ? 'Şu an' : role === 'next' ? 'Sıradaki' : 'Sonraki'}</span>
+              <span className="upcoming__tag">{role === 'back' ? 'Önceki' : role === 'now' ? 'Bulunduğun' : role === 'next' ? 'Sıradaki' : 'Sonraki'}</span>
               <span className="upcoming__num">{kind === 'finish' ? '★' : n}</span>
               {kind === 'finish' ? <span className="mode-tag">Bitiş</span> : <ModeTag kind={kind} />}
             </div>

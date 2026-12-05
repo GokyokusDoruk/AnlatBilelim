@@ -242,6 +242,22 @@
   color: var(--danger);
   animation: timer-pulse 1s steps(2, start) infinite;
 }
+button.timer {
+  font: inherit;
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 800;
+  color: inherit;
+  cursor: pointer;
+}
+.timer--button {
+  cursor: pointer;
+}
+.timer--paused {
+  border-color: var(--accent);
+  color: var(--accent);
+  animation: none;
+}
 @keyframes timer-pulse {
   50% {
     transform: scale(1.06);

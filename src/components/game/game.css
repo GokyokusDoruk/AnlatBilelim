@@ -330,6 +330,15 @@
   color: var(--danger);
   animation: timer-pulse 1s steps(2, start) infinite;
 }
+.big-timer--paused {
+  color: var(--accent);
+}
+.big-timer__pause {
+  display: block;
+  margin-top: 8px;
+  font-size: 18px;
+  letter-spacing: 0;
+}
 .big-stats {
   display: flex;
   justify-content: center;

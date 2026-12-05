@@ -303,19 +303,45 @@ describe('üçlü kart modları (çizme, 15 kelime)', () => {
     expect(room.round!.passesUsed).toBe(3);
   });
 
-  it('15 kelime: sayaç 0 olunca süre bitmeden tur biter', () => {
+  it('15 kelime: sayaç 0 olunca tur bitmez, kelime bilinebilir; Turu Bitir ile biter', () => {
     const ctx = makeCtx();
     const room = roomAtPosition(17, ctx);
     const r = room.round!;
     e.startRound(room, r.observerId, ctx);
     expect(room.round!.cluesLeft).toBe(15);
     e.markCorrect(room, r.observerId, 0, ctx);
-    for (let i = 0; i < 14; i++) e.useClue(room, r.observerId, ctx);
+    for (let i = 0; i < 15; i++) expect(e.useClue(room, r.observerId, ctx).ok).toBe(true);
     expect(room.phase).toBe('round');
-    expect(room.round!.cluesLeft).toBe(1);
-    e.useClue(room, r.observerId, ctx);
+    expect(room.round!.cluesLeft).toBe(0);
+    expect(e.useClue(room, r.observerId, ctx).ok).toBe(false); // eksiye düşmez
+    expect(e.markCorrect(room, r.observerId, 1, ctx).ok).toBe(true); // 0'da da kelime bilinir
+    expect(room.round!.correct).toBe(2);
+    expect(e.finishRound(room, r.narratorId, ctx).ok).toBe(false); // yalnızca Gözlemci
+    expect(e.finishRound(room, r.observerId, ctx).ok).toBe(true);
     expect(room.phase).toBe('round_summary');
-    expect(room.lastSummary).toMatchObject({ endedByClueLimit: true, correct: 1, stepsAdvanced: 1 });
+    expect(room.lastSummary).toMatchObject({ endedByClueLimit: true, correct: 2, stepsAdvanced: 2 });
+  });
+
+  it('15 kelime: kalan kelime 0 değilken Turu Bitir reddedilir', () => {
+    const ctx = makeCtx();
+    const room = roomAtPosition(17, ctx);
+    const r = room.round!;
+    e.startRound(room, r.observerId, ctx);
+    expect(e.finishRound(room, r.observerId, ctx).ok).toBe(false);
+  });
+
+  it('15 kelime: iade +1 verir, başlangıç sayısını aşmaz', () => {
+    const ctx = makeCtx();
+    const room = roomAtPosition(17, ctx);
+    const r = room.round!;
+    e.startRound(room, r.observerId, ctx);
+    expect(e.refundClue(room, r.observerId, ctx).ok).toBe(false); // 15/15
+    e.useClue(room, r.observerId, ctx);
+    e.useClue(room, r.observerId, ctx);
+    expect(room.round!.cluesLeft).toBe(13);
+    expect(e.refundClue(room, r.narratorId, ctx).ok).toBe(false);
+    expect(e.refundClue(room, r.observerId, ctx).ok).toBe(true);
+    expect(room.round!.cluesLeft).toBe(14);
   });
 
   it('ipucu sayacı diğer modlarda çalışmaz', () => {
@@ -686,5 +712,42 @@ describe('kaptanlık hakkı kaybı', () => {
   it('havuz boyutu değişirse eski deste durumu yok sayılır', () => {
     const d = new CardDeck(rng(3), { 'anlatma:1': { size: 5, seed: 1, cursor: 3 } });
     expect(() => d.tabuCard(1)).not.toThrow();
+  });
+
+  it('Gözlemci saate tıklayınca süre durur, tekrar tıklayınca kaldığı yerden devam eder (her modda)', () => {
+    for (const pos of [11, 17, 2]) {
+      const ctx = makeCtx(1_000_000);
+      const room = roomAtPosition(pos, ctx);
+      const r = room.round!;
+      e.startRound(room, r.observerId, ctx);
+      const total = r.durationSec * 1000;
+      // 10 sn sonra dur
+      const t1 = { ...ctx, now: ctx.now + 10_000 };
+      expect(e.togglePause(room, r.narratorId, t1).ok).toBe(false); // yalnızca Gözlemci
+      expect(e.togglePause(room, r.observerId, t1).ok).toBe(true);
+      expect(room.round!.pausedLeftMs).toBe(total - 10_000);
+      // durdurulmuşken puan yazılamaz, süre dolmaz
+      expect(e.markCorrect(room, r.observerId, 0, { ...ctx, now: ctx.now + 30_000 }).ok).toBe(false);
+      expect(e.onDeadline(room, { ...ctx, now: ctx.now + total + 5_000 })).toBe(false);
+      expect(room.phase).toBe('round');
+      // 60 sn bekledikten sonra devam: kalan süre aynı kalır
+      const t2 = { ...ctx, now: ctx.now + 70_000 };
+      expect(e.togglePause(room, r.observerId, t2).ok).toBe(true);
+      expect(room.round!.pausedLeftMs).toBeNull();
+      expect(room.round!.endsAt).toBe(t2.now + total - 10_000);
+      expect(room.phaseDeadline).toBe(room.round!.endsAt);
+    }
+  });
+
+  it('durdurma unutulursa süre sonunda kendiliğinden devam eder', () => {
+    const ctx = makeCtx(1_000_000);
+    const room = roomAtPosition(11, ctx);
+    const r = room.round!;
+    e.startRound(room, r.observerId, ctx);
+    e.togglePause(room, r.observerId, ctx);
+    const later = { ...ctx, now: room.phaseDeadline! };
+    expect(e.onDeadline(room, later)).toBe(true);
+    expect(room.phase).toBe('round');
+    expect(room.round!.pausedLeftMs).toBeNull();
   });
 });

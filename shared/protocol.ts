@@ -26,6 +26,9 @@ export type ClientMessage =
   | { t: 'round:correct'; index?: number } // Anlatma: +1 / Üçlü kart: index'teki kelimeye tik
   | { t: 'round:forbidden'; index?: number } // Anlatma: index'li = yasaklı kelimeyi işaretle/geri al; indexsiz = sonraki kart
   | { t: 'round:clueUsed' } // 15 Kelime: -1 ipucu
+  | { t: 'round:clueRefund' } // 15 Kelime: kelime iade edildi, +1
+  | { t: 'round:finish' } // 15 Kelime: kalan kelime 0 iken Gözlemci turu bitirir
+  | { t: 'round:togglePause' } // Gözlemci süreyi durdurur / devam ettirir
   | { t: 'round:pass' }
   | { t: 'round:cancel'; index?: number } // Gözlemci: sorunlu kelimeyi iptal et (Anlatma: kartı geç, üçlü: o kelimeyi yok say)
   | { t: 'summary:continue' }
@@ -116,6 +119,9 @@ const CLIENT_TYPES: ReadonlySet<string> = new Set<ClientMessageType>([
   'round:correct',
   'round:forbidden',
   'round:clueUsed',
+  'round:clueRefund',
+  'round:finish',
+  'round:togglePause',
   'round:pass',
   'round:cancel',
   'summary:continue',

@@ -32,3 +32,6 @@ export const ROULETTE_MS = 9_000;
 /** Tur özeti ekranının otomatik kapanma süresi (kurucu erken geçebilir). */
 /** Özet ekranı en az bu kadar görünür kalır; "Tamam" bundan önce kabul edilmez. */
 export const SUMMARY_MIN_MS = 8_000;
+
+/** Gözlemci süreyi durdurup unutursa tur bu kadar sonra kendiliğinden devam eder. */
+export const PAUSE_MAX_MS = 120_000;

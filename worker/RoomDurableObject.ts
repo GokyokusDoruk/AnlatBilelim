@@ -289,6 +289,15 @@ export class RoomDurableObject extends DurableObject<Env> {
       case 'round:clueUsed':
         result = engine.useClue(room, playerId, ctx);
         break;
+      case 'round:clueRefund':
+        result = engine.refundClue(room, playerId, ctx);
+        break;
+      case 'round:finish':
+        result = engine.finishRound(room, playerId, ctx);
+        break;
+      case 'round:togglePause':
+        result = engine.togglePause(room, playerId, ctx);
+        break;
       case 'round:pass':
         result = engine.pass(room, playerId, ctx);
         break;

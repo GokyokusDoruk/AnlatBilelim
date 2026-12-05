@@ -7,7 +7,7 @@
  * I/O yapar (WebSocket, depolama, alarm).
  */
 import { advance, ALL_MODES, canPass, MODE_CONFIG, nextStepFor, passCost, roundDurationSec, stepKind, hasWon } from '../../shared/board';
-import { MIN_PLAYERS_PER_TEAM, ROULETTE_MS, SUMMARY_MIN_MS } from '../../shared/constants';
+import { MIN_PLAYERS_PER_TEAM, PAUSE_MAX_MS, ROULETTE_MS, SUMMARY_MIN_MS } from '../../shared/constants';
 import type { ErrorCode } from '../../shared/protocol';
 import type { CardDeck } from '../../shared/words';
 import type { GameMode, Player, TeamId, TripleCard } from '../../shared/types';
@@ -171,6 +171,7 @@ export function beginTurn(room: RoomData, ctx: EngineCtx): void {
     observerId: observer.id,
     endsAt: null,
     durationSec: roundDurationSec(mode, narrator.name),
+    pausedLeftMs: null,
     passesUsed: 0,
     correct: 0,
     forbiddenHits: 0,
@@ -212,6 +213,7 @@ function dealCard(room: RoomData, ctx: EngineCtx): void {
 function activeRound(room: RoomData, ctx: EngineCtx): ActionResult | null {
   const r = room.round;
   if (room.phase !== 'round' || !r || r.endsAt === null) return fail('not_allowed', 'Tur şu an aktif değil.');
+  if (r.pausedLeftMs != null) return fail('not_allowed', 'Süre durduruldu.');
   if (ctx.now >= r.endsAt) {
     endRound(room, ctx, false);
     return fail('not_allowed', 'Süre doldu.');
@@ -319,17 +321,65 @@ export function cancelWord(room: RoomData, playerId: string, index: number | und
   return OK;
 }
 
-/** 15 Kelime: "Kelime Kullanıldı (-1)". Sayaç 0'a inince tur süre bitmese de sona erer. */
+/** 15 Kelime: "Kelime Kullanıldı (-1)". Sayaç 0'da durur; tur süre dolunca ya da Gözlemci "Turu Bitir" deyince biter. */
 export function useClue(room: RoomData, playerId: string, ctx: EngineCtx): ActionResult {
   const blocked = activeRound(room, ctx);
   if (blocked) return blocked;
   const r = room.round!;
   if (r.cluesLeft === null) return fail('not_allowed', 'Bu modda ipucu sayacı yok.');
   if (r.observerId !== playerId) return fail('not_allowed', 'Bunu yalnızca Gözlemci yapabilir.');
-  const cluesLeft = r.cluesLeft - 1;
-  room.round = { ...r, cluesLeft };
-  if (cluesLeft <= 0) endRound(room, ctx, true);
+  if (r.cluesLeft <= 0) return fail('not_allowed', 'Kalan kelime yok; turu bitirebilirsin.');
+  room.round = { ...r, cluesLeft: r.cluesLeft - 1 };
   return OK;
+}
+
+/** 15 Kelime: "Kelime İade Edildi (+1)"; yanlışlıkla düşülen kelime geri verilir (en fazla başlangıç sayısına kadar). */
+export function refundClue(room: RoomData, playerId: string, ctx: EngineCtx): ActionResult {
+  const blocked = activeRound(room, ctx);
+  if (blocked) return blocked;
+  const r = room.round!;
+  if (r.cluesLeft === null) return fail('not_allowed', 'Bu modda ipucu sayacı yok.');
+  if (r.observerId !== playerId) return fail('not_allowed', 'Bunu yalnızca Gözlemci yapabilir.');
+  const limit = MODE_CONFIG[r.mode].clueLimit ?? r.cluesLeft;
+  if (r.cluesLeft >= limit) return fail('not_allowed', 'Kelime sayısı zaten başlangıç değerinde.');
+  room.round = { ...r, cluesLeft: r.cluesLeft + 1 };
+  return OK;
+}
+
+/** 15 Kelime: kalan kelime 0 olunca Gözlemci "Turu Bitir" ile turu kapatır. */
+export function finishRound(room: RoomData, playerId: string, ctx: EngineCtx): ActionResult {
+  const blocked = activeRound(room, ctx);
+  if (blocked) return blocked;
+  const r = room.round!;
+  if (r.cluesLeft === null) return fail('not_allowed', 'Bu modda tur kendiliğinden süre dolunca biter.');
+  if (r.observerId !== playerId) return fail('not_allowed', 'Bunu yalnızca Gözlemci yapabilir.');
+  if (r.cluesLeft > 0) return fail('not_allowed', 'Turu bitirmek için kalan kelime 0 olmalı.');
+  endRound(room, ctx, true);
+  return OK;
+}
+
+/** Gözlemci saate tıklar: süreyi durdurur, tekrar tıklayınca kaldığı yerden devam ettirir. */
+export function togglePause(room: RoomData, playerId: string, ctx: EngineCtx): ActionResult {
+  const r = room.round;
+  if (room.phase !== 'round' || !r || r.endsAt === null) return fail('not_allowed', 'Tur şu an aktif değil.');
+  if (r.observerId !== playerId) return fail('not_allowed', 'Süreyi yalnızca Gözlemci durdurabilir.');
+  if (r.pausedLeftMs != null) {
+    resume(room, r, ctx);
+    return OK;
+  }
+  if (ctx.now >= r.endsAt) {
+    endRound(room, ctx, false);
+    return fail('not_allowed', 'Süre doldu.');
+  }
+  room.round = { ...r, pausedLeftMs: r.endsAt - ctx.now };
+  room.phaseDeadline = ctx.now + PAUSE_MAX_MS; // unutulursa kendiliğinden devam eder
+  return OK;
+}
+
+function resume(room: RoomData, r: NonNullable<RoomData['round']>, ctx: EngineCtx): void {
+  const endsAt = ctx.now + (r.pausedLeftMs ?? 0);
+  room.round = { ...r, endsAt, pausedLeftMs: null };
+  room.phaseDeadline = endsAt;
 }
 
 /**
@@ -430,6 +480,10 @@ export function onDeadline(room: RoomData, ctx: EngineCtx): boolean {
       room.phaseDeadline = null;
       return true;
     case 'round':
+      if (room.round?.pausedLeftMs != null) {
+        resume(room, room.round, ctx); // durdurma süresi doldu: sayaç devam eder
+        return true;
+      }
       endRound(room, ctx, false);
       return true;
     default:

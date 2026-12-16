@@ -1,525 +1,156 @@
+# Seviye 1: basit, hemen canlandırılabilir günlük eylemler
 Koşmak
 Zıplamak
-Yüzmek
 Dans Etmek
-Uyumak
-Yemek Yemek
 Su İçmek
+Öksürmek
+El Sallamak
+Bisiklete Binmek
+İp Atlamak
+Gitar Çalmak
+Saç Taramak
+Diş Fırçalamak
+Yüz Yıkamak
+Korkmak
+Çivi Çakmak
+Top Fırlatmak
+Kaçmak
+Yüzmek
+Horlamak
+Uyumak
+Esnemek
+Hapşırmak
+Hıçkırmak
+Kahkaha Atmak
 Ağlamak
 Gülmek
-Öksürmek
-Hapşırmak
-Esnemek
-El Sallamak
-Alkışlamak
+Gerinmek
+Selam Vermek
+Öpmek
 Sarılmak
-Kavga Etmek
+Alkışlamak
+Kapıyı Çalmak
+Telefonla Konuşmak
+Yemek Yemek
+Çorba İçmek
+Çay İçmek
+Kahve İçmek
+Sakız Çiğnemek
+Dondurma Yemek
+Karpuz Yemek
+Elma Isırmak
+Limon Sıkmak
+Portakal Soymak
+Yumurta Kırmak
+Hamur Açmak
+Bulaşık Yıkamak
+Yer Silmek
+Cam Silmek
+Çamaşır Asmak
+Çamaşır Katlamak
+Ütü Yapmak
+Halı Silkelemek
+Ev Süpürmek
+Tıraş Olmak
+Ruj Sürmek
+Parfüm Sıkmak
+Saç Kurutmak
+Duş Almak
+Aynaya Bakmak
+Fotoğraf Çekmek
+Selfie Çekmek
+Resim Yapmak
+Yazı Yazmak
+Kitap Okumak
+Gazete Okumak
+Mesaj Yazmak
+Yürümek
+Sürünmek
+Emeklemek
+Tırmanmak
+Merdiven Çıkmak
+Kayak Yapmak
+Paten Kaymak
+Kartopu Atmak
+Kardan Adam Yapmak
+Balık Tutmak
+Kürek Çekmek
+Güreşmek
 Boks Yapmak
 Futbol Oynamak
-Bisiklete Binmek
-Kürek Çekmek
-Tırmanmak
-İp Atlamak
-Olta Atmak
-Halter Kaldırmak
-Gitar Çalmak
-Davul Çalmak
-Diş Fırçalamak
-Saç Taramak
-Çamaşır Asmak
-Ütü Yapmak
-Yer Silmek
-Telefonla Konuşmak
-Soğuktan Titremek
-Korkmak
-Yorulmak
-Ağaç Kesmek
-Çivi Çakmak
-Kazı Yapmak
+Basketbol Oynamak
+Voleybol Oynamak
+Tenis Oynamak
+Golf Oynamak
 Ok Atmak
-Top Fırlatmak
-Fotoğraf Çekmek
-Halay Çekmek
-Kaçmak
-Maraton Koşmak
-Yetişmeye Çalışmak
-Sekmek
-Trampolinde Zıplamak
-Havaya Sıçramak
-Kulaç Atmak
-Denize Girmek
-Havuzda Yüzmek
-Vals Yapmak
-Disko Yapmak
-Oynamak
-Horlamak
-Şekerleme Yapmak
-Rüya Görmek
-Kahvaltı Etmek
-Çorba İçmek
-Dondurma Yemek
-Çay İçmek
-Çeşmeden Su İçmek
-Şişeden İçmek
-Hıçkırmak
-Gözyaşı Dökmek
-Ağıt Yakmak
-Kahkaha Atmak
-Kıkırdamak
-Gülümsemek
-Boğaz Temizlemek
-Grip Olmak
-Nefes Almak
-Burnunu Silmek
-Burun Çekmek
-Nezle Olmak
-Gerinmek
-Uykulu Olmak
-Sıkılmak
-Selam Vermek
-Vedalaşmak
-Taksi Çevirmek
-Tezahürat Yapmak
-Bravo Demek
-Ellerini Çırpmak
-Öpmek
-Kucaklamak
-Hoş Geldin Demek
-Tokat Atmak
-Yumruk Sallamak
-Tartışmak
-Ring Köşesinde Beklemek
-Yumruk Atmak
-Kum Torbasına Vurmak
-Penaltı Atmak
-Gol Atmak
-Kaleci Olmak
-Pedal Çevirmek
-Motosiklet Sürmek
-Araba Sürmek
-Kano Kullanmak
-Sandal Sürmek
-Gondol Sürmek
-Merdiven Çıkmak
-Dağa Tırmanmak
-Ağaca Çıkmak
-Çemberi Çevirmek
-Hulahop Yapmak
-Seksek Oynamak
-Balık Tutmak
-Ağ Atmak
-Oltayı Çekmek
-Ağırlık Çalışmak
-Yük Taşımak
-Sandık Kaldırmak
+Piyano Çalmak
+Davul Çalmak
 Keman Çalmak
-Bağlama Çalmak
-Zil Çalmak
-Tef Çalmak
-Ağız Çalkalamak
-Diş Ağrısı Çekmek
-Saç Kurutmak
-Berbere Gitmek
-Çamaşır Yıkamak
-Çamaşır Katlamak
-Gömlek Ütülemek
-Ütüyü Ayarlamak
-Süpürge Yapmak
-Cam Silmek
-Telefon Etmek
-Mesaj Yazmak
-Kar Yağınca Üşümek
-Dişleri Birbirine Vurmak
+Flüt Çalmak
+Şarkı Söylemek
+Islık Çalmak
+Fısıldamak
+Bağırmak
+Dil Çıkarmak
+Göz Kırpmak
+Kaş Çatmak
+Omuz Silkmek
+Baş Sallamak
+Parmak Şıklatmak
+Tokalaşmak
+Titremek
+Terlemek
+Üşümek
+Utanmak
 Şaşırmak
-Çığlık Atmak
-Nefes Nefese Kalmak
-Bitkin Düşmek
-Odun Yarmak
-Balta Sallamak
-Çekiç Sallamak
-Duvara Tablo Asmak
-Çukur Kazmak
-Kürek Sallamak
-Yay Germek
-Nişan Almak
-Beyzbol Oynamak
-Bowling Oynamak
-Selfie Çekmek
-Poz Vermek
-Düğünde Oynamak
-Zeybek Oynamak
-Hızla Yürümek
-Yüksek Atlamak
-Sırtüstü Yüzmek
-Hip Hop Yapmak
-Yatakta Dönmek
-Elma Yemek
-Süt İçmek
-Burnunu Çekmek
-Bayılana Kadar Gülmek
-Öksürük Şurubu İçmek
-Mendille Silmek
-Kollarını Açmak
-Bay Bay Demek
-Çifte Alkış
-Annesine Sarılmak
-Güreş Tutmak
-Ringe Çıkmak
-Top Sektirmek
-Tek Tekerlek Sürmek
-Kayıkla Gitmek
-Kayalara Tırmanmak
-Hızlı İp Atlamak
-Kıyıda Beklemek
-Dambıl Çalışmak
-Elektro Gitar Çalmak
-Diş İpi Kullanmak
-Ipa Çamaşır Sermek
-Elbise Ütülemek
-Telefona Bakmak
-Ellerini Üflemek
-Geri Kaçmak
-Soluklanmak
-Kütük Kesmek
-Tabloyu Asmak
-Kum Kazmak
-Yay Çekmek
-Pas Atmak
-Kamerayla Çekmek
-Düğün Dansı Yapmak
-Atletizm Yapmak
-Sıçramak
-Kurbağalama Yüzmek
-Twist Yapmak
-Gözünü Kapatmak
-Sandviç Yemek
-Limonata İçmek
-Gözlerini Silmek
-Sırıtmak
-Boğazını Tutmak
-Aksırmak
-Uykusunu Açmak
-Selamlamak
-Alkışlayarak Gülmek
-Dostuna Sarılmak
-Kapışmak
-Kolları Havaya Kaldırmak
-Taç Atmak
-Bisikletle Gezmek
-Yarışta Kürek Çekmek
-Duvara Çıkmak
-Çift Atlamak
-Balık Yakalamak
-Maratona Girmek
-Otobüse Yetişmek
-Sprint Atmak
-Trambolinde Sıçramak
-Çatıdan Atlamak
-Kanguru Gibi Hoplamak
-Havuzda Kulaç Atmak
-Denizde Çırpınmak
-Dalış Yapmak
-Salsa Yapmak
-Koltukta Uyuklamak
-Kebap Yemek
-Karpuz Yemek
-Makarna Yemek
-Şişeden Su İçmek
-Çeşmeden İçmek
-Duygulanıp Ağlamak
-Hıçkıra Hıçkıra Ağlamak
-Alçak Sesle Gülmek
-Uykulu Uykulu Bakmak
-Uzaktan Selam Vermek
-Taksiyi Çağırmak
-Ayakta Alkışlamak
-Anneye Sarılmak
-Sıkı Sıkı Sarılmak
-Torbaya Vurmak
-Gol Sevinci Yaşamak
-Dağ Bisikleti Sürmek
-Sandalda Gezmek
-Kaya Tırmanışı Yapmak
-Direğe Tırmanmak
-Çocukken İp Atlamak
-Çift İp Atlamak
-Göl Kenarında Beklemek
-Spor Salonunda Terlemek
-Akustik Çalmak
-Dişlerini Temizlemek
-Macun Sıkmak
-Sakal Taramak
-Aynada Saç Düzeltmek
-İpe Mandal Takmak
-Telefon Görüşmesi Yapmak
-Arkadaşı Aramak
-Kışın Üşümek
-Dişleri Takırdamak
-Dehşete Kapılmak
-Yerinden Sıçramak
-Baltayla Vurmak
-Tablo Asmak İçin Çivi Çakmak
-Kürekle Toprak Atmak
-Hazine Aramak
-Hedef Vurmak
-Basketbol Atmak
-Manzara Çekmek
-Düğünde Halay Başı Olmak
-Mendil Sallamak
-Çok Koşmak
-Halat Atlamak
-Yatağa Uzanmak
-Bisiklet Sürmek
-Yıkanmış Çamaşırları Asmak
-Dişlerini Fırçalamak
-Koşu Bandında Koşmak
-Tavşan Gibi Zıplamak
-Çocuklarla Dans Etmek
-Gece Uyumak
-Sabah Kahvaltı Etmek
-Bardakla Su Içmek
-Ağlayan Bebek Olmak
-Yüksek Sesle Kahkaha Atmak
-Öksürük Tutmak
-Yüksek Sesle Esnemek
-Tezahürat Alkışı Yapmak
-Birbirine Vurmak
-Stadyumda Top Oynamak
-Bisikletle Okula Gitmek
-Gölde Kürek Çekmek
-Kayalıklara Tırmanmak
-Ip Atlama Yarışı
-Dambılla Çalışmak
-Gitar Telini Çekmek
-Bateriye Vurmak
-Dişleri Fırçalamak
-Saçı Taramak
-Çamaşırları Asmak
-Gömleği Ütülemek
-Yeri Silmek
-Telefonda Konuşmak
-Kışın Titremek
-Korkudan Donmak
-Koşup Yorulmak
-Baltayla Odun Kesmek
-Duvara Çivi Çakmak
-Toprağı Kazmak
-Yayı Germek
-Topu Fırlatmak
-Pistte Koşmak
-Kurbağa Atlayışı
-Kelebek Stili Yüzmek
-Break Dans Yapmak
-Kitap Okurken Uyuyakalmak
-Elmayı Isırmak
-Meyve Suyu İçmek
-Uçağı Uğurlamak
-Madalya Töreninde Alkışlamak
-Boks Eldiveni Giymek
-Kornerden Kafa Vurmak
-Tandem Bisiklet Sürmek
-Çift Kürekle Gitmek
-Halatla Tırmanmak
-Kıyıdan Olta Atmak
-Ağırlık Kaldırmak
-Şarkı Eşliğinde Gitar Çalmak
-Bayramda Davul Çalmak
-Gece Diş Fırçalamak
-Aynanın Karşısında Saç Yapmak
-Ipe Çorap Asmak
-Kıyafetleri Ütülemek
-Süpürüp Silmek
-Dostunu Telefonla Aramak
-Üşüyüp Ellerini Ovmak
-Karanlıktan Korkmak
-Yorgunluktan Çökmek
-Ağacı Devirmek
-# --- yeni eklenenler ---
-Yarışa Girmek
-Koşu Bandı
-Yağmurda Koşmak
-Çocukla Kovalamaca
-Sabah Sporu
-Kangurular
-Çekirge
-Tavşan Gibi Sıçramak
-Su Birikintisine Atlamak
-Dalgaya Atlamak
-Engel Aşmak
-Uzun Atlama
-Yüksek Atlama
-Sevinçten Havaya Zıplamak
-Kurbağa
-Deniz Kenarında Kulaç Atmak
-Havuza Atlamak
-Denizkızı
-Su Altında Nefes Tutmak
-Halk Oyunu Oynamak
-Dans Yarışması
-Bale Yapmak
-Göbek Atmak
-Kestirmek
-Uykuya Dalmak
-Uyurgezerlik
-Derin Uyku
-Gece Uykusu
-Uyku Tulumu
-Beşikte Bebek
-Yastığa Sarılmak
-Ekmek Yemek
-Spagetti Yemek
-Hamburger Yemek
-Pizza Dilimi
-Mısır Yemek
-Çikolata Yemek
-Çiğnemek
-Kahvaltı Hazırlamak
-Acıkmak
-Tabağı Silip Süpürmek
-Bardaktan Su İçmek
-Kahve İçmek
-Susuzluktan Kavrulmak
-Bir Dikişte İçmek
-Pipetle İçmek
-Bebek Gibi Ağlamak
-Hıçkırarak Ağlamak
-Üzülmek
-Film İzleyip Ağlamak
-Gözyaşlarını Silmek
-Mendille Gözünü Silmek
-Gülmekten Kırılmak
-Şakaya Gülmek
+Kızmak
 Sevinmek
-Komik Bir Şeye Gülmek
-Gülmekten Gözyaşı Dökmek
-Öksürük Krizi
-Boğazını Temizlemek
-Hasta Olmak
-Sigaradan Öksürmek
-Boğazı Gıcıklanmak
-Hapşırık Tuttu
-Tozdan Hapşırmak
-Ders Sırasında Esnemek
-Uzaktan El Sallamak
-Karşılamak
-Gemideki Yolcuya El Sallamak
-Merdivenden Fırlamak
-Koşarak Gelmek
-Hızla Uzaklaşmak
-Yetişmek İçin Koşmak
-Servisi Kaçırmamak
-Nefes Nefese Koşmak
-Yokuş Aşağı Koşmak
-Topun Peşinden Koşmak
-Çocuğunu Aramak
-Yağmurdan Kaçmak
-Işık Yeşile Dönünce Geçmek
-Sevinçle Zıplamak
-Yerinde Zıplamak
-Basamakları Atlamak
-Dereyi Atlamak
-Taş Üstünde Zıplamak
-Çiftlikte Zıplamak
-Lastikle Zıplamak
-Parkta Koşturmak
-Sahilde Yüzmek
-Gölde Yüzmek
-Kollarıyla Kulaç Atmak
-Su Kayağı
-Suya Dalmak
-Dalış Tahtasına Çıkmak
-Yüzme Havuzunda Çalışmak
-Müzikle Dans Etmek
-Salon Dansı
-Çocuklarla Dans
-Arkadaşlarla Oynamak
-Sahnede Dans Etmek
-Dans Pistinde Eğlenmek
-Gözlerini Kapatıp Uyumak
-Koltukta Uyumak
-Yolda Uyumak
-Trende Uyuklamak
-Derin Bir Uykuya Dalmak
-Uykuda Konuşmak
-Kahvaltıda Peynir Yemek
-Çorbayı Kaşıklamak
-Eliyle Yemek
-Lokma Atmak
-Yemeğe Davet Etmek
-Sofrada Yemek
-Ağız Dolusu Yemek
-Çatalla Yemek Yemek
-Soda İçmek
-Süt İçmeye Zorlanmak
-Termostan Çay İçmek
-Su Doldurmak
-Soğuk Su İçmek
-Matarayla Su İçmek
-Çayını Karıştırmak
-Kederlenmek
-Gözleri Dolmak
-Içini Çekmek
-Hüngür Hüngür Ağlamak
-# --- Türkiye özel isimleri (son 20 yıl) ---
-Tarkan
-Cem Yılmaz
-Recep İvedik
-Polat Alemdar
-Kurtlar Vadisi
-Muhteşem Yüzyıl
-Survivor
-Galatasaray
-Fenerbahçe
-Beşiktaş
-Trabzonspor
-Hakan Şükür
-Fatih Terim
-Naim Süleymanoğlu
-Hababam Sınıfı
-Eşkıya
-Orhan Pamuk
-Acun Ilıcalı
-Masterchef
-Diriliş Ertuğrul
-Kuruluş Osman
-Kıvanç Tatlıtuğ
-Hadise
-Ajda Pekkan
-Cumhurbaşkanı Erdoğan
-Togg
-İstanbul Havalimanı
-Marmaray
-Pandemi
-Kovid
-Maske Takmak
-# --- Türkiye özel isimleri 2 ---
-Kemal Sunal
-Şener Şen
-Hülya Avşar
-Demet Akalın
-Serenay Sarıkaya
-Çağatay Ulusoy
-Meryem Uzerli
-Halit Ergenç
-Ahmet Kural
-Cem Gelinoğlu
-Vodafone Park
-Şükrü Saracoğlu
-Atatürk Olimpiyat Stadyumu
-İstanbul Mucizesi
-Süper Lig
-Anadolu Efes
-Şampiyonlar Ligi
-Aziz Yıldırım
-Ali Koç
-Dursun Özbek
-Kadıköy
-Çarşı Grubu
-Şeker Bayramı
-Hıdırellez
-Çaykur
-Arçelik
-Turkcell
-Türk Hava Yolları
-Bim
-A101
+Üzülmek
+Sıkılmak
+Düşünmek
+Koklamak
+Dinlemek
+Dokunmak
+Çiçek Sulamak
+Ağaç Dikmek
+Tohum Ekmek
+Odun Kırmak
+Çekiç Sallamak
+Duvar Boyamak
+Kapı Açmak
+Pencere Açmak
+Işığı Yakmak
+Alarm Kurmak
+Yatağı Toplamak
+Valiz Hazırlamak
+Araba Sürmek
+Otobüse Binmek
+Taksi Çağırmak
+Uçak Kullanmak
+Gemi Dümeni Tutmak
+Halat Çekmek
+Kazma Sallamak
+Kürekle Kazmak
+Yük Taşımak
+Kutu Kaldırmak
+Ağırlık Kaldırmak
+Mum Üflemek
+Hediye Açmak
+Çanta Taşımak
+Şemsiye Açmak
+Saat Bakmak
+Kapıyı Kilitlemek
+Merdivenden İnmek
+Havuza Atlamak
+Sırtını Kaşımak
+Burnunu Silmek
+Tırnak Kesmek
+Boğaz Temizlemek
+Su Dökmek
+Çay Koymak
+Sofra Kurmak
+Soğan Doğramak
+Tavuk Kızartmak
+Pasta Kesmek
+Kek Pişirmek
+Ekmek Kesmek

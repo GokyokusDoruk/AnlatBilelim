@@ -1220,3 +1220,35 @@ Ağ|balık, tutmak, voleybol, örmek, tel, gerilmek
 Olta|balık, tutmak, kamış, yem, ip, göl
 Dümen|gemi, yönlendirmek, kaptan, tekne, çevirmek, deniz
 Çapa|gemi, demir, sabitlemek, tekne, liman, zincir
+
+# --- yeni: ikileme ve deyim ---
+Fırın Fırın|dolaşmak, ekmek, aramak, kapı kapı, sıcak, ekmek almak
+Çıtır Mıtır|kıtır, kızarmış, hafif, gevrek, ısırmak, ses
+Dopdolu|doldurmak, taşmak, tam, boşluk, ağzına kadar, yüklü
+Çırılçıplak|giyinik değil, soyunmuş, ıssız, ağaç, çıplak, kıyafetsiz
+Kıpkırmızı|renk, domates, kan, kızarmak, ateş, gül
+Bembeyaz|renk, kar, süt, bulut, çarşaf, temiz
+Simsiyah|renk, kömür, gece, karanlık, kara, siyah
+Masmavi|renk, deniz, gökyüzü, açık, gözler, derin
+Yemyeşil|renk, orman, çimen, yaprak, doğa, bahar
+Sapsarı|renk, limon, güneş, buğday, saç, altın
+Ak Pak|temiz, beyaz, düzgün, tertipli, ütülü, yıkanmış
+Sessiz Sedasız|ses çıkarmadan, gizlice, sakin, fısıltı, yavaşça, gürültüsüz
+Kalın Kalın|kat kat, giymek, ağır, sıcak, battaniye, bol
+Oradan Buradan|rastgele, sohbet, konuşmak, çeşitli, karışık, laf
+İyi Kötü|hem hem de, zor, bir şekilde, geçinmek, fena değil, göre
+Eksik Gedik|tamamlamak, kusur, tam değil, aksaklık, bulmak, noksan
+Yarım Yamalak|eksik, tam değil, özensiz, kısmi, bitmemiş, yetersiz
+Lüp Lüp|içmek, sesli, çorba, yutmak, yudum, kaşık
+Donup Kalmak|şaşırmak, hareket edememek, soğuk, buz, şok, kaskatı
+Kıtır Kıtır|çıtır, ısırmak, gevrek, kızarmış, ses, cips
+Fokur Fokur|kaynamak, ses, tencere, kabarcık, sıvı, sıcak
+Mis Mis|koku, güzel, çiçek, ferah, yemek, burun
+Dik Dik Bakmak|gözünü ayırmamak, sert, meydan okumak, bakış, ısrarlı, göz
+Sinek Avlamak|müşteri yok, boş, sessiz, dükkân, iş yok, vakit
+Zırıl Zırıl|ağlamak, bağırmak, çocuk, durmadan, sızlanmak, gözyaşı
+Hoplaya Zıplaya|neşeyle, oynamak, yürümek, çocuk, atlamak, sevinç
+Ata Ata|fırlatmak, tekrarlamak, kovmak, çıkarmak, savurmak, tutarak
+Gide Gele|yol, sürekli, gidip gelmek, tekrar, yolculuk, alışmak
+Kana Kana|içmek, susuzluk, doya doya, su, bardak, bol
+Doya Doya|yemek, bol, tatmin, karnı tok, keyifle, seyretmek

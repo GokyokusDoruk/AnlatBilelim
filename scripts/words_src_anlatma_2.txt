@@ -1586,3 +1586,16 @@ Kahn|kaleci, Almanya, Bayern, Oliver, Dünya Kupası, kale
 Matthaus|futbolcu, Almanya, Bayern, orta saha, Inter, Dünya Kupası
 Klinsmann|futbolcu, Almanya, forvet, Tottenham, teknik direktör, gol
 Rudiger|futbolcu, Almanya, Real Madrid, stoper, Chelsea, defans
+
+# --- yeni: ikileme ve deyim ---
+Kaşla Göz Arasında|çabuk, an, hemen, bir anda, hızla, kısa
+Kırk Yılın Başı|nadiren, seyrek, çok az, bir kere, ender, uzun zaman
+Kırk Bir Kere Maşallah|nazar, güzel, övgü, dilek, ağızdan, çocuk
+Beş Duyu|görme, duyma, koklama, tatma, dokunma, algı
+Yedi Kat Yerin Dibi|çok derin, uzak, saklanmak, bulunamaz, zemin, toprak
+Dokuz Köyden Kovulmak|dışlanmak, her yerde, istenmeyen, geri çevrilmek, köylü, rezil
+Yüz Bin Kere|çok, tekrar, sayısız, defa, durmadan, söylemek
+İkiyüzlü|iki farklı, samimiyetsiz, yalancı, sahte, maske, taviz
+Üç Kağıtçı|hileci, sokak, kumar, aldatmak, kart, düzenbaz
+Yedinci Gök|mutluluk, huzur, uçmak, cennet, çok mutlu, bulut
+Yüzde Yüz|tam, kesin, mükemmel, orantı, güvence, tamamı

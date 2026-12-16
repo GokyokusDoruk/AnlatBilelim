@@ -1534,3 +1534,68 @@ Michael Moore|yönetmen, Amerika, belgesel, Fahrenheit, silah, eleştiri
 Peter Jackson|yönetmen, Yeni Zelanda, Yüzüklerin Efendisi, Hobbit, Hollywood, Tolkien
 George Lucas|yönetmen, Amerika, Yıldız Savaşları, Hollywood, Indiana Jones, yapımcı
 Ridley Scott|yönetmen, İngiliz, Gladyatör, Alien, Hollywood, Blade Runner
+
+# --- yeni: deyim ve ikileme ---
+Ağaç Yaprağıyla Güzeldir|süs, dal, yeşil, bahar, kök, orman
+Akıllı Düşman Akılsız Dosttan Yeğdir|zeka, arkadaş, zarar, tercih, bilge, ahmak
+Aç Kurt Kuzuyu Beklemez|acıkmak, sabır, fırsat, av, orman, çobanlar
+Ahmaklıkla Savaş Olmaz|akılsız, tartışmak, boşuna, anlamamak, inat, cahil
+Ak Koyun Kara Koyun|her çeşit, sürü, bayram, farklı, sonunda, belli
+Alma Mazlumun Ahını|zulüm, kötülük, beddua, haksızlık, ezilmek, acı
+Anasını Görüp Kızını Al|evlilik, anne, kız, aile, benzerlik, seçmek
+Atın Ölümü Arpadan Olsun|ölmek, yem, güzel ölüm, istek, bolluk, hayvan
+Ayaküstü Sohbet|kısa, durarak, yol, konuşmak, hızlı, rastlamak
+Az Veren Candan Çok Veren Maldan|hediye, cömertlik, fedakârlık, sevgi, para, bahşiş
+Başa Gelen Çekilir|kader, sabır, felaket, acı, katlanmak, dert
+Bana Dokunmayan Yılan Bin Yaşasın|kayıtsız, ilgisiz, zarar, başkası, tehlike, umursamaz
+Benzi Sararmak|korkmak, hasta, solgun, yüz, renk, panik
+Beş Parmağın Beşi Bir Değil|herkes farklı, el, kişi, benzemez, fark, çeşit
+Bir Ayağı Çukurda|yaşlı, ölüm, hasta, mezar, yakın, çaresiz
+Bir Taşla İki Kuş Vurmak|iki iş, tek hamle, fayda, avlamak, kazanç, akıllıca
+Büyük Balık Küçük Balığı Yutar|güçlü, zayıf, ezmek, deniz, adaletsizlik, yutmak
+Cennet Ana Ayağı Altındadır|anne, saygı, sevgi, çocuk, değer, fedakâr
+Dağ Başına Çıkmak|tek başına, uzak, kaçmak, yalnızlık, inzivaya, köy
+Dağ Fare Doğurdu|beklenti, sonuç, küçük, abartı, hayal kırıklığı, söylenti
+Derdini Söylemeyen Derman Bulmaz|konuşmak, sır, yardım, sıkıntı, çözüm, saklamak
+Dilin Kemiği Yok|konuşmak, söz, serbest, bol, laf, dil
+Dost Kara Günde Belli Olur|arkadaş, sıkıntı, vefa, yardım, gerçek, sınav
+Düşenin Dostu Olmaz|terk, kötü gün, yalnız, yardım, güç kaybı, arkadaş
+El Elin Eşeğini Türkü Çağırarak Arar|başkası, ilgisiz, yardım, çaba, umursamamak, hayvan
+El Eli Yıkar İki El Yüzü|yardımlaşma, iş birliği, karşılık, destek, çalışmak, ortak
+Elin Ağzı Torba Değil Büzesin|söylenti, dedikodu, susturmak, ağız, laf, engel
+Eşek Gibi Çalışmak|ağır, yorgun, emek, hayvan, yük, durmadan
+Fakirlik Ayıp Değil|yoksul, utanmamak, onur, para, namus, gururlu
+Fare Gibi Sinmek|saklanmak, korkmak, sessiz, köşe, gizlenmek, kaçmak
+Gelen Gideni Aratır|yeni, eski, kötü, yöneticiler, kıyas, özlemek
+Gün Doğmadan Neler Doğar|bilinmez, beklemek, değişiklik, umut, gece, sabah
+Gönül Ferman Dinlemez|aşk, kalp, engel, istemek, emir, sevmek
+Gören Göze Bin Bir Şey|zannetmek, yanlış, farklı bakış, algı, söylemek, mesele
+Güle Güle Kullan|yeni, hediye, dilek, elbise, ev, hayırlı
+Güneş Girmeyen Eve Doktor Girer|ışık, hastalık, aydınlık, sağlık, karanlık, ev
+Her Gün Bayram Değil|zor, sürekli, sevinç, şenlik, her zaman, kıt
+İki Cambaz Bir İpte Oynamaz|rekabet, aynı yer, çatışma, iki lider, ip, gösteri
+İşten Artmaz Dişten Artar|tasarruf, ağız, biriktirmek, yemek, çalışmak, gelir
+Kalem Kılıçtan Keskindir|yazı, savaş, güç, söz, fikir, kâğıt
+Karga Gülün Kıymetini Bilmez|değer bilmemek, cahil, güzel, kuş, çiçek, anlamak
+Keskin Sirke Küpüne Zarar|öfke, sinirli, kendine, yıkmak, kızgın, kap
+Kızını Dövmeyen Dizini Döver|terbiye, ceza, çocuk, eğitim, pişmanlık, sert
+Kuşa Dönmek|çok sevinmek, hafiflemek, uçmak, mutlu, canlanmak, neşe
+Misafir Umduğunu Değil Bulduğunu Yer|ağırlamak, ev sahibi, yemek, gelen, sofra, razı
+Neme Lazım|karışmamak, ilgisiz, uzak durmak, korku, sorun, kaçınmak
+Para Parayı Çeker|zengin, birikim, kazanç, sermaye, artış, yatırım
+Pireyi Deve Yapmak|abartmak, küçük, büyütmek, mesele, hayvan, önemli
+Sabır Acıdır Meyvesi Tatlı|beklemek, katlanmak, sonuç, güzel, çile, ağaç
+Sinek Kadar Aklı Olmamak|akılsız, küçük, ahmak, zeka, önemsiz, böcek
+Şeytanın Bacağını Kırmak|iyi sonuç, kötü ihtimal, kurtulmak, şükür, rahatlamak, şans
+Taşı Gediğine Koymak|yerinde, söz, nokta atışı, cevap, haklı, tam
+Tok Açın Halinden Anlamaz|empati, yoksul, zengin, açlık, bilmemek, duygu
+Tuzu Kuru|rahat, zengin, ihtiyaç duymayan, sıkıntısız, maddi, güvende
+Uyuyan Yılanın Kuyruğuna Basmak|tehlike, uyandırmak, kışkırtmak, sorun, öfke, sinsi
+Vakit Nakittir|zaman, para, değerli, boşa harcama, saat, acele
+Vur Deyince Öldür Deme|abartı, ölçü, sert, emir, fazla, fazlasıyla
+Yağmurdan Çıkıp Doluya Tutulmak|daha kötü, kaçmak, felaket, hava, sorun, yeniden
+Yatan Aslandan Gezen Tilki Yeğdir|hareket, çalışkan, tembel, güç, avcı, faydalı
+Yedi Düvel|bütün dünya, devletler, düşman, birleşmiş, güçler, ülkeler
+Yerden Göğe Kadar Hakkı Var|haklı, kesin, hak, doğru, sonuna kadar, vurgulamak
+Zaman Her Şeyin İlacıdır|iyileşmek, geçmek, acı, saat, unutmak, hafifler
+Zor Günler Geçer|sıkıntı, umut, sabır, geride, kötü, dönem

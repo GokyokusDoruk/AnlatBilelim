@@ -1530,7 +1530,7 @@ Babet|ayakkabı, düz, kadın, ince, rahat, yazlık
 Uğur Dündar|gazeteci, sunucu, Arena, televizyon, Magazin, program
 Ahmet Çakar|spor yorumcu, futbol, hakem, televizyon, eleştiri, sunucu
 Can Bartu|futbolcu, basketbolcu, Fenerbahçe, Fiorentina, eski, yıldız
-Turgay Şeren|kaleci, Galatasaray, Kanarya, efsane, eski, kale
+Turgay Şeren|kaleci, Galatasaray, Berlin Panteri, efsane, eski, kale
 Sabri Sarıoğlu|futbolcu, Galatasaray, Fenerbahçe, sağ bek, milli, eski
 Volkan Demirel|kaleci, Fenerbahçe, milli takım, kaptan, kale, penaltı
 Emre Belözoğlu|futbolcu, orta saha, Fenerbahçe, Inter, Newcastle, kaptan

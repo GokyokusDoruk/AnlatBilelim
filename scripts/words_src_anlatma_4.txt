@@ -1421,7 +1421,7 @@ Rıfat Ilgaz|şair, yazar, Hababam Sınıfı, mizah, Kastamonu, Karartma Geceler
 Orhan Kemal|yazar, Bereketli Topraklar, Adana, roman, Murtaza, işçi
 Kemal Tahir|yazar, Yorgun Savaşçı, Devlet Ana, roman, Kırık Hayatlar, Türk
 Tarık Buğra|yazar, Küçük Ağa, Osmancık, roman, Akhisar, Türk
-Rasim Özdenören|yazar, Gül Yetiştiren Adam, öykü, Türk, Diriliş, Ankara
+Rasim Özdenören|yazar, Gül Yetiştiren Adam, öykü, Türk, Diriliş, Maraş
 
 # --- yeni: kelime ---
 Hegemonya|üstünlük, güç, egemenlik, devlet, baskı, hükmetmek

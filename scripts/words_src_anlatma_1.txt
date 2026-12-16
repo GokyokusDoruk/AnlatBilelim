@@ -1093,3 +1093,120 @@ Kıkırdamak|gülmek, kısık, çocuk, komik, gizli, nefes
 Ağlamak|gözyaşı, üzüntü, mendil, hıçkırık, göz, damla
 Öpmek|yanak, dudak, sevgi, öpücük, anne, el
 Selamlaşmak|merhaba, baş sallamak, görüşmek, el, nezaket, karşılaşmak
+
+# --- yeni: kelime ---
+Maydonoz|yeşil, yaprak, doğramak, garnitür, bitki, sap
+Simitçi|sepet, sokak, susam, taze, sabah, satıcı
+Börekçi|yufka, hamur, peynirli, fırın, dilim, tepsi
+Pideci|fırın, kıymalı, hamur, kayık, lokanta, peynirli
+Hamamcı|buhar, kese, peştamal, tas, göbek taşı, sıcak
+Kalfa|usta, çırak, meslek, tecrübe, ara, atölye
+Seyyar|gezen, satıcı, araba, tezgah, sokak, yer
+Dükkan|satıcı, vitrin, kapı, tezgah, müşteri, kepenk
+Kepenk|dükkan, açmak, kapatmak, demir, sabah, akşam
+Tezgah|satıcı, pazar, ürün, kasap, uzun, masa
+Kantar|tartmak, kilo, pazar, büyük, ağırlık, kamyon
+Kilo|ağırlık, tartı, gram, zayıf, ton, ölçü
+Litre|su, ölçü, sıvı, benzin, şişe, mililitre
+Santim|metre, ölçü, cetvel, kısa, uzunluk, milimetre
+Çırpmak|yumurta, karıştırmak, tel, kek, köpük, mikser
+Kızartmak|yağ, tava, patates, kızgın, çıtır, tencere
+Haşlamak|su, kaynatmak, yumurta, tencere, yumuşak, sebze
+Kavurmak|tava, et, yağ, soğan, çevirmek, karıştırmak
+Közlemek|patlıcan, ateş, kömür, kabuk, biber, yakmak
+Pişmek|fırın, ateş, yemek, kızarmak, sıcak, hazır
+Demlenmek|çay, bekletmek, sıcak, bardak, koyu, sürahi
+Soğutmak|buz, dolap, serin, sıcak, yemek, fan
+Dondurmak|buzluk, soğuk, kalıp, buz, bekletmek, sertleşmek
+Eritmek|ateş, buz, sıcak, tereyağı, sıvı, çözmek
+Atlet|iç, beyaz, kolsuz, giymek, fanila, yaz
+Kaşkol|boyun, kış, sarmak, örgü, yün, atkı
+Eşofman|spor, rahat, alt, üst, giymek, lastikli
+Tayt|dar, spor, esnek, siyah, ince, kadın
+Zincir|halka, bağlamak, demir, bisiklet, kilit, kolye
+Halat|ip, kalın, gemi, çekmek, düğüm, bağlamak
+Torba|taşımak, bez, çuval, ağız, kese, bağcık
+Çuval|un, patates, kalın, bez, tahıl, ağır
+
+# --- yeni: deyim ve ikileme ---
+Mışıl Mışıl Uyumak|derin, rahat, bebek, horlamak, gece, sakin
+Tıkır Tıkır|işlemek, düzgün, makine, sorunsuz, çalışmak, saat
+Pırıl Pırıl Parlamak|temiz, ışık, güneş, cilalı, ışıldamak, cam
+Tertemiz|kirsiz, parlak, hijyen, yıkanmış, beyaz, pak
+Şıpır Şıpır|yağmur, damla, ses, ıslak, çatı, yavaş
+Pat Küt|ses, kapı, vurmak, gürültü, çarpmak, düşmek
+Mırıl Mırıl|kedi, ses, hafif, söylemek, sevgi, konuşmak
+Fısıl Fısıl|konuşmak, gizli, ses, kulak, sır, yavaş
+Tıpır Tıpır|ayak sesi, çocuk, koşmak, küçük, yürümek, adım
+Şakır Şakır|yağmur, ses, saz, çalmak, bardaktan, damla
+Yavaş Yavaş|ağır, sakin, acele, telaşsız, adım, sabır
+Güle Güle|vedalaşmak, hoşça kal, uğurlamak, gitmek, el sallamak, yolculuk
+Yaşlı Başlı|yetişkin, büyük, olgun, saygı, kıdemli, akıllı
+Kız Oğlan|çocuk, aile, evlat, bebek, evde, cinsiyet
+Hısım Akraba|aile, yakın, bayram, ziyaret, uzak, soy
+Arkadaş Çevresi|dost, tanıdık, sosyal, grup, yakın, sohbet
+Ders Çalışmak|sınav, kitap, okumak, masa, öğrenci, ödev
+Dolu Dolu|bol, tam, yaşamak, dopdolu, taşmak, tıka basa
+Boş Boşuna|nafile, gereksiz, uğraşmak, sonuç, çaba, yok
+Uzun Uzun|ayrıntı, anlatmak, sürmek, süre, konuşmak, sözcük
+Küçük Küçük|ufak, minik, tane, parça, çok, ince
+Büyük Büyük|iri, ağır, laf, sözler, abartı, kibir
+Bir Bir|tek tek, sırayla, sayarak, çıkmak, sıra, hepsi
+Tek Tek|sırayla, bir bir, ayrı, çıkmak, sıra, her
+Baş Başa|iki kişi, yalnız, sohbet, romantik, yemek, tek
+Burun Buruna|çok yakın, karşılaşmak, yan yana, yakınlık, tesadüf, karşı
+Diz Dize|oturmak, yakın, yan yana, sohbet, bitişik, çökmek
+Omuz Omuza|dayanışma, birlikte, kalabalık, yan yana, çalışmak, kucaklaşmak
+Can Cana|dost, yakın, birlikte, aşk, kavuşmak, ruh
+Ev Ev|dolaşmak, gezmek, kapı, ziyaret, aramak, mahalle
+Sokak Sokak|gezmek, aramak, dolaşmak, mahalle, yol, kent
+Mahalle Mahalle|dolaşmak, ev, gezmek, aramak, komşu, sokak
+Köy Köy|gezmek, dolaşmak, ziyaret, yol, köylü, kasaba
+Şehir Şehir|gezmek, dolaşmak, yolculuk, ülke, tur, turist
+Dağ Dağ|tırmanmak, gezmek, tepe, yol, zirve, doğa
+Gün Gün|artmak, geçmek, takvim, saymak, sabır, yavaş
+Yıl Yıl|geçmek, sürmek, eski, uzun, takvim, saymak
+Ay Ay|geçmek, saymak, takvim, hamilelik, zaman, bekleme
+Hafta Hafta|geçmek, takvim, saymak, gün, ay, bekleme
+Saat Saat|beklemek, sürmek, uzun, dakika, takvim, zaman
+Dakika Dakika|saat, zaman, saymak, kısa, geçmek, yetişmek
+Damla Damla|su, akmak, yağmur, musluk, sıvı, biriktirmek
+Lokma Lokma|yemek, ısırık, yavaş, tatlı, çiğnemek, yutmak
+Parça Parça|kırmak, bölmek, dağılmak, kesmek, küçük, tane
+Dilim Dilim|kesmek, karpuz, pasta, ince, ekmek, bölmek
+Çeşit Çeşit|farklı, bol, türlü, yemek, renk, tezgah
+Renk Renk|türlü, çiçek, boya, çeşit, çok, güzel
+Türlü Türlü|çeşit, farklı, yemek, renk, bol, tezgah
+Kat Kat|üst üste, giymek, kıyafet, tabaka, çok, katlamak
+Sıra Sıra|dizilmek, bekleme, kuyruk, düz, ağaç, asker
+Yığın Yığın|çok, kalabalık, bol, öbek, üst üste, kümeler
+Küme Küme|topluluk, bulut, öbek, grup, dağınık, toplanmak
+Grup Grup|toplanmak, ayrılmak, kalabalık, öbek, gezmek, takımlar
+Çift Çift|iki, birlikte, ayakkabı, eşli, dans, gelmek
+Dörder Dörder|dört, bölmek, saymak, grup, sıra, eşit
+Üçer Üçer|üç, bölmek, saymak, grup, sıra, eşit
+Ikişer Ikişer|iki, çift, merdiven, saymak, atlamak, yan yana
+Birer Birer|tek tek, sırayla, çıkmak, saymak, her, dağıtmak
+Kırık Dökük|bozuk, eski, yıkık, parçalanmış, ev, eşya
+Yıkık Dökük|harabe, eski, ev, bozuk, duvar, bakımsız
+Çürük Çarık|bozuk, eski, ayakkabı, değersiz, kalite, işe yaramaz
+Eski Püskü|yırtık, eşya, elbise, kullanılmış, değersiz, pasaklı
+Pis Pis|kirli, bakmak, kötü, temizlik, çamur, koku
+Hal Hatır|sormak, nasılsın, ziyaret, selam, akraba, telefon
+Çarçur|harcamak, israf, savurmak, para, boşa, ziyan
+Sağa Sola|bakınmak, dönmek, dağılmak, yön, çevirmek, kaçmak
+Gece Gündüz|sürekli, zaman, çalışmak, aralıksız, durmadan, karanlık
+Akşam Sabah|gün, zaman, sürekli, çalışmak, vakit, her
+
+# --- yeni: özel isim ---
+Lionel Messi|futbolcu, Barcelona, Arjantin, Dünya Kupası, sol ayak, Inter Miami
+Albert Einstein|bilim insanı, görelilik, fizik, saç, Nobel, E=mc²
+Isaac Newton|elma, yerçekimi, fizik, bilim, kanun, matematik
+Ara Güler|fotoğrafçı, İstanbul, siyah beyaz, objektif, Ermeni, belgesel
+Koç|holding, iş insanı, Vehbi, Arçelik, aile, otomotiv
+Çanakkale Boğazı|Dardanel, deniz, Gelibolu, savaş, Marmara, geçit
+Karagöl|Artvin, göl, doğa, Borçka, yeşil, orman
+Büyük Set|Çin, duvar, uzun, uzaydan, Pekin, tarih
+Piramitler|Mısır, Giza, firavun, mezar, çöl, antik
+Taç Mahal|Hindistan, mermer, aşk, mezar, Agra, beyaz
+Özgürlük Anıtı|New York, Amerika, meşale, heykel, ada, Fransa

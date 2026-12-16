@@ -1314,3 +1314,114 @@ Ters Düz|yüzü, altüst, karışık, dönmek, baş aşağı, takla
 Hışır Hışır|yaprak, ses, sonbahar, kâğıt, rüzgâr, kuru
 Şıkır Şıkır|ses, damla, gümüş, takı, çalmak, dökülmek
 Hoş Beş|sohbet, merhaba, nasılsın, gülüşmek, karşılamak, selamlaşmak
+
+# --- yeni: kelime ---
+Korkuluk|merdiven, balkon, tutunmak, demir, güvenlik, düşmek
+Tavan|oda, boya, avize, üst, yukarı, kat
+Duvar|tuğla, boya, örmek, oda, beton, sıva
+Zemin|döşeme, alt, parke, kat, yer, halı
+Veranda|ev, açık, sandalye, bahçe, ahşap, giriş
+Kiler|yiyecek, depo, ev, reçel, turşu, raf
+Mutfak|ocak, yemek, tencere, tezgah, pişirmek, buzdolabı
+Salon|koltuk, misafir, televizyon, oturmak, geniş, oda
+Koridor|uzun, oda, geçmek, dar, otel, hastane
+Antre|giriş, kapı, ayakkabı, ev, askılık, paspas
+Temizlik|toz, süpürge, silmek, deterjan, ev, yıkamak
+Şilte|yatak, sert, sünger, yer, bebek, ince
+Minder|oturmak, yumuşak, koltuk, yer, süs, kılıf
+Kablo|elektrik, uzun, bağlamak, şarj, sarmak, tel
+Anten|televizyon, sinyal, çatı, yayın, çanak, radyo
+Çanak|anten, uydu, çatı, yayın, balkon, sinyal
+Telsiz|konuşmak, polis, sinyal, anten, haberleşme, asker
+Makbuz|ödeme, kâğıt, alındı, kasa, belge, imza
+
+# --- yeni: deyim ve ikileme ---
+Göz Yummak|görmezden, izin, hata, bakmamak, sessiz, affetmek
+Kulak Vermek|dinlemek, dikkat, söz, ses, anlamak, hoca
+Dil Dökmek|ikna, tatlı, yalvarmak, söz, razı, konuşmak
+Söz Vermek|yemin, bağlanmak, tutmak, güven, anlaşma, ant
+Söz Dinlemek|itaat, anne, çocuk, uyumak, kural, uslu
+Söz Kesmek|araya girmek, susturmak, konuşmak, kaba, durdurmak, bölmek
+Söz Geçirmek|etkili, dinletmek, otorite, güç, çocuk, yönetmek
+Laf Atmak|kız, sokak, sataşmak, taciz, iğneleme, geçerken
+Dedikodu Yapmak|arka, konuşmak, komşu, söylenti, gıybet, laf
+Kafayı Çekmek|içmek, sarhoş, içki, bar, kadeh, gece
+Kafa Çekmek|içmek, sarhoş, içki, bar, kadeh, gece
+Kafa Yormak|düşünmek, uğraşmak, sorun, çözmek, zihin, çaba
+Kafa Tutmak|karşı çıkmak, direnmek, isyan, saygısız, itiraz, meydan
+Kafayı Bulmak|sarhoş, içki, kadeh, çok, şişe, aklını
+Başı Çekmek|öncülük, lider, ilk, yönetmek, önde, grup
+Başını Alıp Gitmek|terk, ayrılmak, veda, kızmak, yola çıkmak, gönül
+Başı Dönmek|baş, sersem, bayılmak, yüksek, mide, denge
+Başı Göğe Ermek|çok sevinmek, mutluluk, gurur, bayram, zafer, yükselmek
+Boynu Bükük|üzgün, mahzun, çaresiz, eğik, kederli, kırgın
+Boyun Eğmek|teslim, itaat, kabul, direnmemek, ezilmek, güç
+Omuz Vermek|yardım, destek, taşımak, dayanmak, dost, sıkıntı
+Sırt Çevirmek|terk, yüz çevirmek, ilgilenmemek, ayrılmak, yardım, vefa
+Sırtı Yere Gelmemek|yenilmemek, güreş, direnmek, zafer, sağlam, düşmemek
+Kolları Sıvamak|işe girişmek, hazırlanmak, çalışmak, başlamak, ciddi, hazır
+El Atmak|başlamak, dokunmak, el koymak, iş, girişmek, karışmak
+El Koymak|devlet, mülk, kamulaştırmak, zorla, mahkeme, almak
+Elini Sıkmak|tokalaşmak, selam, tanışmak, anlaşma, kutlamak, uzatmak
+Elini Sürmemek|dokunmamak, kaçınmak, ilgisiz, yemek, iş, uzak
+Eli Ayağı Titremek|korku, heyecan, panik, ürpermek, şaşırmak, kaygı
+Eli Boş Dönmek|elde yok, başarısız, sonuçsuz, çıkmak, geri gelmek, bomboş
+Ayak Uydurmak|uyum, değişim, birlikte, hız, yetişmek, çevre
+Ayağını Denk Almak|dikkat, temkin, sakınmak, tuzak, yanlış, adım
+Ayağı Kaymak|düşmek, buz, kaygan, hata, güven, adım
+Ayağı Yere Basmak|akıllı, gerçekçi, sağlam, fikir, uçmak, hayalperest
+Ayakları Yerden Kesilmek|korkmak, şaşırmak, sevinç, uçmak, heyecan, panik
+Göz Önünde Bulundurmak|dikkate almak, hesaba, düşünmek, unutmamak, karar, durum
+Göze Girmek|beğenilmek, sevilmek, yaranmak, yönetici, iyi, hizmet
+Göze Almak|cesaret, risk, katlanmak, bedel, kabul, tehlike
+Göz Dikmek|istemek, kıskanmak, bakmak, mal, tamah, sahip
+Göz Ardı Etmek|görmezden, önemsememek, dikkate, atlamak, es geçmek, bakmamak
+Gözü Tok|doymuş, açgözlü, tamah, mütevazı, yetinmek, sahip
+Gözü Kara|korkusuz, atılgan, tehlike, cesur, risk, düşünmeden
+Gözü Pek|cesur, korkusuz, atılgan, tehlike, risk, yürekli
+Gözü Yaşlı|ağlamak, üzüntü, gözyaşı, dertli, mahzun, kederli
+Gözleri Dolmak|ağlamak, duygulanmak, yaş, hüzün, sevinç, gözyaşı
+Gözünü Açmak|uyanmak, doğmak, farkına varmak, bakmak, dikkat, kalkmak
+Gözden Kaçırmak|fark etmemek, atlamak, unutmak, dikkatsiz, eksik, bakmamak
+Gözden Çıkarmak|vazgeçmek, feda, kaybetmek, değersiz, atmak, bırakmak
+Kulakları Çınlamak|anılmak, birisi, bahsetmek, ses, hatırlamak, laf
+Kulağına Gitmek|duymak, haber, ulaşmak, söylenti, bilmek, yayılmak
+Kulak Kesilmek|dikkatle dinlemek, sessiz, ses, odaklanmak, merak, sustur
+Dil Uzatmak|saygısızlık, karşılık, haddini aşmak, konuşmak, terbiyesiz, küstahlık
+Diş Bilemek|intikam, öfke, hazırlanmak, düşman, fırsat, kin
+Dişini Sıkmak|katlanmak, sabretmek, acı, dayanmak, direnmek, güçlük
+Dişe Dokunur|anlamlı, değerli, işe yarar, önemli, ciddi, sonuç
+Diş Geçirememek|etki edememek, yenmek, güç, sert, karşı, başaramamak
+Ağzı Açık Kalmak|şaşırmak, hayret, büyülenmek, dili tutulmak, bakmak, şok
+Ağzına Almamak|söylememek, nefret, uzak, kaçınmak, yemek, adını
+Ağzı Bozuk|küfür, kaba, sert, konuşma, edepsiz, laf
+Ağzı Laf Yapmak|güzel konuşmak, ikna, usta, söz, sohbet, hitabet
+Ağız Dalaşı|tartışma, laf, kavga, söz, kızmak, atışmak
+Ağız Aramak|yoklamak, sır, söyletmek, bilgi, öğrenmek, sezmek
+Ağzının Tadını Bilmek|keyif, iyi yaşamak, güzel, lezzet, yemek, kalite
+Ağzının Payını Vermek|azarlamak, sert, söylemek, haddini, karşılık, kızmak
+
+# --- yeni: özel isim ---
+Tuncay Şanlı|futbolcu, Fenerbahçe, Premier, milli takım, Middlesbrough, forvet
+Barcelona|İspanya, kulüp, Camp Nou, Katalan, Messi, mavi bordo
+Lamborghini|İtalya, otomobil, boğa, spor, lüks, hızlı
+BMW|Almanya, otomobil, Münih, mavi beyaz, pervane, lüks
+Nokia|Finlandiya, telefon, eski, 3310, tuş, kırılmaz
+Pepsi|kola, mavi, içecek, gazlı, Amerika, rakip
+Burger King|hamburger, Whopper, fast food, taç, patates, Amerika
+Nescafe|kahve, hazır, Nestle, Türkiye, fincan, sabah
+Mavi Jeans|kot, giyim, Türkiye, mağaza, markası, pantolon
+LC Waikiki|giyim, Türkiye, mağaza, mağaza zinciri, moda, markası
+Karaköy Güllüoğlu|baklava, tatlı, İstanbul, fıstık, şerbet, dükkân
+Hacı Bekir|lokum, İstanbul, şeker, tatlı, dükkân, eski
+Milliyet|gazete, İstanbul, haber, yayın, günlük, Türkiye
+Çocuklar Duymasın|dizi, aile, komedi, mutfak, Türkiye, sahne
+Süt Kardeşler|film, Kemal Sunal, komedi, Şener Şen, aile, hikaye
+Ayrılık|film, drama, Atilla Pekin, yalnızlık, hüzün, Türk
+Pardon|şarkı, Tarkan, albüm, İstanbul, pop, aşk
+Gülpembe|şarkı, Barış Manço, türkü, bir aşk, damat, sevgili
+Dönence|şarkı, Barış Manço, orman, dönüş, albüm, mevsim
+Yaz Yaz Yaz|şarkı, Sezen Aksu, sevgili, mektup, yazmak, kağıt
+İnce Memed|roman, Yaşar Kemal, eşkıya, Çukurova, ağa, haydut
+Savaş ve Barış|roman, Tolstoy, Rus, Napolyon, aşk, tarih
+Oyun Kurucu|kitap, film, Netflix, satranç, dizi, yetim

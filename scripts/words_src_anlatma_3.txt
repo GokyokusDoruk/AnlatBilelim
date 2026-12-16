@@ -1245,3 +1245,98 @@ Boynunu Bükmek|çaresiz, üzgün, yalvarmak, eğmek, mahzun, kabullenmek
 Kol Kanat Germek|korumak, sahip çıkmak, yardım, himaye, çocuk, savunmak
 Dört Elle Sarılmak|çok, ciddi, azim, bırakmamak, bağlanmak, iş
 Başa Baş Gelmek|eşit, denk, mücadele, yarış, rakip, berabere
+
+# --- yeni: kelime ---
+Mağrur|gururlu, başı dik, kibirli, ağır, tavır, burnu
+Gıpta|imrenmek, özenmek, kıskanmak, bakmak, sahip, başkası
+Sitem|kırılmak, söylemek, dargınlık, sızlanmak, hatır, kızgın
+Yasemin|koku, beyaz, çiçek, çay, akşam, sarmaşık
+Çiğdem|bahar, çiçek, safran, mor, soğan, kar
+Tohum|ekmek, toprak, filizlenmek, bitki, meyve, çekirdek
+Filiz|tohum, yeşil, toprak, yeni, bitki, genç
+Sarmaşık|duvar, yeşil, tırmanmak, bitki, yaprak, kıvrılmak
+Eğrelti|bitki, orman, yeşil, nemli, yaprak, kıvrık
+Çalı|diken, orman, ince, yeşil, sık, bitki
+Şelale|su, düşmek, yüksek, dağ, köpük, doğa
+Çağlayan|su, akmak, şelale, ses, dağ, köpüren
+Dere|su, akmak, köprü, kıyı, küçük, nehir
+Vadi|dağ, derin, iki, yeşil, nehir, yamaç
+Yamaç|dağ, eğim, tırmanmak, aşağı, yukarı, tepe
+Kayalık|taş, deniz, sert, dalga, tırmanmak, kıyı
+Uçurum|dik, düşmek, tehlike, kenar, dağ, derin
+Yarımada|su, kara, üç, kıyı, ülke, deniz
+Körfez|deniz, kıyı, liman, yarım daire, İzmit, tekne
+Sedef|midye, parlak, beyaz, tabak, kakma, kabuk
+Kutup|buz, soğuk, kuzey, güney, beyaz, ayı
+Dolu|yağış, buz, tane, bulut, ekin, tepeden
+Çiy|sabah, yaprak, ıslak, ot, damla, nem
+Kırağı|sabah, buz, soğuk, çimen, don, beyaz
+Pus|sis, görüş, nem, sabah, bulanık, hafif
+Alacakaranlık|akşam, gün batımı, loş, karanlık, ışık, sonrası
+Tan|sabah, gün doğmak, ışık, erken, aydınlık, şafak
+Şafak|sabah, gün doğumu, erken, ışık, ufuk, vakit
+Seher|sabah, vakit, erken, ışık, gün, aydınlık
+Gurup|güneş, batmak, akşam, kızıl, ufuk, deniz
+Ufuk|çizgi, deniz, uzak, gökyüzü, bakmak, sınır
+Zirve|dağ, tepe, en yüksek, tırmanmak, kar, ulaşmak
+Doruk|tepe, dağ, en üst, zirve, ulaşmak, yükseklik
+Kubbe|cami, yuvarlak, çatı, yarım, üst, mimari
+Minare|cami, ezan, yüksek, ince, hilal, müezzin
+Sütun|taş, mermer, tapınak, dik, bina, kolon
+Güğüm|su, bakır, kap, kulp, taşımak, çeşme
+Testi|su, kil, kulp, ağız, serin, köy
+Ibrik|su, bakır, kulp, sap, bardak, abdest
+Kâse|çorba, yoğurt, derin, porselen, tatlı, tabak
+Kadeh|şarap, cam, ayak, içki, tokuşturmak, ince
+
+# --- yeni: deyim ve ikileme ---
+Üzüm Yemek mi Bağcıyı Dövmek mi|asıl amaç, tartışma, çıkar, sonuç, mesele, bağ
+Komşu Komşunun Külüne Muhtaçtır|yardımlaşma, ihtiyaç, mahalle, kapı, birbirine, dayanışma
+Erken Kalkan Yol Alır|sabah, uyanmak, çalışkan, kazanç, gayret, yatmak
+Damdan Düşen Halden Bilir|tecrübe, acı, yaşayan, anlamak, çekmek, kaza
+Ateş Düştüğü Yeri Yakar|acı, yas, kayıp, çeken, kederi, evlat
+Güneş Balçıkla Sıvanmaz|gerçek, gizlemek, saklamak, yalan, ortada, örtmek
+Hamama Giren Terler|sonuç, bedel, risk, katlanmak, ödemek, işin
+Kadı Kızına Bakmış mı|kendi, ihmal, aile, usta, uzman, evde
+Üzülme Ağlama Dostum|şarkı, teselli, moral, yakın, destek, avutmak
+Ağlamayan Çocuğa Meme Vermezler|istek, söylemek, talep, süt, bebek, hakkını
+Ne Kadar Kazanırsan O Kadar Harcarsın|gelir, gider, bütçe, para, tasarruf, ölçü
+Su Akar Yolunu Bulur|engel, doğal, çözüm, sonunda, dere, akıntı
+Su Uyur Düşman Uyumaz|dikkat, uyanık, tehlike, tedbir, gece, nöbet
+İyilik Eden İyilik Bulur|karşılık, yardım, hayır, nankörlük, vermek, sevap
+Her Yiğidin Bir Yoğurt Yiyişi Var|farklı, usul, tarz, tek tek, kişi, yöntem
+Bin Bilsen de Bir Bilene Danış|akıl, sormak, uzman, öğüt, tecrübe, bilgi
+Bir Elmanın Yarısı Sensin Yarısı Ben|aşk, bölüşmek, sevgili, paylaşmak, öpmek, iki
+Kimin Eli Kimin Cebinde|karışık, para, hırsız, kuşku, soygun, işler
+Meyve Veren Ağaç Taşlanır|başarı, kıskançlık, eleştiri, ürün, ün, haset
+Başarısızlık Başarının Anasıdır|yenilgi, ders, tekrar, öğrenmek, deneme, hata
+Âşık Olan Ağlar|aşk, gözyaşı, hasret, gönül, sevgili, yanmak
+İt Ürür Kervan Yürür|engel, dedikodu, ilerlemek, havlamak, önemsememek, devam
+Hatasız Kul Olmaz|yanılmak, insan, affetmek, mükemmel, günah, kusur
+İşi Yokuşa Sürmek|zorlaştırmak, engel, fazla, uğraş, uzatmak, zorluk
+Işık Hızıyla|çok hızlı, saniye, saatte, evren, fizik, gitmek
+Kuş Gibi Hafif|ağırlık, uçmak, tüy, ince, minik, kanat
+Su Gibi Akıp Gitmek|çabuk, geçmek, zaman, ay, yıl, hızlı
+Su Gibi Bilmek|çok iyi, ezbere, ders, konu, hâkim, öğrenmek
+Su Gibi Harcamak|çok, para, tüketmek, israf, cebinden, bol
+Taş Gibi Sağlam|dayanıklı, güçlü, sert, bina, kolay kırılmaz, kaya
+Kar Gibi Beyaz|temiz, soğuk, bembeyaz, kış, çarşaf, bulut
+Tilki Gibi Kurnaz|akıllı, hile, düzenbaz, fırsat, sinsi, orman
+Aslan Gibi|güçlü, cesur, sağlıklı, kuvvet, yürekli, orman
+Kedi Gibi Dört Ayak Üstüne Düşmek|kurtulmak, yüksekten, şanslı, hasarsız, hayatta, atlamak
+Yılan Gibi Sinsi|zehirli, kıvrılmak, sürünmek, hile, tehlike, kurnaz
+Kurt Gibi Aç|çok acıkmak, yemek, karın, orman, doymak, avcı
+At Gibi Koşmak|hızlı, nal, binici, kırlarda, nefes, dört
+Ayı Gibi Kilolu|iri, şişman, ağır, orman, bal, pençe
+Ceylan Gibi|zarif, hızlı, güzel, göz, sıçramak, ormanda
+Güvercin Gibi|barış, beyaz, uçmak, huzur, kanat, yumuşak
+Papağan Gibi Tekrar Etmek|ezber, taklit, aynısını, konuşmak, anlamadan, söylemek
+Maymun İştahlı|değişken, bir şeyi, sıkılmak, hevesli, başlamak, bırakmak
+Kuzu Kuzu|itaat, sessizce, ses çıkarmadan, uyumak, geri, gelmek
+Deve Kuşu Gibi Başını Kuma Gömmek|gerçek, kaçmak, görmezden, korku, saklamak, gerçeklik
+Altın Çağ|gelişme, parlak, dönem, tarih, zengin, refah
+Bilim Kurgu|film, uzay, gelecek, roman, robot, hayal
+Üç Silahşörler|roman, Dumas, kılıç, Fransa, dört, arkadaş
+Yedi Cüceler|masal, Pamuk Prenses, dağ, maden, kısa, ev
+Bremen Mızıkacıları|masal, eşek, horoz, kedi, köpek, kervan
+Alis Harikalar Diyarında|tavşan, kraliçe, çay, masal, şapkacı, kedi

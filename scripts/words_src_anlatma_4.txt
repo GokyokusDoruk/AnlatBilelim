@@ -1221,3 +1221,150 @@ Bakarsan Bağ Bakmazsan Dağ|ilgi, emek, toprak, çalışmak, bahçe, ihmal
 Cümle Âlem|herkes, tüm, dünya, insanlar, hepsi, kalabalık
 Birlikten Kuvvet Doğar|güç, takım, beraber, dayanışma, yalnız, ortak
 El Elden Üstündür|usta, daha iyi, rakip, kıyas, yetenek, kendini
+
+# --- yeni: kelime ---
+Bağnaz|dar görüşlü, katı, taassup, hoşgörüsüz, inat, fikir
+Kuşkucu|şüphe, inanmak, soru, emin, güvensiz, kanıt
+Alaycı|dalga, küçümsemek, gülmek, ironi, iğneleyici, tavır
+Duygusal|gözyaşı, hassas, kalp, ağlamak, hüzün, etkilenmek
+Atılgan|cesur, korkusuz, öne, girişken, tehlike, ilerlemek
+Çekingen|utangaç, geri, sessiz, yaklaşmak, korkak, sıkılgan
+Hoyrat|kaba, sert, incelik, yaklaşım, terbiyesiz, ağır
+Zarif|ince, nazik, güzel, hareket, narin, şık
+Kaba|incelik, sert, nezaket, ham, terbiyesiz, hoyrat
+Cüretkâr|cesur, atılgan, korku, risk, tavır, girişim
+Gaddar|acımasız, zalim, sert, merhamet, kötü, vahşi
+Merhametli|acımak, yardım, şefkat, sevecen, insan, kalp
+Hırslı|istek, başarı, çalışkan, yükselmek, arzu, tutku
+Kinci|affetmemek, intikam, unutmamak, öfke, uzun, nefret
+Açıksözlü|dürüst, söylemek, doğrudan, çekinmeden, net, kırıcı
+Pimpirikli|titiz, endişeli, ürkek, tedirgin, hassas, korku
+Mızmız|şikâyet, huysuz, bebek, ağlamak, sızlanmak, hoşnutsuz
+Alıngan|kırılmak, hassas, dargın, küsmek, bozulmak, hemen
+Gamsız|dertsiz, umursamaz, rahat, tasasız, boş, kaygısız
+Sabırsız|beklemek, acele, telaş, hemen, sinirli, geç
+Cesur|korkusuz, yürek, kahraman, atılgan, savaş, risk
+Kurnaz|akıllı, tilki, hile, zeka, oyun, aldatmak
+Saf|kandırmak, aldanmak, temiz, inanmak, masum, çocuk
+Hınzır|yaramaz, kurnaz, muzip, şeytan, oyun, sinsi
+Muzip|şaka, yaramaz, gülmek, eğlence, oyun, çocuk
+Haylaz|yaramaz, çocuk, derse, serseri, başıboş, oyun
+Çalışkan|ders, emek, gayret, iş, çabuk, başarılı
+Titiz|temizlik, detay, düzen, dikkatli, kusur, pedant
+Tutumlu|biriktirmek, harcamak, ekonomi, az, bütçe, para
+Gösterişli|şatafat, dikkat çekmek, süslü, lüks, parlak, pahalı
+Sade|süssüz, basit, gösterişsiz, temiz, yalın, renksiz
+Ahenk|uyum, müzik, ses, denge, güzel, düzen
+Uyum|beraber, ahenk, anlaşmak, düzen, birlikte, denge
+Çatışma|savaş, anlaşmazlık, kavga, rakip, fikir, silah
+Taviz|vazgeçmek, ödün, anlaşmak, yumuşamak, müzakere, pazarlık
+İnat|direnmek, vazgeçmemek, kafa, katı, tersine, ısrar
+Yakarış|dua, yalvarmak, Allah, dilek, gözyaşı, dert
+Hayıf|yazık, üzüntü, pişmanlık, ah, kayıp, hasret
+İmrenmek|özenmek, istemek, kıskanmak, bakmak, başkası, gıpta
+Kanıksamak|alışmak, sıradan, umursamamak, normal, sıkılmak, her gün
+Bezmek|usanmak, bıkmak, sıkılmak, yorulmak, her şey, tekrar
+Bıkkınlık|usanmak, yorgunluk, sıkıntı, her gün, sıkmak, tükenmek
+Şaşkınlık|hayret, bakmak, söz, ağız, anlamamak, sürpriz
+Tereddüt|kararsız, düşünmek, şüphe, korku, bekleme, geri
+Çekince|sakınca, korku, risk, endişe, kaygı, tehlike
+Kuruntu|boş, endişe, korku, takıntı, düşünmek, vesvese
+Vesvese|kuşku, takıntı, şüphe, endişe, düşünmek, tekrar
+Hengâme|kalabalık, gürültü, karışıklık, telaş, kargaşa, sokak
+Kargaşa|karışıklık, düzensiz, gürültü, kalabalık, panik, savaş
+Curcuna|gürültü, kalabalık, karışık, eğlence, düğün, telaş
+Keşmekeş|karışık, kalabalık, düzensiz, telaş, karmaşa, sokak
+Karmaşa|karışık, düzensiz, anlamak, zor, kargaşa, dolambaç
+Gerilim|sinir, film, korku, heyecan, tansiyon, çatışma
+Sükûnet|sessizlik, huzur, dinginlik, sakin, rüzgâr, sabah
+Dinginlik|sakin, huzur, sessiz, deniz, gün, sükûnet
+Huzursuzluk|rahatsızlık, kaygı, tedirgin, sıkıntı, gece, uyku
+Sızı|acı, ağrı, kalp, hafif, yara, derin
+Kıvılcım|ateş, çakmak, parlamak, küçük, başlangıç, alev
+Yalım|alev, ateş, kılıç, parlamak, kızıl, yanmak
+Köz|kor, ateş, kömür, kırmızı, sönmek, mangal
+Kül|yanmak, ateş, gri, sigara, sonrası, soba
+Is|siyah, duman, yanmak, kurum, kandil, duvar
+Kurum|baca, siyah, duman, is, yanmak, soba
+Çıra|ateş, yakmak, ince, odun, reçine, tutuşmak
+Meşale|ateş, taşımak, tören, olimpiyat, gece, alev
+Fitil|lamba, kandil, mum, yanmak, ucu, patlayıcı
+Gaz|lamba, yanmak, tüp, sıvı, mutfak, yakıt
+Mazot|dizel, traktör, yakıt, kamyon, depo, koku
+Kömür|siyah, soba, yakıt, maden, kış, ocak
+Odun|ateş, soba, kesmek, orman, balta, yığın
+
+# --- yeni: deyim ve ikileme ---
+Hacı Yatmaz|uykusuz, geç yatan, gece, uyumamak, sabaha kadar, yatağa
+Bal Gibi|kesin, tatlı, açık, doğru, rahat, arı
+Dal Gibi|zayıf, uzun, ince, boylu, fidan, hafif
+Mum Gibi|düz, dümdüz, dik, sessiz, ışık, balmumu
+Ok Gibi|hızlı, çabuk, yay, fırlamak, hedef, uçmak
+Şimşek Gibi|hızlı, çakmak, yıldırım, anında, gök, çabuk
+Rüzgâr Gibi|hızlı, esmek, geçip gitmek, çabuk, koşmak, sert
+Aşka Gelmek|çok sevmek, isteksiz, yüce, mutlu, içten, nefes
+Cana Yakın|samimi, sıcak, içten, yüz, davranış, arkadaş
+Gönül Almak|teselli, sevgi, kırmak, iyilik, tatlı dil, güzel
+Gönül Koymak|sevmek, hevesli, bırakmamak, istemek, kalpten, çok
+Gönlü Olmak|istek, sevmek, ilgi, arzu, kız, evlilik
+Gönül Rahatlığı|huzur, sakin, endişesiz, huzurlu, içi, kaygısız
+Kalp Kırmak|incitmek, üzmek, kıymet, söz, iyilik, bilmemek
+Kalbi Kırık|üzgün, incinmiş, küskün, aşk, yaralı, mahzun
+Kalbi Çarpmak|heyecan, aşk, hızlı, nabız, göğüs, panik
+Kalbi Durmak|korkmak, ölmek, panik, şok, nabız, bayılmak
+Yüreği Hoplamak|korkmak, heyecan, şaşırmak, titremek, ani, ses
+Yüreği Sızlamak|acımak, üzülmek, merhamet, kederlenmek, gönül, duygu
+Yüreğine Su Serpilmek|rahatlamak, huzur, sevinç, sakinleşmek, korku, geçmek
+Yüreğine Oturmak|çok üzülmek, kahır, ağır, acı, haber, derin
+İçi Gitmek|çok istemek, arzu, hevesli, lezzetli, yemek, tutkun
+İçi Yanmak|çok üzülmek, acı, ateş, yangın, kederlenmek, merhamet
+İçi Titremek|korku, ürperti, endişe, heyecan, soğuk, gerginlik
+İçi Burkulmak|acımak, hüzün, sızlamak, hüzünlü, görüntü, duygusal
+İçi Dışı Bir|samimi, açık, dürüst, dobra, içten, gizli yok
+İçini Çekmek|ah, hüzün, derin, nefes, kederlenmek, sızlanmak
+İçine Atmak|söylememek, bastırmak, dert, kaygı, saklamak, sır
+İçine Doğmak|önsezi, sezgi, hissetmek, tahmin, bir şeyler, duygu
+İçine Kapanık|utangan, sessiz, konuşmayan, çekingen, yalnız, mahcup
+Canı Yanmak|acı, ağrı, incinmek, hasar, yara, ağlamak
+Canı Çıkmak|çok yorulmak, zor, bitkin, acı, ağır, işçi
+Canına Okumak|mahvetmek, zarar, kötülük, kızgın, eziyet, yok etmek
+Canına Susamak|ölmek, çaresiz, bıkmak, intihar, bezmek, hayattan
+Canını Sıkmak|üzmek, rahatsız, mutsuz, bunaltmak, kızdırmak, gürültü
+Canını Dişine Takmak|çok çalışmak, azim, dayanmak, uğraşmak, emek, kararlı
+Can Havliyle|çaresiz, hızlı, korkuyla, kaçmak, koşmak, panik
+Can Vermek|ölmek, hayata veda, yok olmak, son nefes, fedakârlık, uğruna
+Can Çekişmek|ölüm döşeği, zayıf, hastane, son anlar, nefes, ağır
+Can Alıcı Nokta|kritik, önemli, tam, vurmak, hedef, öldürücü
+Kafası Bozulmak|sinirlenmek, öfke, dağılmak, rahatsız, moral, gergin
+Kafası Karışmak|şaşırmak, tereddüt, kararsız, bilmemek, bulanık, akıl
+Kafası Basmak|anlamak, akıl yürütmek, zeka, kavramak, çözmek, düşünce
+Kafası Çalışmak|akıllı, zeki, düşünmek, çabuk, anlayış, zihin
+Kafası Güzel|hafif sarhoş, neşeli, keyifli, içmek, çakırkeyif, içki
+Kafası Kazan Gibi|ağrı, gürültü, yorgun, uykusuz, uğultu, ses
+Kafaya Takmak|dert etmek, düşünmek, sürekli, takıntı, endişe, üzülmek
+Kafa Kağıdı|nüfus, kimlik, kayıt, cüzdan, resmî, belge
+Kafa Patlatmak|çok düşünmek, uğraşmak, bulmaca, çözmeye, çabalamak, zihin
+Kafa Kol Kırmak|şiddet, kavga, dövmek, çatışma, yaralamak, yumruk
+Kafasına Göre|keyfi, istediği gibi, özgür, tek başına, kural, hareket
+Kafasına Esmek|ani karar, canı istemek, keyfine, tutmak, aniden, rüzgar
+Kafasına Sığdıramamak|anlayamamak, hayret, kabullenmemek, büyük, şaşırmak, kavramak
+Kafasını Kullanmak|akıllıca, düşünmek, zeka, çözüm, bulmak, mantık
+Kafasını Taşa Vurmak|pişman olmak, çaresiz, öfke, yalnızlık, keder, söylemek
+Kafasını Çevirmek|dönmek, başka yana, bakmak, ilgisiz, yön, ilgilenmemek
+Kafasını Ütülemek|bıktırmak, sürekli konuşmak, yormak, sıkıntı, laf, can sıkmak
+Kafasının Tası Attı|öfkelenmek, sinirlenmek, kızmak, patlamak, çıldırmak, bağırmak
+Kulağı Delik|haberdar, duyan, bilgi, dinleyen, merak, ilgili
+Kulağı Kirişte|dikkatle beklemek, tetikte, ses, uyanık, dinlemek, tedirgin
+Kulak Tıkamak|dinlememek, bakmamak, duymamak, reddetmek, ilgisiz, sağır
+Kulağı Kesik|dinlememek, söz, ilgisiz, hep, ceza, hayvan
+Kulaktan Dolma|güvenilmez, söylenti, duyum, bilgi, yarım, kaynak yok
+Kulaktan Kulağa|söylenti, fısıltı, yayılmak, haber, ağızdan ağıza, dedikodu
+Ağızdan Ağıza|söylenti, haber, yayılmak, duyulmak, fısıltı, hızla
+Dilden Dile|söylenti, yayılmak, şöhret, anlatılan, halk, ağızlarda
+Dile Düşmek|söylenti, dedikodu, rezil, konuşulmak, halk, adı
+Dile Getirmek|söylemek, ifade etmek, açıklamak, belirtmek, aktarmak, konuşmak
+Dili Kurumak|çok konuşmak, söylemek, anlatamamak, susmak, söz, tüketmek
+Dili Dönmek|söylemek, konuşabilmek, cesaret, kelime, ağzından, zorlanmak
+Dilinde Tüy Bitmek|çok söylemek, tekrar, söylemekten, anlatmak, usanmak, nasihat
+Dili Uzun|cesur, haddini aşan, saygısız, söz, atılgan, konuşkan
+Dil Altı|ilaç, hap, tablet, kalp, hızlı, eritmek

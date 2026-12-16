@@ -300,12 +300,12 @@ Süpermen|uçmak, pelerin, güç, S, kripton, kahraman
 Barbie|bebek, oyuncak, pembe, Ken, sarışın, Mattel
 Ayı Yogi|çizgi film, piknik, sepet, Jellystone, orman, Bubu
 Pamuk Şeker|tatlı, pembe, yünlü, panayır, bulut, çocuk
-Tarkan|şarkıcı, şıkıdım, pop, ünlü, Megastar, Hepsi Senin
+Tarkan|şarkıcı, şıkıdım, pop, ünlü, Megastar, Aacayipsin
 Sezen Aksu|şarkıcı, minik serçe, ses, sanatçı, kadın, Gidiyorum
-Barış Manço|bıyık, şarkıcı, Dönence, kafa, Türk, Kırmızı
+Barış Manço|bıyık, şarkıcı, Dönence, kafa, Türk, Gülpembe
 Kemal Sunal|komedi, aktör, film, Şaban, ünlü, Ferdi
-Cem Yılmaz|komedyen, gösteri, film, gülmek, ünlü, Yedi Yüz Yirmi
-Ajda Pekkan|şarkıcı, sultan, pop, sahne, ünlü, Hayat Sana Güzel
+Cem Yılmaz|komedyen, gösteri, film, gülmek, ünlü, G.O.R.A.
+Ajda Pekkan|şarkıcı, sultan, pop, sahne, ünlü, Kimler Geldi Kimler Geçti
 Naim Süleymanoğlu|halter, cep Herkül, sporcu, altın, olimpiyat, Bulgaristan
 Messi|futbol, Arjantin, Barcelona, gol, forma, Barça
 Ronaldo|futbol, Portekiz, gol, forma, kupa, Real Madrid

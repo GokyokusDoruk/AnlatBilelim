@@ -298,7 +298,7 @@ Yaşar Kemal|yazar, İnce Memed, roman, Çukurova, kitap, Toros
 Aziz Nesin|yazar, mizah, Türk, hikaye, gülmek, Zübük
 Sait Faik|yazar, hikaye, Burgaz, Türk, deniz, hikâyeci
 Fazıl Say|piyanist, müzik, besteci, Türk, konser, Nâzım Oratoryosu
-Zülfü Livaneli|şarkıcı, yazar, besteci, Türk, müzik, Yaz Yağmuru
+Zülfü Livaneli|şarkıcı, yazar, besteci, Türk, müzik, Yiğidim Aslanım
 Müslüm Gürses|şarkıcı, baba, arabesk, Türk, ses, Nilüfer
 İbrahim Tatlıses|şarkıcı, ünlü, Türk, Urfa, ses, İmparator
 Neşet Ertaş|bozlak, saz, Kırşehir, türkü, usta, abdal

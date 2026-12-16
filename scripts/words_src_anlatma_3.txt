@@ -735,9 +735,9 @@ Beyazıt Öztürk|sunucu, komedyen, talk show, TV, güldürü, program
 Mehmet Ali Erbil|sunucu, TV, Güldür Güldür, komedi, Show, programcı
 Güldür Güldür Show|program, komedi, jenerik, skeç, Okan Karacan, seyirci
 Ata Demirer|komedyen, Eyvah Eyvah, film, gülmek, sahne, komedi
-Yılmaz Erdoğan|oyuncu, yönetmen, senarist, Vizontele, Organize İşler, Okul
+Yılmaz Erdoğan|oyuncu, yönetmen, senarist, Vizontele, Organize İşler, Vizontele Tuuba
 Nuri Bilge Ceylan|yönetmen, Cannes, film, Kış Uykusu, Altın Palmiye, Anadolu
-Ferzan Özpetek|yönetmen, İtalya, film, Hamam, Cennet, İstanbul
+Ferzan Özpetek|yönetmen, İtalya, film, Hamam, Cahil Periler, İstanbul
 Fatih Akın|yönetmen, Almanya, Duvara Karşı, film, Altın Ayı, Hamburg
 Songül Öden|oyuncu, dizi, güçlü, Behzat Ç., aktris, mizah
 Aras Bulut İynemli|oyuncu, Çukur, dizi, Yamaç, aktör, İstanbul
@@ -1347,7 +1347,7 @@ Baki|şair, divan, Kanuni, sultan, gazel, Osmanlı
 Halit Ziya|yazar, Aşk-ı Memnu, roman, edebiyat, Uşşaki, Servet-i Fünun
 Tevfik Fikret|şair, Sis, Servet-i Fünun, Aşiyan, İstanbul, şiir
 Adalet Ağaoğlu|yazar, Ölmez Otu, roman, Bir Düğün Gecesi, Ankara, Türk
-Attilâ İlhan|şair, Sisler Bulvarı, yazar, Ben Sana Mecburum, Ankara, şiir
+Attilâ İlhan|şair, Sisler Bulvarı, yazar, Ben Sana Mecburum, Menemen, şiir
 Can Yücel|şair, Bir Siyah Zambak, Rengarenk, Bodrum, mahpus, çevirmen
 Ahmet Arif|şair, Hasretinden Prangalar Eskittim, Diyarbakır, Kürt, şiir, mahpus
 Ece Ayhan|şair, Kınar Hanım'ın Denizleri, Datça, İkinci Yeni, şiir, Muğla

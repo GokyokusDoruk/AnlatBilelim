@@ -1252,3 +1252,36 @@ Ata Ata|fırlatmak, tekrarlamak, kovmak, çıkarmak, savurmak, tutarak
 Gide Gele|yol, sürekli, gidip gelmek, tekrar, yolculuk, alışmak
 Kana Kana|içmek, susuzluk, doya doya, su, bardak, bol
 Doya Doya|yemek, bol, tatmin, karnı tok, keyifle, seyretmek
+
+# --- yeni: özel isim ---
+Kuşadası|Aydın, tatil, deniz, liman, Ege, gemi
+Şirince|köy, Selçuk, şarap, İzmir, Ege, taş ev
+Beyoğlu|İstanbul, İstiklal, Taksim, Galata, eğlence, ilçe
+Haydarpaşa|İstanbul, gar, tren, Kadıköy, Anadolu, istasyon
+Sirkeci|İstanbul, gar, Eminönü, tren, Orient Express, tramvay
+Atakule|Ankara, kule, Çankaya, manzara, restoran, alışveriş
+Saat Kulesi|İzmir, Konak, meydan, simge, Kordon, Yalı
+Kordon|İzmir, deniz, yürümek, kıyı, Alsancak, çay
+Alsancak|İzmir, semt, kordon, kafe, gece, Karşıyaka
+Konak Meydanı|İzmir, saat kulesi, simit, Kemeraltı, vapur, merkez
+Foça|İzmir, fok, deniz, tatil, balık, Ege
+Urla|İzmir, bağ, şarap, zeytin, Çeşme, tatil
+Balık Ekmek|Eminönü, tekne, İstanbul, marul, ızgara, sandviç
+Islak Hamburger|Taksim, İstanbul, sosu, ekmek, sokak, nemli
+Tantuni|Mersin, et, lavaş, acı, dürüm, sokak
+Sucuk Ekmek|sandviç, kahvaltı, et, Türk, ızgara, tava
+Ezogelin|çorba, gelin, mercimek, bulgur, baharat, Gaziantep
+İşkembe|çorba, sarımsak, sirke, gece, kuzu, sabah
+Paça|çorba, koyun, sarımsak, sirke, kemik, sabah
+Kuymak|mısır, peynir, Karadeniz, tereyağı, kahvaltı, uzayan
+Mıhlama|Karadeniz, peynir, mısır, tereyağı, kahvaltı, uzayan
+Pestil|meyve, kurutmak, tatlı, yassı, üzüm, ince
+Cezerye|havuç, tatlı, Mersin, Antep, kuruyemiş, şeker
+Atatürk Olimpiyat Stadı|İstanbul, stat, futbol, Başakşehir, final, Şampiyonlar Ligi
+Fenerbahçe Stadyumu|Kadıköy, Şükrü Saracoğlu, futbol, Kanarya, maç, tribün
+Hanuka|Yahudi, bayram, şamdan, ışık, sekiz gün, mum
+Paskalya|Hıristiyan, yumurta, bayram, İsa, tavşan, diriliş
+19 Mayıs|Gençlik, Spor Bayramı, Samsun, Atatürk, bayram, stadyum
+30 Ağustos|Zafer Bayramı, Dumlupınar, bayram, Atatürk, Başkomutan, tören
+29 Ekim|Cumhuriyet Bayramı, bayram, Atatürk, ilan, bayrak, kutlama
+10 Kasım|Atatürk, saat 9, ölüm, anma, sirenler, anma günü

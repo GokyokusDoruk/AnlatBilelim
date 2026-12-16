@@ -1599,3 +1599,73 @@ Yüz Bin Kere|çok, tekrar, sayısız, defa, durmadan, söylemek
 Üç Kağıtçı|hileci, sokak, kumar, aldatmak, kart, düzenbaz
 Yedinci Gök|mutluluk, huzur, uçmak, cennet, çok mutlu, bulut
 Yüzde Yüz|tam, kesin, mükemmel, orantı, güvence, tamamı
+
+# --- yeni: özel isim ---
+Milet|antik kent, Ege, Aydın, Thales, tiyatro, Didim
+Zigana|Gümüşhane, geçit, Trabzon, dağ, tünel, Karadeniz
+Kartalkaya|Bolu, kayak, kış, otel, Abant, dağ
+Boğaziçi|İstanbul, yalı, köprü, deniz, Avrupa, Asya
+Yıldız Sarayı|Beşiktaş, II. Abdülhamit, İstanbul, park, köşk, padişah
+Eyüp Sultan|İstanbul, cami, türbe, Haliç, ziyaret, sahabi
+Ulu Cami|Bursa, yirmi kubbe, hat, Osmanlı, selatin, ibadet
+Medine|Hz. Muhammed, Mescid-i Nebevi, hicret, şehir, Suudi, ziyaret
+Rio de Janeiro|Brezilya, karnaval, Kurtarıcı İsa, plaj, samba, Copacabana
+Bali|Endonezya, ada, tatil, tropikal, plaj, tapınak
+Maldivler|ada, tatil, tropikal, Hint Okyanusu, balayı, plaj
+Pompei|İtalya, Vezüv, yanardağ, antik, kül, harabe
+Monaco|prenslik, kumarhane, Formula 1, Monte Carlo, Fransa, yat
+Stokholm|İsveç, başkent, Nobel, Baltık, ada, kanal
+Taşkent|Özbekistan, başkent, Orta Asya, metro, Türkistan, Timur
+Semerkant|Özbekistan, Timur, Registan, İpek Yolu, Orta Asya, Uluğ Bey
+Buhara|Özbekistan, İpek Yolu, İmam Buhari, Orta Asya, minare, medrese
+Chichen Itza|Meksika, Maya, piramit, antik, Yucatan, tapınak
+Angkor|Kamboçya, tapınak, Khmer, antik, Hindistan, harabe
+Petra|Ürdün, kaya, pembe, Nebati, antik, çöl
+Parthenon|Atina, Akropolis, tapınak, Yunan, antik, sütun
+Versay|Fransa, saray, XIV. Louis, bahçe, ayna salonu, Paris
+Louvre|Paris, müze, Mona Lisa, piramit, sanat, Fransa
+Notre Dame|Paris, katedral, Quasimodo, Sen, Gotik, Fransa
+Sagrada Familia|Barselona, Gaudi, kilise, tamamlanmamış, İspanya, katedral
+Alhambra|İspanya, Gırnata, saray, Endülüs, Elhamra, Arap
+Venedik Köprüsü|Rialto, İtalya, kanal, gondol, Sighs, taş
+Golden Gate|San Francisco, köprü, Amerika, kırmızı, sis, körfez
+Empire State|New York, gökdelen, Amerika, Manhattan, King Kong, asansör
+Times Meydanı|New York, yılbaşı, reklam, ışık, Amerika, Broadway
+Yellowstone|Amerika, milli park, gayzer, ayı, Wyoming, doğa
+Hazar Denizi|göl, Azerbaycan, kaviar, Kazakistan, Türkmenistan, kapalı
+Sibirya|Rusya, soğuk, tren, kar, tundra, sürgün
+Alpler|Avrupa, dağ, kayak, İsviçre, Avusturya, Mont Blanc
+Pireneler|İspanya, Fransa, dağ, sınır, Andorra, Avrupa
+Kafkaslar|dağ, Elbrus, Gürcistan, Rusya, Azerbaycan, Karadeniz
+Balkanlar|yarımada, Avrupa, Osmanlı, Bulgaristan, Sırbistan, dağ
+Gelibolu|Çanakkale, yarımada, savaş, anıt, Anzak, Conkbayırı
+Conkbayırı|Çanakkale, savaş, Mustafa Kemal, tepe, Anzak, şehitlik
+Anzak Koyu|Çanakkale, Gelibolu, Avustralya, Yeni Zelanda, savaş, çıkarma
+Seddülbahir|Çanakkale, kale, Gelibolu, Boğaz, savaş, kuzey
+Camp Nou|Barcelona, stadyum, Katalan, futbol, İspanya, büyük
+Santiago Bernabeu|Real Madrid, stadyum, Madrid, futbol, İspanya, beyaz
+Old Trafford|Manchester United, stadyum, İngiltere, futbol, Rüyalar Tiyatrosu, kırmızı
+Anfield|Liverpool, stadyum, İngiltere, futbol, Kop, You'll Never Walk Alone
+Wembley|Londra, stadyum, İngiltere, final, futbol, kemer
+Allianz Arena|Bayern, stadyum, Münih, futbol, Almanya, kırmızı
+San Siro|Milan, Inter, stadyum, İtalya, futbol, Meazza
+Maracana|Rio, Brezilya, stadyum, futbol, final, dev
+Avrupa Şampiyonası|futbol, EURO, turnuva, kupa, UEFA, milli takım
+Roland Garros|tenis, Paris, kil, Fransa, turnuva, açık
+Grand Slam|tenis, dört turnuva, kupa, Wimbledon, Avustralya Açık, şampiyon
+Super Bowl|Amerikan futbolu, final, Amerika, reklam, devre arası, NFL
+Euroleague|basketbol, Avrupa, turnuva, kupa, kulüp, final
+Moana|çizgi film, Disney, Pasifik, ada, deniz, Maui
+Mulan|çizgi film, Disney, Çin, savaşçı, ejderha, kız
+Pocahontas|çizgi film, Disney, Kızılderili, Amerika, John Smith, kız
+Tarzan|orman, çizgi film, maymun, Jane, sarmaşık, Afrika
+Cinderella|masal, ayakkabı, balo, üvey, kabak, Disney
+Briç|kart, oyun, ihale, ortak, dört kişi, iskambil
+Rubik Küpü|oyuncak, renk, çevirmek, bulmaca, altı yüz, küp
+Ninja Kaplumbağalar|çizgi film, pizza, Leonardo, Raphael, kanalizasyon, usta
+Marsupilami|çizgi film, uzun kuyruk, sarı, benekli, çizgi roman, Franquin
+Tintin|çizgi roman, Belçika, muhabir, köpek, Hergé, macera
+Asteriks|çizgi roman, Fransa, Galyalı, Obelix, büyülü iksir, Romalı
+Leman|dergi, mizah, karikatür, Türk, haftalık, çizer
+Gırgır|dergi, mizah, karikatür, Türk, haftalık, çizer
+Kaptan Tsubasa|çizgi film, futbol, Japon, anime, kaleci, top

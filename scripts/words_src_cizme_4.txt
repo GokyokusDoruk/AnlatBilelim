@@ -1,67 +1,65 @@
-Gözü Kara, Dili Tutulmak, Eli Açık, Kulak Misafiri, Burnu Havada, Gözü Dönmek, Kalbi Kırık, Başı Dik, Ayağı Yere Basmak, Yüzü Kızarmak
-Aslan Payı, Fil Hafızası, Kurbağa Prens, Kuş Beyinli, Karga Gibi, Tilki Kurnaz, At Gözlüğü, Balık Hafızası, Yılan Hikâyesi, Deve Kuşu
-Zaman Kapsülü, Mantık Hatası, Ters Köşe, Kısır Döngü, Buzdağının Ucu, Altın Çağ, Kader Ağı, Domino Etkisi, Kelebek Etkisi, Pandora'nın Kutusu
+Gözü Kara, Eli Açık, Kalbi Kırık, Başı Dik
+Kurbağa Prens, At Gözlüğü, Balık Hafızası, Yılan Hikâyesi
+Zaman Kapsülü, Ters Köşe, Kısır Döngü, Buzdağının Ucu, Domino Etkisi, Kelebek Etkisi, Pandora'nın Kutusu
 Truva Atı, Aşil Topuğu, Damokles'in Kılıcı, Sisifos, Prometheus, İkarus, Gordion Düğümü, Nuh'un Gemisi, Babil Kulesi, Bermuda Şeytan Üçgeni
-Ay Işığı Sonatı, Yıldızlı Gece, Çığlık, Düşünen Adam, Venüs'ün Doğuşu, Hayalet Gemi, Fatih Camii, Kız Kulesi, Sultanahmet, Boğaz Köprüsü
-Sıfır Yerçekimi, Gelgit, Dönence, Ekvator, Meridyen, Kutup Yıldızı, Burç, Zodyak, Takımyıldız, Tutulma
-Yönetmen Koltuğu, Klaket, Kırmızı Halı, Oscar Heykelciği, Altın Portakal, Fragman, Dublör, Kurgu, Seyirci Önü, Alkış
+Ay Işığı Sonatı, Yıldızlı Gece, Çığlık, Düşünen Adam, Venüs'ün Doğuşu, Fatih Camii, Kız Kulesi, Sultanahmet, Boğaz Köprüsü
+Gelgit, Dönence, Ekvator, Meridyen, Kutup Yıldızı, Burç, Zodyak, Takımyıldız, Tutulma
+Klaket, Kırmızı Halı, Altın Portakal, Fragman, Dublör, Kurgu, Alkış
 Kumbara, Hazine Avı, Define Haritası, Altın Külçe, Banka Soygunu, Kasa, Kolye, Yüzük, Tiara, Zümrüt
-Köprü Altı Çocuğu, Fakir Fukara, Yoksulluk, Zenginlik, İsraf, Cimrilik, Bereket, Kıtlık, Bolluk, Kuraklık
-Gönül Köprüsü, Gönül Eli, Sevda, Hasret, Yar, Özlem Treni, Gurbet, Memleket, Veda, Yağmur Duası
+Fakir Fukara, Yoksulluk, Zenginlik, İsraf, Cimrilik, Bereket, Kıtlık, Bolluk, Kuraklık
+Sevda, Hasret, Yar, Gurbet, Memleket, Veda
 Dilek Ağacı, Adak, Kurban, Hac, Oruç, Teravih, Tesbih, Seccade, Ezan, Başı Belada
-Kırk Satır, İpin Ucu, Kuyruk Acısı, Dört Başı Mamur, Hamama Girmek, Cami Duvarı, Kapı Komşusu, Su Testisi, Kalem Tutmak, Karanlık Oda
-Ayna Odası, Labirent, Gizli Geçit, Kayıp Anahtar, Tuzak, Yeraltı Şehri, Mağara Resmi, Taş Devri, Buzul Çağı, Saat Kulesi Tamiri
-Mekik, Dokuma Tezgâhı, İplik, Bobin, Kumaş, Boyahane, İğne Deliği, Yün Eğirmek, Kilim Dokumak, Kuş Uçuşu
-Göç Yolu, Sürü, Yuva, Kafes, Tüy, Kanat, Gaga, Pençe, Veda Çiçeği, Anne Kucağı
-Ayna Karşısındaki, Gölge Oyunu, Yankı, Sonsuzluk, Bilinmeyen, Karanlık, Işık Hüzmesi, Kayıp Gezgin, Gizemli Kutu, Mutlu Son
-Yarım Kalan, Beklenmedik Misafir, Son Dakika, Geri Sayım, Kara Kutu, Geç Kalan, Uyku Bastırınca, Kâğıttan Kule, İnatla, Sabırla
+Dört Başı Mamur, Su Testisi
+Labirent, Tuzak, Yeraltı Şehri, Mağara Resmi, Taş Devri, Buzul Çağı
+Mekik, İplik, Bobin, Kumaş, Boyahane, İğne Deliği, Kuş Uçuşu
+Sürü, Yuva, Kafes, Tüy, Kanat, Gaga, Pençe
+Gölge Oyunu, Yankı, Sonsuzluk, Bilinmeyen, Karanlık, Işık Hüzmesi
+Geri Sayım, Kara Kutu, İnatla, Sabırla
 Cesaretle, Merakla, Şaşkınlıkla, Öfkeyle, Utanarak, Gururla, Pişmanlıkla, Umutla, Kader, Talih
-Rüzgârın Yönü, Zamanın Akışı, Pusuya Düşmek, Hazine Peşinde, Perde Arkası, Maskeli Misafir, İkizler, Sihirli Değnek, Uçan Halı, Kayıp Lamba
-Zehirli Elma, Cam Ayakkabı, Sihirli Ayna, Büyülü Orman, Zaman Yolcusu, Ejderha Mağarası, Peri Tozu, Buz Sarkıtı, Gül Dikeni, Zil Sesi
-Duman Tütmek, Kıvılcım, Alev Alev, Yosun Tutmak, Kırağı, Çiğ Damlası, Gün Işığı, Karınca Yuvası, Arı Kovanı, Örümcek Ağı
-Kuş Yuvası, Tilki Yuvası, Kurt Sürüsü
-Sabrın Sonu, Gözünü Budaktan Esirgemek, Kuyruğu Titretmek, Saçını Süpürge Etmek, Eli Kulağında, Dört Elle Sarılmak, Gözü Yaşlı, Ağzı Kulaklarında, Başı Göğe Ermek, Ayakları Yerden Kesilmek
-Dostluk Köprüsü, Hasret Treni, Vefa Taşı, Sadakat Nişanı, Merhamet Eli, Cesaret Madalyası, Umut Işığı, Barış Güvercini, Özgürlük Heykeli, Mutluluk Çiçeği
-Üzüntü Bulutu, Öfke Volkanı, Korku Gölgesi, Merak Anahtarı, Utanç Perdesi, Sevinç Balonu, Pişmanlık Zinciri, Heyecan Kıvılcımı, Huzur Limanı, Zaman Akıyor
-Ömür Sayacı, Geçmişe Bakış, Geleceğe Adım, Şimdiki An, Hatıra Sandığı, Unutulmuş Saat, Durmuş Kum Saati, Kaybolan Yıllar, Saat Sarkacı, Kral ile Soytarı
-Prens ile Dilenci, Kurt ile Kuzu, Tilki ile Kuzgun, Kaplumbağa ile Tavşan, Karınca ile Ağustos Böceği, Aslan ile Fare, Bülbül ile Karga, Çoban ile Kurt, Arı ile Güvercin, Ay Üstünde Yürüyen
-Yıldızlara Uzanan, Buluta Basan, Rüzgâra Karşı, Denizin Dibinde, Dağın Zirvesinde, Çölün Ortasında, Ormanın Kalbinde, Buzulun Üstünde, Volkan Kenarında, Sihirbaz Şapkası
-Gizemli Sandık, Büyülü Ayna, Cadı Kazanı
-Gözü Pek, Dili Uzun, Eli Uzun, Eli Boş, Eli Sıkı, Kafası Karışık, Yüreği Ağzında, Kalbi Yerinde, Ayağı Kayan, Burun Kıvırmak
-Kaş Çatmak, Göz Yummak, Kulak Asmak, Dil Dökmek, El Atmak, Baş Eğmek, Diz Çökmek, Ayak Diremek, Omuz Silkmek, Buzdağı
-Zaman Tüneli, Sonsuz Döngü, Tavşan Deliği, Uçurumun Kenarı, İkiyüzlü, Çifte Standart, Yüzleşmek, Köşeye Sıkışmak, Dönüm Noktası, Kırılma Anı
-Çıkmaz Sokak, Kaçış Yolu, Son Çare, Büyük Resim, Kilit Nokta, Sevinç, Öfke, Şaşkınlık, Pişmanlık, Umut
-Hayal Kırıklığı, Huzur, Panik, Heyecan, Yalnızlık, Telaş, Rahatlama, Dalga Geçmek, Çaktırmamak, Ağzından Kaçırmak
-Lafı Dolandırmak, Kulaktan Kulağa, Ağız Birliği, Söz Vermek, Söz Dinlemek, Laf Atmak, Laf Sokmak, Yalan Söylemek, Sır Saklamak, İtiraf Etmek
-Ters Cevap, Sessiz Kalmak, Bağırıp Çağırmak
+Perde Arkası, İkizler, Sihirli Değnek, Uçan Halı
+Zehirli Elma, Cam Ayakkabı, Sihirli Ayna, Büyülü Orman, Peri Tozu, Buz Sarkıtı, Gül Dikeni
+Kıvılcım, Alev Alev, Kırağı, Çiğ Damlası, Gün Işığı, Karınca Yuvası, Arı Kovanı, Örümcek Ağı
+Kuş Yuvası, Kurt Sürüsü
+Sabrın Sonu, Eli Kulağında
+Barış Güvercini, Özgürlük Heykeli
+Kral ile Soytarı
+Prens ile Dilenci, Kurt ile Kuzu, Tilki ile Kuzgun, Kaplumbağa ile Tavşan, Karınca ile Ağustos Böceği, Aslan ile Fare, Çoban ile Kurt
+Gözü Pek, Dili Uzun, Eli Uzun, Eli Boş, Eli Sıkı, Yüreği Ağzında
+Buzdağı
+Zaman Tüneli, Sonsuz Döngü, Tavşan Deliği, Uçurumun Kenarı, İkiyüzlü, Çifte Standart, Yüzleşmek, Dönüm Noktası
+Çıkmaz Sokak, Sevinç, Öfke, Şaşkınlık, Pişmanlık, Umut
+Hayal Kırıklığı, Huzur, Panik, Heyecan, Yalnızlık, Telaş, Rahatlama, Çaktırmamak
+Kulaktan Kulağa, Ağız Birliği
 
 # Yeni kelimeler (2026-11)
-Zaman Yolculuğu, Yerçekimi, Fotosentez, Buharlaşma, Optik İllüzyon, Ayna Yansıması, Paralel Evren, Deja Vu, Uykusuzluk, Baş Ağrısı
-Hapşırık, Hıçkırık, Esneme, Gıdıklanmak, Yankesici, Son Dakika Golü, Kırmızı Kart, Rövanş, Enerji Tasarrufu, Küresel Isınma
-Geri Dönüşüm, Trafik Sıkışıklığı, Elektrik Çarpması, Deprem Tatbikatı, Mevsim Değişimi, Gece Yarısı, Öğle Arası, Hafta Sonu, Bayram Sabahı, Rüya İçinde Rüya
+Yerçekimi, Fotosentez, Buharlaşma, Optik İllüzyon, Uykusuzluk, Baş Ağrısı
+Hapşırık, Hıçkırık, Esneme, Gıdıklanmak, Yankesici, Kırmızı Kart, Rövanş, Küresel Isınma
+Geri Dönüşüm, Gece Yarısı, Hafta Sonu
 Mutluluk, Yorgunluk, Açlık, Susuzluk
 
 # --- eklenen kelimeler ---
-Gönül Koymak, Dilini Tutmak, Kulak Kabartmak, Göz Atmak, Gözden Düşmek, Kafayı Yemek, Baş Üstüne, Yüreği Ağzına Gelmek, Saç Baş Yolmak, Ayak Uydurmak
-Dizlerinin Bağı Çözülmek, Kolları Sıvamak, Elini Taşın Altına Koymak, Başını Alıp Gitmek, Ağzını Bıçak Açmamak, Dört Gözle Beklemek, Boynu Bükük, Yılanın Başı, Kedi Fare Oyunu, Bir Taşla İki Kuş
-Aslan Yürekli, Kurt Gibi Aç, Su Gibi Gitmek, Ateş Pahası, Sudan Çıkmış Balık, Ayıya Bal Vermek, Zamanın Ruhu, Kum Saati Akmak, Zamana Karşı Yarış, Ömür Boyu
-Hayat Çarkı, Kader Çizgisi, Eski Defterleri Karıştırmak, Aklına Esmek, Gün Doğmadan, Kıyamet Alameti, Hacıyatmaz, Kördüğüm, Dolambaçlı Yol, Çatal Yol
-Tek Yön Biletli, Yolun Sonu, Kafa Karışıklığı, Fikir Ampulü, Beyin Fırtınası, Akıl Almaz, Yaratıcı Düşünce, Sezgi, İlham Perisi, Hayal Dünyası
-Gerçek Dışı, Aklın Yolu, Köprüleri Atmak, Duvar Örmek, Kapıyı Çarpmak, Anahtar Delik, Kilit Vurmak, Zincirleri Kırmak, Pencereyi Açmak, Işığı Söndürmek
-Perdeyi İndirmek, Sınırı Aşmak, Gölgede Kalmak, Işık Tutmak, Kıvılcım Çakmak, Alevlenmek
+Kafayı Yemek, Baş Üstüne
+Boynu Bükük
+Aslan Yürekli, Ateş Pahası, Sudan Çıkmış Balık
+Hayat Çarkı, Kader Çizgisi, Hacıyatmaz, Kördüğüm, Dolambaçlı Yol, Çatal Yol
+Fikir Ampulü, Beyin Fırtınası, Sezgi, İlham Perisi
+Alevlenmek
 # --- yeni eklenenler ---
 Adalet, Özgürlük, Barış, Hafıza, Gerçek, Yalan, Matematik, Mantık, Denklem, Paradoks
 Algoritma, Formül, Kanıt, Teori, Hipotez, Kütle, Enerji, Atom, Molekül, Frekans
-Radyasyon, Manyetik Alan, Evrim, Yağmur Döngüsü, Sindirim Sistemi, Kan Dolaşımı, Solunum, Hücre Bölünmesi, Gen Aktarımı, Ekosistem
-Besin Zinciri, Küreselleşme, Sanayi Devrimi, Fransız İhtilali, Rönesans, Reform, Keşifler Çağı, Soğuk Savaş, Berlin Duvarı, Ay'a İniş
-Teknoloji Devrimi, Demokrasi, Anayasa, Seçim, Referandum, Diktatörlük, Monarşi, Cumhuriyet, Federasyon, Diplomasi
-Karbon Ayak İzi, Sera Etkisi, Ozon Tabakası, Buzulların Erimesi, Yenilenebilir Enerji, Doğa Koruma, Plastik Kirliliği, Yapay Zeka, Robot Uyanışı, Bulut Bilişim
-Blockchain, Sosyal Medya, Siber Saldırı, Bilgisayar Virüsü, Veri Merkezi, Şifreleme, Felsefe, Varoluş, Bilinç, Özgür İrade
-Ahlak, Ölümsüzlük, Gerçeklik, Algı, İnanç, Sosyal Medya Bağımlılığı, Selfie Çubuğu, Takipçi, Beğeni, Paylaşım
-Etiket, Hikâye, Canlı Yayın, Trol, Enflasyon, Zam, Borç, Kriz, Hisse Senedi, Faiz
+Radyasyon, Evrim, Solunum, Ekosistem
+Besin Zinciri, Küreselleşme, Sanayi Devrimi, Fransız İhtilali, Rönesans, Reform, Soğuk Savaş, Berlin Duvarı, Ay'a İniş
+Demokrasi, Anayasa, Seçim, Referandum, Diktatörlük, Monarşi, Cumhuriyet, Federasyon, Diplomasi
+Sera Etkisi, Ozon Tabakası, Yenilenebilir Enerji
+Blockchain, Siber Saldırı, Bilgisayar Virüsü, Şifreleme, Felsefe, Varoluş, Bilinç
+Ahlak, Ölümsüzlük, Gerçeklik, Algı, İnanç, Takipçi, Beğeni, Paylaşım
+Etiket, Hikâye, Trol, Enflasyon, Zam, Borç, Kriz, Hisse Senedi, Faiz
 Döviz, Vergi, Maaş, Bütçe, Sokrates, Platon, Aristo, Arşimet, Pisagor, Einstein
 Newton, Galileo, Darwin, Tesla, Mona Lisa, Son Akşam Yemeği, Guernica, Davut Heykeli, Kuğu Gölü, Ağlayan Kadın
 Beethoven, Mozart, Bach, Vivaldi, Chopin, Schubert, Verdi, Tchaikovsky, Dede Efendi, Itri
 Hamlet, Romeo ve Juliet, Don Kişot, Suç ve Ceza, Sefiller, Savaş ve Barış, Ulysses, Faust, Karamazov Kardeşler, İnce Memed
 Ayasofya, Süleymaniye, Selimiye, Mimar Sinan, Topkapı Sarayı, Dolmabahçe Sarayı, Galata Kulesi, Rumeli Hisarı, Çanakkale Boğazı, Malazgirt
-Mohaç, Preveze, Çaldıran, Sakarya, İnönü, Dumlupınar, Kut'ül Amare, Gelibolu, Kurtuluş Savaşı, Cumhuriyet Bayramı
+Mohaç, Preveze, Çaldıran, Sakarya, İnönü, Dumlupınar, Gelibolu, Kurtuluş Savaşı, Cumhuriyet Bayramı
+
+# --- ikilemeler, deyimler, atasözleri ---
+Armut Piş Ağzıma Düş, Devede Kulak, İğne Atsan Yere Düşmez, Sütten Ağzı Yanan Yoğurdu Üfleyerek Yer, Dereyi Görmeden Paçaları Sıvamak, Yağmurdan Kaçarken Doluya Tutulmak, Ağaç Yaş İken Eğilir, Çuvaldızı Kendine Batırmak, Mum Dibine Işık Vermez, Taşıma Suyla Değirmen Dönmez, Gülü Seven Dikenine Katlanır, Damlaya Damlaya Göl Olur, Kaş Yapayım Derken Göz Çıkarmak, Terzi Kendi Söküğünü Dikemez, Yedisinden Yetmişine, Rüzgâr Eken Fırtına Biçer, Yalancının Mumu Yatsıya Kadar Yanar, Üzüm Üzüme Baka Baka Kararır, Ateş Olmayan Yerden Duman Çıkmaz, Su Testisi Su Yolunda Kırılır, Tencere Yuvarlanmış Kapağını Bulmuş, Bir Elin Nesi Var İki Elin Sesi Var

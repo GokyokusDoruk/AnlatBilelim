@@ -4,7 +4,7 @@ Aile, Akraba, Rakip, Meslektaş, Ortak, Müşteri, Mutluluk, Üzüntü, Öfke, K
 Şaşkınlık, Sevgi, Nefret, Kıskançlık, Merak, Umut, Zeka, Hafıza, Dikkat, Hayal Gücü
 Yaratıcılık, Mantık, Sezgi, Bilinç, Alışkanlık, Davranış, Tarih, Coğrafya, Matematik, Fizik
 Kimya, Biyoloji, Felsefe, Sosyoloji, Psikoloji, Edebiyat, Gezegen, Yıldız, Galaksi, Kara Delik
-Meteor, Uydu, Roket, Astronot, Teleskop, Evren, Atom, Molekül, Hücre, Gen
+Meteor, Uydu, Roket, Astronot, Teleskop, Evren, Atom, Molekül, Hücre
 Protein, Vitamin, Mineral, Enzim, Bakteri, Virüs, Kıta, Yarımada, Körfez, Boğaz
 Kutup, Tundra, Savan, Depremi, Tsunami, Kasırga, Çığ, Heyelan, Orman Yangını, Yenilenebilir Enerji
 Güneş Paneli, Rüzgâr Türbini, Hidroelektrik, Nükleer, Petrol, Doğalgaz, Kömür, Akü, Hidrojen, Algoritma
@@ -16,49 +16,52 @@ Rapor, Ekspertiz, Prim, Teminat, Muafiyet, Anayasa, Yasa, Yönetmelik, Karar, H�
 Teknisyen, Yazılımcı, Muhasebeci, Bankacı, Sigortacı, Emlakçı, Danışman, Denetçi, Dedektif, Savcı
 Hâkim, Noter, Bilirkişi, İcra Memuru, Zabıta, Gardiyan, Cellat, Öğretim Üyesi, Doçent, Profesör
 Asistan, Rektör, Dekan, Mezun, Doktora, Tez, Makale, Tünel, Baraj, Fabrika
-Tersane, Rafineri, Santral, Elektrik Faturası, Su Sayacı, İnternet Aboneliği, Kira, Aidat, Vergi Dairesi, Tapu
-Kredi Taksiti, Sigorta Poliçesi, Anne Babalık, Evlilik, Boşanma, Nişan, Balayı, Hamilelik, Doğum, Sünnet
-Bebek Bakımı, Müzik Kutusu, Plak, Kaset, CD, Mp3 Çalar, Hoparlör, Amfi, Walkman, Sanat Galerisi
+Tersane, Rafineri, Santral, Kira, Aidat, Vergi Dairesi, Tapu
+Evlilik, Boşanma, Balayı, Hamilelik, Doğum, Sünnet
+Plak, Kaset, CD, Hoparlör, Amfi, Walkman, Sanat Galerisi
 Antikacı, Müzayede
-Mahalle Bakkalı, Pazaryeri, Köşe Başı, Sokak Lambası, Apartman Girişi, Çöp Kamyonu, Muhtar, Cami Avlusu, Çocuk Parkı, Hamur Yoğurmak
-Çorba Kaynatmak, Kebap Çevirmek, Tatlı Pişirmek, Salata Hazırlamak, Çay Demlemek, Kahve Pişirmek, Pasta Süslemek, Sofra Kurmak, Bulaşık Yıkamak, Kurum
+Pazaryeri, Sokak Lambası, Çöp Kamyonu, Muhtar, Çocuk Parkı
+Kurum
 Şirket, Dernek, Vakıf, Kooperatif, Sendika, Meclis, Valilik, Anlaşma, Sözleşme, Protokol
 Tutanak, Dilekçe, Genelge, Tebliğ, Ateşkes, Esir, Gazi, Şehit, Anıt, Mezar
-Bayrak, Marş, Müze Gezisi, Antik Kent, Kale Turu, Tarihî Çarşı, Hamam Turu, Cami Ziyareti, Kervansaray, Saray Gezisi
+Bayrak, Marş, Antik Kent, Kervansaray
 Rehber, Sergi, Akıllı Telefon, Tablet, Dizüstü, Masaüstü, Yazıcı, Tarayıcı, Fare, Ekran
 Ağ, Yönlendirici
-Hesap Makinesi, Gönye, Pergel, Açıölçer, Mikroskop, Terazi, Termometre, Barometre, Pusula, Dürbün
-Büyüteç, Mıknatıs, Deney Tüpü, Balon Joje, Beher, Bunsen Beki, Toplum, Kültür, Gelenek, Töre
+Hesap Makinesi, Pergel, Mikroskop, Terazi, Termometre, Barometre, Pusula, Dürbün
+Büyüteç, Mıknatıs, Deney Tüpü, Toplum, Kültür, Gelenek, Töre
 Din, Siyaset, Hukuk, Eğitim, Sağlık, Spor, Sanat, Bilim, Teknoloji, Çevre
 Medya, Seçim, Oy Pusulası, Sandık, Aday, Miting, Bakan, Başbakan, Cumhurbaşkanı, Belediye Başkanı
 Referandum, Koalisyon, Muhalefet, İktidar, Mahkeme, Sanık, Tanık, Dava, Beraat, Hapis
 Para Cezası, Temyiz, İddianame, Savunma, İfade, Kefalet, Vekalet, Miras, Gümrük, Emeklilik
-Zam, Zarar
+Zam
 
 # Yeni kelimeler (2026-11)
 Podcast, Influencer, Story, Abonelik, Şifre, Bulut Depolama, Ekran Görüntüsü, Emoji, Meme, Selfie
-Reklam Engelleyici, Spam, Dolandırıcılık, Çevrim Dışı, Uçak Modu, Powerbank, Akıllı Saat, Hologram, Elektrikli Araba, Karekod
-Sesli Asistan, Navigasyon, Mobil Bankacılık, Temassız Ödeme, E-Devlet, Online Alışveriş
+Spam, Dolandırıcılık, Powerbank, Akıllı Saat, Hologram, Elektrikli Araba, Karekod
+Navigasyon, E-Devlet
 
 # --- eklenen kelimeler ---
-Oy, Lider, Gazete, Manşet, Röportaj, Haber, Köşe Yazısı, Basın, Deney, Hipotez
-Laboratuvar, Formül, Teori, Ölçüm, Uzay, Yörünge, Padişah, Zafer, Fetih, Kale
-Kazı, Eser, Atık, Karbon, Enerji, Doğa, Diyet, Egzersiz, Uyku Düzeni, Bağışıklık
-Stres, Kalori, Su Tüketimi, Yapay Zeka, Veri Tabanı, Müfredat, Sınav, Burs, Üniversite, Diploma
+Lider, Gazete, Manşet, Röportaj, Haber, Köşe Yazısı, Basın, Deney, Hipotez
+Laboratuvar, Formül, Teori, Ölçüm, Uzay, Yörünge, Padişah, Zafer, Kale
+Karbon, Enerji, Doğa, Diyet, Egzersiz, Bağışıklık
+Stres, Kalori, Müfredat, Sınav, Burs, Üniversite, Diploma
 Staj, Akademik, Kampüs, Nota, Beste, Söz, Melodi, Ritim, Akor, Dize
-Eleştiri, Cilt, Karakter, Olay Örgüsü, Seyahat, Rezervasyon, Transfer, Bagaj, Döviz Kuru, İş Dünyası
+Eleştiri, Olay Örgüsü, Seyahat, Rezervasyon, Transfer, Bagaj, Döviz Kuru
 Toplantı, Sunum
 # --- yeni eklenenler ---
 Piyango, Kumar, Zar, Okey, Dama, Monopoly, Bingo, Ördek, Kaz, Hindi
 Horoz, Güvercin, Leylek, Karga, Sardalya, Levrek, Çipura, Lüfer, Palamut, Somon
 Uskumru, Kalamar, Fındık, Fıstık, Badem, Kaju, Leblebi, Ayçekirdeği, Kabak Çekirdeği, Hurma
 Ahududu, Böğürtlen, Yaban Mersini, Kivi, Ananas, Mango, Avokado, Papaya, Hindistan Cevizi, Karabiber
-Kimyon, Nane, Kekik, Pul Biber, Sumak, Zerdeçal, Safran, Defne, Kasım, Aralık
-Dönence, Gündönümü, Ekinoks, Okul Servisi, Ödev, Kantin, Müdür, Poliklinik, Serum, Hap
-Şurup, Nüfus Müdürlüğü, Emniyet, Hava Durumu, Nem, Basınç, Rüzgâr Hızı, Tahmin, Meteoroloji, Yağış
+Kimyon, Nane, Kekik, Pul Biber, Safran, Defne
+Ödev, Kantin, Müdür, Poliklinik, Serum, Hap
+Şurup, Emniyet, Hava Durumu, Nem, Basınç, Rüzgâr Hızı, Tahmin, Meteoroloji, Yağış
 Yangın, Hortum, Ordu, Silah, Tank, Siper, Vatan, Millet, Devlet, Atatürk
 Malazgirt, Çanakkale, Sakarya, İnönü, Dumlupınar, İstanbul, Ankara, İzmir, Bursa, Antalya
 Adana, Konya, Trabzon, Gaziantep, Paris, Londra, Roma, Berlin, Madrid, Viyana
 Prag, Amsterdam, Atina, Lizbon, Eyfel Kulesi, Kolezyum, Big Ben, Pisa Kulesi, Çin Seddi, Piramitler
-Taj Mahal, Özgürlük Anıtı, Machu Picchu, Petra, Futbol Sahası, Basketbol Sahası, Tenis Kortu, Yüzme Havuzu, Buz Pateni Pisti, Atletizm Pisti
-Boks Ringi, Golf Sahası, Kayak Pisti, Voleybol Sahası, Tiyatro Oyunu
+Taj Mahal, Özgürlük Anıtı, Machu Picchu, Petra
+
+# --- ikilemeler, deyimler, atasözleri ---
+Ağzı Kulaklarına Varmak, Gözleri Yuvalarından Fırlamak, Tüyleri Diken Diken Olmak, Dili Tutulmak, Yüreği Ağzına Gelmek, Başını Belaya Sokmak, Baş Başa Vermek, Elini Taşın Altına Koymak, Kulak Asmamak, Kılını Kıpırdatmamak, Eli Ayağına Dolaşmak, Dört Gözle Beklemek, Havadan Sudan, Yüzü Kızarmak, Gözü Dönmek, Kulak Misafiri, Kafa Karıştırmak, Göz Boyamak, Çene Çalmak, Boynunu Bükmek, Kol Kanat Germek, Dört Elle Sarılmak
+İpe Un Sermek, Ayak Sürümek, Başa Çıkmak, Pes Etmek, Ekmek Parası, Kafa Dengi, Üç Günlük Dünya, Yok Yere, Aklı Başına Gelmek

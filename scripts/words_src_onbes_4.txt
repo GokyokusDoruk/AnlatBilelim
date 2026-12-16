@@ -10,31 +10,30 @@ Osmanlı Devleti, Bizans, Roma İmparatorluğu, Mısır Uygarlığı, Sümerler,
 Barok, Romantizm, Empresyonizm, Kübizm, Sürrealizm, Dadaizm, Minimalizm, Pop Art, Modernizm, Divan Edebiyatı
 Halk Edebiyatı, Tanzimat, Servet-i Fünun, Milli Edebiyat, Garip Akımı, İkinci Yeni, Köy Enstitüleri, Nazım Hikmet, Orhan Veli, Senfoni
 Konçerto, Sonat, Fügü, Kantat, Rekviyem, Uvertür, Nocturne, Etüt, Vals, Klasik Türk Müziği
-Makam, Usul, Fasıl, Gazel, Peşrev, Semai, Saz Semai, Taksim, Ney Taksimi, Mimar Sinan
+Makam, Usul, Fasıl, Gazel, Peşrev, Semai, Taksim, Mimar Sinan
 Süleymaniye, Selimiye, Ayasofya, Sultanahmet, Topkapı, Dolmabahçe, Galata Kulesi, Kız Kulesi, Rumeli Hisarı, Kapadokya
-Pamukkale, Efes, Truva, Nemrut, Sümela, Göbeklitepe, Ani, Hasankeyf, Mardin, Karadeniz
+Pamukkale, Efes, Truva, Nemrut, Sümela, Göbeklitepe, Hasankeyf, Mardin, Karadeniz
 Süreklilik, Değişim, Denge, Çelişki, Uyum, Çeşitlilik, Birlik, Hakikat, Yanılsama, Gerçeklik
 Hayal, Bilinçaltı, Duygu, Akıl, Ekonomik Kriz, Büyüme, Durgunluk, Tasarruf, Tüketim, Üretim
-Rekabet, Tekel, Pazar Payı, Küresel Isınma, Karbon Ayak İzi, Geri Dönüşüm, Sürdürülebilirlik, Biyoçeşitlilik, Orman Tahribatı, Buzulların Erimesi
-Deniz Seviyesi, Ozon Tabakası, Sera Gazı, Yapay Sinir Ağı, Makine Öğrenmesi, Büyük Veri, Siber Güvenlik, Şifreleme, Açık Kaynak, Yazılım Hatası
-Güncelleme, Yedekleme, Sunucu Çökmesi, Mitoloji, Efsane, Destan, Masal, Fabl, Menkıbe, Anonim
+Rekabet, Tekel, Pazar Payı, Küresel Isınma, Karbon Ayak İzi, Geri Dönüşüm, Sürdürülebilirlik, Biyoçeşitlilik, Buzulların Erimesi
+Deniz Seviyesi, Ozon Tabakası, Sera Gazı, Yapay Sinir Ağı, Makine Öğrenmesi, Büyük Veri, Siber Güvenlik, Şifreleme, Açık Kaynak
+Güncelleme, Yedekleme, Mitoloji, Efsane, Destan, Masal, Fabl, Menkıbe, Anonim
 Rivayet, Fıkra, Divan Şiiri, Kaside, Rubai, Mesnevi, Mani, Türkü, Ağıt, Ninni
-Tekerleme, Sinema Tarihi, Siyah Beyaz
-Zaman Paradoksu, Kelebek Etkisi, Işık Yılı, Evrenin Genişlemesi, Büyük Patlama, Karanlık Enerji, Yerçekimi Dalgası, Mars Kolonisi, Uzay Asansörü, Bilgi Çağı
-Dijital Dönüşüm, Yapay Zekâ Etiği, Veri Gizliliği, Algoritma Yanlılığı, Otomasyon, Robotik, Nesnelerin İnterneti, Akıllı Şehir, Sanal Gerçeklik, Mikroplastik
-Karbon Emisyonu, Biyoyakıt, Rüzgâr Çiftliği, Güneş Tarlası, Jeotermal, Nükleer Atık, Su Kıtlığı, Çölleşme, Mercan Beyazlaşması, Kuramsal
+Tekerleme
+Kelebek Etkisi, Işık Yılı, Büyük Patlama, Karanlık Enerji, Yerçekimi Dalgası, Bilgi Çağı
+Dijital Dönüşüm, Veri Gizliliği, Otomasyon, Robotik, Nesnelerin İnterneti, Akıllı Şehir, Sanal Gerçeklik, Mikroplastik
+Biyoyakıt, Jeotermal, Nükleer Atık, Su Kıtlığı, Çölleşme, Kuramsal
 Deneysel, Gözlemsel, Karşılaştırmalı, Eleştirel, Yorumlayıcı, Nitel, Nicel, Bütüncül, İndirgemeci, Eşik
 Sınır, Geçiş, Kırılma, Dönüşüm, Sıçrama, Çöküş, Yükseliş, Kopuş, Özerklik, Egemenlik
 Federasyon, Konfederasyon, Müzakere, Arabuluculuk, Tahkim, Edebi Akım, Gerçekçilik, Doğalcılık, Sembolizm, Fütürizm
 Egzistansiyalizm, Postmodernizm, Dadacılık
 Üstü Kapalı, Ağzı Kulaklarında, Eli Kulağında, Gözü Açık, Kafası Güzel, Burnu Büyük, Yüzü Güleç, Kulağı Delik, Dili Bağlı, Ağzı Bozuk
-Elinden Gelmek, Gözden Geçirmek, Kulak Vermek, Dil Dökmek, Ağız Aramak, Kafa Yormak, Göz Atmak, Baş Vermek, Yüz Çevirmek, Ayak Uydurmak
-Aç Gözlü, Doymak Bilmez, Dişe Dokunur, Ağzı Açık, Dilimin Ucunda, Yüzüne Gülmek, Gözünde Büyütmek, Kafayı Yemek, Aklı Başında, Aklına Takılmak
-Gözü Tok, Kalbi Temiz, Eli Açık, Başı Göğe Ermek, Ayağını Yorganına Göre Uzat, Damlaya Damlaya Göl Olur, Sabreden Derviş Muradına Ermiş, Ağaç Yaşken Eğilir, Bir Elin Nesi Var İki Elin Sesi Var, Üzüm Üzüme Baka Baka Kararır
-Gökten Zembille, Yağmurdan Kaçarken Doluya Tutulmak, Bir Taşla İki Kuş, Kuş Uçmaz Kervan Geçmez, Ateş Olmayan Yerden Duman Çıkmaz, Gülü Seven Dikenine Katlanır, Damlaya Damlaya, Komşu Komşunun Külüne Muhtaç, Acele İşe Şeytan Karışır
+Aç Gözlü, Doymak Bilmez, Dişe Dokunur, Ağzı Açık, Dilimin Ucunda, Aklı Başında
+Gözü Tok, Kalbi Temiz, Eli Açık, Ayağını Yorganına Göre Uzat, Damlaya Damlaya Göl Olur, Sabreden Derviş Muradına Ermiş, Ağaç Yaşken Eğilir, Bir Elin Nesi Var İki Elin Sesi Var, Üzüm Üzüme Baka Baka Kararır
+Gökten Zembille, Bir Taşla İki Kuş, Kuş Uçmaz Kervan Geçmez, Ateş Olmayan Yerden Duman Çıkmaz, Gülü Seven Dikenine Katlanır, Komşu Komşunun Külüne Muhtaç, Acele İşe Şeytan Karışır
 Yuvayı Dişi Kuş Yapar, Her Yiğidin Bir Yoğurt Yiyişi Vardır, Sakla Samanı Gelir Zamanı, Tatlı Dil Yılanı Deliğinden Çıkarır, Misafir Umduğunu Değil Bulduğunu Yer, Kuram, Varsayım, Kanıt, Sonuç, Nedensellik
 İçgüdü, Ahlak, Vicdan
-Hayal Kırıklığı Yaşamak, Zafer Sarhoşluğu, Mutlu Son
+
 
 # Yeni kelimeler (2026-11)
 Reform, Sanayi Devrimi, Soğuk Savaş, Berlin Duvarı, Haçlı Seferleri, Lale Devri, Meşrutiyet, Sened-i İttifak, Kurtuluş Savaşı, Harf Devrimi
@@ -44,15 +43,15 @@ Anarşi, Teokrasi, Ütopya, Distopya, Nihilizm, Stoacılık
 # --- eklenen kelimeler ---
 Hukuk Devleti, İnsan Hakları, Onur, Saygı, Hoşgörü, Varoluş, Şüphe, Travma, Terapi, Empati
 Motivasyon, Kaygı, Özgüven, Depresyon, Refleks, Norm, Kimlik, Göç, Kentleşme, Birey
-Ekonomi Teorisi, Arz, Talep, Kâr Marjı, Resesyon, Enflasyon Oranı, Piyasa, Tanrı, Kahraman, Kehanet
+Arz, Talep, Resesyon, Piyasa, Tanrı, Kahraman, Kehanet
 Ölümsüzlük, Titan, Cennet, Cehennem, İnanç, İbadet, Hac, Oruç, Zekât, Namaz
-Dua, Mabet, Vaaz, Dil Bilgisi, Fiil, Sıfat, Zarf, Ünlem, Edat, Bağlaç
-Zamir, Özne, Yüklem, Denklem, Fonksiyon, Limit, Türev, Olasılık, Matris, Vektör
+Dua, Mabet, Vaaz, Dil Bilgisi, Fiil, Sıfat
+Denklem, Fonksiyon, Limit, Türev, Olasılık, Matris, Vektör
 Kombinasyon, Kuvvet, İvme, Momentum
 # --- yeni eklenenler ---
-Kur, Sanayi, Donanım, Kuyruklu Yıldız, DNA, Elektrik, Ses, Isı, Kütle, Yerçekimi
+Kuyruklu Yıldız, DNA, Elektrik, Ses, Isı, Kütle, Yerçekimi
 Güneş Enerjisi, Rüzgâr Enerjisi, Nükleer Enerji, Biyokütle, Pil, Toplama, Çıkarma, Çarpma, Bölme, Kesir
-Yüzde, Alan, Osmanlı, Selçuklu, Yunan, Pers, Moğol, Aztek, İnka, Fatih
+Yüzde, Osmanlı, Selçuklu, Yunan, Pers, Moğol, Aztek, İnka, Fatih
 Kanuni, Yavuz, Abdülhamid, Piri Reis, Evliya Çelebi, Karacaoğlan, Yunus Emre, Mevlana, Diplomat, Sosyolog
 Antropolog, Arkeolog, Jeolog, Biyolog, Kimyager, Fizikçi, Astronom, Meteorolog, Realizm, Leonardo da Vinci
 Picasso, Van Gogh, Michelangelo, Rembrandt, Monet, Dali, Frida Kahlo, Andy Warhol, Banksy, Mozart
@@ -63,3 +62,7 @@ Platon, Aristo, Descartes, Kant, Nietzsche, Marx, Spinoza, Hegel, Sartre, Diktat
 Sosyalizm, Liberalizm, Kardeşlik, Dürüstlük, Cesaret, Fedakârlık, Erdem, Namus, Gurur, Kibir
 Haset, Hırs, Tamah, Yenilgi, Beraberlik, Skor, Rövanş, Final, Eleme, Lig
 Küme, Kriz, Fırsat, Tehdit, Risk
+
+# --- ikilemeler, deyimler, atasözleri ---
+Ak Akçe Kara Gün İçindir, Dost Başa Düşman Başa, Gülme Komşuna Gelir Başına, Bir Çiçekle Bahar Olmaz, Balık Baştan Kokar, İşleyen Demir Pas Tutmaz, Körle Yatan Şaşı Kalkar, Bugünün İşini Yarına Bırakma, Çok Konuşan Çok Yanılır, Lafla Peynir Gemisi Yürümez, Rüzgâr Eken Fırtına Biçer, Terzi Kendi Söküğünü Dikemez, Yuvarlanan Taş Yosun Tutmaz, Zararın Neresinden Dönülse Kârdır, Bir Musibet Bin Nasihatten Yeğdir
+Çıkmaz Ayın Son Çarşambası, Yedisinden Yetmişine, Devede Kulak, İğne Atsan Yere Düşmez, Kaş Yapayım Derken Göz Çıkarmak, Bakarsan Bağ Bakmazsan Dağ, Birlikten Kuvvet Doğar, El Elden Üstündür, Ne Ekersen Onu Biçersin, Kervan Yolda Düzülür, Havanda Su Dövmek, Çuvaldızı Kendine Batırmak, Bin Pişman Olmak, Damdan Düşer Gibi

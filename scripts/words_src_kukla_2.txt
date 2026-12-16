@@ -1,539 +1,156 @@
-Otobüsü Kaçırmak
-Hırsızı Kovalamak
-Sabah Sporu Yapmak
-Maratona Hazırlanmak
-Kurbağa Gibi Atlamak
-Çocuk Parkında Oynamak
-Kanguru Taklidi Yapmak
-Balık Gibi Yüzmek
-Cankurtaran Olmak
-Su Topu Oynamak
-Dalgıç Olmak
-Balerin Olmak
-Düğün Pisti
-Tango Yapmak
-Aerobik Yapmak
-Beşik Sallamak
-Yastık Savaşı
-Uyurgezer Olmak
-Uykusuzluk Çekmek
-Restoranda Garson Çağırmak
-Yemek Pişirmek
-Sofra Kurmak
-Boğazına Kaçırmak
-Susuz Kalmak
-Çöl Yolcusu
-Sporcu Su Molası
-Bebeğe Biberon Vermek
-Soğan Doğramak
-Film İzleyip Duygulanmak
-Bebek Ağlaması
-Veda Etmek
-Komik Fıkra Dinlemek
-Palyaçoyu İzlemek
-Gıdıklanmak
-Fotoğrafa Gülümsemek
-Doktora Gitmek
-Sigara Dumanından Rahatsız Olmak
-Şurup İçmek
-Boğazı Ağrımak
-Polen Alerjisi
-Biber Koklamak
-Mendil Aramak
-Toz Yutmak
-Sabah Uyanmak
-Sıkıcı Toplantı
-Gece Nöbeti
-Alarmı Susturmak
-Vapurdan Uğurlamak
-Trafik Polisi
-Havalimanında Karşılamak
-Kral Selamı
-Tiyatro Seyretmek
-Konser Sonu
-Maç Tribünü
-Mezuniyet Töreni
-Anneyi Özlemek
-Teselli Etmek
-Yıllar Sonra Kavuşmak
-Ayı Gibi Sarılmak
-Sokak Kavgası
-Karate Yapmak
-Kolbastı Oynamak
-Judo Yapmak
-Gölge Boksu
-Ağır Siklet Maçı
-Boksör Antrenmanı
-Halı Saha Maçı
-Kaleci Eldiveni
-Taraftar Olmak
-Hakem Olmak
-Bisiklet Tamiri
-Kurye Olmak
-Dağ Bisikleti
-Scooter Kullanmak
-Rafting Yapmak
-Gemi Kaptanı
-Balıkçı Teknesi
-Viking Olmak
-Kaya Tırmanışı
-Everest Tırmanışı
-Yangın Merdiveni
-Elma Toplamak
-Boksör Isınması
-Okul Bahçesi Oyunu
-Lastik Atlamak
-Gölde Sabah Balıkçılığı
-Kayıkta Beklemek
-Balıkçı Ağı
-Spor Salonu
-Hamal Olmak
-Güçlü Adam
-Kasa Taşımak
-Sokak Müzisyeni
-Konserde Solist
-Kamp Ateşi Başında Şarkı
-Akort Yapmak
-Bando Takımı
-Ramazan Davulcusu
-Rock Konseri
-Bateri Çalmak
-Diş Hekimi
-Ağız Bakımı
-Gece Rutini
-Çocuğa Diş Fırçalatmak
-Kuaför Olmak
-Fön Çekmek
-Ayna Karşısında Hazırlanmak
-Saç Örmek
-Çamaşırhane
-Rüzgârlı Havada Çamaşır
-Balkon Temizliği
-Terzi Dükkânı
-Kuru Temizlemeci
-Düğün Hazırlığı
-Temizlikçi Olmak
-Paspas Yapmak
-Bayram Temizliği
-Çağrı Merkezi
-Santral Memuru
-Yanlış Numara
-Buzdolabına Girmek
-Kutup Kaşifi
-Kış Sabahı
-Korku Filmi İzlemek
-Karanlıkta Yürümek
-Kabus Görmek
-Maraton Sonu
-Hamal Mesaisi
-Vardiya Çıkışı
-Oduncu Olmak
-Orman İşçisi
-Yılbaşı Ağacı Seçmek
-Marangoz Atölyesi
-Tamirci
-Ev Yapmak
-Arkeolog Olmak
-Define Aramak
-Madenci
-Okçuluk Müsabakası
-Robin Hood
-Dart Oynamak
-Basketbol Atışı
-Bowling Salonu
-Disk Atmak
-Paparazzi
-Düğün Fotoğrafçısı
-Kameraya Poz Vermek
-Köy Düğünü
-Horon Tepmek
-Kına Gecesi
-Kovalamaca Oynamak
-Havuzda Atlamak
-Okyanusta Yüzmek
-Salsa Oynamak
-Yolculukta Uyumak
-Fast Food Yemek
-Antrenman Arasında İçmek
-Düğünde Ağlamak
-Stand-up İzlemek
-Soğuk Algınlığı
-Bahar Alerjisi
-Okul Dersinde
-Gelini Uğurlamak
-Sirk Gösterisi
-Çocuk Kavgası
-Boks Antrenmanı
-Mahalle Maçı
-Şehirde Pedal
-Göl Turu
-Kaya Duvarı
-Çocukluk Oyunu
-Hafta Sonu Balıkçısı
-Spor Hocası
-Akustik Konser
-Bando Mızıka
-Sabah Hazırlığı
-Kuaförde Beklemek
-Güneşli Gün
-İş Günü Hazırlığı
-Kirli Zemin
-Anneyle Konuşmak
-Ayazda Beklemek
-Karanlık Sokak
-Alışverişten Dönmek
-Kış Hazırlığı
-Ev Tamirat
-Bahçe İşi
-Hedef Tahtası
-Park Maçı
-Tatil Karesi
-Kına Eğlencesi
-Servise Yetişmek
-Yatakta Zıplamak
-Yüzme Yarışı
-Kız Kıza Dans
-Bebeği Uyutmak
-Tatlı Yemek
-Yürüyüşte Su İçmek
-Duygusal Film
-Komik Video
-Tozlu Oda
-Gece Yarısı
-Tren İstasyonunda
-Stadyum Tribünü
-Mezuniyet Sarılması
-Oyuncak Kapmak
-Ağır Siklet
-Köşe Vuruşu
-Bisiklet Turu
-Takım Kürek
-Ağaç Evine Çıkmak
-Isınma Hareketi
-İskelede Balık Tutmak
-Yarışta Önde Gitmek
-Köpekten Kaçmak
-Sabah Koşusu Yapmak
-Engel Atlamak
-Çukuru Atlamak
-Zıplayarak Sevinmek
-Gölde Yüzmeye Çalışmak
-Kolluk Takmak
-Dalgalarda Boğuşmak
-Pistte Dönmek
-Oryantal Yapmak
-Yorgan Çekmek
-Otobüste Uyuklamak
-Ayakta Uyumak
-Restoranda Yemek Yemek
-Kaşıkla Çorba Yemek
-Aç Kurt Gibi Yemek
-Susuzluktan Kurumak
-Sırayla Su İçmek
-Bardak Doldurmak
-Film İzlerken Ağlamak
-Soğan Doğrarken Ağlamak
-Sevinçten Ağlamak
-Fıkraya Gülmek
-Komik Videoya Gülmek
-Gırtlağı Yırtılmak
-Polenden Hapşırmak
-Biber Kokusundan Hapşırmak
-Toplantıda Esnemek
-Sıkılıp Esnemek
-Uzak Akrabaya El Sallamak
-Gemiden El Sallamak
-Sahneden Selam Vermek
-Konser Sonunda Alkışlamak
-Gösteriyi Alkışlamak
-Hasretle Sarılmak
-Uzun Süre Görmediği Kişiye Sarılmak
-Kardeşe Sarılmak
-Sokakta Kavga Etmek
-Saç Saça Baş Başa Dövüşmek
-Maç Öncesi Isınmak
-Gölge Boksu Yapmak
-Halı Sahada Oynamak
-Top Sürmek
-Şampiyonluk Maçı Oynamak
-Dağ Yolunda Pedal Çevirmek
-Sahilde Bisiklet Sürmek
-Akıntıya Karşı Kürek Çekmek
-Takım Halinde Kürek Çekmek
-Duvara Tırmanmak
-Dağın Zirvesine Çıkmak
-Bahçede İp Atlamak
-Hız Antrenmanı Yapmak
-Sabırla Balık Beklemek
-Rekor Kırmak İçin Ağırlık Kaldırmak
-Barfiks Çekmek
-Sahnede Gitar Çalmak
-Şarkı Çalıp Söylemek
-Grupla Davul Çalmak
-Sokakta Davul Çalmak
-Sabah Akşam Diş Fırçalamak
-Ağız Gargarası Yapmak
-Düğüne Hazırlanıp Saç Taramak
-
-Okula Geç Kalıp Koşmak
-Çit Atlamak
-Denizde Yüzmek
-Pistte Dans Etmek
-Yorgunluktan Uyuyakalmak
-Çorbayı Kaşıkla İçmek
-Susuzluktan Kana Kana İçmek
-Filmin Sonunda Ağlamak
-Fıkra Duyunca Gülmek
-Boğazı Temizleyip Öksürmek
-Toz Yüzünden Hapşırmak
-Uykusuzluktan Esnemek
-Uzaktaki Arkadaşa El Sallamak
-Konser Sonunda Ayakta Alkışlamak
-Uzun Zaman Sonra Sarılmak
-Ring Köşesinde Boks Yapmak
-Halı Sahada Futbol Oynamak
-Yokuş Yukarı Bisiklet Sürmek
-Nehirde Kano Kullanmak
-Gölde Balık Tutmak
-Spor Salonunda Halter Kaldırmak
-Sahnede Davul Çalmak
-Ağzını Çalkalayıp Diş Fırçalamak
-Hazırlanırken Saç Taramak
-Balkonda Çamaşır Asmak
-Ütü Masasında Ütü Yapmak
-Evi Silmek
-Cep Telefonuyla Konuşmak
-Karda Titremek
-Korku Filmi İzleyip Korkmak
-Maraton Sonrası Yorulmak
-Ormanda Ağaç Kesmek
-Tahtaya Çivi Çakmak
-Bahçede Kazı Yapmak
-Okçulukla Hedef Vurmak
-Bowling Topu Atmak
-Grup Fotoğrafı Çekmek
-Halayın Başında Mendil Sallamak
-Otobüs Kaçırmamak İçin Koşmak
-Trambolinde Zıplamak
-Köy Düğününde Oynamak
-Gece Kabus Görüp Uyanmak
-Acıkıp Sandviç Yemek
-Koştuktan Sonra Su İçmek
-Gözlerini Silerek Ağlamak
-Komik Bir Şeye Kahkaha Atmak
-Hasta Olup Öksürmek
-Üst Üste Hapşırmak
-Derste Esnemek
-Trenin Arkasından El Sallamak
-Sahneyi Alkışlamak
-Çocuğuna Sarılmak
-Birbirini Itmek
-Torbaya Yumruk Atmak
-Spor Salonunda İp Atlamak
-Ağır Ağırlık Kaldırmak
-Akustik Gitar Çalmak
-Ritim Tutarak Davul Çalmak
-Sabah Hazırlanırken Diş Fırçalamak
-Uzun Saçı Taramak
-Rüzgarda Çamaşır Asmak
-Telefonda Haber Vermek
-Dondurucu Soğukta Beklemek
-# --- yeni eklenenler ---
-Tebrik Etmek
-Konserde Alkışlamak
-Tiyatroda Alkış
-Seyirci Olmak
-Maçta Tezahürat Yapmak
-Bis İstemek
-Dostça Kucaklamak
-Hasret Gidermek
-Bebeği Kucaklamak
-Yumruklaşmak
-Dayak Atmak
-Pis Pis Bakışmak
+# Seviye 2: ikilemeler, deyimsel kalıplar ve daha az bilinen fiiller
+Mışıl Mışıl Uyumak
+Kıkır Kıkır Gülmek
+Fıkır Fıkır Oynamak
+Tıpış Tıpış Yürümek
+Dört Nala Koşmak
+Sırılsıklam Olmak
+Hıçkıra Hıçkıra Ağlamak
+Zangır Zangır Titremek
+Cıvıl Cıvıl Konuşmak
+Bön Bön Bakmak
+Dik Dik Bakmak
+Ağır Ağır Yürümek
+Kıs Kıs Gülmek
+Sıra Sıra Dizilmek
+El Ele Tutuşmak
+Göz Göze Gelmek
+Parmak Isırmak
+Burun Kıvırmak
+Dudak Bükmek
+Kulak Kabartmak
+Kaşlarını Çatmak
+Eli Ayağına Dolaşmak
+Dişini Sıkmak
+Ayağını Sürümek
+Gözleri Dolmak
+Çömelip Oturmak
+Kırıla Kırıla Gülmek
+Pür Dikkat Dinlemek
+Ürke Ürke Yaklaşmak
+Çekine Çekine Girmek
+Süzüle Süzüle Gelmek
+Düşe Kalka Yürümek
+Koşa Koşa Gelmek
+Yuvarlana Yuvarlana Gitmek
+Gizli Gizli Bakmak
+Sessiz Sessiz Yürümek
+Şaşkın Şaşkın Bakmak
+Yavaş Yavaş Gitmek
+Aşağı Yukarı Gezmek
+İleri Geri Yürümek
+Sağa Sola Bakınmak
+Köşe Bucak Aramak
+Hop Oturup Hop Kalkmak
+Gözetlemek
+Süzülmek
+Sallanmak
+Savrulmak
+Çırpınmak
+Debelenmek
+Kıvranmak
+Sızlanmak
+Süslenmek
+Taranmak
+Soyunmak
+Giyinmek
+Yıkanmak
+Ovuşturmak
+Zıplatmak
+Sektirmek
+Yuvarlamak
+Sıkmak
+Gerdirmek
+Bükmek
+Kıvırmak
+Dürtmek
+Tartmak
+Ölçmek
+Saymak
+Toplamak
+Dağıtmak
+Dizmek
+Yığmak
+Boşaltmak
+Doldurmak
+Dökmek
+Sulamak
+Ekmek
+Biçmek
+Kazmak
+Gömmek
+Çıkarmak
+Takmak
+Bağlamak
+Çözmek
+Düğümlemek
+Sarmak
+Açılmak
+Kapanmak
+Dinlenmek
+Silkelenmek
+Kamaşmak
+Irgalamak
+Tıkırdamak
+Gıcırdamak
+Çatırdamak
+Hışırdamak
+Mırlamak
+Havlamak
+Miyavlamak
+Kükremek
+Böğürmek
+Kişnemek
+Melemek
+Ötmek
+Vızıldamak
+Beklemek
+Gezinmek
+Dolaşmak
+Sarkmak
+Asmak
+Bayılmak
+Ayılmak
+Afallamak
 Sinirlenmek
-Boks Maçı
-Ring Köşesi
-Muhammed Ali
-Antrenman Eldiveni
-Serbest Vuruş
-Korner Kullanmak
-Kafa Vuruşu
-Bisiklet Yarışı
-Tur Atmak
-Bisikletten Düşmek
-Kano Sürmek
-Sandalda Kürek Çekmek
-Gölde Gezinti
-Tekne Yarışı
-Gondol Kullanmak
-Dağa Çıkmak
-Ağaca Tırmanmak
-İpe Tırmanmak
-Çatıya Çıkmak
-İp Atlama Yarışı
-Kondisyon Çalışmak
-Boksörün Isınması
-Dondurulmuş Gölde Balık Tutmak
-Oltayı Savurmak
-Rıhtımda Balık Avlamak
-Balıkçı
-Misina Atmak
-Halter Sporcusu
-Kas Yapmak
-Dambıl Kaldırmak
-Ağır Yük Taşımak
-Gitar Çalmak İstemek
-Tel Koparmak
-Elektro Gitar
-Sokakta Müzik Yapmak
-Rock Yıldızı
-Gitar Solosu
-Davula Vurmak
-Orkestra Davulcusu
-Sabah Rutini
-Diş Macunu Sıkmak
-Diş Hekimine Gitmek
-Saçlarını Taramak
-Aynada Hazırlanmak
-Saçı Düzeltmek
-Balkonda Çamaşır Sermek
-Kıyafet Kurutmak
-Mandalla Tutturmak
-Ev İşleri
-Kıyafet Ütülemek
-Buharlı Ütü
-Evde Temizlik
-Yerleri Silmek
-Zemin Temizlemek
-Temizlik Görevlisi
-Bulaşık Yıkamak
-Ev Hanımı
-Telefona Cevap Vermek
-Görüntülü Konuşmak
-Sesli Mesaj Bırakmak
-Telefon Çalmak
-Sevgiyle Kucaklamak
-Dostça Sarılmak
-Gözyaşlarıyla Sarılmak
-Birbirine Sarılmak
-Konuklara Sarılmak
-Seyirciye Selam Vermek
-Maçı Alkışlamak
-Şarkıcıyı Alkışlamak
-Tek Tek Alkışlamak
-Gösteri Sonrası Alkış
-Alkış Tutmak
-Birbirine Girmek
-Kolundan Çekmek
-Yaka Paça Olmak
-Kapışmak İstemek
-Bağırıp Çağırmak
-Sert Yumruk Atmak
-Köşeye Sıkıştırmak
-Kale Önünde Pozisyon Almak
-Köşeden Vurmak
-Topa Vurmak
-Gole Gitmek
-Maçı Kazanmak
-Takımla Antrenman Yapmak
-Pedalı Çevirmek
-Dağda Bisiklet
-Küreği Çekmek
-Nehirde Kano
-Sandalla Gezinti
-Yelkenli Tekne Sürmek
-Kayıkla Geçmek
-Taşlı Yola Tırmanmak
-Kayalığa Tırmanmak
-El Ele Tırmanmak
-Dağ Yürüyüşü Yapmak
-Atlayıp Sıçramak
-Çifte İp Atlamak
-Gölde Olta Salmak
-Oltanın Ucunda Balık
-Sabaha Kadar Balık Tutmak
-Ağır Kaldırmak
-Yük Kaldırmak
-Spor Salonunda Çalışmak
-Ağırlık Taşımak
-Kamyondan Yük İndirmek
-Akor Çalmak
-Sokakta Gitar Çalmak
-Şarkı Eşliğinde Gitar
-Kamp Ateşinde Gitar
-Bandoda Davul
-Marş Eşliğinde Davul
-# --- Türkiye özel isimleri (son 20 yıl) ---
-Kenan Doğulu
-Şahan Gökbakar
-Haluk Bilginer
-Burak Özçivit
-Fahriye Evcen
-Can Yaman
-Hande Erçel
-Sertab Erener
-Eurovision
-Euro 2008
-Dünya Kupası 2002
-Rüştü Reçber
-Arda Turan
-Mesut Özil
-Hidayet Türkoğlu
-Arda Güler
-Hakan Çalhanoğlu
-Filenin Sultanları
-Aşk-ı Memnu
-Çukur
-Yalı Çapkını
-Sen Çal Kapımı
-Erkenci Kuş
-Kara Sevda
-Ezel
-Behzat Ç.
-Avrupa Yakası
-Yaprak Dökümü
-G.O.R.A.
-Yahşi Batı
-Organize İşler
-Eyvah Eyvah
-Vizontele
-O Ses Türkiye
-Güldür Güldür
-Beyaz Show
-Mehmet Ali Erbil
-Gezi Parkı
-15 Temmuz
-Yemeksepeti
-Getir
-Hepsiburada
-Trendyol
-e-Devlet
-Sokağa Çıkma Yasağı
-Aşı Randevusu
-# --- Türkiye özel isimleri 2 ---
-Şok Market
-Mado
-Simit Sarayı
-Köfteci Yusuf
-Nusret
-Tuz Bae
-Fazıl Say
-Ceza
-Ezhel
-Kenan Sofuoğlu
-Toprak Razgatlıoğlu
-Can Öncü
-Türkan Şoray
-Tarık Akan
-Cem Karaca
-Sinem Kobal
-Kenan İmirzalıoğlu
-Nurgül Yeşilçay
-Okan Yalabık
-Tolga Sarıtaş
-Cengiz Kurtoğlu
-Merve Özbey
-Simge Sağın
-Buray
-Oğuzhan Koç
+Heyecanlanmak
+Telaşlanmak
+Koşuşturmak
+Seyretmek
+İzlemek
+Isınmak
+Soğumak
+Sararmak
+Zayıflamak
+Şişmanlamak
+Sarsılmak
+Kandırmak
+Aldatmak
+Yalvarmak
+Yakarmak
+Dilenmek
+Direnmek
+Vazgeçmek
+Başlamak
+Bitirmek
+Denemek
+Başarmak
+Yenilmek
+Kazanmak
+Kaybetmek
+Cezalandırmak
+Ödüllendirmek
+Kutlamak
+Gözlemlemek
+Dolanmak
+Bekletmek
+Ağırlamak
+Karşılamak
+Uğurlamak
+Uyarmak
+Azarlamak
+Övmek
+Dövmek
+Korkutmak
+Güldürmek
+Sevindirmek

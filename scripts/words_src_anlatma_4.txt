@@ -1493,7 +1493,7 @@ Selena Gomez|şarkıcı, Amerika, aktris, pop, Disney, kadın
 Ricky Martin|şarkıcı, Porto Riko, Latin, pop, Livin la Vida Loca, dans
 Julio Iglesias|şarkıcı, İspanya, Latin, ses, Enrique, romantik
 Enrique Iglesias|şarkıcı, İspanya, Latin, pop, Julio, Hero
-Luciano Pavarotti|tenor, opera, İtalya, ses, büyük, şef
+Luciano Pavarotti|tenor, opera, İtalya, ses, büyük, Modena
 Andrea Bocelli|tenor, İtalya, kör, ses, opera, Con te partiro
 Placido Domingo|tenor, İspanya, opera, ses, üç tenor, şef
 Charles Aznavour|şarkıcı, Fransa, Ermeni, şanson, ses, Paris
@@ -1509,4 +1509,4 @@ Gökhan Özen|şarkıcı, pop, Türk, albüm, ses, sahne
 Berkay|şarkıcı, pop, Türk, albüm, sahne, ses
 Emre Aydın|şarkıcı, pop, rock, Türk, albüm, sahne
 Kurtalan Ekspres|grup, Barış Manço, rock, Türk, müzik, Kuzeyli
-Bulutsuzluk Özlemi|grup, Türk, rock, Mahzuni, müzik, sahne
+Bulutsuzluk Özlemi|grup, Türk, rock, Nejat Yavaşoğulları, müzik, sahne

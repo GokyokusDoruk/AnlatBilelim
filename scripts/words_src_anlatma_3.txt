@@ -917,7 +917,7 @@ Menderes|nehir, Ege, kıvrılmak, Aydın, Denizli, harita
 Ceyhan|nehir, Adana, Akdeniz, petrol, Kahramanmaraş, ova
 Seyhan|nehir, Adana, baraj, ova, Akdeniz, köprü
 Gediz|nehir, Manisa, Ege, İzmir, Kütahya, ova
-Munzur|nehir, Tunceli, dağ, vadi, Dersim, saf
+Munzur|nehir, Tunceli, dağ, vadi, Dersim, milli park
 Kaçkar|dağ, Rize, Karadeniz, yayla, tırmanış, zirve
 Erciyes|dağ, Kayseri, kayak, volkan, kar, İç Anadolu
 Süphan|dağ, Van, volkan, Doğu, kar, zirve

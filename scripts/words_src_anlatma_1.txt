@@ -322,7 +322,7 @@ Roma|İtalya, Kolezyum, şehir, eski, pizza, Vatikan
 New York|Amerika, gökdelen, şehir, Özgürlük Heykeli, sarı taksi, Manhattan
 Çin Seddi|duvar, Moğol, uzun, tarih, tuğla, Pekin
 Özgürlük Heykeli|Amerika, New York, meşale, yeşil, kadın, ada
-Pisa Kulesi|İtalya, eğik, Galileo, turist, Roma, meyilli
+Pisa Kulesi|İtalya, eğik, Galileo, turist, Toskana, meyilli
 Sultanahmet|İstanbul, cami, altı minare, meydan, mavi, Ayasofya
 Kız Kulesi|İstanbul, Boğaz, Leandros, deniz, efsane, Üsküdar
 Galata Kulesi|İstanbul, yüksek, manzara, Hezarfen, eski, Karaköy

@@ -312,11 +312,11 @@ Survivor|ada, yarışma, eleme, dokunulmazlık, kamp, Acun
 Masterchef|yemek, yarışma, şef, aşçı, önlük, Somer
 O Ses Türkiye|şarkı, yarışma, jüri, koltuk, yarışmacı, Hadise
 Kurtlar Vadisi|dizi, Polat, mafya, Türk, aksiyon, Memati
-Muhteşem Yüzyıl|dizi, Osmanlı, Hürrem, saray, tarih, Kösem
-Recep İvedik|film, komedi, Şahan, Türk, gülmek, Atalay
+Muhteşem Yüzyıl|dizi, Osmanlı, Hürrem, saray, tarih, Süleyman
+Recep İvedik|film, komedi, Şahan, Türk, gülmek, Gökbakar
 Eşkıya|film, dağ, Baran, Türk, suç, Şener Şen
 Hababam Sınıfı|film, okul, öğrenci, komedi, Kemal Sunal, Mahmut Hoca
-Tosun Paşa|film, komedi, Kemal Sunal, Türk, Şener Şen, Muzaffer Tayyip
+Tosun Paşa|film, komedi, Kemal Sunal, Türk, Şener Şen, Osmanlı
 Arog|film, komedi, Cem Yılmaz, Türk, gülmek, Cem
 G.O.R.A.|film, uzay, komedi, Cem Yılmaz, gezegen, Arif
 Agatha Christie|yazar, polisiye, İngiliz, roman, cinayet, Hercule Poirot
@@ -498,7 +498,7 @@ NBA|basketbol, Amerika, lig, smaç, Lakers, oyuncu
 Hidayet Türkoğlu|basketbol, NBA, Sacramento, Orlando, oyuncu, federasyon
 Hakan Şükür|futbolcu, golcü, Galatasaray, boğa, milli takım, en hızlı gol
 Yılmaz Güney|Çirkin Kral, yönetmen, Yol, film, Cannes, oyuncu
-Leyla ile Mecnun|aşk, dizi, İsmail Abi, Erdal, Ali Atay, Fuzuli
+Leyla ile Mecnun|aşk, dizi, İsmail Abi, Erdal, Ali Atay, TRT 1
 Avengers|Marvel, kahraman, Iron Man, Thanos, Kaptan Amerika, film
 Game of Thrones|ejderha, taht, dizi, Kış geliyor, Stark, Westeros
 Friends|dizi, arkadaş, Ross, Rachel, Central Perk, New York
@@ -777,7 +777,7 @@ Sabancı|iş insanı, holding, aile, Adana, Koç, şirket
 Koç Holding|şirket, iş insanı, Vehbi, aile, İstanbul, Sabancı
 Beko|buzdolabı, çamaşır makinesi, Türk, marka, Arçelik, beyaz eşya
 Karaca|tencere, ev, mutfak, marka, set, çeyiz
-Bim|market, mağaza, indirim, orta boy, ucuz, A101
+Bim|market, mağaza, indirim, aktüel, ucuz, A101
 A101|market, mağaza, indirim, Perşembe, ucuz, şube
 Mado|dondurma, Maraş, kafe, Mardin, tatlı, Ahmet
 Köfteci Yusuf|Kadıköy, restoran, ekmek, zincir, ızgara, İstanbul
@@ -1417,14 +1417,11 @@ Hacı Bekir|lokum, İstanbul, şeker, tatlı, dükkân, eski
 Milliyet|gazete, İstanbul, haber, yayın, günlük, Türkiye
 Çocuklar Duymasın|dizi, aile, komedi, mutfak, Türkiye, sahne
 Süt Kardeşler|film, Kemal Sunal, komedi, Şener Şen, aile, hikaye
-Ayrılık|film, drama, Atilla Pekin, yalnızlık, hüzün, Türk
-Pardon|şarkı, Tarkan, albüm, İstanbul, pop, aşk
 Gülpembe|şarkı, Barış Manço, türkü, bir aşk, damat, sevgili
 Dönence|şarkı, Barış Manço, orman, dönüş, albüm, mevsim
-Yaz Yaz Yaz|şarkı, Sezen Aksu, sevgili, mektup, yazmak, kağıt
+Yaz Yaz Yaz|şarkı, Ajda Pekkan, sevgili, mektup, yazmak, kağıt
 İnce Memed|roman, Yaşar Kemal, eşkıya, Çukurova, ağa, haydut
 Savaş ve Barış|roman, Tolstoy, Rus, Napolyon, aşk, tarih
-Oyun Kurucu|kitap, film, Netflix, satranç, dizi, yetim
 
 # --- yeni: kelime ---
 Muhasebeci|hesap, defter, vergi, rakam, fatura, bilanço

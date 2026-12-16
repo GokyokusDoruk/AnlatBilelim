@@ -1489,3 +1489,32 @@ Kromozom|DNA, kalıtım, hücre, çift, gen, çekirdek
 Evrim|tür, değişim, Darwin, canlı, zaman, seçilim
 Sürüngen|yılan, kertenkele, soğukkanlı, pul, yumurta, timsah
 Amfibi|kurbağa, hem su hem kara, yumurta, semender, ıslak, canlı
+
+# --- yeni: özel isim ---
+John Lennon|Beatles, İngiliz, şarkıcı, Imagine, gözlük, öldürülmek
+Paul McCartney|Beatles, İngiliz, şarkıcı, bas gitar, Yesterday, Sir
+Mick Jagger|Rolling Stones, İngiliz, şarkıcı, rock, dudak, sahne
+Tupac|rap, Amerika, şarkıcı, vurulmak, hip hop, Hollywood
+Bruno Mars|şarkıcı, Amerika, pop, Hawaii, Uptown Funk, funk
+Katy Perry|şarkıcı, Amerika, pop, Roar, Firework, kadın
+Selena Gomez|şarkıcı, Amerika, aktris, pop, Disney, kadın
+Ricky Martin|şarkıcı, Porto Riko, Latin, pop, Livin la Vida Loca, dans
+Julio Iglesias|şarkıcı, İspanya, Latin, ses, Enrique, romantik
+Enrique Iglesias|şarkıcı, İspanya, Latin, pop, Julio, Hero
+Luciano Pavarotti|tenor, opera, İtalya, ses, büyük, şef
+Andrea Bocelli|tenor, İtalya, kör, ses, opera, Con te partiro
+Placido Domingo|tenor, İspanya, opera, ses, üç tenor, şef
+Charles Aznavour|şarkıcı, Fransa, Ermeni, şanson, ses, Paris
+Joe Dassin|şarkıcı, Fransa, Champs-Elysees, şanson, pop, Paris
+Queen|grup, İngiliz, Freddie Mercury, Bohemian Rhapsody, rock, Brian May
+Bon Jovi|grup, Amerika, rock, New Jersey, Livin on a Prayer, saç
+Backstreet Boys|grup, Amerika, pop, erkek grubu, 90'lar, I Want It That Way
+Spice Girls|grup, İngiliz, pop, kadın grubu, Wannabe, 90'lar
+Boney M|grup, disko, Rasputin, Daddy Cool, 70'ler, Rivers of Babylon
+Modern Talking|grup, Almanya, disko, Dieter Bohlen, 80'ler, pop
+Mustafa Ceceli|şarkıcı, pop, Türk, saz, sahne, albüm
+Gökhan Özen|şarkıcı, pop, Türk, albüm, ses, sahne
+Berkay|şarkıcı, pop, Türk, albüm, sahne, ses
+Emre Aydın|şarkıcı, pop, rock, Türk, albüm, sahne
+Kurtalan Ekspres|grup, Barış Manço, rock, Türk, müzik, Kuzeyli
+Bulutsuzluk Özlemi|grup, Türk, rock, Mahzuni, müzik, sahne

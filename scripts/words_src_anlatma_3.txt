@@ -1433,3 +1433,104 @@ Demir|sert, maden, pas, çelik, köprü, mıknatıs
 Çelik|sert, demir, alaşım, bıçak, bina, dayanıklı
 Alüminyum|hafif, folyo, gümüş, maden, kutu, metal
 Cıva|sıvı, zehirli, termometre, gümüş, metal, ağır
+
+# --- yeni: özel isim ---
+Steffi Graf|tenis, Almanya, Grand Slam, kadın, raket, Wimbledon
+Martina Navratilova|tenis, Çek, Amerika, Wimbledon, raket, sol
+Pete Sampras|tenis, Amerika, servis, Wimbledon, raket, Grand Slam
+Andre Agassi|tenis, Amerika, Steffi Graf, raket, Las Vegas, sarışın
+Bjorn Borg|tenis, İsveç, Wimbledon, saç bandı, raket, soğukkanlı
+Boris Becker|tenis, Almanya, Wimbledon, genç, servis, raket
+Andy Murray|tenis, İskoç, Wimbledon, raket, İngiltere, Grand Slam
+Carlos Alcaraz|tenis, İspanya, genç, raket, Wimbledon, Grand Slam
+Jannik Sinner|tenis, İtalya, genç, raket, Grand Slam, kızıl
+Tiger Woods|golf, Amerika, sopa, Masters, çim, şampiyon
+Lance Armstrong|bisiklet, Fransa Turu, Amerika, doping, kanser, yarış
+Carl Lewis|atletizm, Amerika, olimpiyat, uzun atlama, 100 metre, madalya
+Jesse Owens|atletizm, Berlin, 1936, Amerika, olimpiyat, Hitler
+Sergey Bubka|atletizm, sırıkla atlama, Ukrayna, rekor, olimpiyat, yükseklik
+Yelena Isinbayeva|atletizm, sırıkla atlama, Rus, rekor, olimpiyat, kadın
+Wilma Rudolph|atletizm, Amerika, olimpiyat, kara ceylan, hızlı, kadın
+Magic Johnson|basketbol, Lakers, Amerika, NBA, asist, virüs
+Pau Gasol|basketbol, İspanya, Lakers, NBA, uzun, Kobe
+Tony Parker|basketbol, Fransa, Spurs, NBA, oyun kurucu, Duncan
+Manu Ginobili|basketbol, Arjantin, Spurs, NBA, olimpiyat, sol
+Tom Brady|Amerikan futbolu, Patriots, Super Bowl, oyun kurucu, Amerika, efsane
+Babe Ruth|beyzbol, Amerika, Yankees, vuruş, efsane, New York
+Wayne Gretzky|buz hokeyi, Kanada, rekor, efsane, 99, NHL
+Floyd Mayweather|boks, Amerika, yenilmez, zengin, şampiyon, ring
+Manny Pacquiao|boks, Filipinler, şampiyon, senatör, ring, sol
+Marc Marquez|motosiklet, İspanya, MotoGP, Honda, şampiyon, yarış
+Haile Gebrselassie|atletizm, Etiyopya, uzun mesafe, maraton, rekor, olimpiyat
+Kelly Slater|sörf, Amerika, dalga, şampiyon, tahta, Hawaii
+Tony Hawk|kaykay, Amerika, 900, video oyunu, rampa, hız
+Greg Louganis|yüzme, atlama, Amerika, olimpiyat, havuz, trambolin
+Ian Thorpe|yüzücü, Avustralya, olimpiyat, havuz, torpido, rekor
+Katie Ledecky|yüzücü, Amerika, olimpiyat, uzun mesafe, havuz, rekor
+Bruce Lee|dövüş sanatları, Çin, film, Ejderha, kung fu, Hong Kong
+Jackie Chan|aksiyon, Çin, film, komedi, dövüş, Hong Kong
+Jet Li|dövüş, Çin, film, Wushu, aksiyon, Shaolin
+Chuck Norris|dövüş, Amerika, Texas, film, aksiyon, şaka
+Arnold Schwarzenegger|vücut geliştirme, Terminatör, Avusturya, vali, aktör, Kaliforniya
+Sylvester Stallone|Rocky, Rambo, aktör, Amerika, aksiyon, boks
+Bruce Willis|Zor Ölüm, aktör, Amerika, aksiyon, kel, John McClane
+Jean-Claude Van Damme|aksiyon, Belçika, aktör, dövüş, Kickboxer, ayak
+Tom Cruise|aktör, Görevimiz Tehlike, Top Gun, Amerika, koşmak, Hollywood
+Brad Pitt|aktör, Amerika, Fight Club, Angelina, Hollywood, yakışıklı
+Leonardo DiCaprio|aktör, Titanik, Oscar, Amerika, Hollywood, ayı
+Johnny Depp|aktör, Jack Sparrow, korsan, Amerika, Hollywood, makas
+Will Smith|aktör, Amerika, Siyah Giyen Adamlar, rap, Hollywood, Oscar
+Robert De Niro|aktör, Amerika, Taxi Driver, Hollywood, Scorsese, Godfather
+Al Pacino|aktör, Amerika, Baba, Hollywood, Scarface, Oscar
+Marlon Brando|aktör, Amerika, Baba, Hollywood, Oscar, eski
+Morgan Freeman|aktör, Amerika, Hollywood, ses, anlatıcı, Oscar
+Anthony Hopkins|aktör, İngiliz, Hannibal, Kuzuların Sessizliği, Oscar, Hollywood
+Jack Nicholson|aktör, Amerika, Joker, Hollywood, Oscar, gözlük
+Clint Eastwood|aktör, Amerika, kovboy, yönetmen, Hollywood, Western
+Harrison Ford|aktör, Han Solo, Indiana Jones, Amerika, Hollywood, şapka
+Keanu Reeves|aktör, Matrix, Neo, John Wick, Amerika, Hollywood
+Ryan Gosling|aktör, Kanada, La La Land, Hollywood, Barbie, Ken
+Robert Downey Jr|aktör, Demir Adam, Amerika, Hollywood, Sherlock, Marvel
+Chris Hemsworth|aktör, Thor, Avustralya, Marvel, çekiç, sarışın
+Dwayne Johnson|aktör, güreşçi, Amerika, Hollywood, kaya, kel
+Jim Carrey|aktör, komedi, Kanada, Maske, Hollywood, Ace Ventura
+Eddie Murphy|aktör, komedi, Amerika, Hollywood, Şrek, eşek
+Robin Williams|aktör, komedi, Amerika, Hollywood, Ölü Ozanlar Derneği, Mrs. Doubtfire
+Mr. Bean|komedi, İngiliz, Rowan Atkinson, oyuncak ayı, Teddy, televizyon
+Rowan Atkinson|aktör, komedi, İngiliz, Mr. Bean, Hollywood, televizyon
+Charlie Sheen|aktör, Amerika, Hollywood, Two and a Half Men, Platoon, ünlü
+Marilyn Monroe|aktris, Amerika, sarışın, Hollywood, güzel, Kennedy
+Audrey Hepburn|aktris, Amerika, Tiffany'de Kahvaltı, Hollywood, zarif, sevgili
+Elizabeth Taylor|aktris, Amerika, Kleopatra, Hollywood, güzel, evlilik
+Grace Kelly|aktris, Amerika, Monako, prenses, Hollywood, sarışın
+Angelina Jolie|aktris, Amerika, Brad Pitt, Hollywood, Lara Croft, dövme
+Julia Roberts|aktris, Amerika, Pretty Woman, Hollywood, gülüş, Oscar
+Meryl Streep|aktris, Amerika, Hollywood, Oscar, Şeytan Prada Giyer, Mamma Mia
+Nicole Kidman|aktris, Avustralya, Hollywood, Oscar, Moulin Rouge, Tom Cruise
+Scarlett Johansson|aktris, Amerika, Marvel, Kara Dul, Hollywood, sarışın
+Emma Watson|aktris, İngiliz, Harry Potter, Hermione, Hollywood, Beauty
+Jennifer Lawrence|aktris, Amerika, Açlık Oyunları, Hollywood, Oscar, Katniss
+Natalie Portman|aktris, İsrail, Amerika, Hollywood, Siyah Kuğu, Oscar
+Sophia Loren|aktris, İtalya, Hollywood, Oscar, güzel, Marcello
+Brigitte Bardot|aktris, Fransa, Hollywood, güzel, hayvan hakları, sarışın
+Penelope Cruz|aktris, İspanya, Hollywood, Oscar, Almodovar, Javier Bardem
+Salma Hayek|aktris, Meksika, Frida, Hollywood, güzel, Amerika
+Alfred Hitchcock|yönetmen, İngiliz, gerilim, Psycho, Kuşlar, Hollywood
+Steven Spielberg|yönetmen, Amerika, Jaws, ET, Hollywood, Jurassic
+Quentin Tarantino|yönetmen, Amerika, Pulp Fiction, kanlı, Hollywood, senarist
+Martin Scorsese|yönetmen, Amerika, Taxi Driver, De Niro, Hollywood, İtalyan
+Christopher Nolan|yönetmen, İngiliz, Başlangıç, Karanlık Şövalye, Hollywood, Interstellar
+Stanley Kubrick|yönetmen, Amerika, 2001, Hollywood, Parlayan, Portakal
+Francis Ford Coppola|yönetmen, Amerika, Baba, Hollywood, Kıyamet, İtalyan
+James Cameron|yönetmen, Kanada, Titanik, Avatar, Hollywood, Terminatör
+Tim Burton|yönetmen, Amerika, Batman, Hollywood, Makas Eller, Gotik
+Hayao Miyazaki|çizgi film, Japon, Ruhların Kaçışı, Ghibli, anime, yönetmen
+Akira Kurosawa|yönetmen, Japon, Yedi Samuray, Rashomon, sinema, usta
+Federico Fellini|yönetmen, İtalya, La Dolce Vita, sinema, usta, Roma
+Ingmar Bergman|yönetmen, İsveç, Yedinci Mühür, sinema, usta, tiyatro
+Pedro Almodovar|yönetmen, İspanya, sinema, Penelope Cruz, Madrid, renkli
+Lars von Trier|yönetmen, Danimarka, sinema, Dogville, Cannes, skandal
+Michael Moore|yönetmen, Amerika, belgesel, Fahrenheit, silah, eleştiri
+Peter Jackson|yönetmen, Yeni Zelanda, Yüzüklerin Efendisi, Hobbit, Hollywood, Tolkien
+George Lucas|yönetmen, Amerika, Yıldız Savaşları, Hollywood, Indiana Jones, yapımcı
+Ridley Scott|yönetmen, İngiliz, Gladyatör, Alien, Hollywood, Blade Runner

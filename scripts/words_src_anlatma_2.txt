@@ -1436,3 +1436,153 @@ Salep|süt, tarçın, sıcak, kış, içecek, kök
 Türk Çayı|bardak, demlik, ince belli, tavşankanı, şeker, Rize
 Antep Fıstığı|kuruyemiş, yeşil, baklava, kabuk, Gaziantep, ağaç
 Karabiber|baharat, acı, öğütmek, tuz, tane, yemek
+
+# --- yeni: kelime ---
+İğ|iplik, eğirmek, kirman, yün, dönmek, dokumak
+Tezgâh|dokuma, kumaş, çalışma, atölye, makine, satış
+Kalıp|döküm, şekil, sabun, kek, biçim, doldurmak
+Mengene|sıkıştırmak, tutmak, tezgâh, usta, vida, metal
+Çember|daire, yuvarlak, kuşatmak, halka, tahta, fıçı
+Makara|iplik, tel, çıkrık, sarmak, dişli, kablo
+Dişli|çark, makine, saat, kayış, motor, diş
+Piston|motor, silindir, hareket, araba, yağ, krank
+Rulman|bilye, dönmek, yatak, makine, tekerlek, sürtünme
+Aks|tekerlek, mil, araba, dönmek, şanzıman, koç
+Debriyaj|vites, pedal, araba, basmak, kavrama, motor
+Silecek|cam, yağmur, araba, ön, lastik, temizlemek
+Kaporta|araba, gövde, boya, çarpmak, saç, tamir
+Jant|lastik, tekerlek, araba, alüminyum, çelik, kapak
+Vites|debriyaj, araba, kol, manuel, otomatik, değiştirmek
+Emniyet Kemeri|takmak, araba, kaza, koltuk, bağlamak, uyarı
+Teker|yuvarlak, araba, lastik, dönmek, bisiklet, yuvarlanmak
+Treyler|kamyon, römork, taşımak, yük, uzun, çekici
+Dozer|iş makinesi, toprak, kepçe, inşaat, bıçak, yol
+Ekskavatör|kepçe, kazı, iş makinesi, inşaat, toprak, kol
+Beton Mikseri|inşaat, çimento, dönmek, kamyon, karışım, dökmek
+Pulluk|toprak, tarla, sürmek, öküz, tarım, kulak
+Ok|yay, hedef, fırlatmak, Kızılderili, uçlu, oku
+Pala|kılıç, kesmek, korsan, eğri, keskin, bıçak
+Yatağan|kılıç, kesici, Osmanlı, eğri, silah, bıçak
+Kement|ip, at, kovboy, atmak, tuzak, yakalamak
+Stetoskop|doktor, kalp, dinlemek, göğüs, kulak, hasta
+Tansiyon Aleti|ölçmek, kol, doktor, basınç, hasta, kan
+Şırınga|iğne, ilaç, doktor, aşı, enjeksiyon, sıvı
+Serum|damar, hastane, sıvı, torba, damla, hasta
+Pansuman|yara, sargı, hemşire, bandaj, tedavi, kesik
+Sargı|yara, bandaj, beyaz, sarmak, bez, tedavi
+Acil|hastane, ambulans, hızlı, yardım, doktor, hasta
+Yoğun Bakım|hastane, ağır, hasta, cihaz, doktor, monitör
+Bistüri|cerrah, kesmek, ameliyat, bıçak, doktor, keskin
+Forseps|doğum, cerrah, pens, alet, tutmak, çekmek
+Mercek|cam, bakmak, büyütmek, ışık, gözlük, kırmak
+Prizma|ışık, cam, gökkuşağı, renk, kırınım, üçgen
+Kaleydoskop|renk, desen, çevirmek, ayna, oyuncak, parçalar
+Periskop|denizaltı, bakmak, boru, ayna, su altı, gözlem
+Kronometre|süre, ölçmek, saniye, spor, koşu, saat
+Metronom|ritim, tempo, müzik, vuruş, piyano, sarkaç
+Diyapazon|ses, titreşim, nota, müzik, çatal, akort
+Pedal|bisiklet, basmak, ayak, piyano, araba, çevirmek
+Arpej|müzik, nota, akor, gitar, ayrı ayrı, piyano
+Porte|nota, çizgi, müzik, beş, anahtar, yazmak
+Koro|şarkı, topluluk, ses, şef, hep birlikte, okumak
+Solist|tek başına, şarkıcı, orkestra, konser, ses, çalmak
+Resital|konser, piyanist, tek kişi, salon, müzik, sahne
+Sahne|perde, tiyatro, oyuncu, konser, ışık, izleyici
+Kulis|sahne, arka, oyuncu, perde, hazırlık, gizli
+Suflör|tiyatro, hatırlatmak, kulis, rol, oyuncu, replik
+Dekor|sahne, tiyatro, film, stüdyo, tasarım, set
+Gölge|güneş, karanlık, ağaç, yansımak, siluet, oyun
+Kâğıt|yazmak, beyaz, defter, kitap, kalem, katlamak
+Tomar|kâğıt, rulo, sarılmış, eski, parşömen, yazı
+Parşömen|eski, deri, yazı, kâğıt, tomar, antik
+Papirüs|Mısır, bitki, yazı, kâğıt, firavun, antik
+Damga|mühür, resmî, basmak, vergi, işaret, pul
+Ferman|padişah, emir, Osmanlı, buyruk, tuğra, yazı
+Berat|ferman, padişah, belge, tayin, Osmanlı, izin
+Kitabe|taş, yazı, tarihi, anıt, kazı, duvar
+Mezar Taşı|kabristan, ölü, yazı, gömülü, şahide, ad
+Şadırvan|cami, su, abdest, avlu, çeşme, kubbe
+Külliye|cami, medrese, Osmanlı, bina, hamam, imaret
+Köşk|bahçe, saray, kasır, mimari, villa, yazlık
+Yalı|Boğaz, ev, kıyı, İstanbul, deniz, tarihi
+Konak|büyük ev, eski, paşa, Osmanlı, ahşap, aile
+Hisar|kale, Rumeli, surlar, kuşatma, tarihi, burç
+Kule|yüksek, burç, kale, gözetleme, sarmal, tepesi
+Zindan|hapishane, karanlık, mahpus, zincir, kale, tutsak
+Revak|sütun, giriş, avlu, kubbe, kemer, bina
+Avlu|cami, bina, açık, iç, ortası, kapı
+Eyvan|medrese, kemerli, yarı açık, Selçuklu, avlu, giriş
+Tezhip|altın, süsleme, kitap, sanat, minyatür, desen
+Kündekâri|ahşap, geçmeli, süsleme, kapı, Selçuklu, sanat
+Oya|iğne, ince, yazma, el işi, çiçek, süs
+Cepken|yelek, kısa, giysi, kollu, Anadolu, geleneksel
+Tülbent|baş, yazma, beyaz, ince, bez, örtü
+Pardösü|palto, uzun, ceket, kış, ince, giysi
+Trençkot|yağmurluk, uzun, ceket, bej, kemer, dedektif
+Kaban|kalın, kış, mont, palto, sıcak, giysi
+Blazer|ceket, düğmeli, şık, spor, kulüp, lacivert
+Frak|smokin, kuyruk, resmî, siyah, balo, damat
+Kol Düğmesi|gömlek, manşet, takı, şık, erkek, metal
+Bikini|deniz, mayo, plaj, iki parça, kadın, yaz
+Çizme|bot, uzun, deri, bacak, giymek, ayak
+Spor Ayakkabı|koşmak, bağcık, tabanlık, giymek, marka, antrenman
+Topuklu|ayakkabı, kadın, yüksek, ökçe, şık, iğne
+Babet|ayakkabı, düz, kadın, ince, rahat, yazlık
+
+# --- yeni: özel isim ---
+Uğur Dündar|gazeteci, sunucu, Arena, televizyon, Magazin, program
+Ahmet Çakar|spor yorumcu, futbol, hakem, televizyon, eleştiri, sunucu
+Can Bartu|futbolcu, basketbolcu, Fenerbahçe, Fiorentina, eski, yıldız
+Turgay Şeren|kaleci, Galatasaray, Kanarya, efsane, eski, kale
+Sabri Sarıoğlu|futbolcu, Galatasaray, Fenerbahçe, sağ bek, milli, eski
+Volkan Demirel|kaleci, Fenerbahçe, milli takım, kaptan, kale, penaltı
+Emre Belözoğlu|futbolcu, orta saha, Fenerbahçe, Inter, Newcastle, kaptan
+Tugay Kerimoğlu|futbolcu, orta saha, Galatasaray, Rangers, Blackburn, milli
+Bülent Korkmaz|futbolcu, stoper, Galatasaray, bir kulüp, sadık, kaptan
+Gökhan Töre|futbolcu, kanat, Beşiktaş, Rubin Kazan, sağ, milli
+Çağlar Söyüncü|futbolcu, stoper, Leicester, milli takım, defans, Atletico
+Zeki Çelik|futbolcu, sağ bek, Lille, Roma, milli takım, defans
+Orkun Kökçü|futbolcu, orta saha, Feyenoord, Benfica, Beşiktaş, milli
+Kerem Aktürkoğlu|futbolcu, kanat, Galatasaray, Benfica, milli takım, sol
+Ferdi Kadıoğlu|futbolcu, sol bek, Fenerbahçe, Brighton, milli takım, defans
+Altay Bayındır|kaleci, Fenerbahçe, Manchester United, milli takım, kale, genç
+Uğurcan Çakır|kaleci, Trabzonspor, Galatasaray, milli takım, kale, penaltı
+Mert Günok|kaleci, Beşiktaş, Fenerbahçe, Başakşehir, milli takım, kale
+Okan Buruk|futbolcu, teknik direktör, Galatasaray, Inter, orta saha, Başakşehir
+Mustafa Denizli|teknik direktör, Galatasaray, Beşiktaş, Cim Bom, hoca, şampiyon
+Samet Aybaba|teknik direktör, Bursaspor, Beşiktaş, Trabzonspor, hoca, eski
+Vincent Kompany|futbolcu, Belçikalı, Manchester City, teknik direktör, Bayern, kaptan
+Jose Mourinho|teknik direktör, Portekiz, Chelsea, Inter, Fenerbahçe, Special One
+Pep Guardiola|teknik direktör, İspanya, Barcelona, Manchester City, Bayern, taktik
+Carlo Ancelotti|teknik direktör, İtalya, Real Madrid, Milan, Brezilya, Şampiyonlar Ligi
+Alex Ferguson|teknik direktör, İskoç, Manchester United, Sir, efsane, Old Trafford
+Jurgen Klopp|teknik direktör, Almanya, Liverpool, Dortmund, gülümsemek, gegenpressing
+Diego Simeone|teknik direktör, Arjantin, Atletico Madrid, Cholo, hoca, taktik
+Paolo Maldini|futbolcu, İtalya, Milan, defans, kaptan, efsane
+Andrea Pirlo|futbolcu, İtalya, orta saha, Juventus, Milan, serbest vuruş
+Gianluigi Buffon|kaleci, İtalya, Juventus, efsane, Parma, dünya şampiyonu
+Iker Casillas|kaleci, İspanya, Real Madrid, kaptan, efsane, Porto
+Puyol|futbolcu, İspanya, Barcelona, defans, kaptan, saçlar
+Ramos|futbolcu, İspanya, Real Madrid, stoper, defans, kırmızı kart
+Vinicius|futbolcu, Brezilya, Real Madrid, kanat, hızlı, dribling
+Bellingham|futbolcu, İngiltere, Real Madrid, Dortmund, orta saha, genç
+Yamal|futbolcu, İspanya, Barcelona, genç, kanat, dribling
+Pedri|futbolcu, İspanya, Barcelona, orta saha, genç, Kanarya
+Rooney|futbolcu, İngiltere, Manchester United, forvet, gol, Everton
+Cantona|futbolcu, Fransa, Manchester United, forvet, tekme, yaka
+Van Basten|futbolcu, Hollanda, Milan, forvet, gol, vole
+Gullit|futbolcu, Hollanda, Milan, dreadlock, orta saha, Chelsea
+Vieri|futbolcu, İtalya, forvet, Inter, gol, Atletico
+Zico|futbolcu, Brezilya, Flamengo, orta saha, gol, serbest vuruş
+Cafu|futbolcu, Brezilya, sağ bek, Milan, Roma, kaptan
+Roberto Carlos|futbolcu, Brezilya, sol bek, Real Madrid, şut, serbest vuruş
+Weah|futbolcu, Liberya, Milan, forvet, Altın Top, başkan
+Okocha|futbolcu, Nijerya, Fenerbahçe, orta saha, dribling, Bolton
+Yaya Toure|futbolcu, Fildişi, Manchester City, orta saha, Barcelona, güçlü
+Larsson|futbolcu, İsveç, Celtic, Barcelona, forvet, gol
+Schweinsteiger|futbolcu, Almanya, Bayern, orta saha, kaptan, Dünya Kupası
+Muller|futbolcu, Almanya, Bayern, forvet, gol, Raumdeuter
+Kahn|kaleci, Almanya, Bayern, Oliver, Dünya Kupası, kale
+Matthaus|futbolcu, Almanya, Bayern, orta saha, Inter, Dünya Kupası
+Klinsmann|futbolcu, Almanya, forvet, Tottenham, teknik direktör, gol
+Rudiger|futbolcu, Almanya, Real Madrid, stoper, Chelsea, defans

@@ -15,16 +15,16 @@ Orman, Okyanus, Çöl, Volkan, Mağara, Şelale, Ada, Dağ, Nehir, Göl
 Doğum Günü, Düğün, Bayram, Yılbaşı, Mezuniyet, Kına Gecesi, Piknik, Kamp, Parti, Festival
 Anne, Baba, Abla, Ağabey, Teyze, Amca, Hala, Dayı, Torun, Yeğen
 Çocuk, Genç, Yaşlı, Öğrenci, Mavi, Kırmızı, Sarı, Yeşil, Turuncu, Mor
-Pembe, Siyah, Beyaz, Gri, Bir, İki, Üç, Beş, On, Yüz
-Bin, Sıfır, Yarım, Çeyrek, Pazar, Pazartesi, Salı, Çarşamba, Perşembe, Hafta
+Pembe, Siyah, Beyaz, Gri
+Pazar, Pazartesi, Salı, Çarşamba, Perşembe, Hafta
 Ay, Yıl, Gün, Gece, İlkbahar, Yaz, Sonbahar, Kış, Sabah, Öğle
 Akşam, Şafak, Gece Yarısı, Öğleden Sonra, Baş, Göz, Kulak, Burun, Ağız, Diş
 Dil, El
 Kitap, Defter, Kalem, Silgi, Cetvel, Çanta, Önlük, Karne, Tahta, Tebeşir
-Şeker, Tuz, Yağ, Salça, Sirke, Baharat, Maya, Duş, Tuvalet, Oda
-Hol, Kapı, Gül, Lale, Papatya, Menekşe, Karanfil, Sümbül, Zambak, Orkide
+Şeker, Tuz, Yağ, Salça, Sirke, Baharat, Tuvalet, Oda
+Kapı, Gül, Lale, Papatya, Menekşe, Karanfil, Sümbül, Zambak, Orkide
 Nergis, Yasemin, Çam, Meşe, Çınar, Kavak, Söğüt, Zeytin, Ceviz, Kestane
-Ardıç, Akasya, Tatlı, Su, Gazoz, Saç, Boyun, Omuz, Dirsek, Diz
+Ardıç, Akasya, Su, Gazoz, Saç, Boyun, Omuz, Dirsek, Diz
 Bahar, Mevsim, Hava, Sıcaklık, Para, Kasa, Kart, Fiyat, İndirim, Fiş
 Alışveriş, Araba
 Nine, Işçi, Cuma, Hafta Sonu, Dün, Bugün, Yarın, Şimdi, Şerbet, Bal
@@ -62,3 +62,8 @@ Kızmak, Korkmak, Şaşırmak, Utanmak, Sıkılmak, Heyecanlanmak, Uyumak, Yemek
 Yürümek, Oturmak, Kalkmak, Bakmak, Dinlemek, Konuşmak, Yıkamak, Silmek, Süpürmek, Ütülemek
 Katlamak, Asmak, Dikmek, Yırtmak, Boyamak, Kesmek, Okumak, Yazmak, Çizmek, Hesaplamak
 Saymak, Çalışmak, Öğrenmek, Unutmak, Hatırlamak
+
+# --- ikilemeler, deyimler, atasözleri ---
+Mışıl Mışıl, Kıkır Kıkır, Pırıl Pırıl, Fıkır Fıkır, Cıvıl Cıvıl, Gıcır Gıcır, Tıpış Tıpış, Dört Nala, Sırılsıklam, Göz Göze, El Ele, Baş Başa, Kol Kola, Yan Yana, Sırt Sırta, Diş Dişe
+Aşağı Yukarı, Alt Üst, Ters Düz, Eş Dost, Çoluk Çocuk, Ufak Tefek, Eğri Büğrü, Ağır Aksak, Sağ Salim, Fakir Fukara
+Ceket

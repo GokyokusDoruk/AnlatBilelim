@@ -1,5 +1,5 @@
-Gözü Kara, Dili Tutulmak, Eli Açık, Kulak Misafiri, Burnu Havada, Gözü Dönmek, Kalbi Kırık, Başı Dik, Ayağı Yere Basmak, Yüzü Kızarmak
-Aslan Payı, Fil Hafızası, Kurbağa Prens, Kuş Beyinli, Karga Gibi, Tilki Kurnaz, At Gözlüğü, Balık Hafızası, Yılan Hikâyesi, Deve Kuşu
+Gözü Kara, Dili Tutulmak, Eli Açık, Gözü Dönmek, Kalbi Kırık, Başı Dik, Ayağı Yere Basmak, Yüzü Kızarmak
+Kurbağa Prens, Kuş Beyinli, Karga Gibi, Tilki Kurnaz, At Gözlüğü, Balık Hafızası, Yılan Hikâyesi
 Zaman Kapsülü, Mantık Hatası, Ters Köşe, Kısır Döngü, Buzdağının Ucu, Altın Çağ, Kader Ağı, Domino Etkisi, Kelebek Etkisi, Pandora'nın Kutusu
 Truva Atı, Aşil Topuğu, Damokles'in Kılıcı, Sisifos, Prometheus, İkarus, Gordion Düğümü, Nuh'un Gemisi, Babil Kulesi, Bermuda Şeytan Üçgeni
 Ay Işığı Sonatı, Yıldızlı Gece, Çığlık, Düşünen Adam, Venüs'ün Doğuşu, Hayalet Gemi, Fatih Camii, Kız Kulesi, Sultanahmet, Boğaz Köprüsü
@@ -20,7 +20,7 @@ Rüzgârın Yönü, Zamanın Akışı, Pusuya Düşmek, Hazine Peşinde, Perde A
 Zehirli Elma, Cam Ayakkabı, Sihirli Ayna, Büyülü Orman, Zaman Yolcusu, Ejderha Mağarası, Peri Tozu, Buz Sarkıtı, Gül Dikeni, Zil Sesi
 Duman Tütmek, Kıvılcım, Alev Alev, Yosun Tutmak, Kırağı, Çiğ Damlası, Gün Işığı, Karınca Yuvası, Arı Kovanı, Örümcek Ağı
 Kuş Yuvası, Tilki Yuvası, Kurt Sürüsü
-Sabrın Sonu, Gözünü Budaktan Esirgemek, Kuyruğu Titretmek, Saçını Süpürge Etmek, Eli Kulağında, Dört Elle Sarılmak, Gözü Yaşlı, Ağzı Kulaklarında, Başı Göğe Ermek, Ayakları Yerden Kesilmek
+Sabrın Sonu, Gözünü Budaktan Esirgemek, Kuyruğu Titretmek, Saçını Süpürge Etmek, Eli Kulağında, Dört Elle Sarılmak, Gözü Yaşlı, Başı Göğe Ermek
 Dostluk Köprüsü, Hasret Treni, Vefa Taşı, Sadakat Nişanı, Merhamet Eli, Cesaret Madalyası, Umut Işığı, Barış Güvercini, Özgürlük Heykeli, Mutluluk Çiçeği
 Üzüntü Bulutu, Öfke Volkanı, Korku Gölgesi, Merak Anahtarı, Utanç Perdesi, Sevinç Balonu, Pişmanlık Zinciri, Heyecan Kıvılcımı, Huzur Limanı, Zaman Akıyor
 Ömür Sayacı, Geçmişe Bakış, Geleceğe Adım, Şimdiki An, Hatıra Sandığı, Unutulmuş Saat, Durmuş Kum Saati, Kaybolan Yıllar, Saat Sarkacı, Kral ile Soytarı
@@ -42,8 +42,8 @@ Geri Dönüşüm, Trafik Sıkışıklığı, Elektrik Çarpması, Deprem Tatbika
 Mutluluk, Yorgunluk, Açlık, Susuzluk
 
 # --- eklenen kelimeler ---
-Gönül Koymak, Dilini Tutmak, Kulak Kabartmak, Göz Atmak, Gözden Düşmek, Kafayı Yemek, Baş Üstüne, Yüreği Ağzına Gelmek, Saç Baş Yolmak, Ayak Uydurmak
-Dizlerinin Bağı Çözülmek, Kolları Sıvamak, Elini Taşın Altına Koymak, Başını Alıp Gitmek, Ağzını Bıçak Açmamak, Dört Gözle Beklemek, Boynu Bükük, Yılanın Başı, Kedi Fare Oyunu, Bir Taşla İki Kuş
+Gönül Koymak, Dilini Tutmak, Kulak Kabartmak, Göz Atmak, Gözden Düşmek, Kafayı Yemek, Baş Üstüne, Ayak Uydurmak
+Dizlerinin Bağı Çözülmek, Elini Taşın Altına Koymak, Başını Alıp Gitmek, Ağzını Bıçak Açmamak, Dört Gözle Beklemek, Boynu Bükük, Yılanın Başı, Kedi Fare Oyunu
 Aslan Yürekli, Kurt Gibi Aç, Su Gibi Gitmek, Ateş Pahası, Sudan Çıkmış Balık, Ayıya Bal Vermek, Zamanın Ruhu, Kum Saati Akmak, Zamana Karşı Yarış, Ömür Boyu
 Hayat Çarkı, Kader Çizgisi, Eski Defterleri Karıştırmak, Aklına Esmek, Gün Doğmadan, Kıyamet Alameti, Hacıyatmaz, Kördüğüm, Dolambaçlı Yol, Çatal Yol
 Tek Yön Biletli, Yolun Sonu, Kafa Karışıklığı, Fikir Ampulü, Beyin Fırtınası, Akıl Almaz, Yaratıcı Düşünce, Sezgi, İlham Perisi, Hayal Dünyası
@@ -55,7 +55,7 @@ Algoritma, Formül, Kanıt, Teori, Hipotez, Kütle, Enerji, Atom, Molekül, Frek
 Radyasyon, Manyetik Alan, Evrim, Yağmur Döngüsü, Sindirim Sistemi, Kan Dolaşımı, Solunum, Hücre Bölünmesi, Gen Aktarımı, Ekosistem
 Besin Zinciri, Küreselleşme, Sanayi Devrimi, Fransız İhtilali, Rönesans, Reform, Keşifler Çağı, Soğuk Savaş, Berlin Duvarı, Ay'a İniş
 Teknoloji Devrimi, Demokrasi, Anayasa, Seçim, Referandum, Diktatörlük, Monarşi, Cumhuriyet, Federasyon, Diplomasi
-Karbon Ayak İzi, Sera Etkisi, Ozon Tabakası, Buzulların Erimesi, Yenilenebilir Enerji, Doğa Koruma, Plastik Kirliliği, Yapay Zeka, Robot Uyanışı, Bulut Bilişim
+Karbon Ayak İzi, Sera Etkisi, Ozon Tabakası, Buzulların Erimesi, Yenilenebilir Enerji, Doğa Koruma, Plastik Kirliliği, Robot Uyanışı, Bulut Bilişim
 Blockchain, Sosyal Medya, Siber Saldırı, Bilgisayar Virüsü, Veri Merkezi, Şifreleme, Felsefe, Varoluş, Bilinç, Özgür İrade
 Ahlak, Ölümsüzlük, Gerçeklik, Algı, İnanç, Sosyal Medya Bağımlılığı, Selfie Çubuğu, Takipçi, Beğeni, Paylaşım
 Etiket, Hikâye, Canlı Yayın, Trol, Enflasyon, Zam, Borç, Kriz, Hisse Senedi, Faiz
@@ -65,3 +65,6 @@ Beethoven, Mozart, Bach, Vivaldi, Chopin, Schubert, Verdi, Tchaikovsky, Dede Efe
 Hamlet, Romeo ve Juliet, Don Kişot, Suç ve Ceza, Sefiller, Savaş ve Barış, Ulysses, Faust, Karamazov Kardeşler, İnce Memed
 Ayasofya, Süleymaniye, Selimiye, Mimar Sinan, Topkapı Sarayı, Dolmabahçe Sarayı, Galata Kulesi, Rumeli Hisarı, Çanakkale Boğazı, Malazgirt
 Mohaç, Preveze, Çaldıran, Sakarya, İnönü, Dumlupınar, Kut'ül Amare, Gelibolu, Kurtuluş Savaşı, Cumhuriyet Bayramı
+
+# --- ikilemeler, deyimler, atasözleri ---
+Armut Piş Ağzıma Düş, Devede Kulak, İğne Atsan Yere Düşmez, Sütten Ağzı Yanan Yoğurdu Üfleyerek Yer, Dereyi Görmeden Paçaları Sıvamak, Yağmurdan Kaçarken Doluya Tutulmak, Ağaç Yaş İken Eğilir, Çuvaldızı Kendine Batırmak, Mum Dibine Işık Vermez, Taşıma Suyla Değirmen Dönmez, Gülü Seven Dikenine Katlanır, Damlaya Damlaya Göl Olur, Kaş Yapayım Derken Göz Çıkarmak, Terzi Kendi Söküğünü Dikemez, Yedisinden Yetmişine, Rüzgâr Eken Fırtına Biçer, Yalancının Mumu Yatsıya Kadar Yanar, Üzüm Üzüme Baka Baka Kararır, Ateş Olmayan Yerden Duman Çıkmaz, Su Testisi Su Yolunda Kırılır, Tencere Yuvarlanmış Kapağını Bulmuş, Bir Elin Nesi Var İki Elin Sesi Var

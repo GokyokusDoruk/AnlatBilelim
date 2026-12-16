@@ -1,31 +1,31 @@
 Termos, Fener, Matkap, Testere, Çekiç, Semaver, Cezve, Kilim, Avize, Vazo
 Ambulans, Itfaiye, Metro, Tramvay, Teleferik, Feribot, Vapur, Kamyon, Traktör, Vinç
-Hemşire, Eczacı, Diş Hekimi, Veteriner, Psikolog, Cerrah, Ebe, Diyetisyen, Fizyoterapist, Berber
+Hemşire, Eczacı, Diş Hekimi, Veteriner, Psikolog, Cerrah, Diyetisyen, Fizyoterapist, Berber
 Kuaför, Terzi, Marangoz, Tamirci, Boyacı, Elektrikçi, Tesisatçı, Fırıncı, Kasap, Garson
 Barista, Şoför, Kurye, Hostes, Kaptan, Güvenlik, Temizlikçi, Fotoğrafçı, Ressam, Heykeltıraş
-Tasarımcı, Yazar, Şair, Çevirmen, Editör, Sunucu, Spiker, Muhabir, Fotomuhabir, Dublör
-Senarist, Kameraman, Makyöz, Hentbol, Masa Tenisi, Badminton, Kriket, Ragbi, Dalış, Sörf
+Tasarımcı, Yazar, Şair, Çevirmen, Editör, Sunucu, Spiker, Muhabir, Dublör
+Senarist, Kameraman, Hentbol, Masa Tenisi, Badminton, Kriket, Ragbi, Dalış, Sörf
 Kürek, Yelken, Kano, Su Topu, Su Kayağı, Rafting, Balık Avı, Atletizm, Maraton, Halter
-Güreş, Judo, Karate, Tekvando, Eskrim, Okçuluk, Atıcılık, Snowboard, Buz Pateni, Buz Hokeyi
-Kızak, Curling, Dağcılık, Kaya Tırmanışı, Bisiklet, Motokros, Keman, Davul, Flüt, Saksafon
+Güreş, Judo, Karate, Tekvando, Eskrim, Okçuluk, Snowboard, Buz Pateni, Buz Hokeyi
+Kızak, Dağcılık, Kaya Tırmanışı, Bisiklet, Motokros, Keman, Davul, Flüt, Saksafon
 Trompet, Klarnet, Arp, Akordeon, Saz, Ney, Kanun, Ud, Zurna, Davul Zurna
 Darbuka, Tef, Kemençe, Bağlama, Rock, Pop, Caz, Blues, Klasik Müzik, Hip Hop
 Rap, Metal, Reggae, Halk Müziği, Kahve, Çay, Salep, Boza, Ayran, Şalgam
 Limonata, Soda, Süt, Meyve Suyu, Lokum, Helva, Kurabiye, Pasta, Kek, Sütlaç
 Kazandibi, Aşure, Mercimek, Nohut, Fasulye, Bulgur, Pirinç, Erişte, Yufka, Un
 Postane, Eczane, Belediye, Karakol, Tarla, Çiftlik, Ahır, Samanlık, Kümes, Değirmen
-Ambar, Sera, Bağ, Göz Doktoru, Kulak Burun Boğaz, Kardiyolog, Cildiye, Ortopedi, Çocuk Doktoru, Psikiyatri
-Nöroloji, Acil, Piyade, Denizci, Havacı, Asker, Subay, Er, Komutan, Nöbetçi
-Teğmen, Albay, Kâğıt, Karton, Cam, Plastik, Ahşap, Deri, Kumaş, Pamuk
-Yün, Tornavida, Pense, Anahtar, Kerpeten, Eğe, Bıçkı, Perçin, Sarı Saçlı, Esmer
+Ambar, Sera, Bağ, Göz Doktoru, Kardiyolog, Ortopedi, Çocuk Doktoru, Psikiyatri
+Nöroloji, Acil, Piyade, Denizci, Havacı, Asker, Subay, Komutan, Nöbetçi
+Teğmen, Albay, Kâğıt, Karton, Plastik, Ahşap, Deri, Kumaş, Pamuk
+Yün, Tornavida, Pense, Anahtar, Kerpeten, Eğe, Bıçkı, Sarı Saçlı, Esmer
 Kumral, Kel, Sakallı, Bıyıklı, Gözlüklü, Pehlivan, Cüce, Dev, Soğuk, Sıcak
 Ilık, Serin, Nemli
-Okur, Bestekâr, Dansçı, Duvarcı, Demirci, Kaynakçı, Camcı, Çilingir, Halıcı, Balıkçı
-Çoban, Arıcı, Bahçıvan, Oduncu, Madenci, Avcı, Orman Muhafızı, Süt Üreticisi, Tabela, Reklam
+Bestekâr, Dansçı, Duvarcı, Demirci, Kaynakçı, Camcı, Çilingir, Halıcı, Balıkçı
+Çoban, Arıcı, Bahçıvan, Oduncu, Madenci, Avcı, Tabela, Reklam
 Afiş, Broşür, El İlanı, Billboard, Slogan, Logo, Marka, Katalog, Roman, Şiir
 Deneme, Anı, Mektup, Günlük, Tren Garı, Peron, Bilet Gişesi, Kondüktör, Lokomotif, Vagon
 Ray, Sefer, Bekleme Salonu, Makinist, Kâğıt Para, Bozuk Para, Çek, Senet, Hisse, Döviz
-Altın, Kâr, Yoğurt, Peynir, Tereyağı, Krema, Kaymak, Kefir, Lor, Ceket
+Altın, Yoğurt, Peynir, Tereyağı, Krema, Kaymak, Kefir, Lor
 Palto, Mont, Yelek
 Kütüphaneci, Tercüman, Manav, Bakkal, Zürafa, Kanguru, Flamingo, Papağan, Kaplumbağa, Köpekbalığı
 Ahtapot, Denizanası, Baykuş, Tavus Kuşu, Kelebek, Uğur Böceği, Örümcek, Akrep, Yılan, Mikrodalga
@@ -42,23 +42,27 @@ Semt Pazarı, AVM, Sinema Salonu, Opera, Bale, Sirk Çadırı, Bowling Salonu
 
 # --- eklenen kelimeler ---
 Şezlong, Bavul, Kasiyer, Postacı, İtfaiyeci, Spot, Alkış, Kulis, Figüran, Kazak
-Hırka, Eşofman, Etek, Tulum, Sandalet, Bot, Çizme, Spor Ayakkabı, Topuklu, Kundura
-Pabuç, Tabanlık, Ocak, Mikser, Süzgeç, Rende, Oklava, Tava, Hamur, Yumurta
+Hırka, Eşofman, Etek, Tulum, Sandalet, Bot, Çizme, Spor Ayakkabı, Topuklu
+Ocak, Mikser, Süzgeç, Rende, Oklava, Tava, Hamur, Yumurta
 Tarçın, Kampanya, Taksit, Sepet, Reyon, Kuyruk, Webcam, Kablo, Fotoğraf, Çerçeve
 Filtre, Flaş, Tripod, Poz, Kutlama, Davet, Mum, Hediye, Konfeti, Müzik
 Dans, Karaoke, İlaç, Reçete, Tahlil, Röntgen, Aşı, Randevu, Sıra, Çiçekçi
 Buket, Saksı
 # --- yeni eklenenler ---
-Düşünmek, Pazarlık, Vitrin, Etiket, Fuar, Gösteri, Köy, Kasaba, Şehir, Semt
-İlçe, Metropol, Kent, Belde, Mezra, Nehir Kenarı, Göl Evi, Yayla Evi, Dağ Evi, Sahil Evi
+Pazarlık, Vitrin, Etiket, Fuar, Gösteri, Köy, Kasaba, Şehir
+İlçe, Metropol, Kent, Nehir Kenarı, Göl Evi, Yayla Evi, Dağ Evi, Sahil Evi
 Köy Evi, Bağ Evi, Mandıra, Omlet, Poğaça, Açma, Revani, Lokma, Tulumba, Profiterol
 Tiramisu, Cheesecake, Patates Kızartması, Cips, Hot Dog, Sandviç, Nugget, Taco, Sushi, Noodle
 Türk Kahvesi, Nescafe, Bitki Çayı, Ihlamur, Adaçayı, Kuşburnu, Nane Limon, Zencefil, Havlu, Sabun
 Şampuan, Parfüm, Krem, Duş Jeli, Deodorant, Çivi, Ampul, Abajur, Çakmak, Kibrit
 Şömine, Soba, Battaniye, Çarşaf, Örtü, Paspas, Takvim, Alarm, Kronometre, Zamanlayıcı
-Kum Saati, Güneş Saati, Metronom, Banknot, Hazine, Piggy Bank, Posta, Pul, Paket, Kargo
+Güneş Saati, Metronom, Banknot, Hazine, Posta, Pul, Paket, Kargo
 Telgraf, E-posta, Mesaj, Dergi, Ansiklopedi, Sözlük, Atlas, Çizgi Roman, Kahve Falı, Burç
 Yıldız Haritası, Tarot, Nazar Boncuğu, Muska, Ayna Falı, Rüya Tabiri, El Falı, Yarış Arabası, Pit Stop, Pist
-Şampiyon, Direksiyon, Hız, Lastik, Sprey, Podyum, Gelincik, Lavanta, Kır Çiçeği, Bahçe Gülü
+Şampiyon, Direksiyon, Hız, Lastik, Podyum, Gelincik, Lavanta, Kır Çiçeği, Bahçe Gülü
 Kaktüs, Bambu, Eğrelti, Tuzlu Su, Hamam, Kese, Peştamal, Tas, Sabun Köpüğü, Göbek Taşı
 Natır, Sauna, Sinema Perdesi, Fragman, Işık
+
+# --- ikilemeler, deyimler, atasözleri ---
+Kapı Kapı, Yüz Yüze, Boğaz Boğaza, Göz Kulak Olmak, Burnu Havada, Pot Kırmak, Göz Atmak, El Üstünde Tutmak, Hışır Hışır, Şıkır Şıkır, Kıpır Kıpır, Börtü Böcek, Yalap Şalap, Çıtır Çıtır, Gürül Gürül, Çatır Çatır, Hoş Beş, Bön Bön, Dik Dik, Ağır Ağır, Zangır Zangır, Hıçkıra Hıçkıra
+Ağzı Sıkı, Çakır Keyif, Baş Belası, Kolay Gelsin, Geçmiş Olsun, Afiyet Olsun, Elinize Sağlık, Hayırlı Olsun, Ne Var Ne Yok

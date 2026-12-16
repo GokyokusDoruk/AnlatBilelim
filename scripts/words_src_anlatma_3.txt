@@ -1448,7 +1448,7 @@ Jesse Owens|atletizm, Berlin, 1936, Amerika, olimpiyat, Hitler
 Sergey Bubka|atletizm, sırıkla atlama, Ukrayna, rekor, olimpiyat, yükseklik
 Yelena Isinbayeva|atletizm, sırıkla atlama, Rus, rekor, olimpiyat, kadın
 Wilma Rudolph|atletizm, Amerika, olimpiyat, kara ceylan, hızlı, kadın
-Magic Johnson|basketbol, Lakers, Amerika, NBA, asist, virüs
+Magic Johnson|basketbol, Lakers, Amerika, NBA, asist, Showtime
 Pau Gasol|basketbol, İspanya, Lakers, NBA, uzun, Kobe
 Tony Parker|basketbol, Fransa, Spurs, NBA, oyun kurucu, Duncan
 Manu Ginobili|basketbol, Arjantin, Spurs, NBA, olimpiyat, sol

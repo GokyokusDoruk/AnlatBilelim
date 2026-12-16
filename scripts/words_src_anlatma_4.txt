@@ -895,7 +895,7 @@ Shaquille O'Neal|basketbol, Lakers, uzun, Amerikan, Orlando, güçlü
 Allen Iverson|basketbol, Amerikan, kısa, Philadelphia, kıvrak, bandana
 Larry Bird|basketbol, Boston, Celtics, Amerikan, beyaz, efsane
 Dirk Nowitzki|basketbol, Alman, Dallas, Avrupalı, uzun, şut
-Mehmet Okur|basketbol, Türk, NBA, Utah, uzun, Bulgar
+Mehmet Okur|basketbol, Türk, NBA, Utah, uzun, Pistons
 Ersan İlyasova|basketbol, Türk, NBA, Milwaukee, forvet, milli takım
 Furkan Korkmaz|basketbol, Türk, NBA, Philadelphia, şutör, milli takım
 Rafael Nadal|tenis, İspanya, toprak, Roland Garros, sol, kral
@@ -1397,13 +1397,13 @@ Celal Bayar|cumhurbaşkanı, Demokrat Parti, Yassıada, İş Bankası, siyasetç
 Cemal Gürsel|general, cumhurbaşkanı, 27 Mayıs, paşa, Erzurum, Ankara
 Tansu Çiller|başbakan, ilk kadın, siyasetçi, ekonomist, DYP, Ankara
 Mina Urgan|edebiyatçı, profesör, İngiliz Edebiyatı, Bir Dinozorun Anıları, İstanbul, yazar
-Feza Gürsey|fizikçi, Yale, bilim insanı, Türk, Yıldız, teori
+Feza Gürsey|fizikçi, Yale, bilim insanı, Türk, ODTÜ, teori
 Oktay Sinanoğlu|kimyager, profesör, Yale, bilim insanı, Türk, Bari
 Canan Dağdeviren|MIT, mühendis, yapay deri, bilim insanı, Türk, esnek
 Mercan Dede|müzisyen, ney, elektronik, Kanada, sufi, Arkın
 Kudsi Erguner|neyzen, müzisyen, Paris, ney, Türk, sufi
-Niyazi Mısri|şair, Mısır, Bursa, tasavvuf, tarikat, sürgün
-Hacı Arif Bey|besteci, Türk musikisi, şarkı, Osmanlı, İstanbul, Kâtibim
+Niyazi Mısri|şair, Limni, Bursa, tasavvuf, tarikat, sürgün
+Hacı Arif Bey|besteci, Türk musikisi, şarkı, Osmanlı, İstanbul, klasik
 Sadi Işılay|besteci, Türk musikisi, hekim, şarkıcı, İstanbul, eski
 Safiye Ayla|şarkıcı, Türk sanat müziği, İstanbul, eski, sanatçı, kadın
 Nezihe Meriç|yazar, hikaye, kadın, İstanbul, öykü, Türk
@@ -1415,7 +1415,7 @@ Ayfer Tunç|yazar, Kapak Girl, roman, kadın, Türk, İstanbul
 Murathan Mungan|yazar, şair, Mahmud ile Yezida, Kadın, Türk, öykü
 Hakan Günday|yazar, Az, roman, Türk, Piç, Kinyas
 Yusuf Atılgan|yazar, Aylak Adam, Anayurt Oteli, roman, Zebercet, Manisa
-Vüs'at O. Bener|yazar, Buzul Çağı Notları, öykü, Türk, Dil Üstüne, roman
+Vüs'at O. Bener|yazar, Buzul Çağı Notları, öykü, Türk, Yaşamasız, roman
 Haldun Taner|yazar, tiyatro, Keşanlı Ali Destanı, öykü, Türk, hiciv
 Rıfat Ilgaz|şair, yazar, Hababam Sınıfı, mizah, Kastamonu, Karartma Geceleri
 Orhan Kemal|yazar, Bereketli Topraklar, Adana, roman, Murtaza, işçi

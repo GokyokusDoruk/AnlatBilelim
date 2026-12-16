@@ -1658,7 +1658,7 @@ Pocahontas|çizgi film, Disney, Kızılderili, Amerika, John Smith, kız
 Tarzan|orman, çizgi film, maymun, Jane, sarmaşık, Afrika
 Cinderella|masal, ayakkabı, balo, üvey, kabak, Disney
 Briç|kart, oyun, ihale, ortak, dört kişi, iskambil
-Rubik Küpü|oyuncak, renk, çevirmek, bulmaca, altı yüz, küp
+Rubik Küpü|oyuncak, renk, çevirmek, bulmaca, Macar, küp
 Ninja Kaplumbağalar|çizgi film, pizza, Leonardo, Raphael, kanalizasyon, usta
 Marsupilami|çizgi film, uzun kuyruk, sarı, benekli, çizgi roman, Franquin
 Tintin|çizgi roman, Belçika, muhabir, köpek, Hergé, macera

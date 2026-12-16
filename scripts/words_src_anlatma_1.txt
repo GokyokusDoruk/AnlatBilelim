@@ -134,7 +134,7 @@ Ceket|giymek, kol, düğme, palto, cep, yaka
 Çorap|ayak, giymek, iki, kokmak, yün, çift
 Kazak|yün, kış, giymek, örgü, sıcak, boğazlı
 Pantolon|bacak, giymek, kemer, cep, paça, ütü
-Diş|ağız, fırça, ağrı, doktor, beyaz
+Diş|ağız, fırça, ağrı, doktor, beyaz, çiğnemek
 Saç|baş, tarak, uzun, kuaför, şampuan, tel
 Göz|görmek, kapak, kirpik, bakmak, mavi, bebek
 El|parmak, yıkamak, sağ, sol, tutmak, yumruk
@@ -296,7 +296,7 @@ Tom ve Jerry|kedi, fare, kovalamak, çizgi film, peynir, bulaşık
 Sünger Bob|deniz, sarı, çizgi film, kare, pantolon, Patrick
 Spiderman|örümcek, ağ, süper kahraman, maske, Peter, fırlatmak
 Batman|yarasa, Gotham, süper kahraman, pelerin, Joker, Alfred
-Süpermen|uçmak, pelerin, güç, S, kripton
+Süpermen|uçmak, pelerin, güç, S, kripton, kahraman
 Barbie|bebek, oyuncak, pembe, Ken, sarışın, Mattel
 Ayı Yogi|çizgi film, piknik, sepet, Jellystone, orman, Bubu
 Pamuk Şeker|tatlı, pembe, yünlü, panayır, bulut, çocuk
@@ -386,7 +386,7 @@ Cüce|küçük, masal, kısa, Pamuk Prenses, yedi, madenci
 Dev|büyük, masal, uzun, korkunç, ayak, kuş
 Canavar|korkunç, yaratık, dev, korku, gece, dağ
 Arabalar|çizgi film, hız, yarış, Şimşek McQueen, Disney, Cars
-Şirinler|mavi, küçük, çizgi film, köy, Gargamel
+Şirinler|mavi, küçük, çizgi film, köy, Gargamel, mantar ev
 Heidi|dağ, çizgi film, kız, keçi, Alpler, Peter
 Maya Arı|çizgi film, kovan, Willi, bal, böcek, Flip
 Caillou|çizgi film, kel, çocuk, dört yaş, Kanada, Rosie

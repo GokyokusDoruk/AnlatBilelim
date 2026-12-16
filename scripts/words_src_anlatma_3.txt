@@ -187,7 +187,7 @@ Istakoz|kıskaç, deniz, kırmızı, pahalı, kabuk, sos
 Yengeç|kıskaç, yan yan, kum, deniz, kabuk, ıstakoz
 Karides|deniz, küçük, pembe, yemek, kabuk, güveç
 Midye|kabuk, deniz, dolma, yemek, limon, tava
-Kalamar|deniz, halka, tava, mürekkep, tentakül
+Kalamar|deniz, halka, tava, mürekkep, tentakül, yemek
 Hamsi|Karadeniz, balık, küçük, tava, sürü, pilav
 Levrek|balık, deniz, ızgara, çipura, yemek, fırında
 Çipura|balık, deniz, ızgara, levrek, tabak, kafes
@@ -432,7 +432,7 @@ Tarçın|baharat, tatlı, çubuk, koku, kek, kurabiye
 Karanfil|baharat, koku, çiçek, diş, kahverengi, çivi
 Vanilya|tatlı, koku, kek, çubuk, krem, esans
 Kakule|baharat, koku, kahve, tohum, Hindistan, tohum kabuğu
-Köri|baharat, sarı, Hindistan, tavuk, acı
+Köri|baharat, sarı, Hindistan, tavuk, acı, sos
 Kırmızı Biber|baharat, acı, toz, baharatçı, pul, Maraş
 Hardal|sarı, sos, sosis, acı, sürmek, Dijon
 Mayonez|sos, beyaz, yumurta, tüp, salata, yumurta sarısı
@@ -868,7 +868,7 @@ Black Widow|casus, Marvel, Natasha, kadın, kahraman, Avengers
 Hawkeye|ok, Marvel, nişancı, Avengers, yay, kahraman
 Doctor Strange|büyücü, Marvel, pelerin, kahraman, büyü, boyut
 Ant-Man|küçük, Marvel, karınca, kahraman, hap, böcek
-Groot|ağaç, Marvel, dal, Galaksinin Koruyucuları, dev
+Groot|ağaç, Marvel, dal, Galaksinin Koruyucuları, dev, Rocket
 Rocket|rakun, Marvel, silah, Groot, Galaksinin Koruyucuları, uzay
 Loki|Marvel, Thor, kardeş, hile, tanrı, kötü
 Venom|siyah, Marvel, dil, Örümcek Adam, kötü, canavar
@@ -1113,7 +1113,7 @@ Taş Çatlasa|ne olursa olsun, kesin, mutlaka, sonuç, yine de, ihtimal
 Dilinden Düşürmemek|sürekli söylemek, tekrar, övmek, anmak, ağız, hiç
 Kulağına Küpe Olmak|ders almak, hatırlamak, öğüt, tecrübe, unutmamak, acı
 Başının Etini Yemek|sürekli ısrar, rahatsız etmek, huzur vermemek, can sıkmak, şikayet, ısrarla
-Kırk Yılda Bir|nadiren, çok seyrek, ender, sık değil, uzun süre
+Kırk Yılda Bir|nadiren, çok seyrek, ender, sık değil, uzun süre, bazen
 Akla Karayı Seçmek|zorlanmak, çok uğraşmak, güçlükle, terlemek, çaba, bitmek
 Sırtını Yere Getirmek|yenmek, güreş, ezmek, minder, kazanmak, rakip
 Bin Pişman Olmak|çok üzülmek, yapmamalıydı, geri dönmek, keşke, ders, hata

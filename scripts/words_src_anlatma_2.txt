@@ -2,7 +2,7 @@ Termos|sıcak, çay, kapak, taşımak, çelik, vakum
 Anahtarlık|kapı, halka, süs, cep, hatıra, madalyon
 Cüzdan|para, kart, cep, kimlik, deri, bozdurmak
 Çakmak|ateş, sigara, gaz, yakmak, alev, sigara paketi
-Fener|ışık, pil, karanlık, el, kamp
+Fener|ışık, pil, karanlık, el, kamp, aydınlatmak
 Çekiç|çivi, vurmak, alet, demir, sap, tokmak
 Testere|kesmek, ağaç, diş, odun, alet, biçmek
 Matkap|delmek, duvar, uç, elektrik, vida, şarjlı
@@ -219,7 +219,7 @@ Havalimanı|uçak, bilet, pasaport, bagaj, terminal, pist
 Otogar|otobüs, bilet, peron, yolcu, şehirlerarası, terminal
 Yürüyen Merdiven|basamak, alışveriş, çıkmak, otomatik, kat, bant
 Benzinlik|akaryakıt, araba, depo, pompa, dizel, market
-Diş Hekimi|dolgu, ağız, koltuk, çekmek, muayene
+Diş Hekimi|dolgu, ağız, koltuk, çekmek, muayene, tedavi
 Elektrikçi|kablo, priz, sigorta, akım, tamir, sigorta kutusu
 Marangoz|ahşap, tahta, testere, mobilya, çivi, rende
 Boyacı|badana, fırça, duvar, kova, ev, merdiven
@@ -745,7 +745,7 @@ Masa Rezervasyonu|restoran, telefon, saat, isim, boş, yer ayırtmak
 Fahriye Evcen|oyuncu, dizi, güzel, aktris, Burak, Türk
 Kerem Bürsin|oyuncu, dizi, Sen Çal Kapımı, aktör, Hande, yakışıklı
 Hande Erçel|oyuncu, manken, Sen Çal Kapımı, güzel, dizi, aktris
-Can Yaman|oyuncu, Erkenci Kuş, dizi, İtalya, yakışıklı
+Can Yaman|oyuncu, Erkenci Kuş, dizi, İtalya, yakışıklı, Türk
 Engin Akyürek|oyuncu, dizi, Kara Sevda, aktör, Kemal, Neslihan
 Beren Saat|oyuncu, dizi, Fatmagül, Aşk-ı Memnu, Kenan Doğulu, aktris
 Masterchef Şefi|mutfak, yarışma, tabak, jüri, önlük, yemek

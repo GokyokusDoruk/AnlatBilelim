@@ -43,7 +43,7 @@ Piri Reis|harita, denizci, Osmanlı, kaptan, keşif, Kitab-ı Bahriye
 Mimar Sinan|cami, usta, Selimiye, kubbe, Osmanlı, Süleymaniye
 Fatih|İstanbul, fetih, padişah, sultan, 1453, Bizans
 Atatürk|kurucu, Cumhuriyet, lider, Mustafa Kemal, 29 Ekim, Samsun
-Anıtkabir|Ankara, kabir, anıt, ziyaret, Atatürk, lahit
+Anıtkabir|Ankara, kabir, Aslanlı Yol, ziyaret, Atatürk, lahit
 Çanakkale|savaş, boğaz, destan, şehit, 18 Mart, Seyit
 Malazgirt|savaş, Selçuklu, zafer, Alparslan, 1071, Romen
 Kapadokya|peri bacası, balon, vadi, mağara, turist, Göreme
@@ -154,7 +154,7 @@ Benzetme|gibi, edebiyat, söz, mecaz, şiir, teşbih
 Kafiye|şiir, uyak, dize, ses, son, uyaklı
 Redif|şiir, tekrar, kafiye, dize, son, nakarat
 Aruz|şiir, ölçü, Divan, hece, ritim, vezin
-Hece|ses, ölçü, kelime, şiir, bölmek, hece ölçüsü
+Hece|ses, ölçü, kelime, şiir, bölmek, vurgu
 Divan|şiir, Osmanlı, edebiyat, gazel, saray, Fuzuli
 Gazel|şiir, Divan, aşk, beyit, edebiyat, Baki
 Beyit|iki dize, şiir, Divan, gazel, mısra, iki mısra
@@ -190,8 +190,8 @@ Sakarya|savaş, nehir, Meydan Muharebesi, 1921, zafer, Polatlı
 Dumlupınar|zafer, savaş, 30 Ağustos, Anadolu, Başkomutan, Kocatepe
 İnönü|savaş, ordu, zafer, Anadolu, 1921, İsmet
 Kuvayı Milliye|direniş, halk, Anadolu, savaş, çete, çeteler
-Sivas Kongresi|1919, Atatürk, kongre, delege, Anadolu, heyet
-Erzurum Kongresi|1919, Atatürk, kongre, delege, Doğu, Mustafa Kemal
+Sivas Kongresi|1919, Atatürk, Heyet-i Temsiliye, delege, Anadolu, heyet
+Erzurum Kongresi|1919, Atatürk, Rauf Orbay, delege, Doğu, Mustafa Kemal
 Havza|Samsun, Atatürk, 1919, Anadolu, yolculuk, Samsun'da
 Amasya Genelgesi|Atatürk, 1919, bildiri, Anadolu, direniş, Haziran
 Harf Devrimi|alfabe, Latin, Atatürk, okul, yazı, Latin harfleri
@@ -199,11 +199,11 @@ Soyadı Kanunu|isim, aile, 1934, Atatürk, kimlik, Atatürk soyadı
 Kadın Hakları|oy, seçme, eşitlik, hak, özgürlük, suffrage
 Medeni Kanun|evlilik, hukuk, 1926, eşitlik, yasa, boşanma
 Şapka Kanunu|fes, Atatürk, kıyafet, devrim, yasa, Kastamonu
-Türk Dil Kurumu|sözlük, lisan, kelime, Ankara, kurum, TDK
-Halkevi|kültür, Atatürk, halk, kurs, bina, tiyatro
+Türk Dil Kurumu|sözlük, lisan, kelime, Ankara, imla, TDK
+Halkevi|kültür, Atatürk, Cumhuriyet, kurs, bina, tiyatro
 Köy Enstitüsü|eğitim, öğretmen, tarla, okul, Anadolu, İsmail Hakkı
-Anadolu Ajansı|haber, ajans, Ankara, basın, kuruluş, AA
-Ziraat Bankası|tarım, banka, çiftçi, kredi, kamu, devlet bankası
+Anadolu Ajansı|haber, muhabir, Ankara, basın, kuruluş, AA
+Ziraat Bankası|tarım, şube, çiftçi, kredi, kamu, devlet bankası
 Ankara|başkent, Anıtkabir, meclis, kale, Kızılay, Çankaya
 İzmir|Ege, Kordon, saat kulesi, liman, bir şehir, Alsancak
 Bursa|iskender, Uludağ, ilk başkent, Osmanlı, yeşil, Osmangazi
@@ -212,7 +212,7 @@ Melankoli|hüzün, derin, mavi, düşünce, yalnızlık, kara safra
 Empati|anlamak, duygu, ortak, yerine koymak, karşı, yansıtmak
 Hırs|istek, başarı, güçlü, tutku, kazanmak, ihtiras
 Tutku|aşk, ateş, istek, güçlü, coşku, ateşli
-Merak|öğrenmek, kedi, sormak, bilmek, araştırmak, meraklı
+Merak|öğrenmek, kedi, sormak, bilmek, araştırmak, soru
 Şüphe|inanmamak, güven, emin, kuşku, tereddüt, kuşkucu
 Güven|inanmak, emin, sır, dayanmak, sadakat, emniyet
 Sadakat|bağlılık, vefa, dürüst, sevgili, köpek, vefalı
@@ -224,13 +224,13 @@ Tevazu|alçakgönüllü, kibir, mütevazı, övünmek, gösteriş, mütevazılı
 Cömertlik|vermek, paylaşmak, eli açık, cimri, bağış, eli açık kişi
 Cimrilik|harcamamak, para, saklamak, eli sıkı, tasarruf, pinti
 Çaresizlik|çözümsüz, umutsuz, bitmiş, yardım, kimse, aciz
-Umutsuzluk|umut, karamsar, çaresiz, bitmek, kapanmak, ümitsiz
+Umutsuzluk|karanlık, karamsar, çaresiz, bitmek, kapanmak, ümitsiz
 İyimserlik|umut, güzel, bakmak, olumlu, dolu, optimist
 Karamsarlık|kötü, yarı boş, umutsuz, olumsuz, gri, pesimist
 Çelişki|zıt, mantık, paradoks, uyumsuz, fikir, çatışma
 Mecaz|gerçek, anlam, söz, benzetme, edebi, teşbih
 Sarkazm|alaycı, acı, iğneleyici, söz, ironi, iğneleme
-Kabalık|kaba, saygısız, bağırmak, terbiyesiz, nezaket, kaba saba
+Kabalık|hoyrat, saygısız, bağırmak, terbiyesiz, nezaket, görgüsüz
 Edep|terbiye, saygı, ahlak, görgü, utanmak, hayâ
 Haysiyet|onur, değer, saygı, kişilik, şeref, izzet
 Şeref|onur, değer, makam, haysiyet, saygın, şan
@@ -269,13 +269,13 @@ Töre|gelenek, kural, ahlak, eski, toplum, namus
 Ritüel|tören, tekrar, gelenek, dini, adet, ayin
 Tören|resmi, kutlama, açılış, merasim, kıyafet, geçit
 Merasim|tören, resmi, kutlama, geçit, kıyafet, alay
-Kutsal|din, ibadet, kutsallık, dokunulmaz, saygı, mukaddes
+Kutsal|din, ibadet, mabet, dokunulmaz, saygı, mukaddes
 Mucize|inanılmaz, olağanüstü, doğaüstü, şaşırtıcı, dilek, olağanüstü olay
 
 Rönesans|Avrupa, sanat, yeniden doğuş, Leonardo, İtalya, Michelangelo
 Aydınlanma|akıl, Avrupa, felsefe, bilim, çağ, Voltaire
 Sanayi Devrimi|fabrika, buhar, makine, İngiltere, işçi, kömür
-Fransız Devrimi|Fransa, özgürlük, Bastille, kral, halk, Napolyon
+Fransız Devrimi|1789, özgürlük, Bastille, kral, halk, Napolyon
 Soğuk Savaş|Amerika, Rusya, gerilim, silah, blok, Berlin
 Haçlı Seferleri|Kudüs, ortaçağ, şövalye, haç, savaş, Selahaddin
 Vatan|ülke, doğduğu yer, bayrak, toprak, sevgi, bayrak sevgisi
@@ -312,7 +312,7 @@ Tebrik|kutlamak, güzel, haber, başarı, kart, dilek
 Taziye|ölüm, başsağlığı, ziyaret, üzüntü, cenaze, çelenk
 Cenaze|ölü, defin, taziye, mezarlık, tören, musalla
 Mezarlık|kabristan, ölü, taş, ziyaret, defin, mezar taşı
-Anıt|abide, heykel, hatıra, tarih, meydan, anıtkabir
+Anıt|abide, heykel, hatıra, tarih, meydan, dikili
 Abide|anıt, tarihi, büyük, eser, ulu, yapı
 Kayıp|bulamamak, yitirmek, eşya, çocuk, ilan, bulunmak
 Define Avcısı|altın, harita, kazı, aramak, hazine, dedektör
@@ -326,14 +326,14 @@ Nakış|iğne, iplik, kumaş, işlemek, desen, gergef
 Örgü|şiş, yün, el, kazak, ilmek, çubuk
 Mozaik|küçük parça, taş, resim, yer, sanat, tesserae
 Çizgi Roman|kitap, çizim, kahraman, balon, resimli, süper kahraman
-Manga|Japon, çizgi, kitap, anime, okumak, mangaka
+Manga|Japon, çizgi, kitap, anime, okumak, Tokyo
 Anime|Japon, çizgi film, karakter, dizi, manga, Ghibli
 Cosplay|kostüm, karakter, giyinmek, fuar, hayran, peruk
-Fuar|stant, sergi, ziyaret, firma, kitap, fuar alanı
+Fuar|stant, sergi, ziyaret, firma, kitap, CNR
 Festival|müzik, kutlama, sahne, şenlik, bilet, kamp
 Senfoni|orkestra, müzik, beste, klasik, şef, orkestra şefi
-Besteci|nota, müzik, yazmak, beste, piyano, beste yapmak
-Söz Yazarı|şarkı, ünlü, sanatçı, yazar, kafiye, sözler
+Besteci|nota, müzik, yazmak, orkestra, piyano, Mozart
+Söz Yazarı|şarkı, ünlü, sanatçı, nakarat, kafiye, sözler
 Aranjör|müzik, düzenlemek, şarkı, stüdyo, beste, düzenleme
 Stüdyo|kayıt, müzik, mikrofon, ses, çekim, kayıt odası
 Senarist|film, yazı, hikaye, diyalog, senaryo, kurgu
@@ -349,11 +349,11 @@ Altın Portakal|ödül, film, Antalya, festival, sinema, Antalya Film Festivali
 Nobel|ödül, bilim, barış, İsveç, para, Stockholm
 Booker|ödül, roman, yazar, kitap, İngiliz, Man
 Pulitzer|ödül, gazetecilik, Amerika, yazar, kitap, gazeteci
-Grammy|ödül, müzik, Amerika, gramofon, tören, albüm
+Grammy|ödül, müzik, Amerika, Los Angeles, tören, albüm
 Altın Top|ödül, futbol, yılın, oyuncu, kupa, Ballon d'Or
 Wimbledon|tenis, Londra, çim, turnuva, beyaz, Federer
 Formula 1|yarış, araba, hız, pist, pilot, Monza
-Tour de France|bisiklet, yarış, Fransa, etap, sarı, sarı forma
+Tour de France|bisiklet, yarış, Paris, etap, sarı, sarı forma
 Triatlon|yüzme, bisiklet, koşu, spor, zor, demir adam
 Judo|dövüş, Japon, kimono, spor, kuşak, tatami
 Karate|dövüş, Japon, kuşak, tekme, spor, kata
@@ -377,10 +377,10 @@ Kant|filozof, Alman, akıl, ahlak, Prusya, saf akıl
 Descartes|filozof, Fransız, düşünüyorum, şüphe, akıl, Cogito
 İbn-i Sina|bilim, hekim, filozof, tıp, Buhara, El Kanun
 Farabi|filozof, ikinci öğretmen, Türk, müzik, bilim, Medine-i Fazıla
-Harezmi|matematik, cebir, algoritma, bilim, Türk, Harezm
+Harezmi|matematik, cebir, algoritma, bilim, Türk, Bağdat
 Biruni|bilim, astronom, Türk, Hindistan, coğrafya, Gazne
 Timur|Semerkant, hükümdar, savaşçı, Ankara, topal, topal Timur
-Ankara Savaşı|Timur, Yıldırım, Osmanlı, 1402, savaş, 1402'de
+Ankara Savaşı|Timur, Yıldırım, Osmanlı, 1402, Çubuk, 1402'de
 Yıldırım Bayezid|padişah, Osmanlı, Timur, kafes, esir, Çubuk Ovası
 Sokullu|vezir, Osmanlı, sadrazam, Kanuni, köprü, Mehmed Paşa
 Barbaros Hayrettin|amiral, deniz, Osmanlı, Preveze, korsan, Akdeniz
@@ -395,7 +395,7 @@ Kara Mustafa Paşa|sadrazam, Viyana, Osmanlı, kuşatma, yenilgi, ipek kement
 Malkoçoğlu|kahraman, Osmanlı, film, kılıç, Cüneyt Arkın, Cüneyt
 Cüneyt Arkın|aktör, Türk, dövüş, film, Yeşilçam, Malkoçoğlu
 Tarık Akan|aktör, Türk, film, Yeşilçam, bıyık, Ayrılık
-Türkan Şoray|aktris, Türk, sultan, film, Yeşilçam, Hülya
+Türkan Şoray|aktris, Kadınlar, sultan, film, Yeşilçam, Hülya
 Fatma Girik|aktris, Türk, film, Yeşilçam, kadın, Selvi Boylum
 Münir Özkul|aktör, Türk, dede, film, yaşlı, Aziz Nesin
 Adile Naşit|aktris, Türk, Hababam, anne, yaşlı, Ayşecik
@@ -416,32 +416,32 @@ Onur|şeref, saygı, değer, haysiyet, gurur, izzet-i nefis
 Hakaret|söz, kötü, küfür, saygısızlık, dava, sövmek
 Gerçek|doğru, hakikat, yalan, olay, kanıt, realite
 Doğruluk|yalan, dürüst, gerçek, güven, söz, samimi
-Sahtekarlık|taklit, kalpazan, yalan, düzmece, hile, sahte
+Sahtekarlık|taklit, kalpazan, yalan, düzmece, hile, dolap
 Hile|oyun, aldatmak, kopya, yalan, düzen, kopya çekmek
 Dolandırıcılık|aldatmak, para, suç, yalan, mağdur, sahtekâr
 Kalpazan|sahte, para, basmak, suç, banknot, sahte para
 Gasp|zorla, almak, soygun, suç, silah, zorbalık
 Cinayet|ölüm, suç, polis, kurban, katil, maktul
 Katil|cinayet, polis, suç, hapis, öldürmek, seri
-İpucu|iz, dedektif, bulmak, bilmece, işaret, ipucu bulmak
+İpucu|iz, dedektif, bulmak, bilmece, işaret, kanıt
 Alibi|suç, mazeret, polis, sanık, yer, olay yeri
 Tanık|mahkeme, görmek, ifade, olay, yemin, ifade vermek
-Yemin|söz, mahkeme, el, doğru, namus, yeminli
+Yemin|söz, mahkeme, el, doğru, namus, ant
 İfade|polis, tanık, sorgu, yazı, söylemek, tutanak
-Sorgu|polis, soru, oda, sanık, ifade, sorgu odası
+Sorgu|polis, soru, oda, sanık, ifade, cevap
 Mahkûm|hapis, ceza, hücre, suçlu, cezaevi, dava
 Firar|kaçmak, hapis, mahkûm, tünel, polis, gardiyan
 Af|bağışlamak, ceza, devlet, suç, hapis, genel af
 Pişman Olmak|keşke, hata, üzülmek, geri, vicdan, özür dilemek
 Özür|pişmanlık, affet, hata, dilemek, söylemek, bağışla
-Barışma|küs, anlaşma, el sıkışmak, sarılmak, kavga, barış
+Barışma|küs, anlaşma, el sıkışmak, sarılmak, kavga, af
 Küslük|konuşmamak, kavga, arkadaş, öfke, barışmak, kızmak
 Dargınlık|küs, kırgın, konuşmamak, ilişki, kavga, surat asmak
 Kırgınlık|üzülmek, gönül, söz, kırmak, darılmak, kalp kırmak
-Gönül|kalp, aşk, sevgi, kırmak, almak, gönül alma
-Hatır|gönül, iyilik, saygı, kırmamak, sormak, hatır gönül
+Gönül|kalp, aşk, sevgi, kırmak, almak, sevda
+Hatır|gönül, iyilik, saygı, kırmamak, sormak, misafir
 İyilik|yardım, güzel, kötülük, sevap, vermek, hayır
-Kötülük|zarar, kötü, iyilik, kin, düşman, şer
+Kötülük|zarar, fenalık, iyilik, kin, düşman, şer
 Kin|nefret, öfke, intikam, kalp, düşmanlık, garaz
 İntikam|öç, kin, almak, kötülük, hesap, kan davası
 Nefret|sevgi, kin, düşman, öfke, tiksinti, tiksinmek
@@ -464,7 +464,7 @@ Transfer|oyuncu, takım, futbol, para, kulüp, bonservis
 Kanaat|yetinmek, az, şükür, hırs, memnun, istemek
 Tembellik|üşengeç, yatmak, iş, yapmamak, erteleme, uyku
 Erteleme|sonra, yarın, tembellik, iş, yapmamak, son dakika
-Mükemmeliyetçilik|kusursuz, hata, detay, en iyi, titiz, mükemmel
+Mükemmeliyetçilik|kusursuz, hata, detay, en iyi, titiz, titizlik
 İlham|fikir, sanat, yaratıcı, perisi, kaynak, gelmek
 Tesadüf|şans, rastlantı, beklenmedik, denk gelmek, kader, an
 Bereket|bolluk, ekmek, sofra, çok, ürün, hayır
@@ -488,7 +488,7 @@ Torpil|tanıdık, iltimas, iş, kayırmak, adam, haksız
 Yolsuzluk|rüşvet, devlet, çalmak, para, soruşturma, siyasetçi
 Vatandaşlık|ülke, kimlik, pasaport, hak, ödev, devlet
 Medeniyet|uygarlık, kültür, toplum, ilerleme, şehir, tarih
-Uğur|şans, iyi, getirmek, uğurlu, sayı, tılsım
+Uğur|şans, iyi, getirmek, baht, sayı, tılsım
 Karma|yaptığını bulmak, geri dönmek, iyilik, kötülük, kader, Hint
 Nirvana|Budizm, aydınlanma, huzur, meditasyon, ruh, grup
 Vicdan Azabı|suçluluk, pişmanlık, uyuyamamak, iç ses, hata, rahatsız
@@ -496,12 +496,12 @@ Fedakârlık|özveri, vazgeçmek, anne, başkası için, emek, kendini
 Tutarlılık|çelişki, aynı, söz, davranış, istikrar, mantık
 Adaletsizlik|haksızlık, eşit değil, hak, terazi, mağdur, zulüm
 Zulüm|eziyet, kötü, güçlü, haksızlık, zalim, acı
-Korkaklık|cesaret, kaçmak, tavuk, ödlek, korku, yürek
+Korkaklık|cesaret, kaçmak, tavuk, ödlek, çekingen, yürek
 Saflık|temiz, kandırmak, masum, çocuk, iyi niyet, kolay
 Masumiyet|suçsuz, çocuk, temiz, saf, mahkeme, bebek
 Olgunluk|yaş, büyümek, akıl, tecrübe, sakin, meyve
 Tecrübe|deneyim, yaş, yaşamak, öğrenmek, usta, bilgi
-Bilgelik|akıl, yaşlı, bilge, bilgi, düşünmek, filozof
+Bilgelik|akıl, yaşlı, hikmet, deneyim, düşünmek, filozof
 Cehalet|bilgisiz, okumamak, bilmemek, eğitim, cahil, karanlık
 Hayranlık|beğenmek, ünlü, takdir, idol, bakmak, sevgi
 Açgözlülük|hırs, doymamak, çok, para, paylaşmamak, cimri
@@ -525,7 +525,7 @@ Cezeri|robot, mühendis, Artuklu, su saati, fil saati, mekanik
 Köroğlu|destan, Bolu Beyi, Kırat, eşkıya, Çamlıbel, ozan
 Ergenekon Destanı|demir dağ, bozkurt, eritmek, Türk, çıkış, nevruz
 Kösem Sultan|Osmanlı, valide, güçlü, saray, kadınlar saltanatı, Ahmed
-Osman Hamdi Bey|Kaplumbağa Terbiyecisi, ressam, müze, arkeolog, Osmanlı, tablo
+Osman Hamdi Bey|Kaplumbağa Terbiyecisi, ressam, müze, arkeolog, Eski Eserler, tablo
 Itri|besteci, tekbir, Osmanlı, musiki, Buhurizade, bayram
 Zeki Müren|Sanat Güneşi, şarkıcı, Bodrum, Türk sanat müziği, pelerin, sahne
 Müzeyyen Senar|şarkıcı, Türk sanat müziği, Cumhuriyetin divası, Atatürk, kadın, ses
@@ -536,7 +536,7 @@ Büyük İskender|Makedonya, fatih, Aristoteles, Hindistan, genç, imparatorluk
 Attila|Hun, Avrupa, Tanrının kırbacı, hükümdar, Roma, at
 Mete Han|Hun, onlu sistem, ıslıklı ok, Türk ordusu, hükümdar, Asya
 Hacivat ile Karagöz|gölge oyunu, perde, Bursa, tasvir, perdeci, yâr bana bir eğlence
-Mimar Kemaleddin|mimarlık, Birinci Ulusal Mimarlık, Ankara, Vakıf Han, Osmanlı, Cumhuriyet
+Mimar Kemaleddin|Bebek, Birinci Ulusal Mimarlık, Ankara, Vakıf Han, Osmanlı, Cumhuriyet
 Hoca Ahmet Yesevi|Türkistan, tasavvuf, Divan-ı Hikmet, derviş, Yesi, pir
 Kaşgarlı Mahmut|Divanü Lügati't-Türk, sözlük, Türk dili, Karahanlı, harita, bilgin
 Yusuf Has Hacib|Kutadgu Bilig, Karahanlı, kitap, bilgi, siyasetname, Balasagun
@@ -584,7 +584,7 @@ Külçe|altın, gümüş, ağır, bar, bankada, metal
 Kripto Para|dijital, bitcoin, cüzdan, coin, borsa, madenci
 Blokzincir|dijital, kayıt, bitcoin, şifreli, zincir, güvenli
 Yapay Zeka Asistanı|robot, soru, konuşmak, cevap, yazılım, akıllı
-Sanal Gerçeklik|gözlük, oyun, üç boyutlu, simülasyon, gerçek, kafa
+Sanal Gerçeklik|gözlük, oyun, üç boyutlu, simülasyon, Oculus, kafa
 Artırılmış Gerçeklik|telefon, kamera, ekran, dijital, nesne, Pokemon
 Kuantum|fizik, bilgisayar, parçacık, atom, bilim, süper
 Nanoteknoloji|çok küçük, atom, malzeme, bilim, ölçek, teknoloji
@@ -604,7 +604,7 @@ Yedekleme|dosya, kopya, bilgisayar, kaybetmek, disk, saklamak
 Çevrimiçi Alışveriş|internet, sepet, kargo, ödeme, site, sipariş
 Elektronik Ticaret|internet, mağaza, sipariş, satış, site, kargo
 Viral İçerik|hızlı, paylaşım, video, sosyal medya, yayılmak, beğeni
-Takipçi|sosyal medya, hesap, beğeni, takip, influencer, sayı
+Takipçi|sosyal medya, hesap, beğeni, fenomen, influencer, sayı
 İki Aşamalı Doğrulama|şifre, telefon, güvenlik, kod, hesap, giriş
 Veri Gizliliği|bilgi, kişisel, kanun, koruma, internet, şirket
 KVKK|veri, kanun, kişisel, gizlilik, koruma, bilgi
@@ -636,7 +636,7 @@ Kimyasal Reaksiyon|karışım, element, laboratuvar, tepkime, patlamak, molekül
 Asit|ekşi, yakmak, kimya, limon, pH, tehlikeli
 Kristal|cam, parlak, elmas, şeffaf, tuz, madde
 Radyoaktif|ışın, nükleer, uranyum, tehlikeli, atom, çürümek
-Elektromıknatıs|elektrik, mıknatıs, bobin, metal, çekmek, akım
+Elektromıknatıs|vinç, mıknatıs, bobin, metal, çekmek, akım
 Yarı İletken|çip, silikon, elektronik, bilgisayar, devre, transistör
 Transistör|çip, elektronik, devre, küçük, anahtar, bilgisayar
 Mikroçip|küçük, bilgisayar, devre, silikon, kart, işlemci
@@ -645,7 +645,7 @@ Otonom Araç|sürücüsüz, yapay zeka, araba, sensör, yol, kendi
 Yörünge|gezegen, uydu, dönmek, uzay, Dünya, eliptik
 Uydu|uzay, Dünya, yörünge, iletişim, anten, Ay
 Uzay İstasyonu|astronot, yörünge, Dünya, laboratuvar, bilim, roket
-Kara Madde|evren, karanlık, galaksi, fizik, bilinmeyen, enerji
+Kara Madde|evren, görünmez, galaksi, fizik, bilinmeyen, enerji
 Süpernova|yıldız, patlama, uzay, ışık, ölüm, bilim
 Nebula|uzay, bulut, yıldız, gaz, renkli, galaksi
 Işık Yılı|uzay, mesafe, hız, yıl, yıldız, ölçü
@@ -687,7 +687,7 @@ Elmas|parlak, değerli, yüzük, taş, sert, kıymetli
 Mücevher|taş, kolye, altın, değerli, yüzük, vitrin
 Ziynet|altın, takı, düğün, bilezik, değerli, kadın
 Fotoğrafçılık|kamera, çekmek, kare, lens, obje, sanat
-Halıcılık|dokumak, halı, düğüm, Anadolu, desen, el
+Halıcılık|dokumak, Hereke, düğüm, Anadolu, desen, el
 Aşure|Muharrem, tatlı, tahıl, kuru, kazan, komşu
 Kuruyemiş|fındık, ceviz, kabuklu, bayram, kavrulmuş, çerez
 Baharat|biber, tuz, koku, yemek, aroma, çarşı
@@ -699,7 +699,7 @@ Susam|simit, tohum, küçük, yağ, tahin, ekmek
 Kefir|süt, probiyotik, ekşi, mayalanmış, içecek, bağırsak
 Salgın|virüs, hastalık, yayılmak, hasta, karantina, maske
 Nabız|kalp, atmak, ölçmek, dakika, bilek, doktor
-Şeker Hastalığı|insülin, kan, diyet, tatlı, hasta, ölçmek
+Şeker Hastalığı|insülin, kan, diyet, tatlı, glikoz, ölçmek
 Depresyon|üzüntü, moral, hasta, psikolog, ilaç, mutsuz
 Pilates|egzersiz, mat, esneklik, kas, spor, duruş
 Şampiyona|kupa, takım, final, turnuva, birinci, yarışma
@@ -712,12 +712,12 @@ Balon Turu|Kapadokya, gökyüzü, sabah, sepet, yükselmek, manzara
 Peri Bacası|Kapadokya, kaya, koni, tüf, Nevşehir, turist
 Boğaz|İstanbul, köprü, vapur, Asya, Avrupa, deniz
 Martı|deniz, simit, kanat, çığlık, Boğaz, kıyı
-Kuantum Fiziği|atom, parçacık, belirsizlik, fizik, enerji, çok küçük
+Kuantum Fiziği|atom, parçacık, belirsizlik, Schrödinger, enerji, çok küçük
 Görelilik Kuramı|Einstein, zaman, uzay, fizik, hız, ışık
 Büyük Patlama Kuramı|evren, başlangıç, uzay, kozmoloji, genişleme, bilim
 Yörünge Hareketi|dünya, güneş, gezegen, dönmek, elips, uydu
 Güneş Fırtınası|uzay, parlama, manyetik, ışık, yıldız, atmosfer
-Kuyruklu Yıldız Geçişi|gökyüzü, kuyruk, buz, dönemsel, uzay, izlemek
+Kuyruklu Yıldız Geçişi|gökyüzü, Halley, buz, dönemsel, uzay, izlemek
 Meteor Yağmuru|gökyüzü, kayan yıldız, gece, uzay, kaya, izlemek
 Atmosfer Tabakası|hava, gaz, dünya, ozon, katman, uzay
 Ozon Deliği|güneş, tabaka, zararlı, atmosfer, sprey, dünya
@@ -741,7 +741,7 @@ Kolesterol|yağ, kan, kalp, doktor, yüksek, damar
 Tansiyon Hapı|yüksek, doktor, kalp, damar, ilaç, kutu
 Kalp Krizi|göğüs, ağrı, ambulans, damar, ani, acil
 Kalp Nakli|ameliyat, organ, donör, doktor, yeni, bağış
-Organ Bağışı Kartı|ölüm, nakil, hayat, yaşatmak, kart, vermek
+Organ Bağışı Kartı|ölüm, nakil, hayat, yaşatmak, donör, vermek
 Kök Hücre Tedavisi|doku, yenilenme, hastalık, bilim, bağış, yeni
 Genetik Şifre|DNA, kalıtım, hücre, yapı, ebeveyn, kod
 Yapay Organ|nakil, protez, kalp, vücut, teknoloji, tıp
@@ -752,7 +752,7 @@ Engelsiz Yaşam|kolay, erişim, rampa, destek, haklar, özgür
 Dil Öğrenmek|kelime, ders, yabancı, konuşmak, kurs, İngilizce
 Sözlükte Aramak|kelime, anlam, harf, bakmak, kitap, alfabe
 Bilmece Sormak|yanıt, düşünmek, tahmin, şaka, çocuk, çözmek
-Noktalama İşareti|virgül, nokta, soru, ünlem, cümle, yazı
+Noktalama İşareti|virgül, tırnak, soru, ünlem, cümle, yazı
 Telaffuz|söylemek, kelime, ağız, aksan, doğru, ses
 Aksan|şive, konuşma, bölge, ses, yabancı, tonlama
 Şive|konuşma, bölge, yöre, ağız, lehçe, aksan
@@ -767,7 +767,7 @@ Sahaf|eski, kitap, ikinci el, dükkan, nadir, tozlu
 Dijital Kitap|ekran, e-kitap, okuyucu, pil, indirmek, kağıt
 Sesli Kitap|dinlemek, anlatıcı, kulaklık, yol, uygulama, okumak
 Podcast Dinlemek|konuşma, program, bölüm, kulaklık, internet, uygulama
-Canlı Yayın|televizyon, internet, izleyici, kamera, gerçek zamanlı, yayıncı
+Canlı Yayın|televizyon, internet, izleyici, kamera, gerçek zamanlı, stüdyo
 Sosyal Medya Hesabı|fotoğraf, takipçi, paylaşım, profil, uygulama, kullanıcı adı
 Takipçi Sayısı|beğeni, hesap, sosyal medya, artış, popüler, fenomen
 Fenomen|ünlü, sosyal medya, takipçi, paylaşım, tanınmış, reklam
@@ -801,25 +801,25 @@ Yüksek Sadakat|rock, grup, Kafa, İstanbul, Bu Aşk Biter, Kerem
 Pinhani|grup, pop, Beni Biraz Sev, aşk, rock, Gökçe
 Kıraç|şarkıcı, rock, Yine Seni Yazdım, gökyüzü, kadın, ses
 Hakan Peker|şarkıcı, pop, Karam, Ateşini Yolla Bana, 90, Emrah
-Doktor Sevdalı|dizi, hekim, aşk, hastane, Kanal D, sevda
+Doktor Sevdalı|dizi, hekim, aşk, hastane, Kanal D, Melek
 Gülizar|dizi, kadın, Kanal D, Selçuk, Bulut, İzmir
 Soma Faciası|madenci, 2014, kömür, ocak, yangın, şehit
 Van Depremi|2011, Doğu, çadır, yıkım, fay, Tabanlı
 Elazığ Depremi|2020, fay, Sivrice, yıkım, Doğu, sarsıntı
-Avrasya Tüneli|Boğaz, altından, İstanbul, otomobil, tünel, geçiş
+Avrasya Tüneli|Boğaz, altından, İstanbul, otomobil, denizaltı, geçiş
 Çamlıca Camii|büyük, Üsküdar, minare, İstanbul, tepe, yeni
 Kanal İstanbul|proje, Karadeniz, Marmara, su yolu, tartışma, gemi
 Hepsiburada|alışveriş, internet, kargo, site, sipariş, turuncu
 Trendyol|alışveriş, internet, kargo, site, sipariş, indirim
-Yemeksepeti|sipariş, yemek, kurye, uygulama, motor, restoran
+Yemeksepeti|sipariş, teslimat, kurye, uygulama, motor, restoran
 Getir|kurye, dakika, market, uygulama, sipariş, mor
 e-Devlet|şifre, devlet, internet, kapı, belge, vatandaş
 HES Kodu|pandemi, uygulama, kod, giriş, sağlık, kovid
 Papara|ödeme, uygulama, para, kart, dijital, genç
 Bitcoin|kripto, para, madencilik, borsa, dijital, değer
 Kovid|virüs, salgın, maske, aşı, hastalık, 2020
-Sokağa Çıkma Yasağı|pandemi, hafta sonu, evde kal, polis, kısıtlama, sokak
-Zeugma Mozaiği|Gaziantep, çingene kızı, müze, antik, mozaik, Fırat
+Sokağa Çıkma Yasağı|pandemi, hafta sonu, evde kal, polis, kısıtlama, karantina
+Zeugma Mozaiği|Gaziantep, çingene kızı, müze, antik, Çingene, Fırat
 Salda Gölü|Burdur, beyaz kum, turkuaz, Mars, göl, Türkiye'nin Maldivleri
 Çalışkanlık|çabalamak, emek, gayret, başarı, ödev, ter
 Eşitlik|hak, aynı, adil, fark, kadın erkek, ayrım
@@ -830,7 +830,7 @@ Hercule Poirot|dedektif, Belçikalı, bıyık, Agatha Christie, roman, cinayet
 Delil|kanıt, mahkeme, suç, iz, dava, ispat
 Kaçakçılık|sınır, yasadışı, mal, polis, gümrük, kaçırmak
 Gurbetçi|yurt dışı, Alman, memleket, yaz, tatil, işçi
-Mahalle Baskısı|söylenti, komşu, ayıp, baskı, laf, genç
+Mahalle Baskısı|söylenti, komşu, ayıp, dedikodu, laf, genç
 Gıybet|dedikodu, arkadan, laf, konuşmak, kötü, günah
 Fıkra|gülmek, komik, anlatmak, Nasreddin, espri, sonu
 Türkü|halk, bağlama, Anadolu, söylemek, yöresel, ozan
@@ -853,7 +853,7 @@ Plüton|cüce gezegen, uzak, soğuk, güneş sistemi, küçük, gezegen
 NASA|uzay, Amerika, roket, ajans, astronot, Houston
 SpaceX|uzay, roket, Elon Musk, Falcon, şirket, yeniden kullanılabilir
 Hubble|teleskop, uzay, görüntü, yörünge, galaksi, NASA
-Kuyruklu Yıldız|uzay, kuyruk, Halley, buz, yörünge, gökyüzü
+Kuyruklu Yıldız|uzay, Hale-Bopp, Halley, buz, yörünge, gökyüzü
 Tutulma|güneş, ay, gölge, gökyüzü, tam, kararmak
 Astroloji|burç, yıldız, fal, gezegen, kader, yorum
 Tarot|kart, fal, gelecek, gizem, kehanet, masa
@@ -865,7 +865,7 @@ Cennet|ölüm sonrası, ödül, güzel, Allah, bahçe, huri
 Cehennem|ateş, azap, kötü, günah, ölüm sonrası, şeytan
 Şeytan|kötü, cehennem, iblis, günah, kızıl, boynuz
 Melek|kanat, cennet, beyaz, yardımcı, iyi, Cebrail
-Loch Ness Canavarı|göl, İskoçya, efsane, canavar, Nessie, boyun
+Loch Ness Canavarı|göl, İskoçya, efsane, plesiosaur, sürüngen, boyun
 Kraken|deniz, canavar, dev, ahtapot, gemi, efsane
 Poseidon|Yunan, tanrı, deniz, çatal, mitoloji, dalga
 Afrodit|Yunan, aşk, tanrıça, güzellik, mitoloji, deniz köpüğü
@@ -880,10 +880,10 @@ Hz. İsa|peygamber, haç, Hristiyan, Meryem, Noel, doğum
 Umre|Mekke, ibadet, Kabe, Müslüman, ziyaret, Medine
 Mevlid|doğum, peygamber, kandil, ilahi, okumak, lokma
 Hacı Bayram|Ankara, veli, cami, tasavvuf, türbe, tarikat
-Mimar Sinan Eseri|cami, kubbe, Osmanlı, mimari, Süleymaniye, Selimiye
-Süleymaniye Camii|İstanbul, Mimar Sinan, Kanuni, cami, kubbe, minare
+Mimar Sinan Eseri|cami, kubbe, Osmanlı, Hassa, Süleymaniye, Selimiye
+Süleymaniye Camii|İstanbul, Mimar Sinan, Kanuni, Mimarbaşı, kubbe, minare
 Yedikule|İstanbul, hisar, zindan, kale, tarihi, Bizans
-Yerebatan Sarnıcı|İstanbul, sarnıç, Medusa, sütun, yeraltı, tarihi
+Yerebatan Sarnıcı|İstanbul, Bazilika, Medusa, sütun, yeraltı, tarihi
 Bozcaada|ada, Çanakkale, şarap, üzüm, tatil, rüzgar
 Cunda|ada, Ayvalık, Balıkesir, tatil, zeytin, Ege
 Ayvalık|Balıkesir, zeytin, Cunda, tost, Ege, deniz
@@ -897,7 +897,7 @@ Hakkari|Doğu, dağ, şehir, Cilo, kış, Yüksekova
 Hasankeyf|Batman, Dicle, antik, kale, sular, mağara
 Midyat|Mardin, taş, Süryani, şehir, kilise, Tur Abdin
 Karacadağ|Diyarbakır, pirinç, dağ, kış, kaz, yayla
-Ayder Yaylası|Rize, yayla, Karadeniz, yeşil, sıcak su, tatil
+Ayder Yaylası|Rize, kaplıca, Karadeniz, yeşil, sıcak su, tatil
 Bolu|Abant, aşçı, dağ, şehir, Gerede, yemek
 Bursa Teleferik|Uludağ, kar, kayak, kabin, kış, yukarı
 Palandöken|Erzurum, kayak, kar, kış, dağ, pist
@@ -910,17 +910,17 @@ Bergama|İzmir, antik, Akropol, kütüphane, Zeus, tarih
 Zeugma|Gaziantep, mozaik, antik, çingene kızı, müze, Roma
 Hierapolis|Pamukkale, Denizli, antik, Roma, kent, termal
 Aphrodisias|Aydın, antik, Afrodit, heykel, mermer, tiyatro
-Hıdırlık Kulesi|Antalya, kule, Kaleiçi, surlar, tarihi, deniz
+Hıdırlık Kulesi|Antalya, Roma, Kaleiçi, surlar, tarihi, deniz
 Kaleiçi|Antalya, sokak, liman, tarihi, dar, eski
-Çaykur Rizespor|futbol, Rize, takım, çay, yeşil mavi, Karadeniz
-Samsunspor|futbol, Samsun, takım, kırmızı beyaz, Karadeniz, Atatürk
-Hatayspor|futbol, Hatay, takım, Antakya, kırmızı, depremzede
-Alanyaspor|futbol, Alanya, takım, turuncu yeşil, Antalya, Akdeniz
+Çaykur Rizespor|futbol, Süper Lig, takım, çay, yeşil mavi, Karadeniz
+Samsunspor|futbol, Süper Lig, takım, kırmızı beyaz, Karadeniz, Atatürk
+Hatayspor|futbol, Süper Lig, takım, Antakya, kırmızı, depremzede
+Alanyaspor|futbol, Süper Lig, takım, turuncu yeşil, Antalya, Akdeniz
 Amedspor|futbol, Diyarbakır, takım, kırmızı yeşil, Sur, Güneydoğu
-Boluspor|futbol, Bolu, takım, kırmızı beyaz, Anadolu, dağ
+Boluspor|futbol, Süper Lig, takım, kırmızı beyaz, Anadolu, dağ
 Rıdvan Dilmen|futbol, Türk, Fenerbahçe, yorumcu, golcü, Cumhuriyet
 Metin Oktay|futbol, Türk, Galatasaray, efsane, golcü, Hoca
-Lefter Küçükandonyadis|futbol, Türk, Fenerbahçe, efsane, Rum, Küçük
+Lefter Küçükandonyadis|futbol, Türk, Fenerbahçe, efsane, Rum, Ordinaryüs
 Cenk Tosun|futbol, Türk, golcü, Beşiktaş, milli takım, Everton
 Tugay|futbol, Türk, Galatasaray, Blackburn, orta saha, milli takım
 Kenan Yıldız|futbol, Türk, Juventus, genç, 10 numara, Torino
@@ -973,7 +973,7 @@ Neuer|futbol, Alman, kaleci, Bayern, süpürücü, eldiven
 Kobe Bryant|basketbol, Lakers, Amerikan, efsane, 24, helikopter
 LeBron James|basketbol, Lakers, Amerikan, kral, 23, Cleveland
 Stephen Curry|basketbol, Warriors, üçlük, Amerikan, şut, Golden State
-Shaquille O'Neal|basketbol, Lakers, uzun, Amerikan, Shaq, güçlü
+Shaquille O'Neal|basketbol, Lakers, uzun, Amerikan, Orlando, güçlü
 Allen Iverson|basketbol, Amerikan, kısa, Philadelphia, kıvrak, bandana
 Larry Bird|basketbol, Boston, Celtics, Amerikan, beyaz, efsane
 Dirk Nowitzki|basketbol, Alman, Dallas, Avrupalı, uzun, şut
@@ -1016,7 +1016,7 @@ Kadir İnanır|oyuncu, Türk, Yeşilçam, erkek, film, Kıbrıs
 Ediz Hun|oyuncu, Türk, Yeşilçam, erkek, film, yakışıklı
 Müjde Ar|oyuncu, Türk, kadın, Yeşilçam, film, yönetmen
 Muhsin Bey|film, Türk, Şener Şen, müzik, komedi, Yeşilçam
-Babam ve Oğlum|film, Türk, ağlamak, aile, Çetin Tekindor, baba
+Babam ve Oğlum|film, Türk, ağlamak, aile, Çetin Tekindor, veda
 İnek Şaban|film, Türk, Kemal Sunal, komedi, öğrenci, Hababam
 Çalgı Çengi|film, Türk, düğün, müzik, komedi, Kemal
 Selvi Boylum Al Yazmalım|film, Türk, aşk, Türkan Şoray, kamyon, Yeşilçam
@@ -1024,7 +1024,7 @@ Kuzey Güney|dizi, Türk, Kıvanç, Engin Akyürek, kardeşler, Trabzon
 Poyraz Karayel|dizi, Türk, ajan, casus, aksiyon, Kıvanç
 Yargı|dizi, Türk, avukat, mahkeme, Ilgaz, Ceylin
 Kim Milyoner Olmak İster|yarışma, para, soru, joker, Kenan İşık, bilgi
-Gelinim Mutfakta|yarışma, gelin, kayınvalide, yemek, Türk, mutfak
+Gelinim Mutfakta|yarışma, puan, kayınvalide, yemek, Türk, şef
 Esra Erol|program, evlen, aile, Türk, sunucu, televizyon
 Müge Anlı|program, aile, kayıp, Türk, sunucu, gerçek
 Mağara Adamı|ilkel, taş devri, kürk, sopa, tarih öncesi, ateş
@@ -1036,11 +1036,11 @@ Jeolog|kaya, taş, yer, bilim, maden, deprem
 Botanikçi|bitki, bilim, çiçek, herbaryum, araştırma, ağaç
 Zoolog|hayvan, bilim, araştırma, tür, hayvanat bahçesi, biyoloji
 Kimyager|laboratuvar, madde, formül, tüp, bilim, deney
-Eczacı|ilaç, reçete, eczane, hap, sağlık, hasta
+Eczacı|ilaç, reçete, formül, hap, sağlık, hasta
 Fizyoterapist|egzersiz, ağrı, kas, tedavi, masaj, hasta
 Diyetisyen|beslenme, kilo, liste, sağlık, yemek, kalori
 Kuyumcu|altın, mücevher, dükkan, yüzük, tartı, takı
-Saatçi|saat, tamir, mekanizma, dükkan, cam, çark
+Saatçi|kurmak, tamir, mekanizma, dükkan, cam, çark
 Dokumacı|kumaş, tezgah, iplik, halı, el, kilim
 Camcı|cam, kırık, pencere, kesmek, dükkan, usta
 Nalbant|at, nal, çivi, ayak, demirci, usta
@@ -1049,11 +1049,11 @@ Cambaz|ip, yüksek, denge, sirk, gösteri, akrobat
 Jonglör|top, sirk, atmak, el, gösteri, denge
 Soytarı|komik, saray, kral, şaka, şapka, gülmek
 Mim Sanatçısı|sessiz, jest, gösteri, beyaz yüz, konuşmadan, sokak
-Kameraman|kamera, çekim, film, omuz, yayın, set
+Kameraman|görüntü, çekim, film, omuz, yayın, set
 Seslendirme|ses, çizgi film, mikrofon, stüdyo, karakter, dublaj
 Klaket|film, set, çekim, sahne, kayıt, aksiyon
 Yapımcı|film, para, set, proje, stüdyo, yönetmen
-Balerin|bale, dans, sahne, uçlar, tütü, zarif
+Balerin|ayak ucu, dans, sahne, uçlar, tütü, zarif
 Kütüphaneci|kitap, kayıt, ödünç, sessiz, raf, okuma
 Tchaikovsky|besteci, Rus, Kuğu Gölü, bale, romantik, Fındıkkıran
 Verdi|besteci, İtalyan, opera, La Traviata, klasik, Aida
@@ -1306,7 +1306,7 @@ Balık Baştan Kokar|yönetici, bozulmak, liderlik, çürüme, kötü yönetim, 
 Her Yiğidin Bir Yoğurt Yiyişi Vardır|tarz, farklı, huy, kişi, yöntem, yemek
 İşleyen Demir Pas Tutmaz|çalışmak, tembel, paslanmak, üretken, hareket, metal
 Körle Yatan Şaşı Kalkar|kötü arkadaş, etki, huy, alışmak, yakın, bulaşmak
-Sakla Samanı Gelir Zamanı|biriktirmek, ileride, ihtiyaç, kullanmak, tasarruf, zaman
+Sakla Samanı Gelir Zamanı|biriktirmek, ileride, ihtiyaç, kullanmak, tasarruf, harman
 Tatlı Dil Yılanı Deliğinden Çıkarır|konuşmak, nazik, ikna, güzel söz, zor, yumuşak
 Acele İşe Şeytan Karışır|hızlı, hata, yavaş, sakin, dikkat, bozmak
 Aç Tavuk Kendini Buğday Ambarında Sanır|hayal, tahıl, abartı, rüya, yoksul, sanrı

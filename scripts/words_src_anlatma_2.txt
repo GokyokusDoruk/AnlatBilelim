@@ -1425,3 +1425,14 @@ Yaz Yaz Yaz|şarkı, Sezen Aksu, sevgili, mektup, yazmak, kağıt
 İnce Memed|roman, Yaşar Kemal, eşkıya, Çukurova, ağa, haydut
 Savaş ve Barış|roman, Tolstoy, Rus, Napolyon, aşk, tarih
 Oyun Kurucu|kitap, film, Netflix, satranç, dizi, yetim
+
+# --- yeni: kelime ---
+Muhasebeci|hesap, defter, vergi, rakam, fatura, bilanço
+Bankacı|para, kredi, şube, mevduat, hesap, faiz
+Asker|ordu, silah, üniforma, nöbet, vatan, kışla
+Dönerci|et, şiş, ekmek, kesmek, dükkân, lavaş
+Boza|ekşi, kış, mısır, içecek, tarçın, leblebi
+Salep|süt, tarçın, sıcak, kış, içecek, kök
+Türk Çayı|bardak, demlik, ince belli, tavşankanı, şeker, Rize
+Antep Fıstığı|kuruyemiş, yeşil, baklava, kabuk, Gaziantep, ağaç
+Karabiber|baharat, acı, öğütmek, tuz, tane, yemek

@@ -1210,3 +1210,13 @@ Büyük Set|Çin, duvar, uzun, uzaydan, Pekin, tarih
 Piramitler|Mısır, Giza, firavun, mezar, çöl, antik
 Taç Mahal|Hindistan, mermer, aşk, mezar, Agra, beyaz
 Özgürlük Anıtı|New York, Amerika, meşale, heykel, ada, Fransa
+
+# --- yeni: kelime ---
+Tıraş Bıçağı|sakal, kesmek, yüz, jilet, banyo, köpük
+Bidon|su, yakıt, plastik, taşımak, sıvı, kapak
+Kartpostal|tatil, resim, yazmak, posta, anı, pul
+Trampet|davul, vurmak, çubuk, bando, tempo, ritim
+Ağ|balık, tutmak, voleybol, örmek, tel, gerilmek
+Olta|balık, tutmak, kamış, yem, ip, göl
+Dümen|gemi, yönlendirmek, kaptan, tekne, çevirmek, deniz
+Çapa|gemi, demir, sabitlemek, tekne, liman, zincir

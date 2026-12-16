@@ -1340,3 +1340,96 @@ Bilim Kurgu|film, uzay, gelecek, roman, robot, hayal
 Yedi Cüceler|masal, Pamuk Prenses, dağ, maden, kısa, ev
 Bremen Mızıkacıları|masal, eşek, horoz, kedi, köpek, kervan
 Alis Harikalar Diyarında|tavşan, kraliçe, çay, masal, şapkacı, kedi
+
+# --- yeni: özel isim ---
+Katip Çelebi|Osmanlı, bilgin, Keşfüzzünun, yazar, tarihçi, coğrafya
+Fuzuli|şair, Leyla ile Mecnun, divan, Bağdat, aşk, Azeri
+Baki|şair, divan, Kanuni, sultan, gazel, Osmanlı
+Halit Ziya|yazar, Aşk-ı Memnu, roman, edebiyat, Uşşaki, Servet-i Fünun
+Tevfik Fikret|şair, Sis, Servet-i Fünun, Aşiyan, İstanbul, şiir
+Adalet Ağaoğlu|yazar, Ölmez Otu, roman, Bir Düğün Gecesi, Ankara, Türk
+Attilâ İlhan|şair, Sisler Bulvarı, yazar, Ben Sana Mecburum, Ankara, şiir
+Can Yücel|şair, Bir Siyah Zambak, Rengarenk, Bodrum, mahpus, çevirmen
+Ahmet Arif|şair, Hasretinden Prangalar Eskittim, Diyarbakır, Kürt, şiir, mahpus
+Ece Ayhan|şair, Kınar Hanım'ın Denizleri, Ankara, İkinci Yeni, şiir, Kınar
+Hüsnü Mübarek|fıkra, Bektaşi, mizah, tip, Hoca, Lale
+Sedat Simavi|gazeteci, Hürriyet, gazete, kurucu, İstanbul, yayıncı
+Ahmet Kaya|şarkıcı, Acılara Tutunmak, türkü, albüm, Malatya, sanatçı
+Moğollar|grup, Anadolu rock, Cahit Berkay, albüm, 70'ler, Türk
+Mazhar-Fuat-Özkan|MFÖ, grup, Ele Güne Karşı, pop, üçlü, Sakın Bana Gülme
+Ruhi Su|ozan, sanatçı, Bağlama, türkü, opera, Van
+Münir Nurettin Selçuk|şarkıcı, klasik, besteci, Hâfız, İstanbul, Türk musikisi
+Dede Efendi|besteci, Türk musikisi, Mevlevi, klasik, mürekkep, Osmanlı
+Cemal Reşit Rey|besteci, piyanist, Atatürk, Cumhurbaşkanlığı Orkestrası, Türk, orkestra
+İdil Biret|piyanist, Türk, konser, klasik, Paris, mucize
+Leyla Gencer|soprano, opera, İstanbul, La Scala, sanatçı, diva
+Zeki Alasya|oyuncu, komedi, Metin Akpınar, tiyatro, Dostlar, Ankara
+Perihan Savaş|oyuncu, Yeşilçam, Tarkan, aktris, film, mahalle
+Ömer Faruk Sorak|yönetmen, G.O.R.A., Vizontele, Komedi, film, sinema
+Ali Sami Yen|kurucu, Galatasaray, stadı, İstanbul, futbol, Aslan
+Mithat Paşa|Osmanlı, sadrazam, anayasa, Abdülhamit, Meşrutiyet, vali
+Mehmet Ali Paşa|Mısır, vali, Kavala, Osmanlı, Kavalalı, Mısır Valisi
+Hızır Reis|denizci, korsan, Osmanlı, Akdeniz, Barbaros, amiral
+Kâzım Karabekir|paşa, Doğu Cephesi, general, Erzurum, İstiklal Harbi, Kafkas
+Fevzi Çakmak|Mareşal, Genelkurmay, İstiklal Harbi, Genelkurmay Başkanı, paşa, asker
+Kazım Özalp|paşa, Meclis Başkanı, İstiklal Harbi, Lozan, subay, Bandırma
+Fahrettin Altay|paşa, Dumlupınar, Büyük Taarruz, Atatürk, asker, general
+Sütçü İmam|Kahramanmaraş, Milli Mücadele, Kuvayi Milliye, direniş, Fransız, kahraman
+Nene Hatun|Erzurum, kahraman, Aziziye, Rus, Tabya, Kafkas
+Halide Edip Adıvar|yazar, Milli Mücadele, Sinekli Bakkal, Ateşten Gömlek, Atatürk, siyasetçi
+Afet İnan|tarihçi, Atatürk, kız evlat, profesör, Türk Tarih Kurumu, Cumhuriyet
+Latife Hanım|Atatürk, eş, İzmir, Cumhuriyet, kocası, evlilik
+Gazi Mustafa Kemal|Atatürk, İstiklal Harbi, Selanik, komutan, Anafartalar, kurucu
+Zübeyde Hanım|anne, Atatürk, Selanik, ana, İzmir, Mustafa
+Ali Fuat Cebesoy|paşa, İstiklal Harbi, Kuvayi Milliye, Ankara, general, siyasetçi
+Rauf Orbay|Heybeliada, denizci, İstiklal Harbi, siyasetçi, Hamidiye, Başbakan
+Mustafa Necati|bakan, eğitim, Cumhuriyet, öğretmen, Atatürk, Maarif
+Yahya Kemal|şair, Kendi Gök Kubbemiz, İstanbul, Aziz, Sessiz Gemi, şiir
+Ziya Gökalp|düşünür, Türkçülük, sosyolog, Diyarbakır, şair, milliyetçi
+Hasan Ali Yücel|bakan, eğitim, Köy Enstitüleri, Cumhuriyet, Maarif, çevirmen
+İsmail Hakkı Tonguç|Köy Enstitüleri, eğitimci, köy, öğretmen, kuruluş, Cumhuriyet
+Cahit Zarifoğlu|şair, Yedi Güzel Adam, çocuk edebiyatı, şiir, Maraş, yazar
+Sezai Karakoç|şair, Diriliş, Monna Rosa, Gül Muştusu, şiir, fikir
+Ismail Gülgeç|ressam, Cumhuriyet, resim, Türk, sanatçı, fotoğraf
+Abidin Dino|ressam, Fransa, çizer, İstanbul, sanatçı, şair
+Bedri Rahmi|ressam, şair, mozaik, Eyüboğlu, Karadeniz, Giresun
+Fikret Mualla|ressam, Paris, İstanbul, sanatçı, Türk, kabare
+Burhan Doğançay|ressam, duvar, New York, sanatçı, sokak, Türk
+Bülent Ecevit|başbakan, Kıbrıs, şair, CHP, Karaoğlan, siyasetçi
+Süleyman Demirel|cumhurbaşkanı, başbakan, baraj, Isparta, Baba, siyasetçi
+Turgut Özal|cumhurbaşkanı, başbakan, ekonomi, Malatya, Motherland, liberal
+Necmettin Erbakan|hoca, başbakan, Milli Görüş, siyasetçi, Refah, mühendis
+Alparslan Türkeş|Başbuğ, MHP, siyasetçi, albay, Kıbrıs, milliyetçi
+Deniz Gezmiş|devrimci, idam, Ankara, genç, 68, Mahir
+
+# --- yeni: kelime ---
+Şükür|teşekkür, nimet, Tanrı, memnun, kanaat, dua
+Tevekkül|bırakmak, Allah, sakin, kader, güven, teslim
+Bahtsız|şanssız, talihsiz, kötü, kader, yoksul, zavallı
+Nasip|kısmet, pay, kader, yazılı, almak, hisse
+Heyelan|toprak, kayma, yamaç, dağ, yağış, çökmek
+Tundra|buz, soğuk, Kuzey, kutup, ağaçsız, don
+Fiyort|Norveç, deniz, vadi, dar, buzul, kıyı
+Atol|mercan, ada, Pasifik, halka, lagün, tropikal
+Delta|nehir, ağız, tortu, kollar, Mısır, bataklık
+Plato|yayla, yüksek, düz, Anadolu, ova, dağ
+Kanyon|vadi, derin, uçurum, nehir, dik, Amerika
+Gayzer|su, fışkırmak, sıcak, İzlanda, yer, buhar
+Bataklık|çamur, su, sivrisinek, durgun, kamış, ıslak
+Ova|düz, geniş, tarla, tarım, Çukurova, bereketli
+Yayla|dağ, yaz, hayvan, serin, çimen, çoban
+Ardıç|ağaç, kokulu, kıyı, iğne yaprak, kuş, meyve
+Selvi|ağaç, mezarlık, uzun, ince, sivri, yeşil
+Yakut|değerli taş, kırmızı, mücevher, kıymetli, yüzük, kristal
+Zümrüt|değerli taş, yeşil, mücevher, kıymetli, yüzük, kristal
+Kehribar|reçine, sarı, takı, fosil, Baltık, taş
+Mermer|taş, beyaz, heykel, zemin, Afyon, parlak
+Granit|taş, sert, zemin, mutfak, gri, tezgah
+Petrol|yakıt, kuyu, benzin, varil, siyah, Arap
+Uranyum|nükleer, enerji, radyoaktif, madde, bomba, reaktör
+Gümüş|beyaz, değerli, takı, tepsi, ayna, maden
+Bakır|kırmızı, kablo, kap, maden, kalay, tencere
+Demir|sert, maden, pas, çelik, köprü, mıknatıs
+Çelik|sert, demir, alaşım, bıçak, bina, dayanıklı
+Alüminyum|hafif, folyo, gümüş, maden, kutu, metal
+Cıva|sıvı, zehirli, termometre, gümüş, metal, ağır

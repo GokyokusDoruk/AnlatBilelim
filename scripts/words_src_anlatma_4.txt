@@ -1368,3 +1368,124 @@ Dili Dönmek|söylemek, konuşabilmek, cesaret, kelime, ağzından, zorlanmak
 Dilinde Tüy Bitmek|çok söylemek, tekrar, söylemekten, anlatmak, usanmak, nasihat
 Dili Uzun|cesur, haddini aşan, saygısız, söz, atılgan, konuşkan
 Dil Altı|ilaç, hap, tablet, kalp, hızlı, eritmek
+
+# --- yeni: özel isim ---
+Fatih Terim İmparator|Galatasaray, teknik direktör, Dünya Kupası, kupa, futbol, milli
+Hannibal|Kartaca, general, fil, Alpler, Roma, komutan
+Spartaküs|gladyatör, isyan, Roma, köle, Kirk Douglas, Kapua
+Hz. İbrahim|Kâbe, ateş, kurban, peygamber, İsmail, put
+Hz. Nuh|gemi, tufan, peygamber, Ağrı, hayvan, çift
+Hipokrat|hekim, Yunan, yemin, tıp, Kos, babası
+Cabir bin Hayyan|simya, kimya, bilgin, İslam, Kûfe, eski
+Charles Darwin|evrim, Beagle, tür, İngiliz, doğal seçilim, bilim insanı
+Thomas Edison|mucit, ampul, fonograf, Amerika, patent, elektrik
+Stephen Hawking|fizik, kara delik, tekerlekli, Zamanın Kısa Tarihi, İngiliz, bilim insanı
+Zinedine Zidane|futbolcu, Fransa, Real Madrid, kafa, Dünya Kupası, teknik direktör
+Ronaldo Nazario|futbolcu, Brezilya, Fenomen, Inter, Real Madrid, gol
+Zlatan İbrahimoviç|futbolcu, İsveç, forvet, Milan, PSG, Malmö
+Kylian Mbappe|futbolcu, Fransa, PSG, Real Madrid, hızlı, Dünya Kupası
+Robert Lewandowski|futbolcu, Polonya, Barcelona, Bayern, gol, forvet
+Franz Beckenbauer|futbolcu, Almanya, Bayern, libero, kaptan, Der Kaiser
+Lev Yaşin|kaleci, Sovyet, kara örümcek, futbolcu, Altın Top, Dinamo
+Alex de Souza|futbolcu, Brezilya, Fenerbahçe, orta saha, kaptan, serbest vuruş
+Ergin Ataman|basketbol, antrenör, Galatasaray, Panathinaikos, Euroleague, teknik
+Ahmet Ağaoğlu|iş insanı, inşaat, Maslak, holding, zengin, başkan
+Recep Tayyip Erdoğan|cumhurbaşkanı, AK Parti, İstanbul, siyasetçi, belediye, Rize
+Abdullah Gül|cumhurbaşkanı, AK Parti, Kayseri, siyasetçi, dışişleri, Cumhur
+Mustafa Sarıgül|belediye, Şişli, siyasetçi, İstanbul, başkan, Ankara
+Kenan Evren|general, darbe, 12 Eylül, cumhurbaşkanı, Ankara, paşa
+Adnan Menderes|başbakan, Demokrat Parti, idam, Yassıada, Aydın, siyasetçi
+Celal Bayar|cumhurbaşkanı, Demokrat Parti, Yassıada, İş Bankası, siyasetçi, Bursa
+Cemal Gürsel|general, cumhurbaşkanı, 27 Mayıs, paşa, Erzurum, Ankara
+Tansu Çiller|başbakan, ilk kadın, siyasetçi, ekonomist, DYP, Ankara
+Mina Urgan|edebiyatçı, profesör, İngiliz Edebiyatı, Bir Dinozorun Anıları, İstanbul, yazar
+Ord. Prof. Dr. Aziz Sancar|Nobel, Mardin, DNA, kimya, Amerika, bilim
+Feza Gürsey|fizikçi, Yale, bilim insanı, Türk, Yıldız, teori
+Oktay Sinanoğlu|kimyager, profesör, Yale, bilim insanı, Türk, Bari
+Canan Dağdeviren|MIT, mühendis, yapay deri, bilim insanı, Türk, esnek
+Ayşe Hümeyra|bilim insanı, mühendis, uzay, NASA, Türk, ilk
+Gökçe Gökçen|astrofizikçi, uzay, Türk, bilim, NASA, Ay
+Tuğrul Özkan|bilim insanı, mimar, tasarım, Türk, mühendis, ürün
+Ali Yılmaz|bilim insanı, kimya, şampiyon, ürün, Türk, laboratuvar
+Mercan Dede|müzisyen, ney, elektronik, Kanada, sufi, Arkın
+Kudsi Erguner|neyzen, müzisyen, Paris, ney, Türk, sufi
+Niyazi Mısri|şair, Mısır, Bursa, tasavvuf, tarikat, sürgün
+Hacı Arif Bey|besteci, Türk musikisi, şarkı, Osmanlı, İstanbul, Kâtibim
+Sadi Işılay|besteci, Türk musikisi, hekim, şarkıcı, İstanbul, eski
+Safiye Ayla|şarkıcı, Türk sanat müziği, İstanbul, eski, sanatçı, kadın
+Nezihe Meriç|yazar, hikaye, kadın, İstanbul, öykü, Türk
+Tezer Özlü|yazar, Çocukluğun Soğuk Geceleri, İstanbul, Türk, roman, kadın
+Latife Tekin|yazar, Sevgili Arsız Ölüm, Berci Kristin, roman, Kayseri, Türk
+Perihan Mağden|yazar, İki Genç Kızın Romanı, roman, köşe yazarı, gazeteci, Türk
+Zülfü Livaneli Mutluluk|roman, film, İstanbul, Türk, yazar, aşk
+İhsan Oktay Anar|yazar, Puslu Kıtalar Atlası, roman, Amat, Osmanlı, Türk
+Ayfer Tunç|yazar, Kapak Girl, roman, kadın, Türk, İstanbul
+Murathan Mungan|yazar, şair, Mahmud ile Yezida, Kadın, Türk, öykü
+Hakan Günday|yazar, Az, roman, Türk, Piç, Kinyas
+Yusuf Atılgan|yazar, Aylak Adam, Anayurt Oteli, roman, Zebercet, Manisa
+Vüs'at O. Bener|yazar, Buzul Çağı Notları, öykü, Türk, Dil Üstüne, roman
+Haldun Taner|yazar, tiyatro, Keşanlı Ali Destanı, öykü, Türk, hiciv
+Rıfat Ilgaz|şair, yazar, Hababam Sınıfı, mizah, Kastamonu, Karartma Geceleri
+Orhan Kemal|yazar, Bereketli Topraklar, Adana, roman, Murtaza, işçi
+Kemal Tahir|yazar, Yorgun Savaşçı, Devlet Ana, roman, Kırık Hayatlar, Türk
+Tarık Buğra|yazar, Küçük Ağa, Osmancık, roman, Akhisar, Türk
+Rasim Özdenören|yazar, Gül Yetiştiren Adam, öykü, Türk, Diriliş, Ankara
+
+# --- yeni: kelime ---
+Hegemonya|üstünlük, güç, egemenlik, devlet, baskı, hükmetmek
+Mutabakat|uzlaşma, anlaşma, ortak, karar, imza, fikir
+Meritokrasi|liyakat, başarı, yetenek, yönetim, hak, kayırma
+Monarşi|kral, taç, hanedan, saltanat, yönetim, soy
+Oligarşi|azınlık, yönetim, güç, zengin, devlet, iktidar
+Totalitarizm|baskı, devlet, tek, diktatör, kontrol, özgürlük
+Liberalizm|özgürlük, piyasa, birey, ekonomi, devlet, kapitalizm
+Sosyalizm|eşitlik, kamu, işçi, ekonomi, devlet, mülkiyet
+Kapitalizm|sermaye, piyasa, kâr, özel mülkiyet, ekonomi, rekabet
+Deflasyon|fiyat, düşüş, para, ekonomi, azalmak, talep
+Devalüasyon|kur, para, değer kaybı, dolar, ekonomi, düşmek
+Resesyon|ekonomik, küçülme, durgunluk, kriz, işsizlik, daralma
+Temettü|kâr payı, hisse, ortak, şirket, yatırım, ödeme
+Tahvil|borç, faiz, devlet, kâğıt, yatırım, vade
+Ipotek|borç, ev, teminat, kredi, tapu, banka
+Haciz|borç, el koymak, icra, eşya, mahkeme, memur
+Noterlik|tasdik, imza, belge, vekâlet, onay, mühür
+İthalat|dışarıdan, mal, gümrük, almak, dış, dolar
+Kota|sınır, miktar, belirli, ithalat, hak, pay
+Kartel|anlaşma, rekabet, fiyat, şirket, tekel, gizli
+Tekel|tek satıcı, rekabet yok, devlet, şirket, ticaret, fiyat
+Franchise|marka, işletme, şube, hak, ticari, bayilik
+Bilanço|gelir, gider, hesap, şirket, borç, yıl sonu
+Amortisman|değer kaybı, makine, yıllık, muhasebe, eskime, maliyet
+Sermaye|para, şirket, yatırım, ortak, kuruluş, kapital
+Dayanışma|birlik, yardım, ortak, toplum, destek, kenetlenmek
+Sempati|hoşlanma, içten, sevgi, yakınlık, gülümsemek, ilgi
+Antipati|hoşlanmama, nefret, soğuk, uzaklık, tiksinti, sevmemek
+Ayrımcılık|eşitsizlik, ırk, hak, farklı muamele, adaletsizlik, dışlama
+Menkıbe|evliya, anlatı, olay, kutsal, halk, kerâmet
+Hikmet|bilgelik, derin, anlam, öğüt, söz, sebep
+Mantık|akıl yürütme, sonuç, doğru, düşünce, kural, çıkarım
+Etik|ahlak, doğru, değer, kural, davranış, felsefe
+Estetik|güzellik, sanat, uyum, beğeni, görsel, felsefe
+Metafizik|varlık, doğa ötesi, felsefe, dünya, ruh, düşünce
+Epistemoloji|bilgi, felsefe, kaynak, doğruluk, bilmek, düşünce
+Ontoloji|varlık, felsefe, öz, bilmek, düşünce, kavram
+Hümanizm|insan, değer, Rönesans, merkez, hak, sevgi
+Mondros|ateşkes, 1918, Osmanlı, savaş, imza, bahriye
+Rumi Takvim|Osmanlı, yıl, mali, eski, tarih, hesap
+Miladi Takvim|Güneş, İsa, Batı, tarih, yıl, hesap
+Kıta|Asya, Avrupa, Afrika, yer, kara, büyük
+Atmosfer|hava, gaz, dünya, tabaka, ozon, gökyüzü
+Ozon|tabaka, gaz, güneş, atmosfer, delik, koruyucu
+Jeoloji|yer, kayaç, deprem, toprak, bilim, fosil
+Gökada|yıldız, evren, Samanyolu, ışık yılı, uzay, galaksi
+Kuasar|gök, uzak, ışık, kara delik, parlak, evren
+Asteroit|gök taşı, uzay, Mars, Jüpiter, kuşak, kaya
+Proton|atom, çekirdek, pozitif, parçacık, yük, nötron
+Elektron|atom, negatif, yük, parçacık, yörünge, akım
+Frekans|hertz, dalga, radyo, ses, titreşim, sayı
+Antibiyotik|ilaç, enfeksiyon, mikrop, hastalık, hap, tedavi
+Gen|DNA, kalıtım, canlı, özellik, kromozom, bilim
+Kromozom|DNA, kalıtım, hücre, çift, gen, çekirdek
+Evrim|tür, değişim, Darwin, canlı, zaman, seçilim
+Sürüngen|yılan, kertenkele, soğukkanlı, pul, yumurta, timsah
+Amfibi|kurbağa, hem su hem kara, yumurta, semender, ıslak, canlı

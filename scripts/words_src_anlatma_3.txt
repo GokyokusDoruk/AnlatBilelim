@@ -1599,3 +1599,96 @@ Yedi Düvel|bütün dünya, devletler, düşman, birleşmiş, güçler, ülkeler
 Yerden Göğe Kadar Hakkı Var|haklı, kesin, hak, doğru, sonuna kadar, vurgulamak
 Zaman Her Şeyin İlacıdır|iyileşmek, geçmek, acı, saat, unutmak, hafifler
 Zor Günler Geçer|sıkıntı, umut, sabır, geride, kötü, dönem
+
+# --- yeni: kelime ---
+Zekât|dini, yardım, fakir, vermek, mal, nisap
+Fitre|Ramazan, bayram, fakir, yardım, vermek, dini
+İtikâf|mescit, Ramazan, ibadet, kapanmak, inzivaya, son on gün
+Hacamat|kan, kupa, geleneksel, tedavi, vücut, kesik
+Sarkaç|salınım, saat, ileri geri, fizik, ağırlık, asılı
+Girdap|su, dönmek, nehir, çekmek, deniz, boğulmak
+Burgaç|su, dönmek, çekmek, boğulmak, deniz, hava
+Akıntı|su, nehir, deniz, sürüklemek, hız, yön
+Sığınak|bomba, korunmak, savaş, saklanmak, yeraltı, güvenli
+Siper|savaş, asker, kazmak, korunmak, cephe, çukur
+Barikat|yol, kapatmak, engel, polis, protesto, taş
+Gözcü|nöbet, bakmak, kule, uyarı, ordu, tepe
+Öncü|ilk, önde, lider, bayrak, yolu açan, ordu
+Halef|yerine geçen, ardıl, sonraki, devralan, selef, görev
+Selef|önceki, halef, atalar, eski, yerine, devir
+Müzevir|yalan, söylenti, karıştırmak, dedikodu, fitne, söz taşıyan
+Fettan|cazibeli, çekici, kadın, ayartmak, şuh, cilveli
+Afacan|yaramaz, haylaz, çocuk, bozmak, hareketli, şeytan
+Sırnaşık|yapışkan, rahatsız, ısrarcı, sokulmak, sıkıcı, ilgi
+Zorba|baskı, güç, ezmek, okul, ilkel, haydut
+Kabadayı|mahalle, esnaf, güç, ayak yarışı, korkutmak, şakacı
+Külhanbeyi|serseri, kavgacı, mahalle, sokak, haydut, yumruk
+Çapkın|kadın, gezmek, gönül eğlendirmek, sevgili, flört, hovarda
+Pinti|cimri, harcamamak, para, tutumlu, hasis, eli sıkı
+Cin Fikirli|akıllı, çocuk, kurnaz, çabuk, zeki, ince
+Müstahzar|hazır, ilaç, eczane, ürün, preparat, formül
+Tebessüm|gülümseme, dudak, yüz, hafif, sevinç, gülmek
+Sükût|susmak, sessiz, ses çıkarmamak, rıza, suskunluk, konuşmamak
+Haşmet|görkem, büyüklük, saray, padişah, ihtişam, güç
+Debdebe|gösteriş, ihtişam, parlak, şatafat, alay, saray
+Şatafat|gösteriş, ihtişam, lüks, ışıltı, görkem, para
+Zerafet|nazik, ince, güzel, şık, narin, hareket
+Hezeyan|saçma, sayıklamak, hastalık, ateş, anlamsız, akıl
+Sayıklamak|uyku, ateş, hasta, rüya, anlamsız, konuşmak
+Sızlanmak|şikâyet, ah vah, sürekli, dert, inleme, yakınmak
+Homurdanmak|söylenmek, hoşnutsuz, ses, kızmak, domuz, alçak
+Haykırmak|bağırmak, çok yüksek, ses, öfke, acı, çığlık
+Çağlamak|su, akmak, ses, dere, şelale, gürül
+Dalgalanmak|bayrak, deniz, rüzgâr, kıpırdamak, kur, inip çıkmak
+Hışımla|öfke, kızgın, hızla, çıkmak, geldi, sert
+Ansızın|birden, beklenmedik, habersiz, aniden, çıkmak, sürpriz
+Gizlice|saklı, sessiz, kimse görmeden, el altından, kaçak, sır
+Açıkça|net, herkesin gözü önünde, saklamadan, dobra, ortada, belli
+Bilhassa|özellikle, ayrıca, hele, başta, vurgulamak, özel olarak
+Yalnızca|sadece, tek, ancak, başka yok, bir, sınırlı
+Hemen|çabuk, şimdi, bekletmeden, anında, derhal, acele
+Mutlaka|kesin, ille, muhakkak, şart, gerek, kesinlikle
+Muhakkak|kesin, mutlaka, elbette, şüphesiz, gerek, doğrusu
+Elbette|tabii, kesinlikle, şüphesiz, evet, doğal, zaten
+Maalesef|ne yazık ki, üzgün, olumsuz, keşke, yazık, pişmanlık
+Hâlbuki|oysa, ama, çelişki, buna rağmen, fakat, karşıt
+İlle|zorunlu, mutlaka, ısrar, şart, sadece, aksi
+
+# --- yeni: deyim ve ikileme ---
+Bin Dereden Su Getirmek|bahane, uzatmak, açıklamak, nehir, savunmak, mazeret
+Birinin Etekleri Tutuşmak|korkmak, tehlike, panik, ateş, telaş, kaçmak
+Buzdolabına Koymak|bekletmek, ertelemek, soğuk, raf, yarın, bırakmak
+Çam Devirmek|gaf, yanlış, ağaç, sözü, saygısız, pot
+Çıban Başı|kötülüğün kaynağı, yara, baş, sorun, kök, çirkin
+Deveye Hendek Atlatmak|zor, imkansız, hayvan, engel, çaba, yaptırmak
+Dolap Çevirmek|hile, entrika, oyun, düzen, kandırmak, sinsi
+Dut Yemiş Bülbüle Dönmek|sessiz, susmak, yemek, ağız, tutuk, dilsiz
+Eşeğe Altın Semer Vursalar|değersiz, şatafat, kıymet bilmemek, süs, hayvan, boş
+Fincancı Katırlarını Ürkütmek|iş bozmak, sesli, alışveriş, hayvan, sakin, çatır
+Geçmişe Mazi Demek|bitmiş, eski, unutmak, geride, kalmak, kapanmış
+Hapı Yutmak|kötü durum, çaresizlik, ilaç, zor, aldatma, tuzak
+Haddini Bilmek|sınır, saygı, aşmamak, terbiye, yerinde durmak, edep
+İşin Ucunu Kaçırmak|kontrolü kaybetmek, sorun, durum, ipin, büyümek, dağılmak
+Kabak Tadı Vermek|bıktırmak, sıkmak, sürekli, tekrar, usanç, yemek
+Kafa Ütülemek|bıktırmak, ısrarla anlatmak, laf, sıkmak, sıkıntı, söz
+Keçileri Kaçırmak|aklını yitirmek, delirmek, sinir, kafası, hayvan, çıldırmak
+Kıyamet Kopmak|büyük gürültü, olay, patlamak, felaket, öfke, karışıklık
+Kuru Gürültü|boş, sonuçsuz, ses, anlamsız, tehdit, çıkarmak
+Kuyruğu Dik Tutmak|gururlu, sağlam, kibirli, cesaretli, hayvan, kendinden emin
+Küplere Binmek|çok kızmak, öfke, patlamak, sinirlenmek, bağırmak, parlamak
+Laf Ebesi|çok konuşan, geveze, ağzı iyi, dedikodu, anlatmak, söz
+Nalları Dikmek|ölmek, hayvan, vefat, son, yatmak, hayata veda
+Olur Olmaz|rastgele, zamansız, yersiz, her şey, anlamsız, laf
+Palavra Sıkmak|yalan, abartmak, böbürlenmek, atmak, hava, söylemek
+Paydos Etmek|işi bırakmak, ara vermek, mesai, bitirmek, saat, çıkış
+Rap Rap|gürültü, ses, kapı, vurmak, sert, çarpmak
+Salça Olmak|ezilmek, bitkin, yorgun, domates, sıkışmak, dağılmak
+Sırra Kadem Basmak|kaybolmak, iz bırakmamak, yok olmak, gizemli, sır, kaçmak
+Şafak Atmak|sabah olmak, doğmak, güneş, gece, gökyüzü, ışık
+Taşın Altına Elini Koymak|sorumluluk almak, risk, cesaret, üstlenmek, karar, destek
+Tırnak Arası|ince, dar, ufak, boşluk, çok az, yumuşak
+Uçan Kuştan Medet Ummak|çaresiz, her yerden, umut, yardım, kuş, destek
+Vazgeçmek Yok|devam, ısrar, kararlı, pes etmek, kazanmak, direnmek
+Yüzünü Kara Çıkarmak|utandırmak, rezil, ayıp, onur, namus, mahcup
+Yüzü Suyu Hürmetine|saygı, hatır için, af, şefaat, sevgi, söz
+Zurnanın Zırt Dediği Yer|işin önemli noktası, asıl mesele, en kritik, sorun, düğüm, ses

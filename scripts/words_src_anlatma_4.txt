@@ -372,9 +372,9 @@ Nietzsche|filozof, Alman, bıyık, üstinsan, Tanrı öldü, Zerdüşt
 Kant|filozof, Alman, akıl, ahlak, Prusya, saf akıl
 Descartes|filozof, Fransız, düşünüyorum, şüphe, akıl, Cogito
 İbn-i Sina|bilim, hekim, filozof, tıp, Buhara, El Kanun
-Farabi|filozof, ikinci öğretmen, Türk, müzik, bilim, Medine-i Fazıla
-Harezmi|matematik, cebir, algoritma, bilim, Türk, Bağdat
-Biruni|bilim, astronom, Türk, Hindistan, coğrafya, Gazne
+Farabi|filozof, ikinci öğretmen, Farab, müzik, bilim, Medine-i Fazıla
+Harezmi|matematik, cebir, algoritma, bilim, hesap, Bağdat
+Biruni|bilim, astronom, Harezm, Hindistan, coğrafya, Gazne
 Timur|Semerkant, hükümdar, savaşçı, Ankara Savaşı, topal, Moğol
 Ankara Savaşı|Timur, Yıldırım, Osmanlı, 1402, Çubuk, 1402'de
 Yıldırım Bayezid|padişah, Osmanlı, Timur, kafes, esir, Çubuk Ovası

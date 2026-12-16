@@ -518,7 +518,7 @@ Sabahattin Ali|Kürk Mantolu Madonna, yazar, Kuyucaklı Yusuf, öldürülmek, ro
 Göbeklitepe|Şanlıurfa, tapınak, en eski, dikilitaş, kazı, Neolitik
 Çatalhöyük|Konya, Neolitik, ev, çatı, antik, köy
 Sümela Manastırı|Trabzon, kaya, Maçka, Altındere, dik, Meryem Ana
-Jül Sezar|Roma, Brütüs, sen de mi, imparator, salata, Kleopatra
+Jül Sezar|Roma, Brütüs, sen de mi, imparator, Rubicon, Kleopatra
 Charlie Chaplin|sessiz film, bıyık, şapka, baston, komedi, Şarlo
 Gandhi|Hindistan, barış, şiddetsizlik, gözlük, bağımsızlık, açlık grevi
 Dolmabahçe Sarayı|Beşiktaş, Abdülmecid, Atatürk, dokuzu beş geçe, Osmanlı, Boğaz
@@ -1380,7 +1380,7 @@ Latife Hanım|Atatürk, eş, İzmir, Cumhuriyet, kocası, evlilik
 Gazi Mustafa Kemal|Atatürk, İstiklal Harbi, Selanik, komutan, Anafartalar, kurucu
 Zübeyde Hanım|anne, Atatürk, Selanik, ana, İzmir, Mustafa
 Ali Fuat Cebesoy|paşa, İstiklal Harbi, Kuvayi Milliye, Ankara, general, siyasetçi
-Rauf Orbay|Heybeliada, denizci, İstiklal Harbi, siyasetçi, Hamidiye, Başbakan
+Rauf Orbay|Mondros, denizci, İstiklal Harbi, siyasetçi, Hamidiye, Başbakan
 Mustafa Necati|bakan, eğitim, Cumhuriyet, öğretmen, Atatürk, Maarif
 Yahya Kemal|şair, Kendi Gök Kubbemiz, İstanbul, Aziz, Sessiz Gemi, şiir
 Ziya Gökalp|düşünür, Türkçülük, sosyolog, Diyarbakır, şair, milliyetçi
@@ -1390,14 +1390,14 @@ Cahit Zarifoğlu|şair, Yedi Güzel Adam, çocuk edebiyatı, şiir, Ankara, yaza
 Sezai Karakoç|şair, Diriliş, Monna Rosa, Gül Muştusu, şiir, fikir
 Abidin Dino|ressam, Fransa, çizer, İstanbul, sanatçı, şair
 Bedri Rahmi|ressam, şair, mozaik, Eyüboğlu, Karadeniz, Giresun
-Fikret Mualla|ressam, Paris, İstanbul, sanatçı, Türk, kabare
+Fikret Mualla|ressam, Paris, İstanbul, sanatçı, Türk, tablo
 Burhan Doğançay|ressam, duvar, New York, sanatçı, sokak, Türk
 Bülent Ecevit|başbakan, Kıbrıs, şair, CHP, Karaoğlan, siyasetçi
 Süleyman Demirel|cumhurbaşkanı, başbakan, baraj, Isparta, Baba, siyasetçi
 Turgut Özal|cumhurbaşkanı, başbakan, ekonomi, Malatya, Motherland, liberal
 Necmettin Erbakan|hoca, başbakan, Milli Görüş, siyasetçi, Refah, mühendis
 Alparslan Türkeş|Başbuğ, MHP, siyasetçi, albay, Kıbrıs, milliyetçi
-Deniz Gezmiş|devrimci, idam, Ankara, genç, 68, Mahir
+Deniz Gezmiş|devrimci, idam, Ankara, genç, 68, Hüseyin İnan
 
 # --- yeni: kelime ---
 Şükür|teşekkür, nimet, Tanrı, memnun, kanaat, dua

@@ -2,7 +2,7 @@ Termos|sıcak, çay, kapak, taşımak, çelik, vakum
 Anahtarlık|kapı, halka, süs, cep, hatıra, madalyon
 Cüzdan|para, kart, cep, kimlik, deri, bozdurmak
 Çakmak|ateş, sigara, gaz, yakmak, alev, sigara paketi
-Fener|ışık, pil, karanlık, el, kamp, el feneri
+Fener|ışık, pil, karanlık, el, kamp
 Çekiç|çivi, vurmak, alet, demir, sap, tokmak
 Testere|kesmek, ağaç, diş, odun, alet, biçmek
 Matkap|delmek, duvar, uç, elektrik, vida, şarjlı
@@ -219,7 +219,7 @@ Havalimanı|uçak, bilet, pasaport, bagaj, terminal, pist
 Otogar|otobüs, bilet, peron, yolcu, şehirlerarası, terminal
 Yürüyen Merdiven|basamak, alışveriş, çıkmak, otomatik, kat, bant
 Benzinlik|akaryakıt, araba, depo, pompa, dizel, market
-Diş Hekimi|dolgu, ağız, koltuk, çekmek, muayene, diş taşı
+Diş Hekimi|dolgu, ağız, koltuk, çekmek, muayene
 Elektrikçi|kablo, priz, sigorta, akım, tamir, sigorta kutusu
 Marangoz|ahşap, tahta, testere, mobilya, çivi, rende
 Boyacı|badana, fırça, duvar, kova, ev, merdiven
@@ -286,7 +286,7 @@ Röntgen|kemik, ışın, doktor, film, kırık, film çekmek
 Alçı|kırık, kol, beyaz, doktor, kemik, bandaj
 Koltuk Değneği|bacak, yürümek, sakat, destek, hastane, yaralı
 Tekerlekli Sandalye|hasta, engelli, oturmak, yürümek, itmek, rampa
-Fatih Sultan Mehmet|İstanbul, fetih, padişah, Osmanlı, II. Mehmed, Konstantinopolis
+Fatih Sultan Mehmet|İstanbul, fetih, padişah, Osmanlı, Konstantiniyye, Konstantinopolis
 Kanuni|Süleyman, padişah, Osmanlı, Zigetvar, Muhteşem, Hürrem
 Evliya Çelebi|seyahat, seyyah, kitap, Osmanlı, gezi, Seyahatname
 Cahit Arf|matematik, bilim insanı, Türk, profesör, formül, değişmezi
@@ -745,7 +745,7 @@ Masa Rezervasyonu|restoran, telefon, saat, isim, boş, yer ayırtmak
 Fahriye Evcen|oyuncu, dizi, güzel, aktris, Burak, Türk
 Kerem Bürsin|oyuncu, dizi, Sen Çal Kapımı, aktör, Hande, yakışıklı
 Hande Erçel|oyuncu, manken, Sen Çal Kapımı, güzel, dizi, aktris
-Can Yaman|oyuncu, Erkenci Kuş, dizi, İtalya, Can Divit, yakışıklı
+Can Yaman|oyuncu, Erkenci Kuş, dizi, İtalya, yakışıklı
 Engin Akyürek|oyuncu, dizi, Kara Sevda, aktör, Kemal, Neslihan
 Beren Saat|oyuncu, dizi, Fatmagül, Aşk-ı Memnu, Kenan Doğulu, aktris
 Masterchef Şefi|mutfak, yarışma, tabak, jüri, önlük, yemek
@@ -799,7 +799,7 @@ Simge Sağın|şarkıcı, pop, sahne, hit, Miş Miş, dans
 Buray|şarkıcı, pop, sahne, albüm, hit, Sarı
 Norm Ender|rap, şarkıcı, Eminönü, sahne, albüm, Türk
 Gazapizm|rap, şarkıcı, Heyecanı Yok, albüm, sahne, İstanbul
-Kenan Sofuoğlu|motosiklet, şampiyon, Dünya, pist, yarışçı, Türk
+Kenan Sofuoğlu|motosiklet, şampiyon, Dünya, pist, Supersport, Türk
 Can Öncü|motosiklet, yarışçı, genç, pist, Türk, Moto3
 Toprak Razgatlıoğlu|motosiklet, şampiyon, Dünya, pist, yarışçı, Türk
 Hakim|mahkeme, karar, dava, tokmak, adalet, cübbe
@@ -1357,7 +1357,7 @@ Başı Göğe Ermek|çok sevinmek, mutluluk, gurur, bayram, zafer, yükselmek
 Boynu Bükük|üzgün, mahzun, çaresiz, eğik, kederli, kırgın
 Boyun Eğmek|teslim, itaat, kabul, direnmemek, ezilmek, güç
 Omuz Vermek|yardım, destek, taşımak, dayanmak, dost, sıkıntı
-Sırt Çevirmek|terk, yüz çevirmek, ilgilenmemek, ayrılmak, yardım, vefa
+Sırt Çevirmek|terk, bırakıp gitmek, ilgilenmemek, ayrılmak, yardım, vefa
 Sırtı Yere Gelmemek|yenilmemek, güreş, direnmek, zafer, sağlam, düşmemek
 Kolları Sıvamak|işe girişmek, hazırlanmak, çalışmak, başlamak, ciddi, hazır
 El Atmak|başlamak, dokunmak, el koymak, iş, girişmek, karışmak
@@ -1617,7 +1617,7 @@ Monaco|prenslik, kumarhane, Formula 1, Monte Carlo, Fransa, yat
 Stokholm|İsveç, başkent, Nobel, Baltık, ada, kanal
 Taşkent|Özbekistan, başkent, Orta Asya, metro, Türkistan, Timur
 Semerkant|Özbekistan, Timur, Registan, İpek Yolu, Orta Asya, Uluğ Bey
-Buhara|Özbekistan, İpek Yolu, İmam Buhari, Orta Asya, minare, medrese
+Buhara|Özbekistan, İpek Yolu, hadis, Orta Asya, minare, medrese
 Chichen Itza|Meksika, Maya, piramit, antik, Yucatan, tapınak
 Angkor|Kamboçya, tapınak, Khmer, antik, Hindistan, harabe
 Petra|Ürdün, kaya, pembe, Nebati, antik, çöl

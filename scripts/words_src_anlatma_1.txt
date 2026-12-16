@@ -134,7 +134,7 @@ Ceket|giymek, kol, düğme, palto, cep, yaka
 Çorap|ayak, giymek, iki, kokmak, yün, çift
 Kazak|yün, kış, giymek, örgü, sıcak, boğazlı
 Pantolon|bacak, giymek, kemer, cep, paça, ütü
-Diş|ağız, fırça, ağrı, doktor, beyaz, diş eti
+Diş|ağız, fırça, ağrı, doktor, beyaz
 Saç|baş, tarak, uzun, kuaför, şampuan, tel
 Göz|görmek, kapak, kirpik, bakmak, mavi, bebek
 El|parmak, yıkamak, sağ, sol, tutmak, yumruk
@@ -296,7 +296,7 @@ Tom ve Jerry|kedi, fare, kovalamak, çizgi film, peynir, bulaşık
 Sünger Bob|deniz, sarı, çizgi film, kare, pantolon, Patrick
 Spiderman|örümcek, ağ, süper kahraman, maske, Peter, fırlatmak
 Batman|yarasa, Gotham, süper kahraman, pelerin, Joker, Alfred
-Süpermen|uçmak, pelerin, süper kahraman, güç, S, kripton
+Süpermen|uçmak, pelerin, güç, S, kripton
 Barbie|bebek, oyuncak, pembe, Ken, sarışın, Mattel
 Ayı Yogi|çizgi film, piknik, sepet, Jellystone, orman, Bubu
 Pamuk Şeker|tatlı, pembe, yünlü, panayır, bulut, çocuk
@@ -322,7 +322,7 @@ Roma|İtalya, Kolezyum, şehir, eski, pizza, Vatikan
 New York|Amerika, gökdelen, şehir, Özgürlük Heykeli, sarı taksi, Manhattan
 Çin Seddi|duvar, Moğol, uzun, tarih, tuğla, Pekin
 Özgürlük Heykeli|Amerika, New York, meşale, yeşil, kadın, ada
-Pisa Kulesi|İtalya, eğik, Galileo, turist, Roma, çan kulesi
+Pisa Kulesi|İtalya, eğik, Galileo, turist, Roma, meyilli
 Sultanahmet|İstanbul, cami, altı minare, meydan, mavi, Ayasofya
 Kız Kulesi|İstanbul, Boğaz, Leandros, deniz, efsane, Üsküdar
 Galata Kulesi|İstanbul, yüksek, manzara, Hezarfen, eski, Karaköy
@@ -345,7 +345,7 @@ McDonald's|hamburger, sarı, patates, fast food, M, Happy Meal
 Coca-Cola|içecek, kırmızı, gazlı, şişe, Amerika, Noel
 Nutella|fındık, çikolata, kavanoz, kahvaltı, sürmek, ekmek
 Ülker|bisküvi, çikolata, marka, Türk, paket, Çokokrem
-Eti|bisküvi, marka, kek, kutu, Türk, Eti Puf
+Eti|bisküvi, marka, kek, kutu, Türk, Petibör
 Pınar|süt, marka, Türk, şişe, yoğurt, kaşar
 Efes Pilsen|bira, marka, alkollü, Türk, şişe, kasa
 Türk Telekom|telefon, internet, hat, operatör, şirket, Avea
@@ -386,7 +386,7 @@ Cüce|küçük, masal, kısa, Pamuk Prenses, yedi, madenci
 Dev|büyük, masal, uzun, korkunç, ayak, kuş
 Canavar|korkunç, yaratık, dev, korku, gece, dağ
 Arabalar|çizgi film, hız, yarış, Şimşek McQueen, Disney, Cars
-Şirinler|mavi, küçük, çizgi film, köy, Gargamel, Papa Şirin
+Şirinler|mavi, küçük, çizgi film, köy, Gargamel
 Heidi|dağ, çizgi film, kız, keçi, Alpler, Peter
 Maya Arı|çizgi film, kovan, Willi, bal, böcek, Flip
 Caillou|çizgi film, kel, çocuk, dört yaş, Kanada, Rosie
@@ -494,7 +494,7 @@ El Feneri|ışık, pil, karanlık, gece, kamp, tutmak
 Misket|cam, oyun, çocuk, yuvarlak, renkli, bilye
 Topaç|dönmek, oyuncak, çevirmek, ip, çocuk, eski
 Seksek|kare, taş, zıplamak, çocuk, oyun, tebeşir
-Saklambaç|saklanmak, sayı saymak, ebe, oyun, çocuk, bulmak
+Saklambaç|gizlenmek, sayı saymak, ebe, oyun, çocuk, bulmak
 Yakan Top|oyun, iki takım, vurmak, yanmak, çocuk, atmak
 Körebe|göz bağlamak, ebe, oyun, yakalamak, çocuk, eşarp
 İp Atlama|zıplamak, oyun, kız, çevirmek, çocuk, sayı
@@ -539,7 +539,7 @@ Mikser|krema, çırpmak, mutfak, kek, elektrik, yumurta
 Blender|karıştırmak, meyve, smoothie, ezmek, elektrik, kap
 Tost Makinesi|ekmek, kaşar, ısıtmak, kızartmak, sandviç, ızgara
 Mikrodalga|ısıtmak, yemek, dakika, tabak, fırın, bip
-Ekmek Kızartma|tost, dilim, ısıtmak, kahvaltı, elektrik, kızarmak
+Ekmek Kızartma|tost, dilim, ısıtmak, kahvaltı, elektrik, gevrek
 Hasta|doktor, ateş, ilaç, yatak, öksürük, grip
 Grip|hasta, burun, ateş, öksürük, kış, mendil
 Mendil|burun, silmek, kâğıt, cep, ağlamak, temizlemek
@@ -578,7 +578,7 @@ Sakız|çiğnemek, balon, ağız, nane, patlatmak, yapışkan
 Lolipop|şeker, çubuk, yalamak, tatlı, renkli, çocuk
 Jelibon|şeker, çiğnemek, renkli, tatlı, ayıcık, jöle
 Patates Cipsi|paket, kızartma, tuz, ince, atıştırmak, çıtır
-Kızartma|yağ, tava, patates, kızarmak, sıcak, pişirmek
+Kızartma|yağ, tava, patates, kızgın yağ, sıcak, pişirmek
 Patates Kızartması|yağ, çıtır, ketçap, fast food, sarı, dilim
 Sosis|et, ketçap, hardal, ekmek, kızartmak, hot dog
 Hot Dog|sosis, ekmek, ketçap, fast food, hardal, Amerikan
@@ -663,7 +663,7 @@ Su|içmek, çeşme, şişe, damla, deniz, susuzluk
 Yol|araba, asfalt, şerit, kaldırım, gitmek, trafik
 Trafik Lambası|kırmızı, yeşil, sarı, yaya, dur, kavşak
 Motosiklet|kask, iki, tekerlek, gaz, sürücü, egzoz
-Yapıştırıcı|kağıt, tutkal, yapıştırmak, tüp, tutmak, çocuk
+Yapıştırıcı|kağıt, tutkal, birleştirmek, tüp, tutmak, çocuk
 Kanarya|kuş, sarı, kafes, ötmek, evcil, yem
 Çekmece|dolap, masa, açmak, kapamak, saklamak, kulp
 Sehpa|koltuk, salon, masa, alçak, çay, orta
@@ -1078,7 +1078,7 @@ Piercing|iğne, takı, delmek, burun, vücut, küpe
 Yürüteç|bebek, yürümek, tekerlek, oyun, ilk adım, yaşlı
 Baston|yaşlı, yürümek, tutmak, destek, sap, dede
 İlk Adım|bebek, yürümek, düşmek, alkış, aile, başlangıç
-İlk Diş|bebek, çıkmak, diş eti, ağlamak, sarmak, süt
+İlk Diş|bebek, çıkmak, ağız, ağlamak, sarmak, süt
 Turbülans|uçak, sarsıntı, kemer, korku, hava, sallanmak
 Bronzlaşmak|esmer, güneş, yaz, plaj, deri, krem
 Su Birikintisi|yağmur, çamur, atlamak, sokak, ıslak, ayakkabı

@@ -192,7 +192,7 @@ Erzurum Kongresi|1919, Atatürk, Rauf Orbay, delege, Doğu, Mustafa Kemal
 Havza|Samsun, Atatürk, 1919, Anadolu, yolculuk, Samsun'da
 Amasya Genelgesi|Atatürk, 1919, bildiri, Anadolu, direniş, Haziran
 Harf Devrimi|alfabe, Latin, Atatürk, okul, yazı, Latin harfleri
-Soyadı Kanunu|isim, aile, 1934, Atatürk, kimlik, Atatürk soyadı
+Soyadı Kanunu|isim, aile, 1934, Atatürk, kimlik, nüfus
 Kadın Hakları|oy, seçme, eşitlik, hak, özgürlük, suffrage
 Medeni Kanun|evlilik, hukuk, 1926, eşitlik, yasa, boşanma
 Şapka Kanunu|fes, Atatürk, kıyafet, devrim, yasa, Kastamonu
@@ -200,7 +200,7 @@ Türk Dil Kurumu|sözlük, lisan, kelime, Ankara, imla, TDK
 Halkevi|kültür, Atatürk, Cumhuriyet, kurs, bina, tiyatro
 Köy Enstitüsü|eğitim, öğretmen, tarla, okul, Anadolu, İsmail Hakkı
 Anadolu Ajansı|haber, muhabir, Ankara, basın, kuruluş, AA
-Ziraat Bankası|tarım, şube, çiftçi, kredi, kamu, devlet bankası
+Ziraat Bankası|tarım, şube, çiftçi, kredi, kamu, mevduat
 Ankara|başkent, Anıtkabir, meclis, kale, Kızılay, Çankaya
 İzmir|Ege, Kordon, saat kulesi, liman, bir şehir, Alsancak
 Bursa|iskender, Uludağ, ilk başkent, Osmanlı, yeşil, Osmangazi
@@ -213,7 +213,7 @@ Merak|öğrenmek, kedi, sormak, bilmek, araştırmak, soru
 Şüphe|inanmamak, güven, emin, kuşku, tereddüt, kuşkucu
 Güven|inanmak, emin, sır, dayanmak, sadakat, emniyet
 Sadakat|bağlılık, vefa, dürüst, sevgili, köpek, vefalı
-Vefa|sadakat, unutmamak, dostluk, iyilik, eski, ahde vefa
+Vefa|sadakat, unutmamak, dostluk, iyilik, eski, bağlılık
 İhanet|aldatmak, sırtından, güven, hain, arkadaş, sırt
 Hasret|özlem, uzak, ayrılık, sevgili, bekleyiş, ayrılık acısı
 Yalnızlık|tek, kimsesiz, sessizlik, arkadaş, boş, tek başına
@@ -307,7 +307,7 @@ Kutlama|doğum günü, sevinç, tebrik, parti, pasta, şampanya
 Tebrik|kutlamak, güzel, haber, başarı, kart, dilek
 Taziye|ölüm, başsağlığı, ziyaret, üzüntü, cenaze, çelenk
 Cenaze|ölü, defin, taziye, mezarlık, tören, musalla
-Mezarlık|kabristan, ölü, taş, ziyaret, defin, mezar taşı
+Mezarlık|kabristan, ölü, taş, ziyaret, defin, şahide
 Anıt|abide, heykel, hatıra, tarih, meydan, dikili
 Abide|anıt, tarihi, büyük, eser, ulu, yapı
 Kayıp|bulamamak, yitirmek, eşya, çocuk, ilan, bulunmak
@@ -332,7 +332,7 @@ Besteci|nota, müzik, yazmak, orkestra, piyano, Mozart
 Söz Yazarı|şarkı, ünlü, sanatçı, nakarat, kafiye, sözler
 Aranjör|müzik, düzenlemek, şarkı, stüdyo, beste, düzenleme
 Stüdyo|kayıt, müzik, mikrofon, ses, çekim, kayıt odası
-Senarist|film, yazı, hikaye, diyalog, senaryo, kurgu
+Senarist|film, yazı, hikaye, diyalog, film yazarı, kurgu
 Sinematograf|kamera, görüntü, film, çekmek, ışık, çekim
 Dublaj|ses, film, çeviri, seslendirmek, dil, seslendirme sanatçısı
 Altyazı|film, çeviri, ekran, yazı, yabancı, çeviri yazısı
@@ -375,7 +375,7 @@ Descartes|filozof, Fransız, düşünüyorum, şüphe, akıl, Cogito
 Farabi|filozof, ikinci öğretmen, Türk, müzik, bilim, Medine-i Fazıla
 Harezmi|matematik, cebir, algoritma, bilim, Türk, Bağdat
 Biruni|bilim, astronom, Türk, Hindistan, coğrafya, Gazne
-Timur|Semerkant, hükümdar, savaşçı, Ankara, topal, topal Timur
+Timur|Semerkant, hükümdar, savaşçı, Ankara Savaşı, topal, Moğol
 Ankara Savaşı|Timur, Yıldırım, Osmanlı, 1402, Çubuk, 1402'de
 Yıldırım Bayezid|padişah, Osmanlı, Timur, kafes, esir, Çubuk Ovası
 Sokullu|vezir, Osmanlı, sadrazam, Kanuni, köprü, Mehmed Paşa
@@ -527,7 +527,7 @@ Büyük İskender|Makedonya, fatih, Aristoteles, Hindistan, genç, imparatorluk
 Attila|Hun, Avrupa, Tanrının kırbacı, hükümdar, Roma, at
 Mete Han|Hun, onlu sistem, ıslıklı ok, Türk ordusu, hükümdar, Asya
 Hacivat ile Karagöz|gölge oyunu, perde, Bursa, tasvir, perdeci, yâr bana bir eğlence
-Mimar Kemaleddin|Bebek, Birinci Ulusal Mimarlık, Ankara, Vakıf Han, Osmanlı, Cumhuriyet
+Mimar Kemaleddin|Bebek, Çamlıca Kız Lisesi, Ankara, Vakıf Han, Osmanlı, Cumhuriyet
 Hoca Ahmet Yesevi|Türkistan, tasavvuf, Divan-ı Hikmet, derviş, Yesi, pir
 Kaşgarlı Mahmut|Divanü Lügati't-Türk, sözlük, Türk dili, Karahanlı, harita, bilgin
 Yusuf Has Hacib|Kutadgu Bilig, Karahanlı, kitap, bilgi, siyasetname, Balasagun
@@ -546,7 +546,7 @@ Ambargo|ticaret, yasak, ülke, yaptırım, ekonomi, mal
 Yaptırım|ceza, ülke, ekonomik, ambargo, uyum, uygulamak
 Büyükelçi|ülke, temsilci, elçilik, diplomat, yurtdışı, görev
 Sığınmacı|göç, ülke, savaş, korunmak, kaçmak, kamp
-Vatansızlık|ülke, kimlik, pasaport, hak, vatandaş, yer
+Vatansızlık|ülke, kimlik, pasaport, hak, yer, uyruk
 Adaptasyon|uyum, ortam, yeni, alışmak, değişim, çevre
 Kültür Şoku|yabancı, ülke, şaşırmak, alışmak, adet, yeni
 Küreselleşme|dünya, ticaret, ülke, internet, kültür, bağlantı
@@ -1181,7 +1181,7 @@ Orta Oyunu|geleneksel, tiyatro, Pişekar, meydan, komedi, Osmanlı
 Kuklacı|ip, el, perde, çocuk, tiyatro, gösteri
 
 # --- atasözleri ve zor deyimler ---
-Ak Akçe Kara Gün İçindir|para, biriktirmek, tasarruf, ihtiyaç, kötü gün, saklamak
+Ak Akçe Kara Gün İçindir|para, biriktirmek, tasarruf, ihtiyaç, sıkıntılı zaman, saklamak
 Ayağını Yorganına Göre Uzat|bütçe, harcama, ölçülü, gelir, tasarruf, gider
 Dost Başa Düşman Başa|zor gün, sınanmak, gerçek, arkadaş, kaybetmek, belirlemek
 Gülme Komşuna Gelir Başına|alay, kötü, şans, dönmek, kader, dert
@@ -1370,7 +1370,6 @@ Dili Uzun|cesur, haddini aşan, saygısız, söz, atılgan, konuşkan
 Dil Altı|ilaç, hap, tablet, kalp, hızlı, eritmek
 
 # --- yeni: özel isim ---
-Fatih Terim İmparator|Galatasaray, teknik direktör, Dünya Kupası, kupa, futbol, milli
 Hannibal|Kartaca, general, fil, Alpler, Roma, komutan
 Spartaküs|gladyatör, isyan, Roma, köle, Kirk Douglas, Kapua
 Hz. İbrahim|Kâbe, ateş, kurban, peygamber, İsmail, put
@@ -1392,21 +1391,15 @@ Ergin Ataman|basketbol, antrenör, Galatasaray, Panathinaikos, Euroleague, tekni
 Ahmet Ağaoğlu|iş insanı, inşaat, Maslak, holding, zengin, başkan
 Recep Tayyip Erdoğan|cumhurbaşkanı, AK Parti, İstanbul, siyasetçi, belediye, Rize
 Abdullah Gül|cumhurbaşkanı, AK Parti, Kayseri, siyasetçi, dışişleri, Cumhur
-Mustafa Sarıgül|belediye, Şişli, siyasetçi, İstanbul, başkan, Ankara
 Kenan Evren|general, darbe, 12 Eylül, cumhurbaşkanı, Ankara, paşa
 Adnan Menderes|başbakan, Demokrat Parti, idam, Yassıada, Aydın, siyasetçi
 Celal Bayar|cumhurbaşkanı, Demokrat Parti, Yassıada, İş Bankası, siyasetçi, Bursa
 Cemal Gürsel|general, cumhurbaşkanı, 27 Mayıs, paşa, Erzurum, Ankara
 Tansu Çiller|başbakan, ilk kadın, siyasetçi, ekonomist, DYP, Ankara
 Mina Urgan|edebiyatçı, profesör, İngiliz Edebiyatı, Bir Dinozorun Anıları, İstanbul, yazar
-Ord. Prof. Dr. Aziz Sancar|Nobel, Mardin, DNA, kimya, Amerika, bilim
 Feza Gürsey|fizikçi, Yale, bilim insanı, Türk, Yıldız, teori
 Oktay Sinanoğlu|kimyager, profesör, Yale, bilim insanı, Türk, Bari
 Canan Dağdeviren|MIT, mühendis, yapay deri, bilim insanı, Türk, esnek
-Ayşe Hümeyra|bilim insanı, mühendis, uzay, NASA, Türk, ilk
-Gökçe Gökçen|astrofizikçi, uzay, Türk, bilim, NASA, Ay
-Tuğrul Özkan|bilim insanı, mimar, tasarım, Türk, mühendis, ürün
-Ali Yılmaz|bilim insanı, kimya, şampiyon, ürün, Türk, laboratuvar
 Mercan Dede|müzisyen, ney, elektronik, Kanada, sufi, Arkın
 Kudsi Erguner|neyzen, müzisyen, Paris, ney, Türk, sufi
 Niyazi Mısri|şair, Mısır, Bursa, tasavvuf, tarikat, sürgün
@@ -1417,7 +1410,6 @@ Nezihe Meriç|yazar, hikaye, kadın, İstanbul, öykü, Türk
 Tezer Özlü|yazar, Çocukluğun Soğuk Geceleri, İstanbul, Türk, roman, kadın
 Latife Tekin|yazar, Sevgili Arsız Ölüm, Berci Kristin, roman, Kayseri, Türk
 Perihan Mağden|yazar, İki Genç Kızın Romanı, roman, köşe yazarı, gazeteci, Türk
-Zülfü Livaneli Mutluluk|roman, film, İstanbul, Türk, yazar, aşk
 İhsan Oktay Anar|yazar, Puslu Kıtalar Atlası, roman, Amat, Osmanlı, Türk
 Ayfer Tunç|yazar, Kapak Girl, roman, kadın, Türk, İstanbul
 Murathan Mungan|yazar, şair, Mahmud ile Yezida, Kadın, Türk, öykü

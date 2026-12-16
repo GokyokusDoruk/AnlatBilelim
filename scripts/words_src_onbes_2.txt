@@ -17,27 +17,27 @@ Postane, Eczane, Belediye, Karakol, Tarla, Çiftlik, Ahır, Samanlık, Kümes, D
 Ambar, Sera, Bağ, Göz Doktoru, Kardiyolog, Ortopedi, Çocuk Doktoru, Psikiyatri
 Nöroloji, Acil, Piyade, Denizci, Havacı, Asker, Subay, Komutan, Nöbetçi
 Teğmen, Albay, Kâğıt, Karton, Plastik, Ahşap, Deri, Kumaş, Pamuk
-Yün, Tornavida, Pense, Anahtar, Kerpeten, Eğe, Bıçkı, Sarı Saçlı, Esmer
+Yün, Tornavida, Pense, Anahtar, Kerpeten, Eğe, Bıçkı, Esmer
 Kumral, Kel, Sakallı, Bıyıklı, Gözlüklü, Pehlivan, Cüce, Dev, Soğuk, Sıcak
 Ilık, Serin, Nemli
 Bestekâr, Dansçı, Duvarcı, Demirci, Kaynakçı, Camcı, Çilingir, Halıcı, Balıkçı
 Çoban, Arıcı, Bahçıvan, Oduncu, Madenci, Avcı, Tabela, Reklam
-Afiş, Broşür, El İlanı, Billboard, Slogan, Logo, Marka, Katalog, Roman, Şiir
-Deneme, Anı, Mektup, Günlük, Tren Garı, Peron, Bilet Gişesi, Kondüktör, Lokomotif, Vagon
+Afiş, Broşür, Billboard, Slogan, Logo, Marka, Katalog, Roman, Şiir
+Deneme, Anı, Mektup, Günlük, Peron, Bilet Gişesi, Kondüktör, Lokomotif, Vagon
 Ray, Sefer, Bekleme Salonu, Makinist, Kâğıt Para, Bozuk Para, Çek, Senet, Hisse, Döviz
 Altın, Yoğurt, Peynir, Tereyağı, Krema, Kaymak, Kefir, Lor
 Palto, Mont, Yelek
 Kütüphaneci, Tercüman, Manav, Bakkal, Zürafa, Kanguru, Flamingo, Papağan, Kaplumbağa, Köpekbalığı
 Ahtapot, Denizanası, Baykuş, Tavus Kuşu, Kelebek, Uğur Böceği, Örümcek, Akrep, Yılan, Mikrodalga
-Blender, Kahve Makinesi, Tost Makinesi, Ekmek Kızartma, Su Isıtıcısı, Çaydanlık, Düdüklü Tencere, Kahvaltı Tabağı, Sofra Takımı, Bulaşık Makinesi
-Elektrikli Süpürge, Saç Kurutma Makinesi, Ütü Masası, Çamaşır Ipi, Askı, Cımbız, Tarak, Diş Fırçası, Duş Başlığı, Pizza
+Blender, Kahve Makinesi, Tost Makinesi, Su Isıtıcısı, Çaydanlık, Düdüklü Tencere, Bulaşık Makinesi
+Elektrikli Süpürge, Saç Kurutma Makinesi, Ütü Masası, Askı, Cımbız, Tarak, Diş Fırçası, Duş Başlığı, Pizza
 Hamburger, Lahmacun, Döner, İskender, Adana Kebap, Mantı, Karnıyarık, İmam Bayıldı, Menemen, Sucuklu Yumurta
 Kuru Fasulye, Salata, Künefe, Türkiye, Almanya, Fransa, İtalya, İspanya, Japonya, Çin
 Hindistan, Mısır, Brezilya
 
 # Yeni kelimeler (2026-11)
 Taksi, Minibüs, Dolmuş, Yat, Kruvaziyer, Karavan, Ehliyet, Kask, Emniyet Kemeri, Trafik Lambası
-Otoyol, Gişe, Kavşak, Hız Sınırı, Park Cezası, Ramazan, Sahur, İftar, Yaz Tatili, Çarşı
+Otoyol, Gişe, Kavşak, Ramazan, Sahur, İftar, Yaz Tatili, Çarşı
 Semt Pazarı, AVM, Sinema Salonu, Opera, Bale, Sirk Çadırı, Bowling Salonu
 
 # --- eklenen kelimeler ---
@@ -50,17 +50,17 @@ Dans, Karaoke, İlaç, Reçete, Tahlil, Röntgen, Aşı, Randevu, Sıra, Çiçek
 Buket, Saksı
 # --- yeni eklenenler ---
 Pazarlık, Vitrin, Etiket, Fuar, Gösteri, Köy, Kasaba, Şehir
-İlçe, Metropol, Kent, Nehir Kenarı, Göl Evi, Yayla Evi, Dağ Evi, Sahil Evi
-Köy Evi, Bağ Evi, Mandıra, Omlet, Poğaça, Açma, Revani, Lokma, Tulumba, Profiterol
+İlçe, Metropol, Kent
+Mandıra, Omlet, Poğaça, Açma, Revani, Lokma, Tulumba, Profiterol
 Tiramisu, Cheesecake, Patates Kızartması, Cips, Hot Dog, Sandviç, Nugget, Taco, Sushi, Noodle
 Türk Kahvesi, Nescafe, Bitki Çayı, Ihlamur, Adaçayı, Kuşburnu, Nane Limon, Zencefil, Havlu, Sabun
-Şampuan, Parfüm, Krem, Duş Jeli, Deodorant, Çivi, Ampul, Abajur, Çakmak, Kibrit
+Şampuan, Parfüm, Krem, Deodorant, Çivi, Ampul, Abajur, Çakmak, Kibrit
 Şömine, Soba, Battaniye, Çarşaf, Örtü, Paspas, Takvim, Alarm, Kronometre, Zamanlayıcı
 Güneş Saati, Metronom, Banknot, Hazine, Posta, Pul, Paket, Kargo
 Telgraf, E-posta, Mesaj, Dergi, Ansiklopedi, Sözlük, Atlas, Çizgi Roman, Kahve Falı, Burç
-Yıldız Haritası, Tarot, Nazar Boncuğu, Muska, Ayna Falı, Rüya Tabiri, El Falı, Yarış Arabası, Pit Stop, Pist
+Yıldız Haritası, Tarot, Nazar Boncuğu, Muska, Rüya Tabiri, El Falı, Yarış Arabası, Pit Stop, Pist
 Şampiyon, Direksiyon, Hız, Lastik, Podyum, Gelincik, Lavanta, Kır Çiçeği, Bahçe Gülü
-Kaktüs, Bambu, Eğrelti, Tuzlu Su, Hamam, Kese, Peştamal, Tas, Sabun Köpüğü, Göbek Taşı
+Kaktüs, Bambu, Eğrelti, Hamam, Kese, Peştamal, Tas, Sabun Köpüğü, Göbek Taşı
 Natır, Sauna, Sinema Perdesi, Fragman, Işık
 
 # --- ikilemeler, deyimler, atasözleri ---

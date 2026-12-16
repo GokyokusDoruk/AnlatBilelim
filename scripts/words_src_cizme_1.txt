@@ -15,18 +15,17 @@ Hediye, Mum, Çiçek, Bayrak, Çan, Zil, Kilit, Çekiç, Testere, Makas
 Su Kemeri, Deniz Feneri, Yel Değirmeni, Çadır, Şato, İgloo, Piramit, Pagoda, Kule, Cami
 Kaşık, Çatal, Tabak, Bardak, Tava, Tencere, Kova, Çöp Kutusu, Çorap, Ayakkabı
 Şapka, Gömlek, Pantolon, Elbise, Kazak, Mont, Çanta, Top, Oyuncak Araba, Bebek
-Kum Havuzu, Salıncak, Kaydırak, Kar Adam, Kedi Yavrusu, Tavuk, Civciv, Koyun, Keçi
+Kum Havuzu, Salıncak, Kaydırak, Tavuk, Civciv, Koyun, Keçi
 Eşek, Domuz, Kurbağa, Kiraz, Armut, Limon, Domates, Salatalık, Patates, Mısır Koçanı
 Kabak, Yastık, Battaniye, Kitap, Defter, Kalem, Tekne, Kayık, Elma Ağacı, Çam
-Çiçek Saksısı, Yonca, Çimen, Güneş Gözlüğü, Şimşek, Yağmur Damlası, Kar Tanesi, Rüzgâr, Fırtına, Çatı
-Baca, Bahçe Kapısı
-Terlik Çifti, Bornoz, Havlu Askısı, Diş Fırçası, Sabun Köpüğü, Tarak Seti, Ayna Dolabı, Banyo Küveti, Su Damlası
-Çerez Kasesi, Meyve Sepeti, Kavanoz, Şişe, Kutu, Poşet, Kâğıt Torba, Tepsi, Futbol Sahası
-Voleybol Filesi, Yüzme Havuzu, Koşu Bandı, Dambıl, Yoga Matı, Atlama İpi, Kayak Takımı, Tenis Topu, Papağan Kafesi, Akvaryum Balığı
-Hamster, Köpek Kulübesi, Kedi Kumu, Koyun Sürüsü, Tavuk Kümesi, Kurbağa Gölü, Nilüfer, Dere
-Dalgalı Deniz, Kum Kalesi, Kumsal, Güneş Şemsiyesi, Deniz Yıldızı, Kabuk, Kar Küreği, Eldiven Çifti
-Kar Topu, Karlı Ağaç, Ayaz, Soba, Su Birikintisi, Lastik Çizme, Şemsiye Sapı, Islak Köpek, Gökkuşağı Köprüsü, Fırtına Bulutu
-Şimşek Çakması, Güneş Doğuşu
+Yonca, Çimen, Güneş Gözlüğü, Şimşek, Yağmur Damlası, Kar Tanesi, Rüzgâr, Fırtına, Çatı
+Baca
+Bornoz, Diş Fırçası, Sabun Köpüğü
+Kavanoz, Şişe, Kutu, Poşet, Tepsi, Futbol Sahası
+Voleybol Filesi, Yüzme Havuzu, Koşu Bandı, Dambıl, Yoga Matı, Tenis Topu, Papağan Kafesi, Akvaryum Balığı
+Hamster, Köpek Kulübesi, Kedi Kumu, Nilüfer, Dere
+Kum Kalesi, Kumsal, Güneş Şemsiyesi, Deniz Yıldızı, Kabuk
+Ayaz, Soba, Su Birikintisi, Lastik Çizme
 Tişört, Bot, Sandalet, Atlet, Önlük, Fular, Ayı, Hipopotam, Kertenkele, Peynir
 Tahta, Sıra, Küre, Ödev, Tebeşir, Boya, Pota, Ayıcık, Lego
 Yapboz, Zar, Düdük, Yaprak, Çim, Dal, Kök, Tohum, Fidan, Çardak
@@ -41,11 +40,11 @@ Patates Kızartması
 
 # --- eklenen kelimeler ---
 İtfaiye Aracı, Tank, Sandal, Ay Çiçeği, Kaz, Hindi, Yarasa, Deniz Atı, Daire, Kare
-Gülen Yüz, Bal Peteği, Kurdele, Kavanoz Reçel, Kibrit, Boya Kalemi, Okul Binası, Evin Çatısı, Kapı Zili, Posta Kutusu
-Kümes, Plaj Topu, Şezlong, Palmiye Adası, Şömine, Çorap Asmak, Noel Ağacı, Vaha, Trafik Lambası, Durak
+Gülen Yüz, Bal Peteği, Kurdele, Kibrit, Boya Kalemi, Okul Binası, Kapı Zili, Posta Kutusu
+Kümes, Plaj Topu, Şezlong, Şömine, Noel Ağacı, Vaha, Trafik Lambası, Durak
 Tünel, Benzin Pompası, Otopark, Kavşak, Levha, Bebek Arabası, Biberon, Emzik, Beşik, Çıngırak
-Oyuncak Ayı, Def, Kemençe, Zil Takımı, Tren Yolu, İstasyon, Vagon, Lokomotif, Bilet, Valiz
-Harita Çizmek, Pasaport Damgası, Anıt, Sünger, Duş Başlığı, Dolap, Çekmece
+Oyuncak Ayı, Def, Kemençe, Tren Yolu, İstasyon, Vagon, Lokomotif, Bilet, Valiz
+Anıt, Sünger, Duş Başlığı, Dolap, Çekmece
 Komodin, Askılık
 # --- yeni eklenenler ---
 Yüz, Göz, Burun, Ağız, Kulak, El, Ayak, Saç, Diş, Dil
@@ -54,12 +53,12 @@ Damla, Kurabiye, Kum, Yüzme Simidi, Denizanası, Tavus Kuşu, Galaksi, Kraliçe
 Hoparlör, Kumanda, Ekran, Kerpeten, Makarna, Pilav, Sandviç, Basketbol Potası, Zarf, Paket
 Torba, Sandık, Çuval, Kilise, Heykel, Sarnıç, Saat Kulesi, Okul, Hastane, Market
 Park, Sinema, Tiyatro, Stadyum, Küpe, Bilezik, Toka, Broş, Şampuan, Tuvalet
-Paspas, Çöp Kovası, Elektrik Süpürgesi, Mangal, Ateş, Kamp, Marangoz, Bez, Araba Koltuğu, Puset
+Paspas, Çöp Kovası, Elektrik Süpürgesi, Mangal, Ateş, Kamp, Marangoz, Bez, Puset
 Sınıf, Sirk, Zırh, Yay, Define, Kutlama, Dilek, Parti, Armut Ağacı
 Portakal Ağacı, Çilek Tarlası, Buğday, Gül Bahçesi, Yıldız Kayması, Hilal, Sabah, Gece, Şafak, Akşam
 Öğle, Çocuk, Anne, Baba, Dede, Nine, Kardeş, Arkadaş, Komşu, Buz Pateni
 Kartopu, Sıcak Çikolata, Bukalemun, Iguana, Gekko, Dinozor, Bal, Reçel, Zeytin
 Kahvaltı, Büyüteç, Kelepçe, Şifre, İpucu, Cadı, Canavar, Kurt Adam, İskelet, Balkabağı
-Kağıt, Dosya, Klasör, Pencere Perdesi, Duvar Saati, Tablo, Çarşaf, Yayık, Demlik, Marul
+Kağıt, Dosya, Klasör, Duvar Saati, Tablo, Çarşaf, Yayık, Demlik, Marul
 Turp, Pırasa, Kunduz, Su Samuru, Köstebek, Rakun, Topuklu, Palet
 Takunya, Tırnak, Parmak, Bilek, Dirsek, Diz, Kaş, Kirpik, Dudak

@@ -5,7 +5,7 @@ Kemer, Kravat, Eldiven, Atkı, Bere, Çizme, Terlik, Kask, Yelek, Mayo
 Bikini, Pijama, Etek, Ceket, Palto, Yağmurluk, Kamp Ateşi, Tulum, Hamak
 Dürbün, Teleskop, Mikroskop, Termometre, Steteskop, Şırınga, Ambulans, Itfaiye Arabası, Polis Arabası, Taksi
 Otobüs, Tramvay, Teleferik, Feribot, Vapur, Yelkenli, Traktör, Vinç, Ekskavatör, Bisiklet Yolu
-Scooter, Kaykay, Paten Ayakkabısı, Kızak, Kano, Balon Uçak, Zeplin, Uçan Daire, Uydu, Roket Rampası
+Scooter, Kaykay, Paten Ayakkabısı, Kızak, Kano, Zeplin, Uçan Daire, Uydu
 Gezegen, Kuyruklu Yıldız, Samanyolu, Güneş Tutulması, Deniz Kabuğu, Denizyıldızı, Yengeç, Ahtapot, Kalamar, Denizatı
 Köpekbalığı, Yunus, Balina, Vatoz, Arı, Karınca, Böcek, Uğur Böceği, Sinek, Sivrisinek
 Cırcır Böceği, Kırkayak, Akrep, Çıyan, Flamingo, Papağan, Baykuş, Kartal, Leylek, Tavuskuşu
@@ -19,51 +19,50 @@ Kırlangıç, Karga, Kumru, Bülbül, Ördek Yavrusu, Şahin, Atmaca, Kaplan, Le
 Jaguar, Puma, Vaşak, Kurt, Tilki, Çakal, Sırtlan, Kanguru Yavrusu, Alpaka, Yak
 Bizon, Antilop, Geyik, Yaban Domuzu, Porsuk, Yusufçuk, Çekirge, Kelebek Kozası, Tırtıl, Termit
 Sülük, Solucan, Salyangoz Kabuğu, Deniz Anası, Istakoz, Karides, Midye, Mercan, Köpek Balığı, Orkinos
-Gitar Teli, Org, Flüt
-Mercek, Camcı, Terzi Makası, Dikiş İğnesi, Yün Yumağı, Tığ, Örgü Şişi, Nakış Çerçevesi, Makara
-Fırın Eldiveni, Oklava, Hamur Teknesi, Rende, Süzgeç, Kevgir, Çırpıcı, Mikser, Blender, Ödül Kupası
-Başarı Madalyası, Podyum, Bitiş Çizgisi, Başlama Tabancası, Sporcu Forması, Hakem Düdüğü, Taraftar Atkısı, Stat Kapısı, Yedek Kulübesi, Kâğıt Uçak
-Origami Turna, Yapboz Parçası, Rubik Küpü, Domino Taşı, Tavla Zarı, Dama Tahtası, Okey Taşı, Tombala Kartı, Jenga Kulesi, Kamp Sandalyesi
-Uyku Tulumu, Çadır Direği, Kamp Lambası, Odun Yığını, Mangal Kömürü, Çakmak, Piknik Örtüsü, Röntgen Filmi, Hasta Odası
-Serum Askısı, Tekerlekli Sandalye, Koltuk Değneği, Alçı, Sargı Bezi, Reçete Kâğıdı, Seyir Defteri, Kaptan Köşkü, Radar Ekranı, Can Simidi
-Tayfa, Gemi Zili, Limana Yanaşma
+Org, Flüt
+Mercek, Camcı, Tığ, Makara
+Fırın Eldiveni, Oklava, Rende, Süzgeç, Kevgir, Çırpıcı, Mikser, Blender
+Podyum, Bitiş Çizgisi, Hakem Düdüğü, Kâğıt Uçak
+Rubik Küpü, Domino Taşı, Tavla Zarı, Dama Tahtası, Okey Taşı
+Uyku Tulumu, Çakmak
+Tekerlekli Sandalye, Koltuk Değneği, Alçı, Can Simidi
+Tayfa
 Mandolin, Trompet, Saksafon, Klarnet, Çello, Arp, Bağlama, Ud, Darbuka, Marakas
 Ksilofon, Gong, Üçgen, Kıskaç, Pense, Tornavida, Cıvata, Somun, Vida, Çivi
 Keser, Balta, Kürek, Kazma, Tırmık, Tırpan, Orak, Bel, Çapa, Sofra
-Kepçe, Hamur Tahtası, Bıçak Takımı, Mutfak Önlüğü, Zeytinlik, Tuzluk, Şekerlik, Peçetelik, Yumurtalık, Teneke
+Kepçe, Zeytinlik, Tuzluk, Şekerlik, Peçetelik, Yumurtalık, Teneke
 Tüp, Pamuk Şeker, Lokma, Poğaça, Pide, Döner, Köfte, Sütlaç, Aşure, Lokum
 Helva, Kumpir, Çiğ Köfte, Mantı, Dolma, Baston, Terazi, Metre, Gönye, Ataç
 Raptiye, Rozet, Plaket
 
 # Yeni kelimeler (2026-11)
 Mıknatıs, Fermuar, Düğme, İğne İplik, Tahterevalli, Atlıkarınca, Trambolin, Sıcak Hava Balonu, Sörf, Bowling
-Dart, Okçu, Su Tabancası, Kumdan Kale, Boya Fırçası, Boya Kovası, El Arabası, Buldozer, Çöp Kamyonu
+Dart, Okçu, Su Tabancası, Kumdan Kale, Boya Fırçası, El Arabası, Buldozer, Çöp Kamyonu
 Bisiklet Kaskı
 
 # --- eklenen kelimeler ---
-Direksiyon, Hız Göstergesi, Egzoz, Plaka, Lastik, Far, Korna, Bagaj
-Ustura, Havlu Sarmak, Saç Boyası, Perma, Peruk, Kuaför
-Şövale, Palet Bıçağı, Tuval Çerçevesi, Fırça Takımı, Heykel Taşı, Çamur, Kil Çark, Mozaik, Vitray
-Asansör Düğmesi, Bagaj Bandı, Pasaport Kontrolü, Uçak Koltuğu, Kabin Memuru, Pist, Hava Kulesi
-Market Arabası, Kasa Önü, Reyon, Sepet Arabası, Bakkal Defteri, Kantar, Manav Tezgâhı
-Tetris, Satranç Tahtası, Domino Taşları, İskambil Kâğıdı, Joker, Poker Çipi, Mangal Yakmak, Olta Atmak, Kampçı, Sırt Çantasıyla Yürümek
-Pusulayla Yön Bulmak, Haritaya Bakmak
+Direksiyon, Egzoz, Plaka, Lastik, Far, Korna, Bagaj
+Ustura, Perma, Peruk, Kuaför
+Şövale, Çamur, Mozaik, Vitray
+Pist
+Market Arabası, Reyon, Kantar
+Tetris, Satranç Tahtası, İskambil Kâğıdı, Joker, Kampçı
 # --- yeni eklenenler ---
-Deniz Kaplumbağası, Fok, Mors, Sirk Çadırı, Akrobat, İp Cambazı, Ateş Yutan, Aslan Terbiyecisi, Trapez, Gösteri
-Kale Surları, Mancınık, Tahta At, Okçu Kulesi, Kral Tahtı, Hendek, Savaş Gemisi, Bayrak Direği, Hot Dog, Taco
-Sushi, Pizza Dilimi, Waffle, Pankek, Kruvasan, Donut, Muffin, Çikolata Fabrikası, Pastane, Kasap
-Manav, Bakkal, Eczane, Çiçekçi, Kitapçı, Panter, Karaca, Gemi Enkazı, Mercan Kayalığı, Şamandıra
-Planör, Drone, Jet, Plaj Çantası, Güneş Kremi, Cankurtaran, Dondurma Arabası, Tamirhane
+Deniz Kaplumbağası, Fok, Mors, Akrobat, İp Cambazı, Aslan Terbiyecisi, Trapez, Gösteri
+Kale Surları, Mancınık, Tahta At, Hendek, Savaş Gemisi, Hot Dog, Taco
+Sushi, Waffle, Pankek, Kruvasan, Donut, Muffin, Pastane, Kasap
+Manav, Bakkal, Eczane, Çiçekçi, Kitapçı, Panter, Karaca, Şamandıra
+Planör, Drone, Jet, Güneş Kremi, Cankurtaran, Dondurma Arabası, Tamirhane
 Vites, Silecek, Aks, Kaput, Motor, Gidon, Sele, Pedal, Zincir, Jant
-Fren, Beton Mikseri, Yol Silindiri, Çatı Katı, Bodrum, Teras, Veranda, Kiler, Çamaşırhane, Koltuk Takımı
-Sehpa, Kitaplık, Vitrin, Konsol, Mutfak, Banyo, Salon, Çocuk Odası, Çalışma Odası, Koridor
-Antre, Misafir Odası, Evye, Tezgah, Davlumbaz, Mikrodalga, Kettle, Tahta Kaşık, Havan, Kesme Tahtası
+Fren, Çatı Katı, Bodrum, Teras, Veranda, Kiler, Çamaşırhane
+Sehpa, Kitaplık, Vitrin, Konsol, Mutfak, Banyo, Salon, Koridor
+Antre, Evye, Tezgah, Davlumbaz, Mikrodalga, Kettle, Havan, Kesme Tahtası
 Soyacak, Açacak, Domino, Satranç, Dama, Tavla, Okey, İskambil, Puzzle, Monopoly
-Tripod, Film Şeridi, Projektör, Sinema Perdesi, Sahne, Orkestra, Şef, Dirijan, Nota Sehpası, Seyirci
-Çerçeve, Tuval, Sergi, Sözlük, Atlas, Roman, Hikâye Kitabı, Masal, Çizgi Roman, Gazete
-Dergi, Pul, Mektup, Kargo, Kurye, Karatahta, Okul Önlüğü, Kürsü, Globe, Deney Tüpü
-Laboratuvar Önlüğü, Mars, Satürn, Jüpiter, Ay Aracı, Astronot Kaskı, Kapadokya, Peri Bacası, Mağara Evi, Kaya Kilisesi
-Çömlek, Çini, Sfenks, Firavun, Nil, Kum Fırtınası, Hiyeroglif, Eyfel Kulesi, Pisa Kulesi, Big Ben
+Tripod, Projektör, Sinema Perdesi, Sahne, Orkestra, Şef, Dirijan, Seyirci
+Çerçeve, Tuval, Sergi, Sözlük, Atlas, Roman, Masal, Çizgi Roman, Gazete
+Dergi, Pul, Mektup, Kargo, Kurye, Karatahta, Kürsü, Globe, Deney Tüpü
+Mars, Satürn, Jüpiter, Kapadokya, Peri Bacası
+Çömlek, Çini, Sfenks, Firavun, Nil, Hiyeroglif, Eyfel Kulesi, Pisa Kulesi, Big Ben
 
 # --- ikilemeler, deyimler, atasözleri ---
 Deve Kuşu, Kuş Gibi Hafif, Kedi Gibi Yedi Canlı, Fil Hafızası, Kar Gibi Beyaz, Aslan Payı, Tavşan Uykusu

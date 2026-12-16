@@ -15,23 +15,22 @@ Süleymaniye, Selimiye, Ayasofya, Sultanahmet, Topkapı, Dolmabahçe, Galata Kul
 Pamukkale, Efes, Truva, Nemrut, Sümela, Göbeklitepe, Hasankeyf, Mardin, Karadeniz
 Süreklilik, Değişim, Denge, Çelişki, Uyum, Çeşitlilik, Birlik, Hakikat, Yanılsama, Gerçeklik
 Hayal, Bilinçaltı, Duygu, Akıl, Ekonomik Kriz, Büyüme, Durgunluk, Tasarruf, Tüketim, Üretim
-Rekabet, Tekel, Pazar Payı, Küresel Isınma, Karbon Ayak İzi, Geri Dönüşüm, Sürdürülebilirlik, Biyoçeşitlilik, Orman Tahribatı, Buzulların Erimesi
-Deniz Seviyesi, Ozon Tabakası, Sera Gazı, Yapay Sinir Ağı, Makine Öğrenmesi, Büyük Veri, Siber Güvenlik, Şifreleme, Açık Kaynak, Yazılım Hatası
-Güncelleme, Yedekleme, Sunucu Çökmesi, Mitoloji, Efsane, Destan, Masal, Fabl, Menkıbe, Anonim
+Rekabet, Tekel, Pazar Payı, Küresel Isınma, Karbon Ayak İzi, Geri Dönüşüm, Sürdürülebilirlik, Biyoçeşitlilik, Buzulların Erimesi
+Deniz Seviyesi, Ozon Tabakası, Sera Gazı, Yapay Sinir Ağı, Makine Öğrenmesi, Büyük Veri, Siber Güvenlik, Şifreleme, Açık Kaynak
+Güncelleme, Yedekleme, Mitoloji, Efsane, Destan, Masal, Fabl, Menkıbe, Anonim
 Rivayet, Fıkra, Divan Şiiri, Kaside, Rubai, Mesnevi, Mani, Türkü, Ağıt, Ninni
-Tekerleme, Sinema Tarihi, Siyah Beyaz
-Zaman Paradoksu, Kelebek Etkisi, Işık Yılı, Evrenin Genişlemesi, Büyük Patlama, Karanlık Enerji, Yerçekimi Dalgası, Mars Kolonisi, Uzay Asansörü, Bilgi Çağı
-Dijital Dönüşüm, Yapay Zekâ Etiği, Veri Gizliliği, Algoritma Yanlılığı, Otomasyon, Robotik, Nesnelerin İnterneti, Akıllı Şehir, Sanal Gerçeklik, Mikroplastik
-Karbon Emisyonu, Biyoyakıt, Rüzgâr Çiftliği, Güneş Tarlası, Jeotermal, Nükleer Atık, Su Kıtlığı, Çölleşme, Mercan Beyazlaşması, Kuramsal
+Tekerleme
+Kelebek Etkisi, Işık Yılı, Büyük Patlama, Karanlık Enerji, Yerçekimi Dalgası, Bilgi Çağı
+Dijital Dönüşüm, Veri Gizliliği, Otomasyon, Robotik, Nesnelerin İnterneti, Akıllı Şehir, Sanal Gerçeklik, Mikroplastik
+Biyoyakıt, Jeotermal, Nükleer Atık, Su Kıtlığı, Çölleşme, Kuramsal
 Deneysel, Gözlemsel, Karşılaştırmalı, Eleştirel, Yorumlayıcı, Nitel, Nicel, Bütüncül, İndirgemeci, Eşik
 Sınır, Geçiş, Kırılma, Dönüşüm, Sıçrama, Çöküş, Yükseliş, Kopuş, Özerklik, Egemenlik
 Federasyon, Konfederasyon, Müzakere, Arabuluculuk, Tahkim, Edebi Akım, Gerçekçilik, Doğalcılık, Sembolizm, Fütürizm
 Egzistansiyalizm, Postmodernizm, Dadacılık
 Üstü Kapalı, Ağzı Kulaklarında, Eli Kulağında, Gözü Açık, Kafası Güzel, Burnu Büyük, Yüzü Güleç, Kulağı Delik, Dili Bağlı, Ağzı Bozuk
-Elinden Gelmek, Gözden Geçirmek, Kulak Vermek, Dil Dökmek, Ağız Aramak, Kafa Yormak, Baş Vermek, Yüz Çevirmek, Ayak Uydurmak
-Aç Gözlü, Doymak Bilmez, Dişe Dokunur, Ağzı Açık, Dilimin Ucunda, Yüzüne Gülmek, Gözünde Büyütmek, Kafayı Yemek, Aklı Başında, Aklına Takılmak
-Gözü Tok, Kalbi Temiz, Eli Açık, Başı Göğe Ermek, Ayağını Yorganına Göre Uzat, Damlaya Damlaya Göl Olur, Sabreden Derviş Muradına Ermiş, Ağaç Yaşken Eğilir, Bir Elin Nesi Var İki Elin Sesi Var, Üzüm Üzüme Baka Baka Kararır
-Gökten Zembille, Yağmurdan Kaçarken Doluya Tutulmak, Bir Taşla İki Kuş, Kuş Uçmaz Kervan Geçmez, Ateş Olmayan Yerden Duman Çıkmaz, Gülü Seven Dikenine Katlanır, Komşu Komşunun Külüne Muhtaç, Acele İşe Şeytan Karışır
+Aç Gözlü, Doymak Bilmez, Dişe Dokunur, Ağzı Açık, Dilimin Ucunda, Aklı Başında
+Gözü Tok, Kalbi Temiz, Eli Açık, Ayağını Yorganına Göre Uzat, Damlaya Damlaya Göl Olur, Sabreden Derviş Muradına Ermiş, Ağaç Yaşken Eğilir, Bir Elin Nesi Var İki Elin Sesi Var, Üzüm Üzüme Baka Baka Kararır
+Gökten Zembille, Bir Taşla İki Kuş, Kuş Uçmaz Kervan Geçmez, Ateş Olmayan Yerden Duman Çıkmaz, Gülü Seven Dikenine Katlanır, Komşu Komşunun Külüne Muhtaç, Acele İşe Şeytan Karışır
 Yuvayı Dişi Kuş Yapar, Her Yiğidin Bir Yoğurt Yiyişi Vardır, Sakla Samanı Gelir Zamanı, Tatlı Dil Yılanı Deliğinden Çıkarır, Misafir Umduğunu Değil Bulduğunu Yer, Kuram, Varsayım, Kanıt, Sonuç, Nedensellik
 İçgüdü, Ahlak, Vicdan
 
@@ -44,7 +43,7 @@ Anarşi, Teokrasi, Ütopya, Distopya, Nihilizm, Stoacılık
 # --- eklenen kelimeler ---
 Hukuk Devleti, İnsan Hakları, Onur, Saygı, Hoşgörü, Varoluş, Şüphe, Travma, Terapi, Empati
 Motivasyon, Kaygı, Özgüven, Depresyon, Refleks, Norm, Kimlik, Göç, Kentleşme, Birey
-Ekonomi Teorisi, Arz, Talep, Kâr Marjı, Resesyon, Enflasyon Oranı, Piyasa, Tanrı, Kahraman, Kehanet
+Arz, Talep, Resesyon, Piyasa, Tanrı, Kahraman, Kehanet
 Ölümsüzlük, Titan, Cennet, Cehennem, İnanç, İbadet, Hac, Oruç, Zekât, Namaz
 Dua, Mabet, Vaaz, Dil Bilgisi, Fiil, Sıfat
 Denklem, Fonksiyon, Limit, Türev, Olasılık, Matris, Vektör

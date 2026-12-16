@@ -46,7 +46,7 @@ Sakız, Gofret, Elma, Muz, Portakal, Mandalina, Karpuz, Şeftali, Kayısı, Erik
 İncir, Havuç, Biber, Patlıcan, Kabak, Marul, Ispanak, Bezelye, Pırasa, Kuş
 Balık, Tavşan, Hamster, Kanarya, Muhabbet Kuşu, Kaplan, Zebra, Ayı, Kurt, Tilki
 Geyik, Abi, Zil, Teneffüs, Yastık, Yorgan, Gece Lambası, Rüya, Uyku, Horlamak
-Ayak, Kafa, Sokak, Mahalle, Okul Yolu, Tavuk, Güneş, Tren, Uçak, Gemi
+Ayak, Kafa, Sokak, Mahalle, Tavuk, Güneş, Tren, Uçak, Gemi
 Motor, Gülmek
 # --- yeni eklenenler ---
 Ekmek Arası, Kola, Maden Suyu, Komodin, Gardırop, Kitaplık, Sehpa, Puf, Bıçak, Fincan

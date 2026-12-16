@@ -1,156 +1,159 @@
-# Seviye 1: basit, hemen canlandırılabilir günlük eylemler
-Koşmak
+# Seviye 1: basit, tek kelimelik sözlük fiilleri ve bilinen kalıplar
 Zıplamak
-Dans Etmek
-Su İçmek
-Öksürmek
-El Sallamak
-Bisiklete Binmek
-İp Atlamak
-Gitar Çalmak
-Saç Taramak
-Diş Fırçalamak
-Yüz Yıkamak
-Korkmak
-Çivi Çakmak
-Top Fırlatmak
-Kaçmak
+Atlamak
+Sıçramak
+Tırmanmak
 Yüzmek
-Horlamak
+Uçmak
+Kaymak
+Dönmek
+Yuvarlanmak
+Emeklemek
+Sürünmek
+Yürümek
+Sekmek
+Topallamak
+Sendelemek
+Tökezlemek
+Düşmek
+Kalkmak
+Oturmak
+Çömelmek
+Eğilmek
+Uzanmak
+Yatmak
 Uyumak
+Uyanmak
 Esnemek
+Gerinmek
+Öksürmek
 Hapşırmak
 Hıçkırmak
-Kahkaha Atmak
-Ağlamak
+Horlamak
 Gülmek
-Gerinmek
-Selam Vermek
-Öpmek
-Sarılmak
-Alkışlamak
-Kapıyı Çalmak
-Telefonla Konuşmak
-Yemek Yemek
-Çorba İçmek
-Çay İçmek
-Kahve İçmek
-Sakız Çiğnemek
-Dondurma Yemek
-Karpuz Yemek
-Elma Isırmak
-Limon Sıkmak
-Portakal Soymak
-Yumurta Kırmak
-Hamur Açmak
-Bulaşık Yıkamak
-Yer Silmek
-Cam Silmek
-Çamaşır Asmak
-Çamaşır Katlamak
-Ütü Yapmak
-Halı Silkelemek
-Ev Süpürmek
-Tıraş Olmak
-Ruj Sürmek
-Parfüm Sıkmak
-Saç Kurutmak
-Duş Almak
-Aynaya Bakmak
-Fotoğraf Çekmek
-Selfie Çekmek
-Resim Yapmak
-Yazı Yazmak
-Kitap Okumak
-Gazete Okumak
-Mesaj Yazmak
-Yürümek
-Sürünmek
-Emeklemek
-Tırmanmak
-Merdiven Çıkmak
-Kayak Yapmak
-Paten Kaymak
-Kartopu Atmak
-Kardan Adam Yapmak
-Balık Tutmak
-Kürek Çekmek
-Güreşmek
-Boks Yapmak
-Futbol Oynamak
-Basketbol Oynamak
-Voleybol Oynamak
-Tenis Oynamak
-Golf Oynamak
-Ok Atmak
-Piyano Çalmak
-Davul Çalmak
-Keman Çalmak
-Flüt Çalmak
-Şarkı Söylemek
-Islık Çalmak
-Fısıldamak
+Ağlamak
 Bağırmak
-Dil Çıkarmak
-Göz Kırpmak
-Kaş Çatmak
-Omuz Silkmek
-Baş Sallamak
-Parmak Şıklatmak
-Tokalaşmak
+Fısıldamak
+Mırıldanmak
+Yemek
+İçmek
+Çiğnemek
+Yutmak
+Tatmak
+Koklamak
+Dinlemek
+Bakmak
+Dokunmak
+Sarılmak
+Öpmek
+Sevmek
+Kovalamak
+Kaçmak
+Saklanmak
+Aramak
+Bulmak
+Atmak
+Tutmak
+Yakalamak
+Fırlatmak
+Çekmek
+İtmek
+Kaldırmak
+Taşımak
+Sürüklemek
+Sallamak
+Çalmak
+Vurmak
+Tekmelemek
+Yumruklamak
+Tokatlamak
+Çimdiklemek
+Gıdıklamak
+Kaşımak
+Silmek
+Süpürmek
+Yıkamak
+Kurulamak
+Ütülemek
+Dikmek
+Örmek
+Kesmek
+Doğramak
+Soymak
+Kırmak
+Ezmek
+Karıştırmak
+Pişirmek
+Kızartmak
+Üflemek
+Yakmak
+Söndürmek
+Boyamak
+Çizmek
+Yazmak
+Okumak
+Katlamak
+Açmak
+Kapatmak
+Kilitlemek
+Çarpmak
 Titremek
 Terlemek
 Üşümek
 Utanmak
+Korkmak
 Şaşırmak
 Kızmak
 Sevinmek
 Üzülmek
 Sıkılmak
 Düşünmek
-Koklamak
-Dinlemek
-Dokunmak
-Çiçek Sulamak
-Ağaç Dikmek
-Tohum Ekmek
-Odun Kırmak
-Çekiç Sallamak
-Duvar Boyamak
-Kapı Açmak
-Pencere Açmak
-Işığı Yakmak
-Alarm Kurmak
-Yatağı Toplamak
-Valiz Hazırlamak
-Araba Sürmek
-Otobüse Binmek
-Taksi Çağırmak
-Uçak Kullanmak
-Gemi Dümeni Tutmak
-Halat Çekmek
-Kazma Sallamak
-Kürekle Kazmak
-Yük Taşımak
-Kutu Kaldırmak
-Ağırlık Kaldırmak
-Mum Üflemek
-Hediye Açmak
-Çanta Taşımak
-Şemsiye Açmak
-Saat Bakmak
-Kapıyı Kilitlemek
-Merdivenden İnmek
-Havuza Atlamak
-Sırtını Kaşımak
-Burnunu Silmek
-Tırnak Kesmek
-Boğaz Temizlemek
-Su Dökmek
-Çay Koymak
-Sofra Kurmak
-Soğan Doğramak
-Tavuk Kızartmak
-Pasta Kesmek
-Kek Pişirmek
-Ekmek Kesmek
+Hatırlamak
+Unutmak
+Özlemek
+Kıskanmak
+Alkışlamak
+Selamlamak
+Tokalaşmak
+Kucaklamak
+Vedalaşmak
+Oynamak
+Dövüşmek
+Güreşmek
+Boğuşmak
+Yarışmak
+Kovalaşmak
+Barışmak
+Küsmek
+Kızarmak
+Solmak
+Büyümek
+Küçülmek
+Şişmek
+Patlamak
+Erimek
+Donmak
+Kaynamak
+Akmak
+Damlamak
+Yağmak
+Esmek
+Parlamak
+Sönmek
+Yanmak
+Yıkılmak
+Batmak
+Dalmak
+Boğulmak
+Kurtulmak
+Kurtarmak
+Saklamak
+Gizlenmek
+Omuz Silkmek
+Göz Kırpmak
+Kaş Çatmak
+Dil Çıkarmak
+Kahkaha Atmak
+El Sallamak
+Baş Sallamak
+Parmak Şıklatmak

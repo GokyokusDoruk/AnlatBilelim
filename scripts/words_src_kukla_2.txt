@@ -1,4 +1,4 @@
-# Seviye 2: kolay ikilemeler ve kalıplaşmış günlük durumlar
+# Seviye 2: ikilemeler, deyimsel kalıplar ve daha az bilinen fiiller
 Mışıl Mışıl Uyumak
 Kıkır Kıkır Gülmek
 Fıkır Fıkır Oynamak
@@ -7,145 +7,150 @@ Dört Nala Koşmak
 Sırılsıklam Olmak
 Hıçkıra Hıçkıra Ağlamak
 Zangır Zangır Titremek
-Gıdım Gıdım Yemek
 Cıvıl Cıvıl Konuşmak
 Bön Bön Bakmak
 Dik Dik Bakmak
-Yan Yan Bakmak
-Şaşkın Şaşkın Bakmak
 Ağır Ağır Yürümek
-Yavaş Yavaş Gitmek
-Hızlı Hızlı Yürümek
-Sağa Sola Bakınmak
-Aşağı Yukarı Gezmek
-İleri Geri Yürümek
-Bir Aşağı Bir Yukarı Gitmek
 Kıs Kıs Gülmek
-Güle Güle Demek
-Ağlaya Ağlaya Gitmek
 Sıra Sıra Dizilmek
 El Ele Tutuşmak
 Göz Göze Gelmek
-Göz Ucuyla Bakmak
-Gözünü Dikmek
 Parmak Isırmak
 Burun Kıvırmak
 Dudak Bükmek
 Kulak Kabartmak
-Kulaklarını Tıkamak
 Kaşlarını Çatmak
-Yüzünü Ekşitmek
-Yüzü Gülmek
 Eli Ayağına Dolaşmak
 Dişini Sıkmak
 Ayağını Sürümek
-Parmak Ucunda Yürümek
-Sıra Beklemek
-Kuyrukta Beklemek
-Pazarlık Etmek
-Hesap Ödemek
-Uykusu Gelmek
-Gözleri Kapanmak
 Gözleri Dolmak
-Elini Cebine Atmak
-Başını Eğmek
-Başını Kaldırmak
-Başını Sallamak
-Kolunu Kaldırmak
-Dizlerinin Üstüne Çökmek
-Sırt Üstü Yatmak
-Yüzüstü Yatmak
-Yan Yatmak
-Ayakta Uyumak
-Kaşı Gözü Oynamak
-Elini Yüzüne Kapamak
-Ellerini Ovuşturmak
-Ellerini Birleştirmek
-Ellerini Çırpmak
-Bacak Bacak Üstüne Atmak
 Çömelip Oturmak
-Dizlerini Kucaklamak
-Sırtını Dönmek
-Arkasına Bakmak
-Çevresine Bakınmak
-Koşa Koşa Gelmek
-Yuvarlana Yuvarlana Gitmek
-Sürüne Sürüne İlerlemek
-Düşe Kalka Yürümek
-Koşturup Durmak
-Çırpınıp Durmak
 Kırıla Kırıla Gülmek
-Gıcır Gıcır Temizlemek
-Pırıl Pırıl Parlatmak
-Köşe Bucak Aramak
 Pür Dikkat Dinlemek
-Gizli Gizli Bakmak
-Sessiz Sessiz Yürümek
 Ürke Ürke Yaklaşmak
 Çekine Çekine Girmek
 Süzüle Süzüle Gelmek
-Süzülerek Uçmak
-Kuş Gibi Kanat Çırpmak
-Kanguru Gibi Zıplamak
-Ördek Gibi Yürümek
-Penguen Gibi Yürümek
-Kedi Gibi Gerinmek
-Köpek Gibi Havlamak
-Aslan Gibi Kükremek
-Maymun Gibi Tırmanmak
-Kurbağa Gibi Sıçramak
-Yılan Gibi Sürünmek
-Tavuk Gibi Eşinmek
-Horoz Gibi Ötmek
-Robot Gibi Yürümek
-Zombi Gibi Yürümek
-Hayalet Gibi Gezmek
-Dev Gibi Yürümek
-Cüce Gibi Yürümek
-Sarhoş Gibi Yürümek
-Yaşlı Gibi Yürümek
-Bebek Gibi Emeklemek
-Bebek Gibi Ağlamak
-Bebek Beslemek
-Bebek Uyutmak
-Beşik Sallamak
-Gözlük Takmak
-Şapka Takmak
-Kravat Bağlamak
-Ayakkabı Bağlamak
-Düğme İliklemek
-Fermuar Çekmek
-Palto Giymek
-Eldiven Takmak
-Çorap Giymek
-Kemer Takmak
-Gömlek Ütülemek
-Çanta Aramak
-Anahtar Aramak
-Telefon Aramak
-Cüzdan Aramak
-Gözlük Aramak
-Kapıyı Dinlemek
-Duvara Yaslanmak
-Kapıya Dayanmak
-Camdan Bakmak
-Perde Aralamak
-Balkondan Bakmak
-Kuş Gözlemlemek
-Ağaca Çıkmak
-Ağaçtan Düşmek
-Kayaya Tırmanmak
-Nehirden Geçmek
-Köprüden Geçmek
-Çamurda Yürümek
-Karda Yürümek
-Kumda Yürümek
-Rüzgâra Karşı Yürümek
-Yağmurda Koşmak
-Yağmurda Islanmak
-Güneşte Yanmak
-Gölgede Dinlenmek
-Ateşte Isınmak
-Buzda Kaymak
-Fırtınada Yürümek
-Kapıyı Çarpmak
+Düşe Kalka Yürümek
+Koşa Koşa Gelmek
+Yuvarlana Yuvarlana Gitmek
+Gizli Gizli Bakmak
+Sessiz Sessiz Yürümek
+Şaşkın Şaşkın Bakmak
+Yavaş Yavaş Gitmek
+Aşağı Yukarı Gezmek
+İleri Geri Yürümek
+Sağa Sola Bakınmak
+Köşe Bucak Aramak
+Hop Oturup Hop Kalkmak
+Gözetlemek
+Süzülmek
+Sallanmak
+Savrulmak
+Çırpınmak
+Debelenmek
+Kıvranmak
+Sızlanmak
+Süslenmek
+Taranmak
+Soyunmak
+Giyinmek
+Yıkanmak
+Ovuşturmak
+Zıplatmak
+Sektirmek
+Yuvarlamak
+Sıkmak
+Gerdirmek
+Bükmek
+Kıvırmak
+Dürtmek
+Tartmak
+Ölçmek
+Saymak
+Toplamak
+Dağıtmak
+Dizmek
+Yığmak
+Boşaltmak
+Doldurmak
+Dökmek
+Sulamak
+Ekmek
+Biçmek
+Kazmak
+Gömmek
+Çıkarmak
+Takmak
+Bağlamak
+Çözmek
+Düğümlemek
+Sarmak
+Açılmak
+Kapanmak
+Dinlenmek
+Silkelenmek
+Kamaşmak
+Irgalamak
+Tıkırdamak
+Gıcırdamak
+Çatırdamak
+Hışırdamak
+Mırlamak
+Havlamak
+Miyavlamak
+Kükremek
+Böğürmek
+Kişnemek
+Melemek
+Ötmek
+Vızıldamak
+Beklemek
+Gezinmek
+Dolaşmak
+Sarkmak
+Asmak
+Bayılmak
+Ayılmak
+Afallamak
+Sinirlenmek
+Heyecanlanmak
+Telaşlanmak
+Koşuşturmak
+Seyretmek
+İzlemek
+Isınmak
+Soğumak
+Sararmak
+Zayıflamak
+Şişmanlamak
+Sarsılmak
+Kandırmak
+Aldatmak
+Yalvarmak
+Yakarmak
+Dilenmek
+Direnmek
+Vazgeçmek
+Başlamak
+Bitirmek
+Denemek
+Başarmak
+Yenilmek
+Kazanmak
+Kaybetmek
+Cezalandırmak
+Ödüllendirmek
+Kutlamak
+Gözlemlemek
+Dolanmak
+Bekletmek
+Ağırlamak
+Karşılamak
+Uğurlamak
+Uyarmak
+Azarlamak
+Övmek
+Dövmek
+Korkutmak
+Güldürmek
+Sevindirmek

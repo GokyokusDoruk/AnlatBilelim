@@ -142,7 +142,6 @@ Dantel|işleme, ince, örtü, beyaz, el emeği, Venedik
 Arşiv|belge, eski, dosya, raf, saklamak, tozlu
 Fatura|ödemek, elektrik, su, kâğıt, abone, vade
 Kargo|paket, kurye, gönderi, teslim, takip, kamyon
-Satranç Ustası|taş, tahta, şah mat, turnuva, düşünmek, rok
 Hakem|düdük, maç, karar, kart, saha, VAR
 Antrenör|takım, çalıştırmak, spor, strateji, hoca, taktik tahtası
 Kaleci|top, forma, eldiven, kurtarmak, gol, yedek
@@ -411,19 +410,15 @@ Muhtar|mahalle, seçim, mühür, köy, ihtiyar, ihtiyar heyeti
 Kadı|hukuk, Osmanlı, mahkeme, karar, hüküm, şeriye
 Lonca|esnaf, Osmanlı, birlik, usta, çırak, kalfa
 Ahilik|esnaf, ahlak, Kırşehir, usta, çırak, fütüvvet
-Çarşı Esnafı|dükkan, usta, tezgah, satıcı, müşteri, kepenk
 Bedesten|kapalı, çarşı, eski, değerli, alışveriş, kıymetli
 Han|konaklama, eski, kervan, avlu, yolcu, odalar
 Külhan|hamam, ateş, sıcak, odun, kazan, kül
 Medrese|eğitim, Osmanlı, talebe, ders, hoca, müderris
-Kütüphane Görevlisi|kitap, raf, sessizlik, ödünç, memur, demirbaş
 Hat Sanatı|yazı, kalem, güzel, Osmanlı, mürekkep, ta'lik
 Çini|duvar, Osmanlı, seramik, mavi, desen, İznik
 Halıcı|dokuma, dükkan, desen, Anadolu, el, Hereke
-Dokuma Tezgahı|halı, iplik, çubuk, el, kumaş, ilmek
 İpek|böcek, kumaş, ince, Çin, parlak, Bursa
 İpekböceği|yaprak, koza, Bursa, dut, kumaş, ipliği
-Dut Ağacı|ipekböceği, meyve, yaprak, ağaç, mor, pekmez
 Zeytinyağı|yağ, Ege, sıkmak, şişe, salata, sızma
 Kekik|bitki, baharat, dağ, çay, koku, ot
 Nane|bitki, yeşil, koku, çay, ferahlık, limon
@@ -473,7 +468,6 @@ Kına Gecesi|gelin, düğün, kırmızı, ağlamak, eller, türkü
 Sünnet|çocuk, düğün, kıyafet, şapka, asa, erkek
 Bayram Harçlığı|para, çocuk, el öpmek, şeker, büyükler, mendil
 Askerlik|bedelli, celp, vatani görev, şafak, tezkere, kışla
-Şafak Saymak|asker, gün, tezkere, bitmek, askerlik, takvim
 Staj|öğrenci, şirket, deneyim, yaz, iş, ücretsiz
 Prim|maaş, ek, performans, şirket, satış, ikramiye
 Grev|işçi, sendika, iş bırakmak, hak, eylem, maaş
@@ -491,9 +485,7 @@ Kefalet|para, tutuklu, serbest, mahkeme, ödemek, cezaevi
 Derbi|rakip, maç, Fenerbahçe, Galatasaray, büyük, şehir
 Taraftar|tribün, takım, tezahürat, forma, maç, bayrak
 Olimpiyat|madalya, altın, sporcu, dört yıl, halka, meşale
-Vize Başvurusu|konsolosluk, pasaport, randevu, belge, yurt dışı, ret
 Göçmen|ülke, gitmek, yabancı, sınır, yurt, yeni hayat
-Tur Rehberi|otobüs, anlatmak, turist, müze, gezi, bayrak
 Günlük|yazmak, her gün, gizli, defter, sevgili, anı
 Burs|öğrenci, para, ders, başarı, üniversite, aylık
 Kapora|ön ödeme, düğün salonu, ev, para, rezervasyon, iade
@@ -545,37 +537,24 @@ Niagara Şelalesi|Kanada, Amerika, su, Ontario, düşmek, balayı
 Ödünç|almak, vermek, borç, geri, arkadaş, kitap
 Borç|para, ödemek, almak, faiz, vade, vermek
 Vadeli Hesap|banka, faiz, para, yatırmak, getiri, bekletmek
-Kredi Kartı Borcu|ekstre, faiz, harcama, banka, asgari, ödemek
 Sigorta Poliçesi|kaza, güvence, belge, şirket, prim, ödemek
 Tapu Dairesi|ev, devlet, satış, memur, arsa, sıra
 Kira Sözleşmesi|ev, imza, noter, ev sahibi, aylık, depozito
 Depozito|kira, güvence, para, iade, ev, ödemek
 Kiracı|ev, oturmak, aylık, ev sahibi, sözleşme, taşınmak
 Ev Sahibi|kira, kiracı, mülk, anahtar, ayın biri, depozito
-Taşınma Kamyonu|eşya, koli, ev, yük, nakliyat, yeni
-Koli Bandı|paket, yapıştırmak, taşınma, kutu, kargo, makara
 Nakliyat|taşınmak, eşya, kamyon, ev, yük, firma
-Emlak Ofisi|ev, satılık, kiralık, komisyon, ilan, müşteri
 Bağımsızlık Günü|bayram, ulus, kutlama, bayrak, tören, devlet
-Zafer Anıtı|savaş, kazanmak, tören, heykel, meydan, şehit
 Şehitlik|asker, mezar, anma, vatan, bayrak, saygı
 Gazi|savaş, yaralı, asker, madalya, vatan, kahraman
 Nöbet|asker, gece, bekçi, beklemek, hastane, sıra
 Bekçi|gece, mahalle, düdük, nöbet, sokak, güvenlik
-Güvenlik Görevlisi|kapı, kamera, üniforma, giriş, alışveriş merkezi, koruma
-Alarm Sistemi|hırsız, ses, ev, sensör, güvenlik, şifre
-Yangın Alarmı|duman, bip, tavan, bina, tahliye, dedektör
-Yangın Merdiveni|bina, kaçış, metal, dışarı, acil, kat
-Acil Çıkış|yeşil, tabela, bina, kaçmak, kapı, yangın
-Tahliye Tatbikatı|bina, deprem, okul, yangın, çıkış, öğrenci
-Deprem Anı|sarsıntı, bina, korku, sallanmak, afet, kaçmak
 Enkaz|yıkıntı, bina, kurtarma, deprem, kalıntı, toz
 Arama Kurtarma|enkaz, ekip, AFAD, afet, köpek, gönüllü
 Gönüllü|yardım, karşılık, topluluk, afet, çalışmak, bağış
 Bağış|yardım, para, vermek, hayır, kuruluş, toplamak
 Hayır Kurumu|bağış, yardım, vakıf, gönüllü, ihtiyaç, kampanya
 Vakıf|bağış, hayır, kuruluş, kurum, miras, yardım
-Sosyal Sorumluluk|şirket, toplum, destek, proje, yardım, etik
 Anket|soru, görüş, işaretlemek, form, araştırma, sonuç
 Araştırma|bilgi, inceleme, kaynak, makale, soru, veri
 Tez|üniversite, danışman, yüksek lisans, savunma, uzun, yazmak
@@ -590,16 +569,10 @@ Prototip|ilk, model, deneme, ürün, tasarım, mühendis
 Girişimci|iş, kurmak, şirket, risk, fikir, yatırımcı
 Yatırımcı|para, hisse, risk, şirket, kazanç, borsa
 Startup|girişim, teknoloji, genç, yatırım, fikir, şirket
-Kuruluş Yıldönümü|şirket, kutlama, yıl, tarih, pasta, tören
 İş Görüşmesi|mülakat, özgeçmiş, işveren, soru, kıyafet, heyecan
-İş İlanı|başvuru, gazete, personel, aramak, pozisyon, kariyer
 Kariyer|iş, yükselmek, meslek, basamak, hedef, terfi
-Performans Değerlendirmesi|yönetici, yıllık, not, çalışan, hedef, toplantı
 Takım Çalışması|ekip, birlikte, görev, uyum, proje, iş
 Liderlik|yönetmek, ekip, vizyon, önder, takip, sorumluluk
-Zaman Yönetimi|saat, plan, verimlilik, takvim, süre, öncelik
-Toplantı Notu|yazmak, karar, sekreter, tutanak, defter, ofis
-Sunum Hazırlamak|slayt, ekran, anlatmak, dinleyici, proje, konuşmak
 Slayt|sunum, ekran, sayfa, projeksiyon, bilgisayar, geçmek
 Projeksiyon|duvar, perde, ışık, sunum, film, yansıtmak
 Beyaz Tahta|marker, toplantı, yazmak, silmek, ofis, ders
@@ -607,13 +580,11 @@ Telekonferans|görüntülü, toplantı, ekran, internet, kamera, uzaktan
 Uzaktan Çalışma|ev, bilgisayar, internet, ofis, pandemi, toplantı
 Pandemi|salgın, virüs, karantina, maske, dünya, hastalık
 Karantina|izolasyon, evde kalmak, hasta, salgın, süre, kısıtlama
-Aşı Kartı|bağışıklık, doktor, tarih, çocuk, hastalık, belge
 Bağışıklık|vücut, vitamin, hastalık, direnç, aşı, güçlü
 Alerji|hapşırmak, polen, kaşıntı, bakteri, doktor, reaksiyon
 Polen|çiçek, alerji, bahar, toz, arı, hapşırmak
 Astım|nefes, öksürük, ilaç, solunum, akciğer, sprey
 Migren|baş ağrısı, şiddetli, yarım, ışık, ilaç, ağrı
-Uykusuzluk Çekmek|gece, yatmak, yorgun, saat, kâbus, kahve
 Sakinleştirici|stres, ilaç, doktor, uyku, melisa, hap
 Psikolog|terapi, konuşmak, danışman, ruh, hasta, seans
 Terapi|psikolog, konuşmak, seans, iyileşmek, ruh, danışan
@@ -621,11 +592,8 @@ Sağlıklı Beslenme|diyet, sebze, kalori, vitamin, doktor, yemek
 Vejetaryen|et, bitki, yemek, sebze, yememek, beslenme
 Glütensiz|buğday, ekmek, alerji, diyet, un, hastalık
 Laktoz|süt, intolerans, sindirim, ürün, şeker, alerji
-Kalori Sayacı|yemek, diyet, uygulama, zayıflamak, hesap, gram
 Terazi|tartmak, gram, kilo, adalet, ağırlık, market
 Tartı|kilo, ayak, banyo, zayıf, şişman, ağırlık
-Boy Ölçer|santim, uzunluk, duvar, çocuk, hastane, kısa
-Göz Muayenesi|doktor, gözlük, harf, tablo, görme, numara
 Kontakt Lens|göz, gözlük, yapışmak, şeffaf, takmak, solüsyon
 Lazer Ameliyatı|göz, gözlük, ışık, doktor, görme, kesmek
 Diş Teli|ağız, dişçi, metal, düzeltmek, gülmek, gençlik
@@ -648,19 +616,14 @@ Elti|gelin, aile, eş, kardeş, kaynana, akraba
 Baldız|eş, kardeş, kız, akraba, kayınpeder, evlilik
 Kayınpeder|eş, baba, damat, gelin, akraba, aile
 Üvey|anne, baba, evlilik, kardeş, aile, çocuk
-Evlat Edinmek|çocuk, aile, kurum, sahiplenmek, bebek, yeni
 Vasi|çocuk, mahkeme, koruma, yetim, karar, hukuk
 Yetim|baba, anne, çocuk, yurt, yardım, öksüz
 Huzurevi|yaşlı, bakım, emekli, kurum, dinlenmek, hemşire
 Bakıcı|çocuk, yaşlı, ev, bakmak, maaş, aile
 Dadı|bebek, çocuk, ev, bakmak, maaş, yabancı
-Çocuk Bakımı|dadı, kreş, bebek, anne, bakmak, oyun
 Kreş|bebek, çocuk, öğretmen, oyun, bakım, anne
 Anaokulu|çocuk, öğretmen, oyun, resim, küçük, okul
-Veli Toplantısı|öğretmen, okul, anne, baba, not, davranış
 Devamsızlık|okul, gün, yok, öğrenci, rapor, sınır
-Disiplin Cezası|okul, müdür, uyarı, davranış, öğrenci, kural
-Burs Başvurusu|öğrenci, para, destek, üniversite, başarı, form
 Yüksek Lisans|üniversite, tez, akademik, diploma, eğitim, master
 Doktora|akademik, tez, üniversite, unvan, araştırma, diploma
 Profesör|üniversite, akademik, hoca, ders, doçent, unvan
@@ -698,29 +661,21 @@ Sipariş|yemek, kurye, adres, uygulama, paket, restoran
 Kalabalık|insan, sokak, yoğun, izdiham, meydan, toplanmak
 Meydan|şehir, kalabalık, çeşme, heykel, toplanmak, büyük
 Çarşı|esnaf, dükkan, tarihi, alışveriş, kapalı, hediyelik
-Vicdan Muhasebesi|hata, düşünmek, geçmiş, utanmak, iç, hesap
-Merhamet Duygusu|acımak, yardım, sevgi, yoksul, şefkat, kalp
 Minnet|teşekkür, borçlu, yardım, şükran, duymak, iyilik
 Nankör|iyilik, unutmak, teşekkür, kötü, vefasız, kıymet
-Cimri Karakter|para, harcamamak, tutumlu, kuruş, eli sıkı, harcamak
 Savurgan|para, harcamak, israf, ölçüsüz, tasarruf, dağıtmak
 Açgözlü|doymamak, para, daha fazla, yemek, hırslı, hırs
-Gösteriş Meraklısı|lüks, para, övünmek, kıyafet, başkasına, araba
 Mütevazı|alçak gönüllü, gösteriş, sade, övünmemek, kibirli, tevazu
-Alçak Gönüllülük|övünmek, mütevazı, sade, saygı, kibir, büyüklük
 Sorumluluk|görev, yüklenmek, üstlenmek, yapmak, ödev, işi
 Güvenilir|inanmak, sır, söz, dürüst, dayanmak, sadık
 Pişmanlık Duymak|keşke, hata, üzülmek, geri almak, yaptığı, affedilmek
 Özür Dilemek|hata, affet, kırmak, pişman, söylemek, kusur
 Af Dilemek|özür, hata, bağışla, pişman, yalvarmak, suç
 Mücadele|savaş, kazanmak, çaba, direnmek, rakip, hayat
-Başarı Hikâyesi|zirve, çalışmak, hedef, kazanmak, ödül, azim
 Azim|kararlı, vazgeçmemek, çaba, hedef, ısrar, sabır
 Hedef Belirlemek|amaç, plan, gelecek, yazmak, ulaşmak, yol
-Alışkanlık Edinmek|tekrar, günlük, huy, kolay, bırakmak, sürekli
 Hayal Kurmak|gelecek, düşünmek, gözler, gün, isteklerini, uykusuz
 Gün Doğumu|sabah, güneş, ufuk, şafak, sarı, ışık
-Gün Batımı Manzarası|güneş, akşam, kızıl, deniz, ufuk, romantik
 Ay Işığı|gece, gümüş, dolunay, sokak, aydınlık, karanlık
 Yıldızlı Gece|gökyüzü, parlak, açık, karanlık, kamp, teleskop
 Süpersonik|ses, uçak, hız, jet, patlama, hızlı
@@ -748,33 +703,20 @@ Maryonet|ip, kukla, kuklacı, tahta, hareket, sahne
 Ventrilok|ses, kukla, karnından, konuşmak, sahne, dudak
 Taklitçi|ses, ünlü, benzetmek, gülmek, komedi, sahne
 Karikatürist|çizmek, gazete, mizah, abartı, Leman, kalem
-Sirk Hayvanı|gösteri, çember, terbiyeci, kafes, hileli, palyaço
-Çadır Sirk|gösteri, trapez, palyaço, arena, bilet, seyirci
 Ateş Çemberi|sirk, atlamak, hayvan, alev, gösteri, kaplan
 Trapez|sirk, akrobat, havada, sallanmak, ip, yüksek
 İp Cambazı|yüksekte, denge, yürümek, sirk, tel, korkusuz
 Hokkabazlık|top, atmak, yakalamak, sirk, beceri, gösteri
 Göz Boyamak|hile, aldatmak, sihirbaz, gösteri, kandırmak, inandırmak
-El Çabukluğu|sihirbaz, hile, hızlı, kâğıt, para, gözbağcı
-Şapkadan Tavşan|sihirbaz, çıkarmak, gösteri, hile, kulak, silindir
-Büyülü Orman|peri, ağaç, masal, karanlık, hayal, cadı
-Masal Kahramanı|prens, kötü, iyi, hikâye, güzel, çocuk
-Kötü Cadı|masal, büyü, süpürge, kara, elma, kazan
-İyi Peri|masal, değnek, dilek, yardım, kanat, ışık
 Altın Yumurtlayan Tavuk|masal, çiftçi, zenginlik, kümes, mucize, açgözlü
 Üç Dilek|cin, lamba, masal, hak, istemek, balık
 Sihirli Lamba|cin, dilek, Aladdin, ovmak, masal, altın
 Uçan Halı|masal, Aladdin, uçmak, kumaş, gökyüzü, büyü
 Cin Şişesi|lamba, dilek, masal, mavi, büyük, sihirli
 Sihirli Fasulye|ağaç, gökyüzü, masal, dev, büyümek, Jack
-Kırmızı Başlıklı Kız Hikâyesi|kurt, orman, babaanne, masal, sepet, avcı
 Tavşan ve Kaplumbağa|yarış, masal, hız, yavaş, kazanmak, uyumak
-Karıncayla Ağustos Böceği|masal, kış, çalışmak, şarkı, yiyecek, yaz
 Çoban ve Kurt|yalan, masal, köylü, sürü, bağırmak, Ezop
 Tilki ve Karga|peynir, şarkı, masal, ağaç, kurnaz, gaga
-Hansel ve Gretel Evi|şeker, orman, cadı, masal, ekmek kırıntısı, kardeşler
-Pamuk Prenses Elması|zehir, cadı, masal, ısırmak, cüceler, uyku
-Çay Ocağı|demlik, bardak, çaycı, ocak, işyeri, tepsi
 Çaycı|çay, tepsi, bardak, işyeri, dağıtmak, demlik
 Kahvehane|okey, tavla, çay, erkek, sohbet, mahalle
 # --- Türkiye özel isimleri (son 20 yıl) ---
@@ -1167,11 +1109,7 @@ Kafayı Yemek|deli, çıldırmak, düşünmek, baş, saçmalamak, dengesiz
 İçini Dökmek|derdini anlatmak, rahatlamak, dinlemek, arkadaş, konuşmak, üzüntü
 Dört Gözle Beklemek|sabırsızlık, heyecan, gelmek, özlemek, umut, ışık
 Yüreği Ağzına Gelmek|korku, kalp, ürpermek, şok, ani, çarpıntı
-Ayağını Denk Almak|dikkat etmek, uyarı, temkin, adım, tedbir, hareket
-Etekleri Zil Çalmak|çok mutlu, sevinç, kutlamak, yırtınmak, neşe, oynamak
-Çam Devirmek|gaf yapmak, yanlış söylemek, utanç, rezil, hata, laf
 Ateş Pahası|çok pahalı, fiyat, enflasyon, yüksek, zam, hayat
-Su Gibi Bilmek|çok iyi, tanımak, ezbere, konu, usta, akıcı
 Taş Çatlasa|ne olursa olsun, kesin, mutlaka, sonuç, yine de, ihtimal
 Dilinden Düşürmemek|sürekli söylemek, tekrar, övmek, anmak, ağız, hiç
 Kulağına Küpe Olmak|ders almak, hatırlamak, öğüt, tecrübe, unutmamak, acı
@@ -1185,7 +1123,6 @@ Meydan Okumak|rakibe, dövüş, cesaret, kafa tutmak, davet etmek, tehdit
 Ters Köşe Yapmak|şaşırtmak, hamle, beklenmedik, rakip, yanıltmak, futbol
 Çuvaldızı Kendine Batırmak|eleştirmek, önce kendine, iğne, atasözü, önce, yanlış
 Elini Taşın Altına Koymak|sorumluluk, risk, cesaret, üstlenmek, çabalamak, katılmak
-Lafı Dolandırmak|doğrudan söylememek, dolambaçlı, uzatmak, açık konuşmamak, kıvırmak, anlatmak
 Gözünü Budaktan Esirgememek|korkusuzca, cesurca, atılmak, tereddüt etmemek, yılmamak, risk
 Havanda Su Dövmek|boş iş, faydasız, uğraşmak, beyhude, boşuna, tokmak
 Bir Taşla İki Kuş|iki fayda, tek hamle, verimli, avlamak, atasözü, çifte
@@ -1212,33 +1149,12 @@ Her Koyun Kendi Bacağından Asılır|atasözü, sorumluluk, asmak, hesap, ceza,
 Kervan Yolda Düzülür|atasözü, başla, sonra çözülür, ihtiyaç, deve, plan
 Mum Dibine Işık Vermez|atasözü, yakın, bilmemek, aydınlık, tanımak, çevre
 Sebil|su, ikram, Osmanlı, sokak, hayır, çeşme
-Çınar Altında Çay İçmek|gölge, köy, dinlenmek, sohbet, serin, kahvehane
-Berber Dükkanı|saç, koltuk, ayna, tıraş, makas, erkek
-Doğum Günü Şarkısı|iyi ki doğdun, söylemek, mum, pasta, kutlamak, alkış
-Pasta Kesmek|bıçak, doğum günü, dilim, kutlama, mum, çatal
-Konfeti Patlatmak|kutlama, parti, renkli, kağıt, yılbaşı, saçılmak
-Yılbaşı Çekilişi|hediye, çekmek, isim, ağaç, kutlamak, gizli
 Çeyiz Sandığı|gelin, ahşap, kumaş, hazırlık, evlilik, kutu
 Nikah Şekeri|düğün, ikram, küçük, tatlı, hediye, davetli
-Yüzük Takmak|nişan, parmak, nikah, evlilik, söz, alyans
 Gelin Çiçeği|düğün, buket, atmak, kadın, beyaz, gül
-Damat Traşı|düğün, gün, berber, tıraş, sakal, hazırlık
 Davul Zurna|düğün, halay, ses, köy, ritim, eğlence
-Düğün Konvoyu|araba, korna, gelin, yol, kutlama, dolaşmak
-Kız Kaçırmak|evlilik, gelin, sevgili, gizlice, aile, kaçmak
-Beşik Kertmesi|erken söz, bebek, evlilik, geleneksel, aile, nişan
 Mehir|evlilik, gelin, para, İslam, söz, nikâh
-Başlık Parası|gelin, aile, gelenek, evlilik, ödemek, köy
 Sünnet Düğünü|çocuk, erkek, kıyafet, tören, davul, parti
-Hıdırellez Ateşi|bahar, atlamak, dilek, kutlama, gece, yakmak
-Mevlit Okutmak|dua, ölü, dini, ev, kandil, helva
-Lokma Dökmek|şerbet, ölü, hayır, sokak, ikram, tatlı
-Helva Kavurmak|irmik, un, tereyağı, ölü, tatlı, kaşık
-Kurban Kesmek|bayram, koyun, bıçak, et, dağıtmak, Müslüman
-Harçlık Almak|çocuk, para, aile, bayram, bozuk, cep
-Bayram Elbisesi|yeni, çocuk, giymek, kutlama, kıyafet, harçlık
-El Öpmek|bayram, büyük, saygı, alın, eğilmek, aile
-Bayram Sabahı|namaz, cami, kutlama, şeker, kahvaltı, erken
 Bayramlaşma|ziyaret, el öpmek, kutlama, aile, akraba, şeker
 Telefon Kulübesi|jeton, eski, ankesörlü, sokak, cam, kart
 Jeton|ankesörlü, telefon, eski, para, metal, oyun
@@ -1246,28 +1162,18 @@ Walkman|kaset, müzik, kulaklık, eski, taşınabilir, 90lar
 Plak|siyah, gramofon, müzik, iğne, eski, dönmek
 Gramofon|plak, iğne, müzik, eski, boru, döndürmek
 Daktilo|yazı, tuş, kağıt, eski, ses, klavye
-Fotoğraf Filmi|makara, kamera, banyo, 36 kare, eski, siyah beyaz
 Polaroid|anında, fotoğraf, çıktı, kare, eski, kamera
-Süper 8|film, eski, kamera, ev videosu, makara, nostalji
 VHS|kaset, video, eski, film, oynatıcı, kiralık
 CD Çalar|disk, müzik, eski, araba, lazer, albüm
 Atari Salonu|oyun, jeton, eski, çocuk, makine, mahalle
-Langırt Masası|top, çubuk, çevirmek, takım, kahvehane, gol
-Langırt Topu|beyaz, küçük, plastik, masa, çubuk, kale
-Piyango Bileti|şans, ikramiye, çekiliş, kağıt, numara, kazıma
 Bingo|tombala, numara, kart, oyun, çekiliş, topu
 Tombala|numara, kart, ev, oyun, çinko, kutu
 Çinko|tombala, satır, oyun, kart, numara, kazanmak
-Hafıza Oyunu|kart, eşleştirmek, çocuk, hatırlamak, masa, dikkat
-Yapboz Yapmak|parça, resim, masa, kutu, tamamlamak, sabır
 Sudoku|rakam, kare, bulmaca, mantık, 9, gazete
 Çapraz Bulmaca|harf, kare, gazete, kelime, ipucu, doldurmak
-Zeka Küpü|Rubik, renk, çevirmek, kare, bulmaca, çözmek
 Rubik|küp, renk, çevirmek, bulmaca, kare, mucit
 Mangala|taş, çukur, oyun, ahşap, Afrika, strateji
-Mühür Oyunu|renk, taş, strateji, çocuk, masa, eğlence
 Dama|taş, kare, tahta, hamle, siyah beyaz, yemek
-Go Oyunu|Asya, taş, tahta, strateji, Çin, siyah beyaz
 Monet|ressam, Fransız, İzlenimcilik, nilüfer, tablo, bahçe
 Renoir|ressam, Fransız, İzlenimcilik, tablo, dans, ışık
 Cezanne|ressam, Fransız, elma, tablo, doğa, modern

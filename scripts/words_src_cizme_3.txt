@@ -2,69 +2,60 @@ Yolculuk, Göç, Kaçış, Ayrılık, Tatil, Piknik, Düğün, Cenaze, Doğum
 Rüya, Kâbus, Hayal, Plan, Fikir, Sır, Hatıra, Sürpriz, Şans
 Dostluk, Aşk, Nefret, Kıskançlık, Sabır, Cesaret, Merak, Korku, Utanç, Gurur
 Zaman, Sıcaklık, Sessizlik, Gürültü
-Fırtına Sonrası, Gün Doğumu, Gün Batımı, Dolunay, Meteor Yağmuru, Kutup Işıkları, Dalga, Girdap, Kasırga, Çığ
-Yangın Alarmı, Trafik Işığı, Yaya Geçidi, Metro Durağı, Gökdelen, Tarla, Çiftlik, Değirmen, Baraj, Müze
+Gün Doğumu, Gün Batımı, Dolunay, Meteor Yağmuru, Kutup Işıkları, Dalga, Girdap, Kasırga, Çığ
+Yaya Geçidi, Gökdelen, Tarla, Çiftlik, Değirmen, Baraj, Müze
 Kütüphane, Laboratuvar, Fabrika, Tersane, Rasathane, Hapishane, Mahkeme, Meclis, Karakol, Mimar
 Heykeltıraş, Fotoğrafçı, Şair, Bestekâr, Yazar, Gazeteci, Dedektif, Casus, Hırsız, Savcı
 Hâkim, Avukat, Sanık, Tanık, Mahkûm, Gardiyan, Cellat, Kral Tacı, Hazine Sandığı, Kılıç Kalkan
 Zindan, Taht, Saray, Gölge, Büyü, Muska, Işık Hızı, Zaman Makinesi, Yer Çekimi, Kara Delik
-Uzay İstasyonu, Robot Kol, Hologram, Yapay Zekâ, Sanal Gerçeklik, Drone Teslimatı, Su Değirmeni, Rüzgâr Gülü, Hava Durumu, Yağmur Dansı
-Güneş Saati, Kum Saati, Çalar Saat, Takvim, Zamanlayıcı, Yumurtadan Çıkış, Metamorfoz, Kozadan Kelebek, Kurbağa Yavrusu, Tohumdan Ağaç
-Meyve Hasadı, Üzüm Bağı, Zeytin Hasadı, Çay Bahçesi, Pamuk Tarlası, Spor Salonu, Maraton, Olimpiyat, Madalya, Kupa Töreni
+Uzay İstasyonu, Hologram, Yapay Zekâ, Sanal Gerçeklik, Su Değirmeni, Rüzgâr Gülü, Hava Durumu
+Güneş Saati, Kum Saati, Çalar Saat, Takvim, Zamanlayıcı, Metamorfoz
+Çay Bahçesi, Pamuk Tarlası, Spor Salonu, Maraton, Olimpiyat, Madalya
 Penaltı, Ofsayt, Şnorkel, Dalış, Yamaç Paraşütü, Koro, Orkestra Şefi, Piyanist, Kemancı, Davulcu
 Saz, Ney, Kanun, Zurna, Akordeon, Çarşı, Pazar, Hamam, Kervansaray, Han
 Çöl Vahası, Buzul, Volkan Patlaması, Şelale, Gayzer, Mağara, Mercan Resifi, Tropik Orman, Savan, Tundra
-Uzay Mekiği, Astronot Yürüyüşü, Uydu Anteni, Ay Yüzeyi, Mars Aracı, Halkalı Gezegen, Güneş Sistemi, Gözlemevi, Cerrah, Ameliyathane
-Röntgen, Serum, Berber Koltuğu, Diş Muayenesi, Tansiyon Aleti, Hasta Yatağı, Nöbetçi Eczane, Ambulans Sireni, Mahkeme Salonu, Adalet Terazisi
-Hâkim Çekici, Kelepçe Takılı El, Polis Rozeti, Parmak İzi, Güvenlik Kamerası, Alarm, Casusluk, Şifreli Mesaj, Banka Kasası, Hesap Cüzdanı
-Para Yağmuru, Faiz Grafiği, Borsa Ekranı, Çek, Fatura, Kredi Kartı, Okul Zili, Karne, Tahta Silgisi, Sınıf Defteri
-Mezuniyet Kepi, Diploma, Okul Servisi, Teneffüs, Kantin, Karne Günü, Dedikodu, Sır Verme, Özür Dileme, Barışma
-Bekleme Odası
-Sınav Heyecanı, Karne Sevinci, Mezuniyet Töreni, Okul Yolu, Teneffüs Koşuşturması, Kantin Kuyruğu, Ders Zili, Öğretmen Masası, Tahta Başında Öğrenci, Sınıf Fotoğrafı
-Doğum Odası, Bebek Bekleyen Baba, Beşik Sallayan Anne, İlk Adım, İlk Diş, Mama Sandalyesi, Bebek Bakıcısı, Altını Değiştirmek, Uyku Saati, Oyun Parkı
-Çay Bahçesinde Sohbet, Mangal Başında Baba, Pikniğe Gidiş, Düğün Konvoyu, Bayram Ziyareti, Kına Gecesi Dansı, Cenaze Namazı, Mevlit Okutmak, Hac Yolu, Kurban Kesimi
-Yangın Söndürme, Trafik Kazası, Hırsız Yakalama, Kayıp Çocuk Arama, Kurtarma Operasyonu, Deprem Enkazı, Sel Baskını, Hortum Felaketi, Orman Yangını, Çığ Altı
-Hızlı Tren Yolculuğu, Metrobüs Kalabalığı, Vapurda Simit, Dolmuşa Binmek, Taksi Çevirmek, Yaya Kaldırımı, Otopark Kavgası, Benzin İstasyonu, Köprü Geçişi, Alışveriş Merkezi
-Yürüyen Merdiven, Giyim Mağazası, Kasa Kuyruğu, Pazar Tezgâhı, Bakkal Dükkânı, Kasap Reyonu, Manav Terazisi, Fırın Önü Kuyruk, Çarşıda Pazarlık, Spor Salonu Antrenmanı
-Maç Heyecanı, Gol Sevinci
-Çocuk Parkı, Lunapark, Dönme Dolap, Hız Treni, Çarpışan Araba, Havuz Başı, Sahil Yolu, Gece Pazarı, Köy Düğünü, Okul Bahçesi
-Basketbol Sahası, Tenis Kortu, Kış Bahçesi, Hastane Koridoru, Kütüphane Salonu, Müze Sergisi, Sinema Salonu, Düğün Pastası, Nikah Masası, Gelin Arabası
-Çiçek Buketi, Yüzük Kutusu, Davul Zurna, Halay Çekmek, Çay Ocağı, Kahvehane, Çarşı Pazar, Kasap Tezgahı
-Balıkçı Teknesi, Simitçi Arabası, Su Satıcısı, Dondurmacı Amca, Tamirci Çırağı, Postacı Bisikleti, Yağmurda Yürümek, Karda Kayak, Kumda Kale, Denizde Yüzmek
-Dağa Tırmanmak, Ağaca Çıkmak, Ata Binmek, Uçurtma Uçurmak, Balon Şişirmek, Kar Topu Atmak, Çiçek Toplamak, Meyve Toplamak, Çay Toplamak, Fındık Toplamak
-Bağ Bozumu, Odun Kırmak, Ateş Yakmak, Çadır Kurmak, Balık Tutmak, Kamp Yapmak, Okula Gitmek, Sınav Olmak, Ödev Yapmak, Ders Çalışmak
-Tahtaya Kalkmak, Teneffüs Yapmak
+Uzay Mekiği, Halkalı Gezegen, Güneş Sistemi, Gözlemevi, Cerrah, Ameliyathane
+Röntgen, Serum, Adalet Terazisi
+Parmak İzi, Güvenlik Kamerası, Alarm, Casusluk, Banka Kasası
+Çek, Fatura, Kredi Kartı, Karne
+Mezuniyet Kepi, Diploma, Teneffüs, Kantin, Dedikodu, Barışma
+İlk Adım, İlk Diş, Oyun Parkı
+Trafik Kazası, Deprem Enkazı, Sel Baskını, Orman Yangını
+Alışveriş Merkezi
+Yürüyen Merdiven
+Çocuk Parkı, Lunapark, Dönme Dolap, Hız Treni, Çarpışan Araba, Köy Düğünü
+Gelin Arabası
+Çiçek Buketi, Davul Zurna, Kahvehane
 
 # Yeni kelimeler (2026-11)
-Yangın Söndürmek, Diş Fırçalamak, Mum Üflemek, Uyurgezer, Hokkabaz, Cambaz, Bekçi, Çoban, Arıcı, Kâşif
+Uyurgezer, Hokkabaz, Cambaz, Bekçi, Çoban, Arıcı, Kâşif
 Mumya, Vampir, Zombi, Deniz Kızı, Tek Boynuzlu At, Cin, Dev, Cüce, Peri, Sihirli Lamba
-Korsan Gemisi, Dans Etmek, Yüzmek, Kayak Yapmak, Bisiklet Sürmek, Ağaca Tırmanmak, Kardan Adam Yapmak, Yemek Pişirmek, Gitar Çalmak, Davul Çalmak
-Fotoğraf Çekmek, Selfie Çekmek, Halat Çekme, Çuval Yarışı
+Korsan Gemisi, Yüzmek
+Halat Çekme, Çuval Yarışı
 
 # --- eklenen kelimeler ---
-Dürbünle İzlemek, Doktor Önlüğü, Steteskop Takmak, Alçılı Kol, Kütüphaneci, Raf Düzeni, Kitap Kurdu, Ödünç Kitap, Okuma Lambası, Gözlüklü Okuyucu
-Ansiklopedi, Kütüphane Kartı, Rafa Kitap Dizmek, Sessizlik Tabelası, Hamam Kubbesi, Peştamal, Kese Yapmak, Tas, Mermer Göbek Taşı, Buhar
-Havlu Kuruluk, Sabunluk, Şampuan Şişesi, Köy Meydanı, Çınar Ağacı, Minare, Tarla Sürmek, Biçerdöver, Harman Yeri, Çoban Köpeği
-Kurtarma Botu, Can Simidi Atmak, Dalış Tüpü, Yüzücü, Su Topu, Sörf Tahtası, Yelkenli Yarışı, Su Kayağı, Şnorkelle Dalmak, Jet Ski
-Kamera Arkası, Yönetmen Sandalyesi, Mikrofon Çubuğu, Spot Işığı, Fotoğrafçı Flaşı, Perde Açılışı, Afiş, Yarış Pisti, Bayrak Sallamak, Podyum Töreni
-Şampanya Patlatmak, Kupa Kaldırmak, Madalya Takmak, Start Çizgisi, Pit Stop, Kask Takmak, Formula Aracı, Yorgan, Yatak Odası
-Balon Demeti, Konfeti, Pankart, Çelenk, Kuş Evi
+Kütüphaneci, Kitap Kurdu
+Ansiklopedi, Hamam Kubbesi, Peştamal, Tas, Buhar
+Sabunluk, Çınar Ağacı, Minare, Biçerdöver
+Kurtarma Botu, Dalış Tüpü, Yüzücü, Su Topu, Sörf Tahtası, Su Kayağı, Jet Ski
+Spot Işığı, Afiş
+Pit Stop, Yorgan
+Konfeti, Pankart, Çelenk
 # --- yeni eklenenler ---
 Sallanmak
-Polis Kovalamacası, Dedektif İzi, Kayıp Eşya, Yakalanmak, Kaçmak, Gizlenmek, Kırmızı Işık, Hız Kamerası
-Köprü Gişesi, Yol Çalışması, Radar, Sınav Kâğıdı, Zil Çalması, Öğretmen Odası, Mezuniyet, Kopya Çekmek, Sınıf Başkanı, Doğum Günü Pastası
-Sürpriz Parti, Gelinlik, Damat Takımı, Kına Gecesi, Düğün Halayı, Madalya Töreni, Olimpiyat Meşalesi, Futbol Maçı, Kaleci
-Çölde Kayıp, Vaha Serabı, Deve Kervanı, Susuz Kalmak, Kum Tepeleri, Kaktüs Çiçeği, Kızgın Güneş, Çöl Çadırı, Yağmur Ormanı, Anakonda
-Nehir Kıyısı, Orman Yolu, Astronot Ayak İzi, Uzay Kıyafeti, Bayrak Dikmek, Krater, Dünya Doğuşu, Uzay Çöpü, Kutup Ayısı, Eskimo Evi
-Penguen Sürüsü, Kızak Köpeği, Aurora, Buz Balıkçılığı, Kutup Işığı, Su Altı Şehri, Denizkızı, Deniz Feneri Bekçisi, Kayıp Kıta, Su Altı Mağarası
-Dev Ahtapot, Yunus Gösterisi, Deniz Canavarı, Çiftlik Hayatı, Hasat, Buğday Tarlası, Korkuluk, Samanlık, Çoban Kulübesi, Bahçıvan
-Ekmek Fırını, Mutfak Kazası, Yanık Yemek, Taşan Süt, Kırılan Tabak, Ateş Alan Tava, Bulaşık Dağı, Kokan Çöp, Açılmayan Kavanoz, Kesilen Parmak
-Dökülen Un, Fırtınalı Deniz, Gemi Kazası, Cankurtaran Botu, Batan Gemi, Çapa Atmak, Yelken, Hayalet Hikâyesi, Yıldızlar Altında Uyumak
-Orman Fenerleri, Dağ Yürüyüşü, Gözlük Muayenesi, Diş Çekimi, Aşı Olmak, Hasta Ziyareti, Kas Yapmak, Halter, Ağırlık Çalışmak, Boks Torbası
-Pilates Topu, Spor Çantası, Banka, ATM, Para Yatırmak, Çek Defteri, Kasa Dairesi, Bozuk Para, Para Torbası, Havaalanı
-Check-in, Pasaport Kontrol, Uçak Kapısı, Gümrük, Vize, Çölde Pazar, Baharatçı, Kilim Satıcısı, Çarşı Kapısı, Pazarlık
-Hasır Sepet, Çömlekçi, Bakırcı, Halıcı, Rock Konseri, Elektro Gitar, Bateri, Mikrofon Standı, Sahne Işığı, Kalabalık
-Hayranlar, Stage Dive, Gitar Solosu, Sahne Dumanı, Opera, Bale, Tiyatro Perdesi, Soprano, Orkestra Çukuru, Kostüm
+Dedektif İzi, Yakalanmak, Kaçmak, Gizlenmek
+Radar, Mezuniyet
+Gelinlik, Kına Gecesi, Olimpiyat Meşalesi, Kaleci
+Deve Kervanı, Kum Tepeleri, Kaktüs Çiçeği, Yağmur Ormanı, Anakonda
+Orman Yolu, Uzay Kıyafeti, Krater, Kutup Ayısı, Eskimo Evi
+Penguen Sürüsü, Kızak Köpeği, Aurora, Denizkızı
+Dev Ahtapot, Yunus Gösterisi, Çiftlik Hayatı, Hasat, Buğday Tarlası, Korkuluk, Samanlık, Bahçıvan
+Gemi Kazası, Cankurtaran Botu, Batan Gemi, Yelken
+Halter, Boks Torbası
+Banka, ATM, Havaalanı
+Check-in, Gümrük, Vize, Baharatçı, Pazarlık
+Çömlekçi, Bakırcı, Halıcı, Rock Konseri, Elektro Gitar, Bateri, Kalabalık
+Hayranlar, Opera, Bale, Tiyatro Perdesi, Soprano, Kostüm
 
 # --- ikilemeler, deyimler, atasözleri ---
 Kulak Misafiri, Burnu Havada, Dört Nala, Bir Taşla İki Kuş, Pireyi Deve Yapmak, Kolları Sıvamak, Ağzı Kulaklarında, Gözleri Yuvalarından Fırlamak, Tüyleri Diken Diken, Dili Dışarı Sarkmak, Yüreği Ağzına Gelmek, Boynunu Bükmek, Ayakları Yerden Kesilmek, Karnı Zil Çalmak, Saç Baş Yolmak, Kuş Uçmaz Kervan Geçmez, Havanda Su Dövmek, Baş Başa, El Ele, Kol Kola, Sırt Sırta, Göz Göze, Yan Yana, Alt Üst, Sırılsıklam, Mışıl Mışıl, Kıkır Kıkır, Pırıl Pırıl, Tıpış Tıpış, Zangır Zangır, Hıçkıra Hıçkıra

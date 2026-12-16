@@ -235,7 +235,6 @@ At|binmek, nal, yele, dört, koşmak, binici
 Tavuk|yumurta, civciv, çiftlik, kanatlı, gıdaklamak, kümes
 Aslan|orman, kral, yele, kükremek, kedi, dişi
 Fil|hortum, büyük, Afrika, kulak, gri, diş
-Rüzgar|esmek, hava, uçurtma, fırtına, serin, meltem
 Göl|su, durgun, balık, ördek, kıyı, gölet
 Orman|ağaç, yeşil, hayvan, patika, yaprak, mantar
 Çim|yeşil, bahçe, biçmek, ot, futbol, sulamak
@@ -340,7 +339,6 @@ Karadeniz|hamsi, yayla, dalga, kuzey, Trabzon, Rize
 Ege|deniz, zeytin, İzmir, batı, tatil, Bodrum
 Akdeniz|deniz, tatil, güney, Antalya, mavi, Mersin
 Marmara|deniz, İstanbul, Bursa, adalar, Trakya, Tekirdağ
-Kapı Komşu|apartman, ev, mahalle, ziyaret, misafir, eşik
 Simit Sarayı|zincir, çay, mağaza, kahvaltı, fırın, susam
 Migros|market, alışveriş, kasa, sepet, fiyat, Macro
 Starbucks|kahve, yeşil, bardak, mağaza, Amerika, sirene
@@ -463,10 +461,8 @@ Oyuncu|sahne, film, rol, tiyatro, kamera, dizi
 Komedyen|güldürmek, gösteri, espri, sahne, mizah, stand-up
 Dansçı|dans, sahne, figür, ritim, müzik, bale
 Sirk Palyaçosu|burun, komik, gülmek, kırmızı, güldürmek, ayakkabı
-Sihirbaz Şapkası|tavşan, numara, sihir, siyah, çıkarmak, silindir
 Hokkabaz|top, atmak, sirk, gösteri, el çabukluğu, meşale
 Halı Saha|futbol, çim, maç, arkadaş, akşam, kramponlu
-Piyano Tuşu|siyah, beyaz, müzik, basmak, nota, klavye
 Nota|müzik, çizgi, piyano, kağıt, melodi, porte
 Melodi|ezgi, müzik, şarkı, nota, tını, şarkı sözü
 Marş|ordu, ritim, ezgi, bayrak, yürümek, mehter
@@ -476,8 +472,6 @@ Kafe|kahve, masa, sohbet, garson, menü, latte
 Menü|yemek, restoran, liste, fiyat, sipariş, garson
 Hesap|garson, ödemek, fiş, restoran, tutar, bahşiş
 Bahşiş|garson, ekstra, para, bırakmak, teşekkür, cüzdan
-Rezervasyon Masası|restoran, ayırtmak, telefon, isim, saat, garson
-Pazar Arabası|alışveriş, sebze, tekerlek, çekmek, meyve, file
 Alışveriş Listesi|market, yazmak, unutmak, kağıt, ihtiyaç, sepet
 
 # Yeni kelimeler (2026-11)
@@ -573,7 +567,6 @@ Elbise|kadın, düğün, giymek, abiye, kumaş, uzun
 Fermuar|çekmek, açmak, ceket, diş, kapatmak, çanta
 Düğme|gömlek, iğne, iplik, ilikleme, yuvarlak, ceket
 Cep|pantolon, para, anahtar, telefon, ceket, ellemek
-Cüzdan Kartı|banka, ödeme, plastik, pin, alışveriş, kredi
 Fiş|market, kasa, para, kâğıt, alışveriş, makbuz
 Kasiyer|market, kasa, barkod, fiş, para, ödemek
 Kasa|market, para, ödemek, sıra, fiş, barkod
@@ -602,10 +595,8 @@ Patates Kızartması|yağ, çıtır, ketçap, fast food, sarı, dilim
 Sosis|et, ketçap, hardal, ekmek, kızartmak, hot dog
 Hot Dog|sosis, ekmek, ketçap, fast food, hardal, Amerikan
 Omlet|yumurta, kırmak, tava, kahvaltı, peynir, çırpmak
-Tereyağ|süt, ekmek, sarı, kahvaltı, sürmek, krem
 Gazoz|gaz, içecek, balon, şişe, soğuk, meyve
 Buz|soğuk, su, küp, don, dondurma, erimek
-Şemsiyelik|şemsiye, kapı, ıslak, yağmur, ev, koymak
 Hamster|kemirgen, kafes, çark, minik, tüylü, yem
 Papatya|çiçek, beyaz, sarı, yaprak, fal, tarla
 Gül|kırmızı, diken, çiçek, koku, aşk, bahçe
@@ -718,11 +709,9 @@ Leblebi|nohut, kavrulmuş, çerez, tuzlu, sert, kuru
 Çekirdek|ayçiçeği, çıtlatmak, kabuk, tuz, çerez, tüketmek
 Misafir Odası|konuk, salon, koltuk, ev, ağırlamak, takım
 Küllük|sigara, kül, masa, söndürmek, cam, izmarit
-Elbise Fırçası|toz, giysi, temizlemek, ceket, silkelemek, sap
 Bulaşık Süngeri|sünger, köpük, tabak, yıkamak, mutfak, sarı
 Bulaşık Deterjanı|sıvı, köpük, tabak, yıkamak, şişe, limon
 Bez|silmek, toz, temizlik, kumaş, ıslak, mutfak
-Çaydanlık Takımı|çay, demlik, semaver, ocak, bardak, tepsi
 Şekerlik|şeker, küp, çay, kapak, masa, bardak
 Tuzluk|tuz, masa, sofra, serpmek, delik, baharat
 Çatal Bıçak Takımı|yemek, sofra, kaşık, metal, set, masa
@@ -730,13 +719,11 @@ Servis Tabağı|yemek, büyük, masa, sunmak, porselen, tepsi
 Şamdan|mum, ışık, ayakta, gümüş, yakmak, masa
 Fotoğraf Çerçevesi|resim, duvar, cam, anı, asmak, aile
 Albüm Sayfası|fotoğraf, anı, yapıştırmak, kitap, aile, çevirmek
-Kuş Tüyü Yastık|uyku, yumuşak, tüy, yatak, baş, dolgu
 Alarm|çalmak, sabah, kalkmak, uyanmak, saat, ses
 Termos Çay|sıcak, taşımak, tutmak, kapak, piknik, demlik
 Şişe Açacağı|kapak, açmak, kola, metal, ağız, sapı
 Konserve Açacağı|teneke, açmak, metal, kapak, mutfak, bıçak
 Teneke|kutu, metal, konserve, açmak, yuvarlak, çöp
-Ucu Kırık Kalem|yazmak, yontmak, silinmek, uç, kurşun, kalemtıraş
 Dolma Kalem|mürekkep, yazı, uç, şık, imza, doldurmak
 Kurşun Kalem|grafit, uç, silgi, yazmak, ahşap, çizmek
 Keçeli Kalem|renkli, kapak, çizmek, çocuk, boyamak, uç
@@ -745,7 +732,6 @@ Zımba|kağıt, sıkıştırmak, tel, ofis, telli, birleştirmek
 Ataç|kağıt, tutturmak, metal, ofis, küçük, klasör
 Delgeç|kağıt, delik, klasör, ofis, iki, sıkmak
 Bant|yapıştırmak, kağıt, makara, şeffaf, kesmek, tutkal
-Kartonpiyer|tavan, süs, ev, boya, çerçeve, duvar
 Boya Fırçası|duvar, boyamak, kova, ev, sürmek, boyacı
 Rulo Boya|duvar, boyamak, silindir, boyacı, kova, sürmek
 Tutkal|yapıştırmak, ahşap, beyaz, şişe, kağıt, yapışkan
@@ -772,7 +758,6 @@ Cımbız|kaş, tüy, almak, küçük, metal, çekmek
 Saç Boyası|renk, kuaför, kök, sürmek, tüp, açmak
 Saç Spreyi|sıkmak, kuaför, tutmak, fön, kalıcı, kokusu
 Saç Düzleştirici|ısı, düz, kuaför, tarak, sıcak, kadın
-Maşa|saç, ısıtmak, kıvırmak, kuaför, sıcak, buklesi
 Ruj Rengi|dudak, makyaj, kırmızı, sürmek, tüp, kadın
 Rimel|kirpik, makyaj, göz, fırça, siyah, sürmek
 Allık|yanak, makyaj, pembe, fırça, kadın, sürmek
@@ -789,18 +774,14 @@ Pasta Çatalı|tatlı, küçük, kaşık, ince, servis, yemek
 Bardak Altlığı|masa, ıslak, çay, leke, koymak, plastik
 Banyo Paspası|ıslak, kaymaz, ayak, havlu, duş, halı
 Gül Esansı|koku, cilt, kokulu, şişe, serinletmek, sıvı
-Bebek Beşiği|salıncak, uyku, anne, ninni, ahşap, yavru
 Evcil Hayvan|kedi, köpek, besleme, sevimli, kafes, mama
 Kuş Yemi|tohum, kafes, kanarya, tane, saksı, beslemek
 Mama Kabı|kedi, köpek, yemek, plastik, doldurmak, tabak
-Kedi Mamasi|konserve, patili, yemek, paket, besleme, tuna
 Havlama|köpek, ses, bekçi, hırlamak, ısırmak, kuyruk
 Miyavlamak|kedi, ses, süt, tüylü, patili, fare
 Ötmek|kuş, ses, sabah, ağaç, bülbül, şarkı
-Hapşurmak|burun, nezle, mendil, öksürmek, ses, tozlu
 Tükürük|ağız, tükürmek, sıvı, damla, salya, yutmak
 Saç Fırçası|tarak, düzeltmek, taramak, sap, kıl, uç
-Gülümseme|dudak, mutlu, yüz, diş, neşe, gülmek
 Omuz Silkmek|bilmemek, hareket, kaldırmak, fark etmemek, vücut, hayır
 Baş Sallamak|evet, hayır, onay, yukarı aşağı, hareket, boyun
 Parmak Şıklatmak|ses, el, çıtlatmak, çağırmak, hızlı, orta
@@ -875,7 +856,6 @@ Parka|çocuk, bank, oyun, salıncak, yeşil, gezmek
 Şarkı|söylemek, sözler, müzik, melodi, albüm, şarkıcı
 Van|kedi, göl, kahvaltı, şehir, Doğu, Akdamar
 Piramit|Mısır, firavun, üçgen, çöl, tarihi, mumya
-Mısır Ülkesi|piramit, Nil, Kahire, Afrika, firavun, ülke
 Tom Hanks|aktör, Forrest Gump, Amerikalı, film, Oscar, ünlü
 Hogwarts|büyü, okul, Harry Potter, İngiltere, yatılı, değnek
 Elsa|buz, kar, prenses, Frozen, kraliçe, güç
@@ -1024,7 +1004,6 @@ Bambu|Çin, panda, uzun, boru, yeşil, kamış
 Palmiye|tropik, ağaç, hindistan cevizi, plaj, yaprak, hurma
 Çınar|ağaç, büyük, gölge, yaşlı, yaprak, gövde
 Meşe|ağaç, palamut, sert, orman, gövde, yaprak
-Çam|ağaç, iğne yaprak, kozalak, Noel, yeşil, reçine
 Ladin|ağaç, iğne yaprak, orman, kozalak, dağ, kutup
 Köknar|ağaç, iğne yaprak, orman, Noel, Kafkas, kozalak
 Servi|ağaç, mezarlık, uzun, ince, yeşil, kapalı
@@ -1062,10 +1041,7 @@ Tere|ot, yeşil, salata, su, acı, yaprak
 Roka|salata, yeşil, acı, ot, yaprak, İtalyan
 Nane Yaprağı|ot, yeşil, çay, kokulu, ferah, dişi
 Biberiye Dalı|ot, yeşil, kokulu, dal, et, baharat
-Trüf|mantar, pahalı, toprak, domuz, lüks, Fransa
-Spirulina|alg, yeşil, toz, sağlık, besin, deniz
 Tofu|soya, Asya, beyaz, vegan, peynir, yumuşak
-Seitan|buğday, vegan, et, protein, gluten, sebze
 Kinoa|tahıl, Amerika, sağlık, protein, sebze, küçük
 Bulgur|pilav, buğday, kırmak, köfte, kaşık, tane
 Kuskus|tahıl, Afrika, küçük, buhar, Fas, yemek
@@ -1073,13 +1049,10 @@ Erişte|hamur, çorba, ince, yufka, uzun, el
 Tarhana|çorba, yoğurt, kış, kurutmak, toz, anne
 Gevrek|ekmek, Ankara, çıtır, susam, kuru, çay
 Müsli|kahvaltı, yulaf, süt, tahıl, fındık, kuru
-Gönye|dik açı, cetvel, üçgen, okul, çizmek, ölçmek
-Açıölçer|derece, okul, yarım daire, matematik, ölçmek, plastik
 Abaküs|boncuk, sayı, eski, çubuk, hesap, Çin
 Şerit Metre|uzunluk, ölçü, terzi, yuvarlak, çekmek, santim
 İngiliz Anahtarı|somun, ayarlamak, tamirci, alet, sıkmak, boru
 Keski|oymak, taş, ahşap, çekiç, heykel, alet
-Eğe|aşındırmak, demir, tırnak, alet, pürüz, cilalamak
 Dibek|döymek, taş, bulgur, havan, eski, köy
 Havan|dövmek, baharat, ezmek, sap, mutfak, taş
 Sapan|fırlatmak, taş, lastik, çocuk, avcı, Davut
@@ -1108,22 +1081,16 @@ Ferace|kadın, Osmanlı, giymek, uzun, örtü, eski
 Tesbih|çekmek, boncuk, dua, taneler, el, otuz üç
 Seccade|namaz, halı, serilmek, ibadet, kıble, secde
 Kuran|kitap, Müslüman, dua, okumak, kutsal, sure
-Camı Silmek|cam, bez, temizlik, sprey, pencere, parlatmak
 Halı Silkelemek|toz, balkon, temizlik, çırpmak, ev, bahar
-Yatak Yapmak|çarşaf, yastık, sabah, düzeltmek, oda, yorgan
 Perde Asmak|pencere, ray, kumaş, ev, kanca, taşınmak
 Tavan Boyamak|merdiven, fırça, beyaz, duvar, ev, rulo
 Duvar Örmek|tuğla, harç, inşaat, usta, çimento, bina
-Çatı Aktarmak|kiremit, ev, yağmur, usta, tamir, yüksek
-Su Kaçırmak|boru, tesisatçı, damla, tavan, ıslak, tamir
 Musluk Damlatmak|su, lavabo, sızmak, ses, conta, tesisatçı
 Sigorta Atmak|elektrik, kesilmek, karanlık, panel, priz, ışık
 Elektrik Kesilmek|karanlık, mum, fatura, şebeke, ışık, jeneratör
-Işık Açmak|düğme, karanlık, lamba, oda, anahtar, aydınlık
 Kapıyı Çarpmak|kızgın, ses, sinirli, gürültü, çıkmak, menteşe
 Kapıyı Kilitlemek|anahtar, çevirmek, güvenlik, ev, dışarı, emin
 Anahtarı Unutmak|çilingir, kapı, cep, içeride, kilit, dışarıda
-Evde Kalmak|dışarı, sokağa çıkmamak, karantina, sıkılmak, koltuk, battaniye
 Misafir Ağırlamak|ikram, çay, kapı, sofra, konuk, ev sahibi
 Çay Demlemek|çaydanlık, su, demlik, sıcak, bardak, kaynamak
 Kahve Pişirmek|cezve, köpük, fincan, ocak, telve, fal
@@ -1171,12 +1138,10 @@ Sesi Kısmak|gürültü, düğme, yavaşlatmak, rahatsız, kumanda, sessiz
 Kanal Değiştirmek|kumanda, televizyon, izlemek, tuş, dolaşmak, program
 Kumanda Aramak|koltuk, televizyon, kayıp, pil, yastık, tuş
 Film Seçmek|izlemek, liste, platform, karar, sinema, tür
-Pop Corn Yapmak|mısır, patlamak, film, tencere, mikrodalga, tuzlu
 Koltukta Uyumak|boyun, film, televizyon, rahat, battaniye, uyuyakalmak
 Rüya Görmek|uyku, gece, hayal, yatak, uyanmak, anlatmak
 Uykusu Gelmek|esnemek, göz, yatmak, yorgun, gece, kapanmak
 Alarmı Ertelemek|uyku, saat, sabah, uyanmak, düğme, beş dakika
-Koşarak Yetişmek|otobüs, acele, nefes nefese, durak, kaçırmak, hızlı
 Otobüsü Kaçırmak|durak, geç, acele, yetişmek, bir sonraki, bekle
 Taksi Çevirmek|el, yol, durak, kenar, yolcu, çağırmak
 Yolu Sormak|kaybolmak, adres, yaya, nereye, tarif, harita
@@ -1205,7 +1170,6 @@ Kaykay Yapmak|tahta, tekerlek, sokak, hile, atlamak, genç
 Skuter Sürmek|iki tekerlek, çocuk, itmek, gidon, kaldırım, elektrikli
 Koşu Yapmak|spor, parkta, sabah, nefes, ayakkabı, kondisyon
 Isınma Hareketi|spor, kas, sakatlanmamak, esnemek, maçtan önce, hazırlık
-Esnemek Spor|kas, gerilmek, ısınma, yoga, bacak, hareket
 Şınav Çekmek|yere, kol, göğüs, spor, tekrar, yukarı aşağı
 Mekik Çekmek|karın, yerde, spor, tekrar, kıvrılmak, egzersiz
 Barfiks|çubuk, asılmak, kol, çekmek, spor, sırt
@@ -1342,7 +1306,6 @@ Parmağını Kapıya Sıkıştırmak|acı, çığlık, el, menteşe, mor, tırna
 Dilini Isırmak|ağız, acı, yemek, kanamak, diş, söylemeden
 Başını Çarpmak|tavan, acı, şiş, kafa, çarpışma, kapı
 Burnu Kanamak|mendil, kafa, kan, eğilmek, sıcak, pamuk
-Boğazı Yırtmak|bağırmak, ses, maç, acı, hıçkırık, kısık
 Sesi Kısılmak|boğaz, konuşmamak, hasta, bağırmak, fısıltı, gırtlak
 Mırıldanmak|alçak ses, şarkı, kendi kendine, ağız, ritim, ıslık
 Fısıldamak|kulak, sır, alçak ses, gizli, söylemek, yakın

@@ -4,10 +4,10 @@
 @1
 Harry Potter|büyücü, Hogwarts, yara, gözlük, Voldemort, roman
 Hogwarts|okul, büyü, şato, Harry, İskoçya, öğrenci
-Hermione Granger|zeki, kitap, Emma Watson, Ron, kız, büyücü
+Hermione Granger|zeki, kitap, Emma Watson, Ron, kız, cadı
 Ron Weasley|kızıl, Harry, arkadaş, aile, fare, Hermione
 Uçan Süpürge|sap, Quidditch, binmek, cadı, hava, temizlik
-Büyücü Asası|değnek, sihir, tahta, sallamak, Ollivander, büyü
+Büyücü Asası|değnek, sihir, tahta, sallamak, Ollivander, çubuk
 Görünmezlik Pelerini|saklanmak, kumaş, örtü, Harry, giymek, kaybolmak
 Büyücü|sihir, asa, erkek, cadı, yapmak, Harry
 Cadı|süpürge, kadın, sihir, şapka, kazan, büyü
@@ -21,7 +21,7 @@ Slytherin|bina, yılan, yeşil, Malfoy, kurnaz, Hogwarts
 Quidditch|süpürge, top, uçmak, maç, oyun, takım
 Dobby|ev cini, çorap, özgür, Malfoy, kulak, köle
 Hedwig|baykuş, beyaz, Harry, mektup, kuş, evcil
-Seçmen Şapka|bina, baş, Hogwarts, konuşmak, seçmek, tören
+Seçmen Şapka|bina, baş, Hogwarts, konuşmak, tabure, tören
 Felsefe Taşı|ölümsüz, altın, ilk, kitap, Flamel, iksir
 J. K. Rowling|yazar, kitap, İngiliz, Harry, kadın, roman
 @3
@@ -37,7 +37,7 @@ Expecto Patronum|Ruh Emici, geyik, koruyucu, mutlu, gümüş, anı
 Zaman Döndürücü|saat, Hermione, geçmiş, kolye, geri, kum
 Ruh Emici|Azkaban, mutluluk, öpücük, soğuk, gardiyan, pelerin
 Peron Dokuz Üç Çeyrek|tren, King's Cross, duvar, istasyon, geçmek, ekspres
-Emma Watson|oyuncu, Hermione, İngiliz, aktris, film, Güzel
+Emma Watson|oyuncu, Hermione, İngiliz, aktris, film, Güzel ve Çirkin
 @4
 Bellatrix Lestrange|Sirius, Ölüm Yiyen, deli, kıvırcık, kuzen, Voldemort
 Minerva McGonagall|kedi, profesör, Biçim Değiştirme, Gryffindor, müdür yardımcısı, sert
@@ -58,7 +58,7 @@ Yasak Orman|ağaç, tehlikeli, Hogwarts, girmek, karanlık, yaratık
 Büyük Salon|yemek, Hogwarts, tavan, mum, masa, şölen
 Hogwarts Mektubu|kabul, baykuş, okul, zarf, on bir, davet
 Şimşek Yara İzi|alın, Harry, iz, Voldemort, yıldırım, işaret
-Yuvarlak Gözlük|Harry, cam, göz, takmak, çerçeve, kırık
+Yuvarlak Gözlük|Harry, cam, lens, takmak, çerçeve, kırık
 Büyücü Pelerini|giymek, kıyafet, okul, siyah, cübbe, omuz
 Kara Göl|su, Hogwarts, mürekkep balığı, yüzmek, turnuva, derin
 Büyü Kitabı|okumak, sayfa, tılsım, ders, sihir, öğrenmek
@@ -93,8 +93,7 @@ Bayan Norris|kedi, Filch, koridor, taşlaşmak, göz, hademe
 Mızmız Myrtle|hayalet, tuvalet, ağlamak, kız, gözlük, Basilisk
 Neredeyse Kafasız Nick|hayalet, Gryffindor, boyun, balta, ölüm günü, kopmak
 Peeves|hortlak, Hogwarts, şaka, yaramaz, uçmak, gürültü
-Vincent Crabbe|Goyle, Malfoy, iri, Slytherin, koruma, aptal
-Gregory Goyle|Crabbe, Malfoy, iri, Slytherin, koruma, aptal
+Crabbe ve Goyle|Malfoy, iri, Slytherin, koruma, aptal, ikili
 Seamus Finnigan|İrlandalı, patlama, Gryffindor, Dean, oda, yangın
 Dean Thomas|Gryffindor, futbol, Seamus, Ginny, resim, oda
 Oliver Wood|kaptan, Tutucu, Quidditch, Gryffindor, takım, antrenman
@@ -126,9 +125,8 @@ Nox|Lumos, ışık, söndürmek, karanlık, asa, büyü
 Peter Pettigrew|fare, hain, Kılkuyruk, parmak, Çapulcu, gümüş el
 Nymphadora Tonks|saç, Seherbaz, renk, Lupin, pembe, değişmek
 Kingsley Shacklebolt|Seherbaz, Bakan, Yoldaşlık, sakin, küpe, vaşak
-Cornelius Fudge|Bakan, melon şapka, Bakanlık, inkâr, yeşil, politika
-Rufus Scrimgeour|Bakan, Seherbaz, aslan, yele, topal, vasiyet
-Barty Crouch|Bakanlık, oğul, Winky, Azkaban, sahte, Moody
+Cornelius Fudge|Bakan, melon şapka, korkak, inkâr, yeşil, politika
+Barty Crouch|Bakanlık, oğul, Winky, hakem, turnuva, bıyık
 Igor Karkaroff|Durmstrang, müdür, Ölüm Yiyen, sakal, kaçmak, Krum
 Viktor Krum|Bulgar, Arayıcı, Durmstrang, Hermione, Quidditch, balo
 Fleur Delacour|Fransız, Beauxbatons, Bill, güzel, veela, turnuva
@@ -190,7 +188,7 @@ Gelecek Postası|gazete, haber, okumak, büyücü, manşet, Skeeter
 Çığırtkan|mektup, bağırmak, kırmızı, Ron, zarf, anne
 Noel Balosu|dans, turnuva, elbise, Hermione, kar, eş
 Kovalayıcı|Quidditch, Quaffle, sayı, atmak, oyuncu, üç
-Vurucu|Quidditch, sopa, Bludger, ikizler, oyuncu, iki
+Vurucu|Quidditch, sopa, Bludger, ikizler, oyuncu, takım
 Arayıcı|Quidditch, Snitch, Harry, yakalamak, oyuncu, hızlı
 Tutucu|Quidditch, çember, kale, Wood, Ron, oyuncu
 Seherbaz|Moody, Tonks, Karanlık, yakalamak, polis, Bakanlık
@@ -205,45 +203,26 @@ Salazar Slytherin|kurucu, yılan, oda, Hogwarts, madalyon, safkan
 Helena Ravenclaw|hayalet, taç, Gri Leydi, kız, Baron, çalmak
 Kanlı Baron|hayalet, Slytherin, zincir, Peeves, gümüş, korkmak
 Regulus Black|Sirius, kardeş, madalyon, Kreacher, mağara, R.A.B.
-Marvolo Gaunt|yüzük, dede, Voldemort, Merope, safkan, fakir
 Merope Gaunt|anne, Voldemort, aşk iksiri, madalyon, yetimhane, Riddle
-Bathilda Bagshot|tarih, yazar, Nagini, Godric's Hollow, yaşlı, kitap
 Mundungus Fletcher|hırsız, madalyon, Yoldaşlık, satmak, pis, kaçmak
 Xenophilius Lovegood|Luna, baba, Dırdırcı, yadigâr, dergi, ihanet
 Fenrir Greyback|kurt adam, ısırmak, Lupin, vahşi, Bill, çocuk
-Antonin Dolohov|Ölüm Yiyen, Lupin, lanet, Azkaban, kafe, düello
-Yaxley|Ölüm Yiyen, Bakanlık, Hermione, tutmak, Grimmauld, takip
-Dedalus Diggle|Yoldaşlık, silindir şapka, Dursley, selam, heyecanlı, kısa
-Elphias Doge|Dumbledore, arkadaş, ölüm ilanı, düğün, yaşlı, yazmak
 Augusta Longbottom|büyükanne, Neville, şapka, akbaba, sert, çanta
-Garrick Ollivander'ın Esareti|mahzen, Malfoy, asa, kaçırmak, Luna, tutsak
 Firenze|at adam, Kehanet, orman, yıldız, profesör, sarışın
 Grawp|dev, Hagrid, kardeş, orman, Hermione, bağlamak
-Armando Dippet|müdür, Dumbledore, eski, Riddle, Hagrid, elli
-Phineas Nigellus Black|müdür, portre, çanta, Slytherin, Sirius, Hermione
-Cuthbert Binns|tarih, hayalet, sıkıcı, profesör, ders, uyumak
-Charity Burbage|Muggle Bilimleri, Nagini, masa, ölmek, profesör, Malfoy
-Wilhelmina Grubbly-Plank|Hagrid, yaratık, yerine, profesör, pipo, tek boynuzlu
-Alecto ve Amycus Carrow|kardeş, Ölüm Yiyen, ceza, profesör, Snape, Hogwarts
-Ludo Bagman|bahis, Quidditch, Bakanlık, turnuva, borç, Vurucu
-Bertha Jorkins|kaybolmak, Arnavutluk, Bakanlık, Voldemort, unutkan, turnuva
-Frank Bryce|bahçıvan, Riddle, yaşlı, ölmek, Muggle, ev
+Profesör Binns|tarih, hayalet, sıkıcı, öğretmen, ders, uyumak
 Newt Scamander|yaratık, çanta, Fantastik, kitap, Hufflepuff, Grindelwald
 Colin Creevey|fotoğraf, Harry, hayran, Muggle, taşlaşmak, makine
 Lee Jordan|spiker, maç, ikizler, rasta, Quidditch, tarantula
 Angelina Johnson|Kovalayıcı, kaptan, Gryffindor, Fred, Quidditch, George
 Katie Bell|kolye, lanet, Kovalayıcı, Gryffindor, hastane, Draco
-Marietta Edgecombe|ihbar, sivilce, Cho, Umbridge, ordu, yüz
-Hannah Abbott|Hufflepuff, Neville, Çatlak Kazan, kız, evlenmek, örgü
-Ernie Macmillan|Hufflepuff, kibirli, ordu, Harry, özür, yılan
-Justin Finch-Fletchley|Hufflepuff, Muggle, yılan, düello, taşlaşmak, Eton
 Cormac McLaggen|Tutucu, Hermione, parti, kibirli, Ron, Slughorn
 Blaise Zabini|Slytherin, Draco, kibirli, anne, kulüp, safkan
 Teddy Lupin|bebek, Tonks, vaftiz, Harry, saç, yetim
 Albus Severus Potter|oğul, Harry, Slytherin, isim, Scorpius, tren
 Scorpius Malfoy|Draco, oğul, Albus, Lanetli Çocuk, sarışın, arkadaş
 Lanetli Çocuk|tiyatro, sekiz, Albus, Scorpius, zaman, oyun
-Zihinbend Dersleri|Snape, zihin, Harry, kapatmak, anı, Voldemort
+Zihinbend Dersleri|Snape, düşünce, Harry, kapatmak, anı, Voldemort
 Bozulmaz Yemin|Snape, Narcissa, söz, ölmek, el, Draco
 Hortkuluk Mağarası|göl, iksir, Dumbledore, ölüler, tekne, madalyon
 Inferius|ölü, ceset, göl, mağara, ateş, zombi
@@ -251,14 +230,11 @@ Patronus Geyiği|gümüş, Harry, James, hayvan, koruyucu, boynuz
 Sectumsempra|kan, kesmek, Draco, Snape, Melez Prens, banyo
 Obliviate|hafıza, silmek, unutmak, Lockhart, Hermione, aile
 Levicorpus|bilek, baş aşağı, Snape, James, havaya, Prens
-Priori Incantatem|asa, son büyü, mezarlık, altın, bağ, hayalet
 Yedi Potter|kılık, uçmak, Hedwig, Moody, kulak, iksir
 Godric's Hollow|köy, mezar, Potter, Harry, doğmak, kilise
 Malfoy Malikânesi|ev, Dobby, mahzen, Bellatrix, tavus kuşu, avize
 Deniz Kabuğu Kulübesi|Bill, Fleur, Dobby, mezar, sahil, ev
-Little Hangleton|Riddle, mezarlık, köy, Voldemort, ev, dirilmek
-Nurmengard|hapishane, Grindelwald, kule, Dumbledore, kapatmak, yapmak
-St. Mungo Hastanesi|şifacı, hasta, Londra, büyücü, Arthur, Longbottom
+St. Mungo Hastanesi|şifacı, tedavi, Londra, büyücü, Arthur, Longbottom
 Borgin ve Burkes|dükkân, Knockturn, Draco, dolap, karanlık, Riddle
 Kaybolan Dolap|Draco, Borgin, tamir, Ölüm Yiyen, geçmek, mobilya
 Ozan Beedle'ın Hikâyeleri|masal, Hermione, kitap, yadigâr, kardeş, vasiyet
@@ -270,7 +246,7 @@ Bina Kupası|puan, yıl sonu, Gryffindor, kazanmak, şölen, kum saati
 Quidditch Sahası|çember, tribün, oyun, maç, çim, süpürge
 Astronomi Kulesi|yıldız, teleskop, Dumbledore, düşmek, yüksek, Draco
 Baykuşhane|kuş, mektup, kule, Hedwig, tüy, Hogwarts
-Hastane Kanadı|Pomfrey, yatak, hasta, iyileşmek, Hogwarts, yaralı
+Hastane Kanadı|Pomfrey, yatak, hemşire, iyileşmek, Hogwarts, yaralı
 Gryffindor Ortak Salonu|şömine, koltuk, kule, kırmızı, parola, oturmak
 Slytherin Zindanı|göl, yeşil, ortak salon, karanlık, yer altı, taş
 Yasak Bölüm|kütüphane, kitap, pelerin, gece, izin, zincir
@@ -283,7 +259,6 @@ Balyumruk|şeker, Hogsmeade, dükkân, tatlı, çikolata, mahzen
 Zonko|şaka, dükkân, Hogsmeade, ikizler, oyuncak, köy
 Weasley Büyücü Şakaları|ikiz, dükkân, Fred, George, Diagon, oyuncak
 Flourish ve Blotts|kitapçı, Diagon, Lockhart, ders, imza, alışveriş
-Madam Malkin'in Cübbeleri|terzi, Diagon, kıyafet, Draco, ölçü, giysi
 Ateşoku|süpürge, hızlı, Sirius, Harry, Quidditch, hediye
 Nimbus İki Bin|süpürge, McGonagall, Harry, Quidditch, kırılmak, söğüt
 Bludger|top, Quidditch, Vurucu, demir, çarpmak, Dobby
@@ -295,14 +270,13 @@ Bitkibilim|Sprout, ders, sera, Neville, saksı, toprak
 Kehanet Dersi|Trelawney, çay, kristal, gelecek, kule, küre
 Sihirli Yaratıkların Bakımı|Hagrid, ders, hayvan, Hipogrif, orman, kitap
 Sihir Tarihi|Binns, ders, hayalet, sıkıcı, uyumak, geçmiş
-Muggle Bilimleri|ders, fiş, elektrik, normal, insan, Burbage
-S.B.D. Sınavları|beşinci sınıf, not, sınav, Umbridge, baykuş, geçmek
-Sersemlet|bayıltmak, kırmızı, düello, büyü, asa, sersem
+Muggle Bilimleri|ders, fiş, elektrik, normal, insan, priz
+S.B.D. Sınavları|beşinci sınıf, not, ders, Umbridge, baykuş, geçmek
+Sersemlet|bayıltmak, kırmızı, düello, büyü, asa, etkisiz
 Petrificus Totalus|donmak, Neville, taş, düşmek, büyü, vücut
 Protego|kalkan, korunmak, büyü, düello, engellemek, savunma
 Oculus Reparo|gözlük, tamir, Harry, Hermione, kırık, cam
 Aguamenti|su, asa, içmek, büyü, mağara, fışkırmak
-Morsmordre|Karanlık İşaret, gökyüzü, kurukafa, Ölüm Yiyen, büyü, yeşil
 Serpensortia|yılan, Draco, düello, çıkarmak, kulüp, büyü
 Düello Kulübü|Lockhart, Snape, Draco, asa, yılan, eğilmek
 Slug Kulübü|Slughorn, parti, yemek, davet, ünlü, seçilmek
@@ -321,7 +295,6 @@ Sağ Kalan Çocuk|Harry, yaşamak, yara, bebek, ünlü, Voldemort
 Seçilmiş Kişi|Harry, kehanet, Voldemort, kurtarmak, özel, gazete
 Çatalağız|yılan, konuşmak, Harry, tıslamak, Slytherin, dil
 Galleon|altın, para, büyücü, Gringotts, Sickle, madeni
-Ölümcül Lanet|öldürmek, yeşil, Kedavra, affedilmez, ölüm, ışık
 Affedilmez Lanetler|üç, Azkaban, yasak, işkence, öldürmek, Moody
 Cisimlenmek|kaybolmak, gitmek, yer, ışınlanmak, sınav, çat
 Anahtar (Portkey)|dokunmak, yolculuk, eski, kupa, ışınlanmak, eşya
@@ -336,7 +309,7 @@ Gary Oldman|Sirius, oyuncu, İngiliz, aktör, Batman, Churchill
 John Williams|müzik, besteci, film, Hedwig, Yıldız Savaşları, orkestra
 Fantastik Canavarlar|Newt, çanta, film, New York, hayvan, Grindelwald
 Niffler|altın, çalmak, cep, Newt, parlak, köstebek
-Kılkuyruk|fare, Pettigrew, hain, Çapulcu, Ron, el
+Kılkuyruk|fare, Pettigrew, hain, Çapulcu, Ron, parmak
 Patiayak|Sirius, köpek, Çapulcu, siyah, lakap, Animagus
 Çatalak|James, geyik, Çapulcu, lakap, boynuz, Harry
 Aylak|Lupin, kurt, Çapulcu, dolunay, lakap, ay
@@ -362,7 +335,7 @@ Göl Altından Ron'u Kurtarmak|turnuva, Harry, su, solungaç, deniz halkı, gör
 Labirent Görevi|turnuva, kupa, çit, Cedric, kaybolmak, Krum
 Mezarlıktaki Düello|Voldemort, Cedric, asa, kupa, Harry, altın
 İkizlerin Okuldan Kaçışı|havai fişek, Umbridge, süpürge, sınav, Fred, ejderha
-Umbridge'in At Adamlarca Kaçırılması|orman, At Adam, Hermione, taşımak, pembe, Grawp
+Umbridge'in At Adamlarca Kaçırılması|orman, ok, Hermione, taşımak, pembe, Grawp
 Sirius'un Ölümü|perde, Bellatrix, düşmek, Bakanlık, Harry, kemer
 Dumbledore'un Ölümü|kule, Snape, düşmek, Draco, asa, lanet
 Asaların Göğe Kaldırılması|Dumbledore, ışık, ölmek, saygı, gökyüzü, veda
@@ -376,100 +349,39 @@ On Dokuz Yıl Sonra|tren, çocuk, peron, evlenmek, son, Albus
 Hagrid'in Harry'yi Taşıması|ölü, orman, Voldemort, ağlamak, kucak, savaş
 # Kişiler
 Griphook|cincüce, kılıç, Gringotts, ihanet, kasa, kaçmak
-Sir Cadogan|tablo, şövalye, midilli, zırh, düello, deli
-Muriel Teyze|düğün, Weasley, yaşlı, dedikodu, taç, huysuz
-Romilda Vane|aşk iksiri, çikolata, Ron, Harry, hayran, kız
-Penelope Clearwater|Percy, sevgili, Ravenclaw, taşlaşmak, sınıf başkanı, ayna
-Marcus Flint|Slytherin, kaptan, Quidditch, diş, faul, iri
-Theodore Nott|Slytherin, Draco, Ölüm Yiyen, testral, zayıf, oda
-Susan Bones|Hufflepuff, hala, ordu, örgü, Harry, kız
-Zacharias Smith|Hufflepuff, spiker, kaba, Quidditch, ordu, sarışın
-Amos Diggory|Cedric, baba, Bakanlık, gururlu, çizme, Hufflepuff
-Gabrielle Delacour|Fleur, kardeş, göl, kurtarmak, küçük, Fransız
 Barty Crouch Junior|Moody, dil, oğul, sahte, Azkaban, iksir
-Gregorovitch|asa, usta, Krum, Grindelwald, çalmak, yaşlı
-Walden Macnair|cellat, balta, Şahgaga, Ölüm Yiyen, idam, Bakanlık
-Pius Thicknesse|Bakan, Imperio, kukla, Bakanlık, Voldemort, sakal
-Mafalda Hopkirk|Bakanlık, Hermione, kılık, mektup, Umbridge, cadı
-Hepzibah Smith|kupa, madalyon, zengin, Riddle, cin, yaşlı
-Morfin Gaunt|dayı, yılan, Voldemort, Merope, yüzük, çatal dil
-Ignotus Peverell|pelerin, kardeş, ölüm, yadigâr, üçüncü, mezar
-Fridwulfa|dev, anne, Hagrid, Grawp, terk etmek, kadın
-Astoria Greengrass|Draco, eş, Scorpius, anne, safkan, Slytherin
-Rose Granger-Weasley|Hermione, Ron, kız, tren, kuzen, Scorpius
-Ted Tonks|Nymphadora, baba, Muggle, kaçmak, Andromeda, orman
-Walburga Black|tablo, bağırmak, Sirius, anne, Grimmauld, perde
-Florean Fortescue|dondurma, Diagon, dükkân, kaçırmak, Harry, külah
-Madam Puddifoot|çay, sevgili, Hogsmeade, Cho, fırfır, kafe
-Scabior|yağmacı, atkı, koklamak, orman, yakalamak, Hermione
 Hogwarts Hayaletleri|Nick, Baron, saydam, bina, ölü, uçmak
-Şişman Keşiş|hayalet, Hufflepuff, neşeli, cübbe, din, bina
-Gri Leydi|hayalet, Ravenclaw, Helena, taç, bina, Baron
 Kim-Olduğunu-Bilirsin-Sen|Voldemort, isim, korkmak, söylemek, Karanlık, kötü
 Altın Üçlü|Harry, Ron, Hermione, arkadaş, üç, ekip
 Weasley Ailesi|kızıl, Ron, Molly, kalabalık, Kovuk, fakir
 Malfoy Ailesi|sarışın, Draco, zengin, Lucius, safkan, Slytherin
 Black Ailesi|Sirius, safkan, soy ağacı, Bellatrix, duvar, Grimmauld
-Peverell Kardeşler|üç, yadigâr, köprü, ölüm, masal, asa
 Hogwarts Kurucuları|dört, Gryffindor, Slytherin, bina, okul, eski
-Tina Goldstein|Newt, Seherbaz, Amerika, Queenie, kardeş, New York
-Queenie Goldstein|zihin, sarışın, Jacob, Tina, okumak, pembe
 Jacob Kowalski|fırın, Muggle, Newt, bavul, şişman, pasta
-Credence Barebone|obscurus, New York, kemer, Grindelwald, yetim, öfke
 # Yaratıklar, bitkiler
 Akromantula|örümcek, Aragog, dev, sekiz, orman, zehir
-Patlar-Uçlu Keleker|Hagrid, ders, ateş, kabuk, iğne, labirent
-Minik Pofuduk|Ginny, Arnold, tüylü, mor, küçük, dükkân
 Galsamotu|göl, solungaç, yüzmek, Dobby, yemek, turnuva
-Mıncık|kedi, Crookshanks, zeki, melez, tüylü, Hermione
 Vampir|kan, diş, yarasa, gece, tabut, sarımsak
-# Büyüler
-Sadakat Büyüsü|ev, saklamak, sır, Potter, Pettigrew, tutucu
-Peskipiksi Pesternomi|Lockhart, cinperi, mavi, işe yaramak, sınıf, kafes
-Piertotum Locomotor|heykel, McGonagall, savaş, canlanmak, şövalye, Hogwarts
-Protego Maxima|kalkan, Hogwarts, savaş, korumak, kubbe, Flitwick
-Arania Exumai|örümcek, Aragog, Riddle, kovmak, orman, araba
-Immobulus|dondurmak, cinperi, Hermione, durmak, hareket, söğüt
-Densaugeo|diş, büyümek, Hermione, Draco, kunduz, uzun
-Engorgio|büyütmek, şişmek, örümcek, Moody, dev, kocaman
-Evanesco|yok etmek, kaybolmak, McGonagall, silmek, görünmemek, uçmak
-Legilimens|zihin, okumak, Snape, anı, Harry, düşünce
-Scourgify|temizlemek, sabun, köpük, ağız, James, bulaşık
-Liberacorpus|indirmek, Levicorpus, bilek, karşı, Prens, düşmek
-Mobilicorpus|taşımak, vücut, baygın, Snape, havada, kukla
-Salvio Hexia|korumak, çadır, Hermione, orman, kamp, gizlemek
 # Nesneler
 Hatırlatıcı|Neville, küre, kırmızı, unutmak, büyükanne, duman
-Sinsioskop|topaç, dönmek, düşman, hediye, uyarmak, ıslık
-Tez Tekrar Tüyü|Skeeter, yazmak, yeşil, gazeteci, yalan, kendiliğinden
-Merlin Nişanı|ödül, Lockhart, madalya, büyücü, Dumbledore, onur
-Yaşayan Ölüm İksiri|uyumak, Snape, derin, bayılmak, prens, ders
 Bezoar|keçi, zehir, taş, panzehir, mide, Ron
 Kemik Büyüten İksir|kol, Lockhart, hastane, acı, gece, içmek
-Taşınabilir Bataklık|ikizler, koridor, çamur, Umbridge, sazlık, su
 Lanetli Opal Kolye|Katie, Draco, dokunmak, paket, uçmak, Borgin
-Zehirli Bal Likörü|Ron, Slughorn, içmek, Draco, hediye, kadeh
-R.A.B. Notu|madalyon, sahte, Regulus, Voldemort, mağara, kâğıt
 Basilisk Dişi|zehir, Hortkuluk, delmek, yılan, günlük, sivri
 Dumbledore'un Vasiyeti|miras, Snitch, kitap, Püfür, Bakan, ölmek
 Sirius'un Motosikleti|uçmak, Hagrid, sepet, bebek, gürültü, binmek
 Hagrid'in Pembe Şemsiyesi|asa, kırık, yağmur, Dudley, kuyruk, duvar
 Voldemort'un Asası|kemik, Anka, Harry, kardeş, porsuk ağacı, Ollivander
-Patlayan Çıtçıt|kart, oyun, patlamak, kaş, yanmak, Ron
+Patlayan Çıtçıt|kart, oyun, gürültü, kaş, yanmak, Ron
 # Kavramlar, yerler
 Hogwarts Üniforması|cübbe, kravat, giymek, okul, atkı, kıyafet
-Hogwarts Şarkısı|söylemek, okul, müzik, melodi, Dumbledore, koro
 Bina Seçimi|şapka, tören, Gryffindor, birinci sınıf, tabure, baş
 Uçuş Dersi|süpürge, Hooch, Neville, düşmek, kalk, havalanmak
-Teftiş Mangası|Umbridge, Malfoy, rozet, puan, Slytherin, yakalamak
-E.R.İ.T.|Hermione, cin, rozet, hak, dernek, özgürlük
 Eğitim Kararnameleri|Umbridge, duvar, yasak, çerçeve, Filch, kural
-Wizengamot|mahkeme, yargılamak, Harry, Dumbledore, cübbe, Bakanlık
 Sır Tutucu|Pettigrew, saklamak, ev, Sirius, Potter, ihanet
 Karanlık Sanatlar|kötü, büyü, Voldemort, lanet, savunma, yasak
 Kehanet|gelecek, küre, Trelawney, Harry, Voldemort, seçilmiş
-Riddle Evi|köy, bahçıvan, Voldemort, terk etmek, mezarlık, Bryce
-Spinner's End|Snape, sokak, ev, Narcissa, yemin, fabrika
+Riddle Evi|köy, bahçıvan, Voldemort, terk etmek, mezarlık, yılan
 Esrar Dairesi|kehanet, Bakanlık, Sirius, küre, kapı, raf
 Dean Ormanı|çadır, göl, kılıç, Hermione, geyik, kar
 # Oyuncular

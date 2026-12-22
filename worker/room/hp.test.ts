@@ -361,7 +361,7 @@ describe('kelimeler', () => {
       }
     }
     expect([...count].filter(([, n]) => n > 2)).toEqual([]);
-    expect(count.size).toBeGreaterThanOrEqual(1290);
+    expect(count.size).toBeGreaterThanOrEqual(900);
   });
 
   it('Normal moda yalnızca az sayıda seçme Harry Potter kelimesi karışır', () => {

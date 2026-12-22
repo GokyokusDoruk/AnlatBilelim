@@ -82,9 +82,7 @@ Ejderha Yavrusu Beslemek
 Ejderhayla Göz Göze Gelmek
 Örümcek Sürüsünden Kaçmak
 Baykuşun Cama Çarpması
-Testralleri Beslemek
 Görünmez Ata Binmek
-Patlayan Kelekerden Kaçmak
 Niffler'ı Cepten Çıkarmak
 Bavulun İçine Girmek
 Trevor'ı Aramak
@@ -93,10 +91,8 @@ Cinperileri Kovalamak
 Bahçeden Cüce Fırlatmak
 Şamarcı Söğüt'ten Kaçmak
 Dolunaya Ulumak
-Bebek Adamotu Susturmak
 Anka Kuşunun Kuyruğuna Tutunmak
 Basilisk'e Bakmamaya Çalışmak
-Devin Avucunda Kalmak
 At Adamlardan Kaçmak
 Kedi Gibi Yürüyen Profesör
 Fareye Dönüşmek
@@ -118,12 +114,8 @@ Aguamenti
 Levicorpus
 Obliviate
 Sectumsempra
-Protego
-Silencio
 Incendio
 Reparo
-Rictusempra
-Tarantallegra
 # Quidditch ve okul
 Quidditch Maçı
 Bludger'a Sopayla Vurmak
@@ -204,7 +196,6 @@ Hagrid'in Kapıyı Kırması
 Vernon'un Mektup Deliğini Kapatması
 Camdaki Yılana Göz Kırpmak
 Fareyi Sarıya Çevirmeye Çalışmak
-Tüy Dersinde Arkadaşını Düzeltmek
 Ayna Karşısında Oturup Kalmak
 Kapaktan Aşağı Düşmek
 Arabayla Pencereden Kaçmak
@@ -212,7 +203,6 @@ Musluğa Tıslamak
 Kaydıraktan Sırlar Odası'na İnmek
 Lockhart'ın Kitap İmzalaması
 Lockhart'ın Kemikleri Yok Etmesi
-Baygın Ginny'yi Uyandırmaya Çalışmak
 Trende Ruh Emiciyle Üşümek
 Çikolata Yiyip Kendine Gelmek
 Çay Fincanında Ölüm İşareti Görmek
@@ -225,32 +215,19 @@ Durmstrang Öğrencilerinin Asa Vurması
 Beauxbatons Kızlarının Girişi
 Yaş Çizgisinden Geri Fırlamak
 Ron'un Tören Cübbesinden Utanması
-Baloda Eşsiz Oturmak
 Küvette Altın Yumurta Dinlemek
 Gölde Ron'u Çekmek
-Karanlık İşaretin Yanması
 Moody'nin Sandıktan Çıkması
-Cedric'in Bedenine Sarılmak
 Grawp'un Hermione'yi Kaldırması
 Kehanet Küresini Düşürmek
-Raflar Yıkılırken Kaçmak
-Sirius'un Harry'ye Sarılması
 Ron'un Lavender'a Yapışması
-Şans İksiriyle Neşelenmek
 Aragog'un Cenazesinde Ağlamak
 Slughorn'un Koltuk Taklidi
-Draco'nun Dolabı Tamir Etmesi
 Katie'nin Havada Çığlık Atması
-Banyoda Büyü Dövüşü
-Umbridge Kılığında Yürümek
-Bellatrix Kılığında Topuklu Giymek
 Buzlu Göle Dalmak
 Madalyonu Kılıçla Parçalamak
-Radyoda İsim Dinlemek
 Yaşlı Kadının Yılana Dönüşmesi
-Avizenin Düşmesi
 Dobby'yi Kucağında Taşımak
-Hogwarts'ı Savunmak
 Heykellerin Canlanması
 Molly'nin Kızını Koruması
 Ölü Taklidi Yapmak
@@ -258,12 +235,10 @@ Voldemort'un Toza Dönüşmesi
 Voldemort'un Kahkahası
 # Okulda
 Tabureye Oturup Şapka Giymek
-Bina Masasına Koşmak
 Kütüphanede Fısıldaşmak
 Kitap Yığını Taşımak
 Kehanet Dersinde Uyuklamak
 Sihir Tarihi Dersinde Uyumak
-Kulaklıkla Saksı Değiştirmek
 Teleskopla Yıldızlara Bakmak
 Kazana Malzeme Atmak
 İksiri Koklamak
@@ -272,19 +247,14 @@ Kibriti İğneye Çevirmek
 Düelloda Eğilerek Selam Vermek
 Düelloda Geriye Uçmak
 Asanın Ters Tepmesi
-Asayı Yanlış Sallamak
 Asayı Cüppeden Çekmek
 Görünmez Birini Aramak
 Pelerinin Altında Üç Kişi Yürümek
 Gece Koridorda Yakalanmak
 Filch'ten Saklanmak
 Ceza Olarak Kupa Parlatmak
-Sınavda Kopya Tüyü Kullanmak
-İhtiyaç Odası'nı Bulmak
-Merdivenin Yer Değiştirmesi
 Tabloyla Konuşmak
 Armudu Gıdıklamak
-Şöminede Kafayla Konuşmak
 Hayaletin İçinden Geçmek
 Zincirli Hayalet Gibi Yürümek
 Şölende Tıka Basa Yemek
@@ -301,8 +271,6 @@ Bludger'dan Eğilerek Kaçmak
 Bludger'ın Kolu Kırması
 Yağmurda Quidditch Oynamak
 Quidditch Maçını Anlatmak
-Snitch'i Gözle Takip Etmek
-Kaptanın Taktik Anlatması
 Hakem Düdüğü Çalmak
 Süpürgeyi Cilalamak
 Süpürgeyle Yere Dalmak
@@ -323,5 +291,4 @@ Yaşlanma İksiriyle Sakal Çıkarmak
 Anahtara Dokunup Savrulmak
 Şöminenin İçinden Çıkmak
 Kırık Gözlüğü Onarmak
-Çoklu Kopyaların Altında Kalmak
 Aşk İksirli Çikolata Yemek

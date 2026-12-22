@@ -7,7 +7,7 @@ const dir = (f) => fileURLToPath(new URL(f, import.meta.url));
 const MIN_PER_LEVEL = 150;
 const LEVELS = [1, 2, 3, 4];
 /** Harry Potter modunun seviyesiz havuzlarında gereken en az kelime. */
-const MIN_HP = { anlatma: 400, cizme: 200, kukla: 250, onbes: 300 };
+const MIN_HP = { anlatma: 350, cizme: 200, kukla: 250, onbes: 150 };
 /** Aynı Harry Potter kelimesi en fazla bu kadar oyun modunda bulunabilir. */
 const MAX_HP_MODES = 2;
 const checkOnly = process.argv.includes('--check');

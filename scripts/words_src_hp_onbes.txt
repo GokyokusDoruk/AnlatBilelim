@@ -12,61 +12,44 @@ Melez Prens, Ölüm Yiyen, Diagon Yolu, Zümrüdüanka Yoldaşlığı, Tom Riddl
 @0
 Büyü Yapmak, Harry Potter Kitapları, Hogwarts Binaları, Büyücü Dünyası, Hogwarts'ta İlk Gün, Ron'un Kızıl Saçları, Kötü Büyücü, Büyü Dersi
 Cadılar Bayramı Şöleni, Voldemort'un Burnu, Hogwarts Öğretmenleri, Gizli Geçit, Asa Dükkânı, Baykuş Dükkânı, Harry ile Ron'un Dostluğu, Harry Potter Hayranı
-Hogwarts'a Kabul Edilmek, Gryffindor Takımı, Dursley Ailesi, Harry'nin Asası, Birinci Sınıf Öğrencisi, Okul Malzemeleri Listesi, Bina Puanı, Ceza Almak
-Hogwarts Arabaları, Quidditch Takım Kaptanı, Büyücü Parası, Şaka Dükkânı, Taşlaşmak, Kütüphanede Araştırma, Bina Başkanı, Hogwarts'ta Noel
-Vaftiz Babası, Okul Bekçisi, Yasak Koridor, Yetim Harry, Yatakhane, Yüzyılın En Genç Arayıcısı, Sınıf Başkanı, Melez
-Çapulcular, Dırdırcı, Sihir Bakanı, Kehanet Salonu, Envaigöz, Tükürenbilye, Öğrenciler Başkanı, F.Y.B.S. Sınavları
-Burunkanatan Nugat, Bayıltan Lezzetler, Kusma Pastili, Kaytartan Çerez Kutusu, Anlık Karanlık Tozu, Gösterişli Parlamalar, Sahte Galleon, Kehanet Küresi
-Bakanlık Atriyumu, Şampiyonların Seçilmesi, Slughorn'un Partisi, Zihinbend, Zihnefend, Ozan Beedle, Dürüstlük Dürterölçer, Düşman Camı
-Gösterici, Sır Sezici, Susturucu Tüy, Otomatik Cevap Tüyü, Kendini Karan Oyun Kartları, Gubraithia Ateşi, Çağlar Boyunca Quidditch, En Karanlık Sanatın Sırları
-Septima Vector, Aurora Sinistra, Madam Malkin, Aidan Lynch, Rodolphus Lestrange, Augustus Rookwood, Hestia Jones, Emmeline Vance
-Sturgis Podmore, Obscurus
+Dursley Ailesi, Harry'nin Asası, Birinci Sınıf Öğrencisi, Okul Malzemeleri Listesi, Bina Puanı, Ceza Almak
+Quidditch Takım Kaptanı, Şaka Dükkânı, Taşlaşmak, Bina Başkanı, Hogwarts'ta Noel
+Vaftiz Babası, Okul Bekçisi, Yasak Koridor, Yatakhane, Yüzyılın En Genç Arayıcısı, Sınıf Başkanı, Melez
+Çapulcular, Dırdırcı, Sihir Bakanı, Kehanet Salonu, Öğrenciler Başkanı
+Kehanet Küresi
+Şampiyonların Seçilmesi, Slughorn'un Partisi, Ozan Beedle
 # Kişiler
-Narcissa Malfoy, Bayan Figg, Madam Pince, Stan Shunpike, Madam Rosmerta, Frank Longbottom, Millicent Bulstrode, Alicia Spinnet
-Michael Corner, Terry Boot, Anthony Goldstein, Roger Davies, Dennis Creevey, Demelza Robins, Alice Longbottom, Amelia Bones
-Andromeda Tonks, Reginald Cattermole, Dirk Cresswell, Bayan Cole, Travers, Marcus Belby, Antioch Peverell, Cadmus Peverell
-James Sirius Potter, Lily Luna Potter, Hugo Granger-Weasley, Delphini, Theseus Scamander, Leta Lestrange, Yusuf Kama, Percival Graves
-Seraphina Picquery, Rolf Scamander, Eleazar Fig, Sebastian Sallow, Poppy Sweeting, Natsai Onai, Matilda Weasley, Aesop Sharp
+Narcissa Malfoy, Bayan Figg, Madam Pince, Stan Shunpike, Madam Rosmerta
 # Yaratıklar ve hayvanlar
 Trevor, Pigwidgeon, Errol, Cinperi, Bowtruckle
 # Büyüler
-Reparo, Incendio, Muffliato, Episkey, Sonorus, Reducto, Bombarda, Diffindo
-Confundo, Impedimenta, Finite Incantatem, Homenum Revelio, Expulso, Lumos Maxima, Lumos Solem, Colloportus
-Relashio, Confringo, Bombarda Maxima, Glacius, Glisseo, Geminio, Flagrante, Locomotor Mortis
-Langlock, Oppugno, Obscuro, Orchideous, Avis, Portus, Protego Horribilis, Protego Totalum
-Protego Diabolica, Revelio, Rennervate, Reducio, Partis Temporus, Meteolojinx Recanto, Incarcerous, Impervius
-Furnunculus, Everte Statum, Duro, Depulso, Deletrius, Defodio, Cave Inimicum, Carpe Retractum
-Aresto Momentum, Ascendio, Aparecium, Dissendium, Brackium Emendo, Flipendo, Ferula, Conjunctivitis
+Reparo, Incendio, Muffliato, Sonorus, Reducto, Bombarda, Diffindo
+Confundo, Impedimenta, Finite Incantatem, Lumos Maxima
 # Nesneler
 Gaunt'ın Yüzüğü, Uzayan Kulaklar, Püfür, Knut, Sickle, Yaşam İksiri, Kurtboğan İksiri
 # Yerler
-Dervish ve Banges, Scrivenshaft'ın Tüy Kalem Dükkânı, Eeylops Baykuş Dükkânı, Kaliteli Quidditch Eşyaları, Gambol ve Japes, Ilvermorny, Castelobruxo, Mahoutokoro
-Uagadou, Koldovstoretz, Hogsmeade İstasyonu, Mızmız Myrtle'ın Tuvaleti, Sınıf Başkanları Banyosu, Hufflepuff Ortak Salonu, Ravenclaw Kulesi, Kehanet Sınıfı
-Hogwarts Seraları, Hogwarts Kayıkhanesi, Hogwarts Avlusu, Bakanlık Mahkemesi, Riddle'ın Yetimhanesi, Uçan Halı, Ölüm Odası, Zaman Odası
-Aşk Odası
+Hogsmeade İstasyonu, Mızmız Myrtle'ın Tuvaleti, Sınıf Başkanları Banyosu, Hufflepuff Ortak Salonu, Ravenclaw Kulesi
+Hogwarts Seraları, Hogwarts Kayıkhanesi, Riddle'ın Yetimhanesi, Uçan Halı
 # Dersler, kavramlar ve olaylar
-Tılsım Dersi, Birinci Büyücü Savaşı, Hogwarts: Bir Tarih
+Tılsım Dersi, Hogwarts: Bir Tarih
 # Oyuncular ve yaratıcılar
-Robert Pattinson, Michael Gambon, Richard Harris, Evanna Lynch, Imelda Staunton, Chris Columbus, Alfonso Cuarón, David Yates
-David Thewlis, Jason Isaacs, Brendan Gleeson, Jim Broadbent, Kenneth Branagh, Warwick Davis, Timothy Spall, Mark Williams
-Julie Walters, David Tennant, James ve Oliver Phelps, Clémence Poésy, Katie Leung, Domhnall Gleeson, Bill Nighy, John Hurt
-Mike Newell, Mads Mikkelsen, Colin Farrell, Fiona Shaw, Richard Griffiths, Harry Melling, Miriam Margolyes, David Bradley
-Alexandre Desplat, Patrick Doyle, Nicholas Hooper, Steve Kloves, David Heyman, Hogwarts Legacy, Harry Potter Stüdyo Turu
+Robert Pattinson, Michael Gambon, Richard Harris, Evanna Lynch, Imelda Staunton, Chris Columbus, Alfonso Cuarón
+David Tennant, James ve Oliver Phelps
+Mads Mikkelsen, Colin Farrell
+Hogwarts Legacy, Harry Potter Stüdyo Turu
 # Film sahneleri
 Hagrid'in Harry'ye Pasta Getirmesi, Dobby'nin Özgür Kalması, Şahgaga'nın Kurtarılması, Snape'in Kurt Adama Siper Olması, Göl Altındaki Görev, Cedric'in Ölümü, Malfoy'un Gelinciğe Dönüşmesi, Harry ile Cho'nun Öpüşmesi
 Umbridge'in Ceza Kalemi, Dumbledore ile Voldemort'un Düellosu, Bill ile Fleur'un Düğünü, Gringotts Soygunu, Yasak Ormanda Teslim Olmak
 # Yaratıklar
-Hokey, Bogrod, Magorian, Ronan, Bane, Hermes, Pickett, Occamy
-Demiguise, Erumpent, Kelpi, Zouwu, Grindylow, Gulyabani, Yer Cücesi
+Gulyabani
 # Kavramlar ve olaylar
-Aritmansi, Astronomi Dersi, Antik Rünler, Metamorfmagus, Asa Özü, Anka Teleği, Ejderha Yüreği, Kardeş Asalar
-Kan Haini, Likantropi, Obliviatör, Quidditch Hakemi, Yüz Elli Puan, Wronski Aldatmacası, Bludger Darbesi, Cisimlenme Ehliyeti
-Reşit Olmayan Büyücülük, Uluslararası Gizlilik Tüzüğü, Birinci Görev, İkinci Görev, Üçüncü Görev, Yedi Hortkuluk, Ruhun Bölünmesi, Annesinin Sevgisi
-Potterwatch, Ölüm Yiyen Baskını, Kapanışta Açılırım, En Çekici Gülümseme Ödülü, Peeves'in Şarkısı, Mungo'da Noel, Ölüm Günü Partisi, Seçmen Şapka'nın Şarkısı
-Asanın Sadakati
+Astronomi Dersi, Kardeş Asalar
+Quidditch Hakemi, Yüz Elli Puan, Cisimlenme Ehliyeti
+Yedi Hortkuluk, Annesinin Sevgisi
+Ölüm Yiyen Baskını, En Çekici Gülümseme Ödülü, Ölüm Günü Partisi, Seçmen Şapka'nın Şarkısı
 # Sahneler
-Harry'nin Kapıya Bırakılması, Hagrid'in Dudley'ye Kuyruk Takması, Neville'in Arkadaşlarına Karşı Çıkması, Son Dakikada Verilen Puanlar, Norbert'in Yumurtadan Çıkması, Kapının Harry'ye Kapanması, Lockhart'ın Hafızasını Kaybetmesi, Hagrid'in Azkaban'a Götürülmesi
-Ginny'nin Kurtarılması, Hermione'nin Taşlaşması, Şişman Hanım'ın Kaçması, Scabbers'ın Pettigrew Çıkması, Trende Ruh Emici, Snape'e Üç Asayla Saldırmak, Zamanda Geri Gidip Kurtarmak, Harry'nin Adının Kadehten Çıkması
-Ron ile Harry'nin Küsmesi, Hermione'nin Merdivenden İnişi, Kampın Ateşe Verilmesi, Sahte Moody'nin Yakalanması, Harry'nin Mahkemesi, Arthur'a Yılan Saldırısı, Ordunun İlk Dersi, Testralle Londra'ya Uçmak
-Kehanetin Kırılması, Snape'in Yemin Etmesi, Draco'nun Asayı İndirmesi, Hedwig'in Ölümü, Bakanlığa Kılık Değiştirip Girmek, Ron'un Ayrılıp Dönmesi, Harry'nin Anne Babasının Mezarı, Hermione'nin İşkence Görmesi
-Hogwarts'a Tünelden Dönüş, Hayaletten Tacın Yerini Öğrenmek, İhtiyaç Odası'nın Yanması, Narcissa'nın Yalan Söylemesi, King's Cross'ta Dumbledore, Anne Babasının Ruhunu Görmek
+Harry'nin Kapıya Bırakılması, Neville'in Arkadaşlarına Karşı Çıkması, Son Dakikada Verilen Puanlar, Norbert'in Yumurtadan Çıkması, Kapının Harry'ye Kapanması, Lockhart'ın Hafızasını Kaybetmesi, Hagrid'in Azkaban'a Götürülmesi
+Ginny'nin Kurtarılması, Hermione'nin Taşlaşması, Şişman Hanım'ın Kaçması, Scabbers'ın Pettigrew Çıkması, Trende Ruh Emici, Snape'e Üç Asayla Saldırmak, Harry'nin Adının Kadehten Çıkması
+Ron ile Harry'nin Küsmesi, Hermione'nin Merdivenden İnişi, Kampın Ateşe Verilmesi, Sahte Moody'nin Yakalanması, Harry'nin Mahkemesi, Arthur'a Yılan Saldırısı, Testralle Londra'ya Uçmak
+Kehanetin Kırılması, Draco'nun Asayı İndirmesi, Hedwig'in Ölümü, Bakanlığa Kılık Değiştirip Girmek, Ron'un Ayrılıp Dönmesi, Harry'nin Anne Babasının Mezarı, Hermione'nin İşkence Görmesi
+İhtiyaç Odası'nın Yanması, Narcissa'nın Yalan Söylemesi, King's Cross'ta Dumbledore

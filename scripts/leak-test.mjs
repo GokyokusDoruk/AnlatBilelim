@@ -89,8 +89,8 @@ async function idle() {
 const baseline = await idle();
 const series = [];
 for (let c = 1; c <= CYCLES; c++) {
-  await playRound(7, '[role=timer]'); // Çizme
-  await playRound(4, '[role=timer]'); // 15 Kelime
+  await playRound(7, '.timer'); // Çizme
+  await playRound(4, '.timer'); // 15 Kelime
   await setBoard(22); // Karışık: çark
   await sleep(1500);
   const snap = await idle();

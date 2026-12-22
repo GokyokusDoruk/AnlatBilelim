@@ -1,40 +1,49 @@
 # Harry Potter: Çizme kelimeleri (çizilebilir nesne, yaratık, yer ve sahneler)
+# Bir kelime en fazla 2 oyun modunda bulunabilir (build-words.mjs denetler).
 @1
-Uçan Süpürge, Büyücü Asası, Büyücü Şapkası, Cadı Kazanı, Yuvarlak Gözlük, Baykuş Kafesi, Altın Snitch
-Hogwarts Şatosu, Hogwarts Ekspresi, Seçmen Şapka, Harry Potter, Hagrid, Voldemort, Dumbledore'un Sakalı
-Şimşek Yara İzi, Mektup Getiren Baykuş, Sihirli Kitap, Ejderha Yumurtası, Üç Başlı Köpek, Uçan Araba
-İksir Şişesi, Büyücü Pelerini, Dev Örümcek, Süpürgeye Binen Cadı, Havada Duran Mumlar
+Uçan Süpürge, Büyücü Asası, Büyücü Şapkası, Cadı Kazanı, Yuvarlak Gözlük, Baykuş Kafesi, Altın Snitch, Hogwarts Şatosu
+Hogwarts Ekspresi, Seçmen Şapka, Harry Potter, Dumbledore'un Sakalı, Şimşek Yara İzi, Mektup Getiren Baykuş, Sihirli Kitap, Ejderha Yumurtası
+Üç Başlı Köpek, Uçan Araba, İksir Şişesi, Büyücü Pelerini, Dev Örümcek, Süpürgeye Binen Cadı, Havada Duran Mumlar, Asadan Çıkan Işık
+Kitap Yığını, Kaynayan Kazan, Süpürge Yarışı, Oyulmuş Balkabağı, Gece Uçan Baykuş
 @2
-Dobby, Çapulcu Haritası, Görünmezlik Pelerini, Zaman Döndürücü, Quidditch Sahası, Quidditch Çemberleri, Şamarcı Söğüt
-Felsefe Taşı, Ateş Kadehi, Hagrid'in Kulübesi, Yasak Orman, Hedwig, Fawkes, Crookshanks
-Gryffindor Aslanı, Slytherin Yılanı, Ravenclaw Kartalı, Hufflepuff Porsuğu, Çikolatalı Kurbağa, Bertie Bott Şekerleri
-Hogwarts Arması, Peron Dokuz Üç Çeyrek, Karanlık İşaret, Ruh Emici, Hareketli Merdivenler, Tüy Kalem ve Mürekkep
+Dobby, Çapulcu Haritası, Görünmezlik Pelerini, Zaman Döndürücü, Quidditch Sahası, Quidditch Çemberleri, Şamarcı Söğüt, Felsefe Taşı
+Ateş Kadehi, Hagrid'in Kulübesi, Yasak Orman, Hedwig, Fawkes, Crookshanks, Gryffindor Aslanı, Slytherin Yılanı
+Ravenclaw Kartalı, Hufflepuff Porsuğu, Çikolatalı Kurbağa, Bertie Bott Şekerleri, Hogwarts Arması, Peron Dokuz Üç Çeyrek, Karanlık İşaret, Ruh Emici
+Hareketli Merdivenler, Tüy Kalem ve Mürekkep, Gryffindor Bayrağı, Slytherin Bayrağı, Quidditch Topları Sandığı, Trendeki Şeker Arabası, Ruloyla Bağlı Parşömen
 @3
-Ölüm Yadigârları Sembolü, Kelid Aynası, Hızır Otobüs, Adamotu, Gryffindor'un Kılıcı, Basilisk, Nagini, Aragog
-Dobby'nin Çorabı, Merdiven Altı Dolabı, Gringotts Bankası, Şahgaga, Moody'nin Gözü
-Uçan Anahtarlar, Dudley'nin Domuz Kuyruğu, Geyik Patronus, Çığırtkan, Uçuç Tozu, Kaymakbirası
-Dumbledore'un Gözlüğü, Büyücü Satrancı
+Ölüm Yadigârları Sembolü, Kelid Aynası, Hızır Otobüs, Adamotu, Gryffindor'un Kılıcı, Basilisk, Dobby'nin Çorabı, Merdiven Altı Dolabı
+Gringotts Bankası, Şahgaga, Moody'nin Gözü, Uçan Anahtarlar, Dudley'nin Domuz Kuyruğu, Patronus Geyiği, Çığırtkan, Uçuç Tozu
+Kaymak Birası, Dumbledore'un Gözlüğü, Sihirbaz Satrancı, Yılanlı Musluk, Satranç Veziri, Gringotts Vagonu, Malfoy'un Yılanlı Bastonu, Sirius'un Aranıyor Afişi
+Ron'un Kırık Asası
 @4
-Testral, Düşünseli, Bağıran Baraka, Slytherin'in Madalyonu, Ravenclaw'un Tacı, Hufflepuff'ın Kupası, Diriltme Taşı
-Kovuk, Hortkuluk, Luna'nın Aslan Şapkası, Dırdırcı Dergisi, Kaybolan Dolap, Baykuşhane
-Durmstrang Gemisi, Beauxbatons Arabası, Marge Hala Balonu, Azkaban Kulesi, Sihir Bakanlığı Çeşmesi, Weasley Saati
+Testral, Düşünseli, Bağıran Baraka, Slytherin'in Madalyonu, Ravenclaw'un Tacı, Hufflepuff'ın Kupası, Diriltme Taşı, Kovuk
+Hortkuluk, Luna'nın Aslan Şapkası, Dırdırcı Dergisi, Kaybolan Dolap, Baykuşhane, Durmstrang Gemisi, Beauxbatons Arabası, Marge Hala Balonu
+Azkaban Kulesi, Sihir Bakanlığı Çeşmesi, Weasley Saati, Luna'nın Turp Küpeleri, Şanlı El, İki Taraflı Ayna, Kan Tüyü, Ölüm Yiyen Maskesi
+Moody'nin Tahta Bacağı
 @0
-Hermione Granger, Ron Weasley, Severus Snape, Draco Malfoy, Lord Voldemort, Rubeus Hagrid, Albus Dumbledore
-Luna Lovegood, Bellatrix Lestrange, Sirius Black, Remus Lupin, Dolores Umbridge, Minerva McGonagall, Alastor Moody
-Fred ve George, Neville ve Kurbağası, Mızmız Myrtle, Neredeyse Kafasız Nick, Şişman Hanım Tablosu, Peeves, Profesör Quirrell
-Scabbers, Norbert, Fluffy, Fang, Hipogrif, Sentor, Trol, Cincüce, Kurt Adam, Tek Boynuzlu At, Anka Kuşu
-Cüceperi, Böcürt, Dev Mürekkep Balığı, Deniz İnsanı, Niffler, Bowtruckle, Macar Boynuzkuyruğu, Ev Cini
-Bludger, Quaffle, Bludger Sopası, Nimbus İki Bin, Ateşoku, Bina Kupası, Quidditch Kupası, Üçbüyücü Kupası
-Mürver Asa, Tom Riddle'ın Günlüğü, Hermione'nin Boncuklu Çantası, Hagrid'in Pembe Şemsiyesi, Gümüş El, Işık Söndürücü
-Büyük Salon, Kara Göl, Astronomi Kulesi, Sırlar Odası, Diagon Yolu, Hogsmeade, Üç Süpürge, Sızdıran Kazan, İhtiyaç Odası
-Privet Drive Dört Numara, Grimmauld Meydanı On İki Numara, Azkaban, King's Cross İstasyonu, Gryffindor Kulesi, Deniz Kabuğu Kulübesi
-Weasley Kazağı, Bina Atkısı, Balkabağı Suyu, Balkabağı Pastası, Kristal Küre, Çay Falı, Altın Yumurta, Kurbağa Kartı
-Kükreyen Zarf, Isıran Kitap, Burun Kanatan Şeker, Uzayan Kulaklar, Oynayan Fotoğraf, Büyücü Gazetesi, Kum Saatleri, Hayalet Şöleni
-Lumos, Wingardium Leviosa, Expecto Patronum, Aguamenti, Expelliarmus, Avada Kedavra, Morsmordre, Serpensortia, Incendio, Reparo
+Neville ve Kurbağası, Şişman Hanım Tablosu, Tek Boynuzlu At, Anka Kuşu, Cinperi, Dev Mürekkep Balığı, Deniz Halkı, Bludger Sopası
+Quidditch Kupası, Üçbüyücü Kupası, Hagrid'in Pembe Şemsiyesi, King's Cross İstasyonu, Gryffindor Kulesi, Bina Atkısı, Balkabağı Pastası, Kristal Küre
+Çay Falı, Altın Yumurta, Kurbağa Kartı, Isıran Kitap, Burunkanatan Nugat, Oynayan Fotoğraf, Kum Saatleri, Hayalet Şöleni
 # Film sahneleri
-Mektup Yağmuru, Duvardan Perona Geçmek, Kayıklarla Hogwarts'a Varış, Trolün Burnuna Asa Sokmak, Devasa Satranç Sahnesi
-Şapkadan Kılıç Çıkarmak, Uçan Arabanın Ağaca Çarpması, Basilisk ile Dövüş, Örümceklerin Kovalaması, Şahgaga'ya Binmek
-Otobüsün Sıkışarak Geçmesi, Göl Kıyısında Patronus, Ejderhadan Kaçmak, Göl Altında Rehineler, Labirentte Kaybolmak, Noel Balosu Dansı
-İkizlerin Havai Fişekleri, Gökyüzünde Karanlık İşaret, Asaların Göğe Kaldırılması, Hogwarts'ın Yanması, Yedi Potter
-Gringotts'tan Ejderhayla Kaçış, Neville'in Yılanı Kesmesi, Hogwarts Köprüsünün Yıkılması, Dobby'nin Mezarı, Çadırda Kamp
-Ron'un Sümüklü Böcek Kusması, Hermione'nin Kediye Dönüşmesi, Voldemort ile Son Düello, Merdivende Tablo Selamı
+Kayıklarla Hogwarts'a Varış, Uçan Arabanın Ağaca Çarpması, Basilisk ile Dövüş, Şahgaga'ya Binmek, Otobüsün Sıkışarak Geçmesi, Göl Altında Rehineler, Labirentte Kaybolmak, Noel Balosu Dansı
+İkizlerin Havai Fişekleri, Gökyüzünde Karanlık İşaret, Hogwarts'ın Yanması, Hogwarts Köprüsünün Yıkılması, Dobby'nin Mezarı, Çadırda Kamp, Ron'un Sümüklü Böcek Kusması, Merdivende Tablo Selamı
+# Nesneler
+Ravenclaw Bayrağı, Hufflepuff Bayrağı, Harry'nin Bavulu, Snape'in İksir Dolabı, Zincirli Kitap, Lockhart Posteri, Lockhart'ın Kitapları, Trelawney'nin Gözlüğü
+Luna'nın Renkli Gözlüğü, Umbridge'in Kedili Tabağı, Umbridge'in Pembe Şapkası, Umbridge'in Fiyonklu Ceketi, McGonagall'ın Sivri Şapkası, Ron'un Tören Cübbesi, Hermione'nin Balo Elbisesi, Neville'in Büyükannesinin Şapkası
+Harry'nin Doğum Günü Pastası, Tavana Yapışan Pasta, Dudley'nin Hediye Dağı, Hagrid'in Arbaleti, Hagrid'in Balkabakları, Hagrid'in Lambası, Sahte Asa, Quidditch Forması
+Quidditch Tribünü, Quidditch Puan Tablosu, Kırılan Nimbus, Süpürge Bakım Seti, Quidditch Gözlüğü, Kehanet Küreleri Rafı, Uçan Kâğıt Notlar, Bakanlık Asansörü
+Kırmızı Telefon Kulübesi, Perdeli Kemer, Sahte Madalyon, Kanlı Bıçak, Yanan Kupa Yığını, Altın Dolu Kasa, Büyücü Paraları, Büyücü Radyosu
+Sihirli Çadır, Sirius'un Motosikleti, Şişedeki Anı, Ozan Beedle'ın Kitabı, Asa Kutuları, Kurbağa Korosu
+# Yerler
+Ollivander'ın Dükkânı, Balyumruk Vitrini, Weasley İkizlerinin Dükkânı, Denizin Ortasındaki Kulübe, Hogwarts Arabası, Hogwarts Köprüsü, Sırlar Odası'nın Kapısı, Slytherin'in Taş Yüzü
+Armutlu Tablo, Kitap Dolu Kütüphane, Hogwarts Serası, Kuledeki Teleskop, İksir Sınıfı, Tuğla Duvardaki Geçit, Hogsmeade'de Kar, Riddle Evi
+Kasvetli Mezarlık, Dumbledore'un Beyaz Mezarı, Potter'ların Yıkık Evi, Luna'nın Kule Evi, Mağaradaki Ada, Hogwarts'ın Kalkan Kubbesi, Buzlu Balo Salonu, Turnuva Labirenti
+Ejderha Kafesi, Şampiyonların Çadırı, Kampta Yüzlerce Çadır, Gölün Dibindeki Köy, Mungo'nun Vitrini, Yatakhane Yatakları
+# Yaratıklar ve kişiler
+Pigwidgeon'un Kafesi, Errol'un Cama Çarpması, Arnold'un Tüyleri, Dev Grawp, Akromantula Yuvası, Kitap Okuyan Kedi, Gümüş Su Samuru, Gümüş Tavşan
+Gümüş Dişi Geyik, Sarığın Altındaki Yüz, Şövalye Tablosu, Kafasız Atlı Hayaletler, Beyaz Gelincik, Ateşten Yılan, Zincirli Ejderha, Kanatlı At
+Böcek Kılığındaki Gazeteci, Newt'ün Bavulu, Kartal Heykelli Kapı, Zırhlı Şövalye Heykelleri
+# Sahneler
+Kendi Kendine Çalan Arp, Pencere Parmaklığını Söken Araba, Duvardaki Kanlı Yazı, Dolaptan Çıkan Örümcek, Gölün Üstünde Uçmak, Karda Ayak İzleri, Ejderhanın Yumurtasına Oturması, Birbirine Çarpan İki Işın
+Havada Asılı Cadı, Sahilde Mezar Kazmak, Göldeki Kılıç, Kapıya Sığmayan Dev, Sırada Bekleyen Birinci Sınıflar, Devrilen Raflar, Köprünün Ortasında Neville, Taburede Seçim
+Bebek Harry'nin Beşiği, Trende Uyuyan Profesör

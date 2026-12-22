@@ -1,63 +1,68 @@
 # Harry Potter: 15 Kelime (sözle tarif edilen kişi, yer, büyü, nesne ve sahneler)
+# Bir kelime en fazla 2 oyun modunda bulunabilir (build-words.mjs denetler).
 @1
-Hogwarts, Harry Potter, Hermione Granger, Ron Weasley, Albus Dumbledore, Lord Voldemort, Hagrid, Draco Malfoy
-Gryffindor, Slytherin, Quidditch, Seçmen Şapka, Hedwig, Dobby, Felsefe Taşı, Görünmezlik Pelerini
-Altın Snitch, Uçan Süpürge, Büyücü Asası, Yasak Orman, Büyük Salon, Muggle, Avada Kedavra, Wingardium Leviosa
-Hogwarts Mektubu, Yara İzi, Büyücü, Sırlar Odası, Azkaban
+Büyücü Okulu, Büyü Yapmak, Harry Potter Filmleri, Harry Potter Kitapları, Hogwarts Binaları, Büyücü Dünyası, Hogwarts'ta İlk Gün, Ron'un Kızıl Saçları
+Kötü Büyücü, Büyücü Düellosu, Büyü Dersi, Cadılar Bayramı Şöleni, Voldemort'un Burnu, Hogwarts Öğretmenleri, Gizli Geçit, Asa Dükkânı
+Baykuş Dükkânı, Harry ile Ron'un Dostluğu, Harry Potter Hayranı, Hogwarts'a Kabul Edilmek, Gryffindor Takımı
 @2
-Ravenclaw, Hufflepuff, Severus Snape, Sirius Black, Minerva McGonagall, Neville Longbottom, Ginny Weasley, Luna Lovegood
-Fred ve George, Ruh Emici, Ölüm Yiyen, Diagon Yolu, Hogsmeade, Gringotts, Çapulcu Haritası, Zaman Döndürücü
-Ateş Kadehi, Expecto Patronum, Expelliarmus, Alohomora, Lumos, Accio, Kaymakbirası, Çikolatalı Kurbağa
-Peron Dokuz Üç Çeyrek, Hogwarts Ekspresi, Şamarcı Söğüt, Sihir Bakanlığı, Baykuş Postası
+Dursley Ailesi, Harry'nin Asası, Birinci Sınıf Öğrencisi, Okul Malzemeleri Listesi, Bina Puanı, Ceza Almak, Hogwarts Arabaları, Quidditch Takım Kaptanı
+Büyücü Parası, Şaka Dükkânı, Taşlaşmak, Kütüphanede Araştırma, Bina Başkanı, Hogwarts'ta Noel, Vaftiz Babası, Okul Bekçisi
+Yasak Koridor, Yetim Harry, Yatakhane, Yüzyılın En Genç Arayıcısı
 @3
-Remus Lupin, Bellatrix Lestrange, Dolores Umbridge, Gilderoy Lockhart, Alastor Moody, Peter Pettigrew, Cedric Diggory, Viktor Krum
-Hortkuluk, Mürver Asa, Diriltme Taşı, Düşünseli, Kelid Aynası, İhtiyaç Odası, Basilisk, Hipogrif
-Böcürt, Animagus, Seherbaz, Safkan, Kofti, Uçuç Tozu, Çok Özlü İksir, Felix Felicis
-Üçbüyücü Turnuvası, Kovuk, Dumbledore'un Ordusu, Gelecek Postası, Noel Balosu
+Sınıf Başkanı, Melez, Çapulcular, Dırdırcı, Sihir Bakanı, Kehanet Salonu
+Envaigöz, Tükürenbilye, Öğrenciler Başkanı, F.Y.B.S. Sınavları, Burunkanatan Nugat, Bayıltan Lezzetler, Kusma Pastili, Kaytartan Çerez Kutusu
+Anlık Karanlık Tozu, Gösterişli Parlamalar, Sahte Galleon, Kehanet Küresi, Bakanlık Atriyumu, Şampiyonların Seçilmesi, Slughorn'un Partisi
 @4
-Rowena Ravenclaw, Salazar Slytherin, Regulus Black, Horace Slughorn, Rita Skeeter, Kreacher, Nicolas Flamel, Gellert Grindelwald
-Amortentia, Veritaserum, Sectumsempra, Obliviate, Priori Incantatem, Bozulmaz Yemin, Zihinbend, Zihnefend
-Grimmauld Meydanı, Knockturn Yolu, Durmstrang, Beauxbatons, Godric's Hollow, Malfoy Malikânesi, Nurmengard, Testral
-Kaybolan Dolap, Üç Kardeşin Hikâyesi, Ozan Beedle, Lanetli Çocuk, Inferius
+Zihinbend, Zihnefend, Ozan Beedle, Dürüstlük Dürterölçer, Düşman Camı, Gösterici, Sır Sezici, Susturucu Tüy
+Otomatik Cevap Tüyü, Kendini Karan Oyun Kartları, Gubraithia Ateşi, Çağlar Boyunca Quidditch, En Karanlık Sanatın Sırları, Septima Vector, Aurora Sinistra, Madam Malkin
+Aidan Lynch, Rodolphus Lestrange, Augustus Rookwood, Hestia Jones, Emmeline Vance, Sturgis Podmore, Obscurus
 @0
 # Kişiler
-Molly Weasley, Arthur Weasley, Percy Weasley, Bill Weasley, Charlie Weasley, James Potter, Lily Potter, Lucius Malfoy, Narcissa Malfoy
-Dudley Dursley, Vernon Dursley, Petunia Dursley, Marge Hala, Bayan Figg, Cho Chang, Fleur Delacour, Lavender Brown, Pansy Parkinson
-Seamus Finnigan, Dean Thomas, Oliver Wood, Lee Jordan, Colin Creevey, Crabbe ve Goyle, Blaise Zabini, Cormac McLaggen, Katie Bell
-Nymphadora Tonks, Kingsley Shacklebolt, Cornelius Fudge, Rufus Scrimgeour, Barty Crouch, Igor Karkaroff, Madam Maxime, Mundungus Fletcher
-Filius Flitwick, Pomona Sprout, Sybill Trelawney, Quirinus Quirrell, Madam Pomfrey, Madam Hooch, Madam Pince, Profesör Binns, Argus Filch
-Aberforth Dumbledore, Ariana Dumbledore, Tom Riddle, Merope Gaunt, Marvolo Gaunt, Bathilda Bagshot, Xenophilius Lovegood, Fenrir Greyback
-Helga Hufflepuff, Godric Gryffindor, Helena Ravenclaw, Kanlı Baron, Mızmız Myrtle, Neredeyse Kafasız Nick, Peeves, Şişman Hanım
-Stan Shunpike, Bay Ollivander, Madam Rosmerta, Newt Scamander, Teddy Lupin, Albus Severus Potter, Scorpius Malfoy, Frank Longbottom
+Narcissa Malfoy, Bayan Figg, Madam Pince, Stan Shunpike, Madam Rosmerta, Frank Longbottom, Millicent Bulstrode, Alicia Spinnet
+Michael Corner, Terry Boot, Anthony Goldstein, Roger Davies, Dennis Creevey, Demelza Robins, Alice Longbottom, Amelia Bones
+Andromeda Tonks, Reginald Cattermole, Dirk Cresswell, Bayan Cole, Travers, Marcus Belby, Antioch Peverell, Cadmus Peverell
+James Sirius Potter, Lily Luna Potter, Hugo Granger-Weasley, Delphini, Theseus Scamander, Leta Lestrange, Yusuf Kama, Percival Graves
+Seraphina Picquery, Rolf Scamander, Eleazar Fig, Sebastian Sallow, Poppy Sweeting, Natsai Onai, Matilda Weasley, Aesop Sharp
 # Yaratıklar ve hayvanlar
-Fawkes, Nagini, Aragog, Fluffy, Fang, Norbert, Crookshanks, Scabbers, Şahgaga, Bayan Norris, Trevor, Pigwidgeon, Errol, Winky
-Ev Cini, Cincüce, Sentor, Trol, Veela, Kurt Adam, Adamotu, Cüceperi, Deniz İnsanı, Tek Boynuzlu At, Macar Boynuzkuyruğu, Niffler, Bowtruckle
+Trevor, Pigwidgeon, Errol, Cinperi, Bowtruckle
 # Büyüler
-Crucio, Imperio, Nox, Riddikulus, Petrificus Totalus, Protego, Reparo, Incendio, Aguamenti, Levicorpus, Silencio, Muffliato, Episkey
-Morsmordre, Serpensortia, Sonorus, Reducto, Bombarda, Diffindo, Confundo, Impedimenta, Finite Incantatem, Tarantallegra, Rictusempra
-Oculus Reparo, Homenum Revelio, Affedilmez Lanetler, Sadakat Büyüsü, Cisimlenmek
+Reparo, Incendio, Muffliato, Episkey, Sonorus, Reducto, Bombarda, Diffindo
+Confundo, Impedimenta, Finite Incantatem, Homenum Revelio, Expulso, Lumos Maxima, Lumos Solem, Colloportus
+Relashio, Confringo, Bombarda Maxima, Glacius, Glisseo, Geminio, Flagrante, Locomotor Mortis
+Langlock, Oppugno, Obscuro, Orchideous, Avis, Portus, Protego Horribilis, Protego Totalum
+Protego Diabolica, Revelio, Rennervate, Reducio, Partis Temporus, Meteolojinx Recanto, Incarcerous, Impervius
+Furnunculus, Everte Statum, Duro, Depulso, Deletrius, Defodio, Cave Inimicum, Carpe Retractum
+Aresto Momentum, Ascendio, Aparecium, Dissendium, Brackium Emendo, Flipendo, Ferula, Conjunctivitis
 # Nesneler
-Slytherin'in Madalyonu, Hufflepuff'ın Kupası, Ravenclaw'un Tacı, Gaunt'ın Yüzüğü, Tom Riddle'ın Günlüğü, Gryffindor'un Kılıcı, Ölüm Yadigârları
-Nimbus İki Bin, Ateşoku, Bludger, Quaffle, Tüy Kalem, Parşömen, Çığırtkan, Uzayan Kulaklar, Hızır Otobüs, Uçan Araba, Anahtar (Portkey)
-Bertie Bott Şekerleri, Balkabağı Suyu, Weasley Kazağı, Dırdırcı, Isıran Kitap, Kurbağa Kartı, Hermione'nin Boncuklu Çantası, Işık Söndürücü
-Galleon, Knut, Sickle, Büyücü Satrancı, Yaşam İksiri, Kurtboğan İksiri, Altın Yumurta, Moody'nin Gözü
+Gaunt'ın Yüzüğü, Uzayan Kulaklar, Püfür, Knut, Sickle, Yaşam İksiri, Kurtboğan İksiri
 # Yerler
-Privet Drive, Merdiven Altı Dolabı, Sızdıran Kazan, Üç Süpürge, Domuz Kafası, Balyumruk, Zonko, Borgin ve Burkes, Flourish ve Blotts
-Bağıran Baraka, Kara Göl, Astronomi Kulesi, Baykuşhane, Hastane Kanadı, Müdürün Odası, Yasak Bölüm, Hogwarts Mutfağı, Quidditch Sahası
-Gryffindor Ortak Salonu, Slytherin Zindanı, Deniz Kabuğu Kulübesi, Gizem Dairesi, Kehanet Salonu, Little Hangleton, St. Mungo Hastanesi, King's Cross İstasyonu
+Dervish ve Banges, Scrivenshaft'ın Tüy Kalem Dükkânı, Eeylops Baykuş Dükkânı, Kaliteli Quidditch Eşyaları, Gambol ve Japes, Ilvermorny, Castelobruxo
+Mahoutokoro, Uagadou, Koldovstoretz, Hogsmeade İstasyonu, Mızmız Myrtle'ın Tuvaleti, Sınıf Başkanları Banyosu, Hufflepuff Ortak Salonu, Ravenclaw Kulesi
+Kehanet Sınıfı, Hogwarts Seraları, Hogwarts Kayıkhanesi, Hogwarts Avlusu, Bakanlık Mahkemesi, Riddle'ın Yetimhanesi, Uçan Halı, Ölüm Odası
+Zaman Odası, Aşk Odası
 # Dersler, kavramlar ve olaylar
-Karanlık Sanatlara Karşı Savunma, Biçim Değiştirme, Bitkibilim, İksir Dersi, Tılsım Dersi, Kehanet Dersi, Sihir Tarihi, Muggle Bilimleri, Sihirli Yaratıkların Bakımı
-Bina Kupası, Quidditch Dünya Kupası, Düello Kulübü, Slug Kulübü, Sınıf Başkanı, Arayıcı, Tutucu, Kovalayıcı, Vurucu, Bulanık, Melez, Çatalağız
-Karanlık İşaret, Karanlık Lord, Sağ Kalan Çocuk, Seçilmiş Kişi, Zümrüdüanka Yoldaşlığı, Çapulcular, Kılkuyruk, Patiayak, Çatalak, Aylak, Melez Prens
-S.B.D. Sınavları, Hogwarts Savaşı, Birinci Büyücü Savaşı, Hogwarts: Bir Tarih, Fantastik Canavarlar
+Tılsım Dersi, Birinci Büyücü Savaşı, Hogwarts: Bir Tarih
 # Oyuncular ve yaratıcılar
-J. K. Rowling, Daniel Radcliffe, Emma Watson, Rupert Grint, Alan Rickman, Maggie Smith, Tom Felton, Helena Bonham Carter, Robbie Coltrane, Robert Pattinson
-Ralph Fiennes, Gary Oldman, Michael Gambon, Richard Harris, Evanna Lynch, Imelda Staunton, Chris Columbus, Alfonso Cuarón, David Yates, John Williams
+Robert Pattinson, Michael Gambon, Richard Harris, Evanna Lynch, Imelda Staunton, Chris Columbus, Alfonso Cuarón, David Yates
+David Thewlis, Jason Isaacs, Brendan Gleeson, Jim Broadbent, Kenneth Branagh, Warwick Davis, Timothy Spall, Mark Williams
+Julie Walters, David Tennant, James ve Oliver Phelps, Clémence Poésy, Katie Leung, Domhnall Gleeson, Bill Nighy, John Hurt
+Mike Newell, Mads Mikkelsen, Colin Farrell, Fiona Shaw, Richard Griffiths, Harry Melling, Miriam Margolyes, David Bradley
+Alexandre Desplat, Patrick Doyle, Nicholas Hooper, Steve Kloves, David Heyman, Hogwarts Legacy, Harry Potter Stüdyo Turu
 # Film sahneleri
-Tuvaletteki Trol, Mektup Yağmuru, Devasa Satranç Sahnesi, Uçan Anahtarlar, Şeytan Kapanı, Hagrid'in Harry'ye Pasta Getirmesi, Camın Kaybolması
-Uçan Arabayla Hogwarts'a Gitmek, Sümüklü Böcek Kusmak, Hermione'nin Kediye Dönüşmesi, Örümceklerin Kovalaması, Dobby'nin Özgür Kalması, Basilisk ile Dövüş
-Marge Hala'nın Şişmesi, Malfoy'a Yumruk Atmak, Şahgaga'nın Kurtarılması, Göl Kıyısında Patronus, Snape'in Kurt Adama Siper Olması
-Ejderhadan Yumurta Kapmak, Göl Altındaki Görev, Labirent Görevi, Cedric'in Ölümü, Voldemort'un Dönüşü, Malfoy'un Gelinciğe Dönüşmesi
-Harry ile Cho'nun Öpüşmesi, Umbridge'in Ceza Kalemi, İkizlerin Okuldan Kaçışı, Sirius'un Ölümü, Dumbledore ile Voldemort'un Düellosu
-Hortkuluk Mağarası, Dumbledore'un Ölümü, Asaların Göğe Kaldırılması, Yedi Potter, Bill ile Fleur'un Düğünü, Çadırda Dans, Dobby'nin Ölümü
-Gringotts Soygunu, Snape'in Anıları, Yasak Ormanda Teslim Olmak, Neville'in Nagini'yi Öldürmesi, Molly'nin Bellatrix'i Yenmesi, Son Düello, On Dokuz Yıl Sonra
+Hagrid'in Harry'ye Pasta Getirmesi, Dobby'nin Özgür Kalması, Şahgaga'nın Kurtarılması, Snape'in Kurt Adama Siper Olması, Göl Altındaki Görev, Cedric'in Ölümü, Malfoy'un Gelinciğe Dönüşmesi, Harry ile Cho'nun Öpüşmesi
+Umbridge'in Ceza Kalemi, Dumbledore ile Voldemort'un Düellosu, Bill ile Fleur'un Düğünü, Gringotts Soygunu, Yasak Ormanda Teslim Olmak
+# Yaratıklar
+Hokey, Bogrod, Magorian, Ronan, Bane, Hermes, Pickett, Occamy
+Demiguise, Erumpent, Kelpi, Zouwu, Grindylow, Gulyabani, Yer Cücesi
+# Kavramlar ve olaylar
+Aritmansi, Astronomi Dersi, Antik Rünler, Metamorfmagus, Asa Özü, Anka Teleği, Ejderha Yüreği, Kardeş Asalar
+Kan Haini, Likantropi, Obliviatör, Quidditch Hakemi, Yüz Elli Puan, Wronski Aldatmacası, Bludger Darbesi, Cisimlenme Ehliyeti
+Reşit Olmayan Büyücülük, Uluslararası Gizlilik Tüzüğü, Birinci Görev, İkinci Görev, Üçüncü Görev, Yedi Hortkuluk, Ruhun Bölünmesi
+Annesinin Sevgisi, Potterwatch, Ölüm Yiyen Baskını, Kapanışta Açılırım, En Çekici Gülümseme Ödülü, Peeves'in Şarkısı, Mungo'da Noel, Ölüm Günü Partisi
+Seçmen Şapka'nın Şarkısı, Asanın Sadakati
+# Sahneler
+Harry'nin Kapıya Bırakılması, Hagrid'in Dudley'ye Kuyruk Takması, Neville'in Arkadaşlarına Karşı Çıkması, Son Dakikada Verilen Puanlar, Norbert'in Yumurtadan Çıkması, Kapının Harry'ye Kapanması, Lockhart'ın Hafızasını Kaybetmesi, Hagrid'in Azkaban'a Götürülmesi
+Ginny'nin Kurtarılması, Hermione'nin Taşlaşması, Şişman Hanım'ın Kaçması, Scabbers'ın Pettigrew Çıkması, Trende Ruh Emici, Snape'e Üç Asayla Saldırmak, Zamanda Geri Gidip Kurtarmak, Harry'nin Adının Kadehten Çıkması
+Ron ile Harry'nin Küsmesi, Hermione'nin Merdivenden İnişi, Kampın Ateşe Verilmesi, Sahte Moody'nin Yakalanması, Harry'nin Mahkemesi, Arthur'a Yılan Saldırısı, Ordunun İlk Dersi, Testralle Londra'ya Uçmak
+Kehanetin Kırılması, Snape'in Yemin Etmesi, Draco'nun Asayı İndirmesi, Hedwig'in Ölümü, Bakanlığa Kılık Değiştirip Girmek, Ron'un Ayrılıp Dönmesi, Harry'nin Anne Babasının Mezarı, Hermione'nin İşkence Görmesi
+Hogwarts'a Tünelden Dönüş, Hayaletten Tacın Yerini Öğrenmek, İhtiyaç Odası'nın Yanması, Narcissa'nın Yalan Söylemesi, King's Cross'ta Dumbledore, Anne Babasının Ruhunu Görmek

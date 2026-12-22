@@ -7,7 +7,9 @@ const dir = (f) => fileURLToPath(new URL(f, import.meta.url));
 const MIN_PER_LEVEL = 150;
 const LEVELS = [1, 2, 3, 4];
 /** Harry Potter modunun seviyesiz havuzlarında gereken en az kelime. */
-const MIN_HP = { anlatma: 200, cizme: 200, kukla: 150, onbes: 200 };
+const MIN_HP = { anlatma: 400, cizme: 200, kukla: 250, onbes: 300 };
+/** Aynı Harry Potter kelimesi en fazla bu kadar oyun modunda bulunabilir. */
+const MAX_HP_MODES = 2;
 const checkOnly = process.argv.includes('--check');
 const errors = [];
 
@@ -81,6 +83,14 @@ for (const [mode, list] of Object.entries(hp)) {
   }
 }
 
+const hpModes = new Map();
+for (const [mode, list] of Object.entries(hp)) {
+  for (const w of list.map(wordOf)) hpModes.set(norm(w), [...(hpModes.get(norm(w)) ?? []), mode]);
+}
+for (const [w, modes] of hpModes) {
+  if (modes.length > MAX_HP_MODES) errors.push(`hp: "${w}" ${modes.length} modda var (${modes.join(', ')}), en fazla ${MAX_HP_MODES} olmalı`);
+}
+
 const anlatma = withHp(LEVELS.map((lv) => readLines(`words_src_anlatma_${lv}.txt`).map(parseTabu)), hpItems.anlatma);
 checkLevels('anlatma', anlatma, (c) => c.word);
 [...anlatma, hp.anlatma].forEach((list, i) => {
@@ -123,11 +133,20 @@ function hpTable() {
     }
   }
   const sorted = [...rows.values()].sort((a, b) => a.word.localeCompare(b.word, 'tr'));
+  const shared = sorted.filter((r) => r.modes.length > 1);
   return [
     '# Harry Potter kelimeleri',
     '',
     `${sorted.length} farklı kelime. ${Object.entries(LABEL).map(([m, l]) => `${l}: ${hp[m].length}`).join(' · ')}.`,
     'Son sütun boşsa kelime yalnızca Harry Potter modunda çıkar.',
+    '',
+    `## İki oyun modunda birden olan kelimeler (${shared.length})`,
+    '',
+    '| # | Kelime | Oyun modu |',
+    '|---|---|---|',
+    ...shared.map((r, i) => `| ${i + 1} | ${r.word} | ${r.modes.join(', ')} |`),
+    '',
+    '## Bütün kelimeler',
     '',
     '| # | Kelime | Oyun modu | Normal moddaki seviyesi |',
     '|---|---|---|---|',

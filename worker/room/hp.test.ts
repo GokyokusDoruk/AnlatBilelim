@@ -132,6 +132,18 @@ describe('oyun akışı', () => {
     expect(new Set(seen).size).toBe(seen.length);
   });
 
+  it('her yeni oda kelimeleri yeniden karıştırır', () => {
+    for (const mode of ['anlatma', 'onbes', 'cizme', 'kukla'] as const) {
+      const deal = () => {
+        const deck = new CardDeck();
+        const used: string[] = [];
+        for (let i = 0; i < 20; i++) deck.hpCard(mode, used);
+        return used.join('|');
+      };
+      expect(new Set([deal(), deal(), deal()]).size).toBe(3);
+    }
+  });
+
   it('havuz tükenince kilitlenmez ve üçlü kartta aynı kelime iki kez olmaz', () => {
     const deck = new CardDeck(() => 0.3);
     const used = WORDS.hp.kukla.map(wordKey);
@@ -327,6 +339,18 @@ describe('bağlantı kopması', () => {
 });
 
 describe('kelimeler', () => {
+  it('aynı Harry Potter kelimesi en fazla 2 oyun modunda bulunur', () => {
+    const count = new Map<string, number>();
+    for (const pool of Object.values(WORDS.hp) as (readonly (string | { word: string })[])[]) {
+      for (const x of pool) {
+        const key = wordKey(typeof x === 'string' ? x : x.word);
+        count.set(key, (count.get(key) ?? 0) + 1);
+      }
+    }
+    expect([...count].filter(([, n]) => n > 2)).toEqual([]);
+    expect(count.size).toBeGreaterThanOrEqual(1290);
+  });
+
   it('Harry Potter kelimeleri Normal modun her seviyesine %3-8 oranında karışır', () => {
     for (const mode of ['anlatma', 'cizme', 'kukla', 'onbes'] as const) {
       const of = (x: string | { word: string }) => wordKey(typeof x === 'string' ? x : x.word);

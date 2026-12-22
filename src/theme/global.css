@@ -12,6 +12,11 @@ body,
   height: 100%;
   margin: 0;
 }
+html {
+  /* iPhone yatay çevrilince yazıları kendiliğinden büyütmesin */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
 
 body {
   background: radial-gradient(1200px 600px at 50% -10%, #2a2160 0%, var(--bg) 60%) fixed, var(--bg);
@@ -19,6 +24,7 @@ body {
   font-family: var(--font);
   font-size: 16px;
   line-height: 1.4;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
   -webkit-tap-highlight-color: transparent;
   overscroll-behavior: none;

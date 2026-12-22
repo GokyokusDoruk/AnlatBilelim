@@ -50,7 +50,10 @@ function NarratorDrawInner({ round, card }: { round: RoundPublicState; card: Tri
     const enc = encRef.current;
 
     const fit = () => {
-      const side = Math.min(MAX_SIDE, wrap.clientWidth, Math.max(240, window.innerHeight - 400));
+      // Yatay tutuşta araçlar tuvalin yanında durur; dikeyde altında ~420px yer kaplar.
+      const beside = window.innerHeight <= 500 && window.innerWidth > window.innerHeight;
+      const free = beside ? Math.max(200, window.innerHeight - 84) : Math.max(200, window.innerHeight - 420);
+      const side = Math.min(MAX_SIDE, wrap.clientWidth, free);
       board.resize(side);
     };
     fit();
@@ -153,7 +156,7 @@ function NarratorDrawInner({ round, card }: { round: RoundPublicState; card: Tri
   const cost = passCost(card);
 
   return (
-    <div className="stack">
+    <div className="stack draw-panel">
       <div className="draw-words">
         {card.words.map((w, i) => (
           <div key={w} className={cx('draw-word', card.solved[i] && 'draw-word--solved', card.voided[i] && 'draw-word--voided')}>

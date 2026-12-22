@@ -80,8 +80,7 @@ function RoomView({ code }: { code: string }) {
               {code}
             </button>
           </div>
-          {/* Tur sırasında sağ üstteki sabit sayaç bağlantı rozetini kapatmasın */}
-          <div className="row" style={{ marginRight: phase === 'round' ? 88 : 0 }}>
+          <div className="row">
             <ConnectionBadge status={status} />
             <Button size="sm" variant="ghost" onClick={onLeave}>
               Çık

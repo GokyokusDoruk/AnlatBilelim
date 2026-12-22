@@ -19,23 +19,25 @@ export const VERB: Record<GameMode, string> = {
   onbes: 'anlatıyor',
 };
 
-/** Tüm tur ekranlarının ortak çerçevesi: sağ üstte sayaç, altında rol ve mod etiketi. */
+/** Tüm tur ekranlarının ortak çerçevesi: rol, mod etiketi ve sayaç satırı; satır kaydırınca üstte kalır. */
 export function RoundShell({ round, role, children, hideTimer = false }: { round: RoundPublicState; role: Role; children: ReactNode; hideTimer?: boolean }) {
   const isHp = useIsHp();
   return (
     <div className="round">
-      {hideTimer ? null : (
-        <TimerBadge
-          endsAt={round.endsAt}
-          totalSec={round.durationSec}
-          pausedLeftMs={round.pausedLeftMs}
-          onToggle={role === 'observer' && round.endsAt !== null ? () => sendAction({ t: 'round:togglePause' }) : undefined}
-        />
-      )}
       <div className="round__role">
-        <Badge tone={teamTone(round.team)}>{(isHp ? HP_ROLE_LABEL : ROLE_LABEL)[role]}</Badge>
-        <ModeTag kind={round.mode} />
-        {isHp ? null : <span className="muted" style={{ fontSize: 13 }}>{round.step}. basamak</span>}
+        <div className="round__tags">
+          <Badge tone={teamTone(round.team)}>{(isHp ? HP_ROLE_LABEL : ROLE_LABEL)[role]}</Badge>
+          <ModeTag kind={round.mode} />
+          {isHp ? null : <span className="muted" style={{ fontSize: 13 }}>{round.step}. basamak</span>}
+        </div>
+        {hideTimer ? null : (
+          <TimerBadge
+            endsAt={round.endsAt}
+            totalSec={round.durationSec}
+            pausedLeftMs={round.pausedLeftMs}
+            onToggle={role === 'observer' && round.endsAt !== null ? () => sendAction({ t: 'round:togglePause' }) : undefined}
+          />
+        )}
       </div>
       {children}
     </div>

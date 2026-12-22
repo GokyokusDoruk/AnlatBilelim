@@ -1,11 +1,11 @@
 import { BOARD_SIZE } from './constants';
-import type { Card, GameMode, StepKind } from './types';
+import type { Card, GameMode, GameType, StepKind } from './types';
 
 export interface ModeConfig {
   readonly mode: GameMode;
   readonly label: string;
   readonly durationSec: number;
-  /** Tur boyunca toplam pass hakkı (kelime bazlı). */
+  /** Normal modda tur boyunca toplam pass hakkı (kelime bazlı); Harry Potter için `passLimit()`. */
   readonly passLimit: number;
   /** Bir kartta kaç hedef kelime var. */
   readonly wordsPerCard: number;
@@ -63,9 +63,16 @@ export function hasWon(position: number): boolean {
   return position >= BOARD_SIZE;
 }
 
+/** Harry Potter modunda Anlatıcı'nın her turdaki pass hakkı (bütün oyun modlarında aynı). */
+export const HP_PASS_LIMIT = 10;
+
+export function passLimit(mode: GameMode, gameType: GameType): number {
+  return gameType === 'hp' ? HP_PASS_LIMIT : MODE_CONFIG[mode].passLimit;
+}
+
 /** Kalan pass hakkı (kelime bazlı, tur genelinde toplam). */
-export function passesLeft(mode: GameMode, passesUsed: number): number {
-  return Math.max(0, MODE_CONFIG[mode].passLimit - passesUsed);
+export function passesLeft(limit: number, passesUsed: number): number {
+  return Math.max(0, limit - passesUsed);
 }
 
 /**
@@ -76,8 +83,8 @@ export function passCost(card: Card): number {
   return card.kind !== 'triple' ? 1 : card.solved.filter((v, i) => !v && !card.voided[i]).length;
 }
 
-export function canPass(mode: GameMode, passesUsed: number, card: Card | null): boolean {
-  return card !== null && passesLeft(mode, passesUsed) >= passCost(card);
+export function canPass(limit: number, passesUsed: number, card: Card | null): boolean {
+  return card !== null && passesLeft(limit, passesUsed) >= passCost(card);
 }
 
 /** Bu isimle (büyük/küçük harf, Türkçe i/ı fark etmez) oynayan Anlatıcı'nın turlarına ek süre verilir. */

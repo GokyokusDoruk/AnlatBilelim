@@ -4,7 +4,7 @@ import './game.css';
 
 export const PassMeter = memo(function PassMeter({ used, limit }: { used: number; limit: number }) {
   return (
-    <span className="pass-meter" aria-label={`Kalan pass: ${limit - used} / ${limit}`}>
+    <span className={cx('pass-meter', limit > 5 && 'pass-meter--many')} aria-label={`Kalan pass: ${limit - used} / ${limit}`}>
       {Array.from({ length: limit }, (_, i) => (
         <span key={i} className={cx('pass-meter__pip', i < used && 'pass-meter__pip--used')} />
       ))}

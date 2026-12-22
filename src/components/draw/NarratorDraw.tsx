@@ -6,6 +6,7 @@ import type { RoundPublicState, TripleCard } from '@shared/types';
 import { createDisposer } from '../../lib/disposer';
 import { DrawBoard } from '../../lib/drawBoard';
 import { onDrawResync, sendAction, sendBinary } from '../../net/connection';
+import { usePassLimit } from '../../store/selectors';
 import { ActionButton } from '../game/ActionButton';
 import { PassMeter } from '../game/Meters';
 import { Button, cx } from '../ui';
@@ -147,7 +148,8 @@ function NarratorDrawInner({ round, card }: { round: RoundPublicState; card: Tri
     flushRef.current();
   };
 
-  const left = passesLeft(round.mode, round.passesUsed);
+  const limit = usePassLimit(round.mode);
+  const left = passesLeft(limit, round.passesUsed);
   const cost = passCost(card);
 
   return (
@@ -231,14 +233,14 @@ function NarratorDrawInner({ round, card }: { round: RoundPublicState; card: Tri
         variant="primary"
         size="lg"
         block
-        disabled={!canPass(round.mode, round.passesUsed, card)}
+        disabled={!canPass(limit, round.passesUsed, card)}
         onClick={() => sendAction({ t: 'round:pass' })}
       >
         Pass ({left} hak kaldı)
       </ActionButton>
       <div className="row" style={{ justifyContent: 'space-between' }}>
         <span>
-          Pass hakkı <PassMeter used={round.passesUsed} limit={3} />
+          Pass hakkı <PassMeter used={round.passesUsed} limit={limit} />
         </span>
         <span className="muted" style={{ fontSize: 13 }}>
           Pass {cost} hak düşer{left < cost ? ' (yetmiyor)' : ''}

@@ -171,6 +171,19 @@ describe('tur raporu', () => {
     expect(report).toMatchObject({ computed: 1, score: 1, confirmed: false });
   });
 
+  it('Anlatıcı her turda 10 pas hakkıyla başlar', () => {
+    const ctx = ctxAt();
+    const room = started([2, 2]);
+    for (let turn = 0; turn < 2; turn++) {
+      start(room, ctx);
+      const nar = room.round!.narratorId;
+      expect(room.round!).toMatchObject({ mode: 'anlatma', passesUsed: 0 });
+      for (let i = 0; i < 10; i++) expect(e.pass(room, nar, ctx).ok).toBe(true);
+      expect(e.pass(room, nar, ctx).ok).toBe(false);
+      finish(room);
+    }
+  });
+
   it('üçlü kartta bilinen, iptal ve pas ayrı yazılır', () => {
     const ctx = ctxAt();
     const room = started([2, 2]);

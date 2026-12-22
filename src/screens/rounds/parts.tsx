@@ -1,10 +1,9 @@
 import type { ReactNode } from 'react';
-import { MODE_CONFIG } from '@shared/board';
 import type { GameMode, Role, RoundPublicState } from '@shared/types';
 import { Badge, BigTimer, ModeTag, TimerBadge, teamTone } from '../../components/ui';
 import { PassMeter, ScorePill } from '../../components/game/Meters';
 import { sendAction } from '../../net/connection';
-import { useIsHp, usePlayerName } from '../../store/selectors';
+import { useIsHp, usePassLimit, usePlayerName } from '../../store/selectors';
 import '../../components/game/game.css';
 
 export const ROLE_LABEL: Record<Role, string> = { narrator: 'Anlatıcı', observer: 'Gözlemci', observerMate: 'Gözlemci Takımı', listener: 'Dinleyici' };
@@ -44,7 +43,7 @@ export function RoundShell({ round, role, children, hideTimer = false }: { round
 }
 
 export function PassLine({ round }: { round: RoundPublicState }) {
-  const limit = MODE_CONFIG[round.mode].passLimit;
+  const limit = usePassLimit(round.mode);
   return (
     <span>
       Pass hakkı <PassMeter used={round.passesUsed} limit={limit} />

@@ -6,7 +6,7 @@ import { TripleCardView } from '../../components/game/WordCard';
 import { Spinner } from '../../components/ui';
 import { sendAction } from '../../net/connection';
 import { useGameStore } from '../../store/gameStore';
-import { useIsHp } from '../../store/selectors';
+import { useIsHp, usePassLimit } from '../../store/selectors';
 import { ListenerDraw } from '../../components/draw/ListenerDraw';
 import { NarratorDraw } from '../../components/draw/NarratorDraw';
 import { ListenerBig, ListenerView, PassLine, RoundShell } from './parts';
@@ -82,7 +82,8 @@ export function TripleRound({ round, role }: { round: RoundPublicState; role: Ro
 }
 
 function NarratorControls({ round, card }: { round: RoundPublicState; card: TripleCard | null }) {
-  const left = passesLeft(round.mode, round.passesUsed);
+  const limit = usePassLimit(round.mode);
+  const left = passesLeft(limit, round.passesUsed);
   const cost = card ? passCost(card) : 0;
   return (
     <div className="round__actions">
@@ -90,7 +91,7 @@ function NarratorControls({ round, card }: { round: RoundPublicState; card: Trip
         variant="primary"
         size="lg"
         block
-        disabled={!canPass(round.mode, round.passesUsed, card)}
+        disabled={!canPass(limit, round.passesUsed, card)}
         onClick={() => sendAction({ t: 'round:pass' })}
       >
         Pass ({left} hak kaldı)

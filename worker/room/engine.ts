@@ -6,7 +6,7 @@
  * bu yüzden vitest ile deterministik test edilebilir. Durable Object yalnızca
  * I/O yapar (WebSocket, depolama, alarm).
  */
-import { advance, ALL_MODES, canPass, MODE_CONFIG, nextStepFor, passCost, roundDurationSec, stepKind, hasWon } from '../../shared/board';
+import { advance, ALL_MODES, canPass, MODE_CONFIG, nextStepFor, passCost, passLimit, roundDurationSec, stepKind, hasWon } from '../../shared/board';
 import { MIN_PLAYERS_PER_TEAM, PAUSE_MAX_MS, ROULETTE_MS, SUMMARY_MIN_MS } from '../../shared/constants';
 import type { ErrorCode } from '../../shared/protocol';
 import type { CardDeck } from '../../shared/words';
@@ -404,8 +404,8 @@ function resume(room: RoomData, r: NonNullable<RoomData['round']>, ctx: EngineCt
 
 /**
  * Pass (yalnızca Anlatıcı).
- *  - Anlatma: 1 pass hakkı, yeni kart. Hak 3 olunca reddedilir.
- *  - Üçlü kartlar: kartta tik atılmamış kelime sayısı kadar hak düşer (turda toplam 3).
+ *  - Anlatma: 1 pass hakkı, yeni kart. Hak bitince reddedilir.
+ *  - Üçlü kartlar: kartta tik atılmamış kelime sayısı kadar hak düşer (turda toplam: Normal 3, Harry Potter 10).
  *    Kalan hak, bilinmemiş kelime sayısından azsa reddedilir. Bilinenler zaten skora yazılmıştır.
  */
 export function pass(room: RoomData, playerId: string, ctx: EngineCtx): ActionResult {
@@ -416,7 +416,7 @@ export function pass(room: RoomData, playerId: string, ctx: EngineCtx): ActionRe
   if (!card) return fail('not_allowed', 'Kart yok.');
 
   if (r.narratorId !== playerId) return fail('not_allowed', 'Pass yalnızca Anlatıcı içindir.');
-  if (!canPass(r.mode, r.passesUsed, card)) return fail('not_allowed', 'Yeterli pass hakkın yok.');
+  if (!canPass(passLimit(r.mode, room.gameType), r.passesUsed, card)) return fail('not_allowed', 'Yeterli pass hakkın yok.');
   room.round = { ...r, passesUsed: r.passesUsed + passCost(card) };
   dealCard(room, ctx, { card, fate: 'pass' });
   return OK;

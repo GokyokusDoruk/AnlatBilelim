@@ -1,6 +1,6 @@
 import './ui.css';
 
-export { Badge, type BadgeTone } from './Badge';
+export { Badge, teamTone, type BadgeTone } from './Badge';
 export { Button, type ButtonProps, type ButtonVariant } from './Button';
 export { Card } from './Card';
 export { ModeTag } from './ModeTag';

@@ -1,0 +1,197 @@
+# Harry Potter: Kukla (bedenle, konuşmadan canlandırılabilen eylem, büyü, karakter ve sahneler)
+@1
+Süpürgeyle Uçmak
+Asa Sallamak
+Kazan Karıştırmak
+İksir İçmek
+Büyücü Şapkası Takmak
+Pelerinle Görünmez Olmak
+Baykuştan Mektup Almak
+Büyü Kitabı Okumak
+@2
+Altın Snitch'i Yakalamak
+Duvardan Perona Geçmek
+Asayla Düello Yapmak
+Kurt Adama Dönüşmek
+Ejderhadan Kaçmak
+Tüyü Havaya Kaldırmak
+Büyücü Satrancı Oynamak
+Yılanla Konuşmak
+@3
+Bozuk Süpürgede Tutunmak
+Adamotu Sökmek
+Dobby'ye Çorap Vermek
+Hipogrif'e Selam Vermek
+Uçan Araba Kullanmak
+Ruh Emiciden Kaçmak
+Seçmen Şapkayı Beklemek
+Tuvaletteki Trolle Dövüşmek
+@4
+Sümüklü Böcek Kusmak
+Zamanı Geri Çevirmek
+Şans İksiri İçmek
+Ateş Kadehine Kâğıt Atmak
+Çığırtkan Açmak
+Kristal Küreye Bakmak
+Kelid Aynasına Bakmak
+Uçuç Tozuyla Yolculuk Etmek
+@0
+# Karakterler
+Harry Potter
+Hermione Granger
+Ron Weasley
+Lord Voldemort
+Severus Snape
+Albus Dumbledore
+Hagrid
+Draco Malfoy
+Dobby
+Kreacher
+Dolores Umbridge
+Bellatrix Lestrange
+Luna Lovegood
+Alastor Moody
+Neville Longbottom
+Profesör Trelawney
+Profesör McGonagall
+Gilderoy Lockhart
+Argus Filch
+Bayan Norris
+Mızmız Myrtle
+Neredeyse Kafasız Nick
+Peeves
+Şişman Hanım
+Dudley Dursley
+Vernon Enişte
+Marge Hala
+Profesör Quirrell
+Madam Hooch
+Rita Skeeter
+Viktor Krum
+Fred ve George
+Seçmen Şapka
+# Yaratıklar
+Nagini
+Basilisk
+Hipogrif
+Hedwig
+Fawkes
+Aragog
+Fluffy
+Ruh Emici
+Kurt Adam
+Trol
+Böcürt
+Cüceperi
+Çikolatalı Kurbağa
+Şamarcı Söğüt
+Macar Boynuzkuyruğu
+Niffler
+Scabbers
+Testral
+# Büyüler
+Wingardium Leviosa
+Expelliarmus
+Expecto Patronum
+Avada Kedavra
+Crucio
+Imperio
+Petrificus Totalus
+Lumos
+Nox
+Accio
+Alohomora
+Riddikulus
+Aguamenti
+Levicorpus
+Obliviate
+Sectumsempra
+Protego
+Silencio
+Incendio
+Reparo
+Rictusempra
+Tarantallegra
+# Quidditch ve okul
+Quidditch Maçı
+Bludger'a Sopayla Vurmak
+Quaffle Atmak
+Çemberleri Korumak
+Süpürgeden Düşmek
+Snitch'i Ağzıyla Yakalamak
+Süpürgeye Kalk Demek
+Quidditch Kupasını Kaldırmak
+Tüy Kalemle Yazmak
+İksir Dersinde Kazan Patlatmak
+Uzayan Kulaklarla Dinlemek
+Hareketli Merdivende Durmak
+Parolayı Unutmak
+Yasak Bölüme Gizlice Girmek
+Çapulcu Haritasını Açmak
+Asa Seçmek
+Asayı Kırmak
+Asayla Ateş Yakmak
+Bertie Bott Şekeri Yemek
+Kaymakbirası İçmek
+Çikolatalı Kurbağa Yakalamak
+Isıran Kitabı Okşamak
+Baykuşa Mektup Bağlamak
+Bina Kupasını Kazanmak
+Büyücü Fotoğrafında Donmak
+Cisimlenmek
+Çok Özlü İksir İçmek
+Aşk İksirinden Etkilenmek
+Bozulmaz Yemin Etmek
+Kemiksiz Kol
+Karanlık İşareti Göstermek
+Çatalağız Konuşmak
+Altın Yumurtayı Açmak
+Çay Falı Bakmak
+Mezarlıkta Dirilmek
+# Film sahneleri
+Mektup Yağmurunda Mektup Kapmak
+Merdiven Altında Uyumak
+Kayıkla Hogwarts'a Gitmek
+Trolün Burnuna Asa Sokmak
+Uçan Anahtar Yakalamak
+Şeytan Kapanından Kurtulmak
+Devasa Satrançta Attan Düşmek
+Sarığı Çözmek
+Camın Arkasında Mahsur Kalmak
+Şapkadan Kılıç Çıkarmak
+Basilisk'i Kılıçla Öldürmek
+Günlüğe Diş Saplamak
+Marge Hala Gibi Şişmek
+Malfoy'a Yumruk Atmak
+Hızır Otobüste Savrulmak
+Şahgaga'yla Uçmak
+Göl Kıyısında Patronus Çıkarmak
+Göl Altında Yüzmek
+Solungaç Çıkarmak
+Labirentte Koşmak
+Noel Balosunda Dans Etmek
+Gelinciğe Dönüşmek
+Eline Ceza Yazısı Yazmak
+İkizlerin Süpürgeyle Kaçışı
+Perdenin Arkasına Düşmek
+Kuleden Düşmek
+Asayı Göğe Kaldırmak
+Mağaradaki İksiri İçirmek
+Madalyonu Takmak
+Çadırda Dans Etmek
+Gringotts'ta Ejderhaya Binmek
+Yanan Kupayı Tutmak
+Voldemort'un Draco'ya Sarılması
+Hagrid'in Harry'yi Taşıması
+Neville'in Yılanı Kesmesi
+Mürver Asayı Kırmak
+Yüzüğü Parmağında Çevirmek
+Trenden El Sallamak
+Dobby'nin Kafasını Duvara Vurması
+Snape'in Kapıyı Çarparak Girmesi
+Umbridge'in Boğazını Temizlemesi
+Hermione'nin El Kaldırması
+Ron'un Örümcekten Korkması
+Hagrid'in Kapıyı Kırması
+Dudley'nin Domuz Kuyruğu
+Vernon'un Mektup Deliğini Kapatması

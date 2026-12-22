@@ -193,7 +193,7 @@ export interface BoardProps {
   animateFrom?: Record<TeamId, number>;
 }
 
-const DEFAULT_NAMES: Record<TeamId, string> = { A: 'Takım A', B: 'Takım B' };
+const DEFAULT_NAMES: Record<TeamId, string> = { A: 'Takım A', B: 'Takım B', C: '', D: '' };
 export const STEP_MS = 420;
 export const MAX_WALK_MS = 5600;
 

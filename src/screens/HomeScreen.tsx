@@ -1,19 +1,28 @@
 import { useState, type FormEvent } from 'react';
 import { ROOM_CODE_LENGTH } from '@shared/constants';
+import type { GameType } from '@shared/types';
 import { normalizeRoomCode, sanitizeName } from '@shared/validation';
 import { Button, Card, Screen, TextInput } from '../components/ui';
 import { createRoom, roomExists } from '../lib/api';
 import { getSavedName, saveName } from '../lib/identity';
 import { navigate } from '../lib/router';
+import { useHpTheme } from '../theme/useHpTheme';
 import './screens.css';
 
 type Step = 'name' | 'menu' | 'join';
 
+const GAME_TYPES: readonly { id: GameType; icon: string; label: string; hint: string }[] = [
+  { id: 'normal', icon: '🎲', label: 'Normal', hint: 'Haritalı, 2 takım, 4 seviye' },
+  { id: 'hp', icon: '🪄', label: 'Harry Potter', hint: 'Puanlı, 4 binaya kadar, büyülü kelimeler' },
+];
+
 /**
- * Giriş akışı: önce isim, sonra "Oda Kur" ya da "Kod ile Gir".
+ * Giriş akışı: önce isim, sonra oyun türü (kodla girenler odanın türüne katılır) ve "Oda Kur" ya da "Kod ile Gir".
  * Kayıtlı isim varsa alana hazır gelir ama her açılışta onaylatılır.
  */
 export function HomeScreen() {
+  const [gameType, setGameType] = useState<GameType>('normal');
+  useHpTheme(gameType === 'hp');
   const [step, setStep] = useState<Step>('name');
   const [name, setName] = useState(getSavedName);
   const [code, setCode] = useState('');
@@ -36,7 +45,7 @@ export function HomeScreen() {
     setError(null);
     try {
       saveName(cleanName);
-      const newCode = await createRoom();
+      const newCode = await createRoom(gameType);
       navigate({ name: 'room', code: newCode });
     } catch {
       setError('Oda kurulamadı, tekrar dene.');
@@ -108,6 +117,26 @@ export function HomeScreen() {
               </Button>
             </div>
 
+            <div className="gametypes" role="radiogroup" aria-label="Oyun türü">
+              {GAME_TYPES.map((g) => (
+                <button
+                  key={g.id}
+                  type="button"
+                  role="radio"
+                  aria-checked={gameType === g.id}
+                  className={`gametype${gameType === g.id ? ' gametype--on' : ''}`}
+                  disabled={busy !== null}
+                  onClick={() => setGameType(g.id)}
+                >
+                  <span className="gametype__icon" aria-hidden>
+                    {g.icon}
+                  </span>
+                  <strong>{g.label}</strong>
+                  <span className="gametype__hint">{g.hint}</span>
+                </button>
+              ))}
+            </div>
+
             <Button variant="primary" size="lg" block disabled={busy !== null} onClick={onCreate}>
               {busy === 'create' ? 'Oda kuruluyor…' : 'Oda Kur'}
             </Button>
@@ -115,7 +144,7 @@ export function HomeScreen() {
             <div className="divider">ya da</div>
 
             {step === 'menu' ? (
-              <Button variant="team-b" size="lg" block disabled={busy !== null} onClick={() => setStep('join')}>
+              <Button variant={gameType === 'hp' ? 'team-c' : 'team-b'} size="lg" block disabled={busy !== null} onClick={() => setStep('join')}>
                 Kod ile Gir
               </Button>
             ) : (
@@ -132,7 +161,7 @@ export function HomeScreen() {
                   spellCheck={false}
                   onChange={(e) => setCode(e.target.value.toUpperCase())}
                 />
-                <Button type="submit" variant="team-b" size="lg" block disabled={code.length < 4 || busy !== null}>
+                <Button type="submit" variant={gameType === 'hp' ? 'team-c' : 'team-b'} size="lg" block disabled={code.length < 4 || busy !== null}>
                   {busy === 'join' ? 'Kontrol ediliyor…' : 'Odaya Gir'}
                 </Button>
               </form>

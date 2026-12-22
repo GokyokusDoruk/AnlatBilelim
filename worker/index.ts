@@ -1,7 +1,7 @@
 /**
  * Worker giriş noktası.
  *
- *   POST /api/rooms                -> yeni oda kodu üretir, Durable Object'i başlatır
+ *   POST /api/rooms {gameType?}    -> yeni oda kodu üretir, Durable Object'i başlatır
  *   GET  /api/rooms/:code          -> oda var mı? (katılmadan önce kontrol)
  *   GET  /api/rooms/:code/ws       -> WebSocket upgrade, ilgili odanın Durable Object'ine yönlendirilir
  *   *                              -> statik SPA dosyaları (wrangler `assets`)
@@ -11,6 +11,7 @@
  * ile depolaması silinir.
  */
 import { normalizeRoomCode } from '../shared/validation';
+import type { GameType } from '../shared/types';
 import type { Env } from './env';
 import { generateRoomCode } from './roomCode';
 
@@ -22,12 +23,15 @@ function json(body: unknown, status = 200): Response {
   return new Response(JSON.stringify(body), { status, headers: JSON_HEADERS });
 }
 
-async function createRoom(env: Env): Promise<Response> {
+async function createRoom(request: Request, env: Env): Promise<Response> {
+  // Gövde isteğe bağlıdır; tanınmayan her değer Normal oyundur.
+  const body = (await request.json().catch(() => null)) as { gameType?: unknown } | null;
+  const gameType: GameType = body?.gameType === 'hp' ? 'hp' : 'normal';
   // Çakışma ihtimali çok düşük; yine de birkaç kez dene.
   for (let attempt = 0; attempt < 5; attempt++) {
     const code = generateRoomCode();
     const stub = env.ROOMS.get(env.ROOMS.idFromName(code));
-    if (await stub.initialize(code)) return json({ code }, 201);
+    if (await stub.initialize(code, gameType)) return json({ code }, 201);
   }
   return json({ error: 'room_create_failed' }, 503);
 }
@@ -40,7 +44,7 @@ export default {
     if (parts[0] !== 'api') return env.ASSETS.fetch(request);
 
     if (parts[1] === 'rooms') {
-      if (parts.length === 2 && request.method === 'POST') return createRoom(env);
+      if (parts.length === 2 && request.method === 'POST') return createRoom(request, env);
 
       const code = normalizeRoomCode(parts[2]);
       if (!code) return json({ error: 'bad_code' }, 400);

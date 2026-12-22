@@ -33,6 +33,11 @@ export type ClientMessage =
   | { t: 'round:cancel'; index?: number } // Gözlemci: sorunlu kelimeyi iptal et (Anlatma: kartı geç, üçlü: o kelimeyi yok say)
   | { t: 'summary:continue' }
   | { t: 'summary:ack' } // Tur özetinde "Tamam"
+  // Harry Potter modu
+  | { t: 'hp:setScore'; score: number } // Denetleyici tur puanını düzeltir
+  | { t: 'hp:confirm' } // Denetleyici tur puanını onaylar
+  | { t: 'hp:excuse'; playerId: string } // Kurucu: kopan oyuncuyu beklemeden devam et
+  | { t: 'hp:kick'; playerId: string } // Kurucu, lobide: kopan oyuncuyu odadan çıkar
   /** Dinleyici çizimi baştan ister (geç katılma / yeniden bağlanma); sunucu Anlatıcı'ya iletir. */
   | { t: 'draw:resync' }
   /** Yalnızca sunucuda DEV_TOOLS=1 iken çalışır (yerel geliştirme / test). */
@@ -126,6 +131,10 @@ const CLIENT_TYPES: ReadonlySet<string> = new Set<ClientMessageType>([
   'round:cancel',
   'summary:continue',
   'summary:ack',
+  'hp:setScore',
+  'hp:confirm',
+  'hp:excuse',
+  'hp:kick',
   'draw:resync',
   'dev:setBoard',
 ]);

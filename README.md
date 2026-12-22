@@ -96,6 +96,16 @@ Kukla modu geri döndü ve tahtaya 8 basamak serpiştirildi (3, 8, 14, 20, 27, 3
 - `src/components/roulette/ModeRoulette.tsx` + `shared/roulette.ts`: sunucu yalnızca `result`, `seed` ve `startedAt` yollar. Her cihaz çark açısını sunucu saatine göre kendisi hesaplar, bu yüzden hepsi aynı anda aynı yerde durur ve geç bağlanan doğru kareyi görür. Çark canvas'a bir kez çizilir, dönüş CSS transform ile yapılır, durunca rAF döngüsü kapanır, unmount'ta canvas belleği bırakılır.
 - Geliştirmede `/dev/ui` sayfası sunucusuz önizleme sunar (üretim derlemesine girmez).
 
+## Harry Potter modu
+
+Girişte oyun türü seçilir (`gameType`: `normal` | `hp`), kodla girenler odanın türüne katılır. Tasarım: `docs/superpowers/specs/2026-12-22-harry-potter-modu-design.md`.
+
+- `shared/hp.ts`: binalar ve saf tur çizelgesi (tür sırası, anlatıcı ve denetleyici sırası). `worker/room/hp.ts`: akış, tur raporu, kopan oyuncuyu bekleme, eşitlik bozma. Kart, pas ve süre kuralları `engine.ts` ile ortaktır.
+- Harita, çark ve seviye yoktur. 2-4 bina, bina başına (en kalabalık bina × 2) tur.
+- Tur sonunda kelime raporu herkese gösterilir; denetleyicinin onayladığı puan geçerlidir.
+- Görünüm `src/theme/hp.css` içindeki `[data-theme='hp']` değişkenlerinden gelir, ekranlar `src/screens/hp/` altındadır.
+- Kelimeler `scripts/words_src_hp_<mod>.txt`: `@1`-`@4` bölümleri Normal modun o seviyesine de karışır, `@0` yalnızca bu modda çıkar. `npm run words:build` ayrıca `docs/harry-potter-kelimeler.md` tablosunu yeniler.
+
 ## Kelime havuzu
 
 `shared/data/words_tr.json`: 4 mod × 4 seviye, her seviyede en az 450 kelime (Anlatma ~1350, Çizme ~570, Kukla ~520, 15 Kelime ~550) (1 Kolay, 2 Orta, 3 Zor, 4 Çok Zor). Anlatma kartı = kelime + 6 yasaklı; Kukla kartı 15 Kelime gibi 3 kelime çeker (`Kelime|Klip Adı`). Seviyeyi oda kurucusu lobide seçer.

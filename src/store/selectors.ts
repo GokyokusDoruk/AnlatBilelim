@@ -11,6 +11,8 @@ export const useConnectionStatus = () => useGameStore((s) => s.status);
 export const useRoomCode = () => useGameStore((s) => s.code);
 export const useNotice = () => useGameStore((s) => s.notice);
 export const useRound = () => useGameStore((s) => s.round);
+export const useIsHp = () => useGameStore((s) => s.gameType === 'hp');
+export const useHp = () => useGameStore((s) => s.hp);
 export const useBoard = () => useGameStore((s) => s.board);
 
 export const useSelf = (): Player | undefined =>

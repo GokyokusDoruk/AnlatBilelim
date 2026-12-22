@@ -4,12 +4,30 @@
  * oyun kuralları bu modülde ve Task 3+ ile eklenecek motor dosyalarında yaşar.
  */
 import { MAX_PLAYERS_PER_ROOM } from '../../shared/constants';
-import type { BoardState, Card, GameMode, Player, RoomPhase, RoomSnapshot, RoundPublicState, RoundSummary, TeamId, WordLevel } from '../../shared/types';
+import { HOUSE_NAMES } from '../../shared/hp';
+import {
+  perTeam,
+  type BoardState,
+  type Card,
+  type GameMode,
+  type GameType,
+  type Player,
+  type RoomPhase,
+  type RoomSnapshot,
+  type RoundPublicState,
+  type RoundSummary,
+  type TeamId,
+  type WordLevel,
+} from '../../shared/types';
+import { hpPublicState, type HpData } from './hp';
 
 export interface RoomData {
   /** Kart destesi durumu (çekilmiş kelimeler uyku sonrası tekrar gelmesin). */
   deckState?: Record<string, import('../../shared/words').BagState>;
   code: string;
+  gameType: GameType;
+  /** Harry Potter oyununun durumu; lobide ve Normal modda null. */
+  hp: HpData | null;
   createdAt: number;
   /** Son anlamlı oyuncu etkileşimi (ping sayılmaz). TTL bunu baz alır. */
   lastActivity: number;
@@ -40,15 +58,17 @@ export interface RoomData {
   phaseDeadline: number | null;
 }
 
-export function createRoomData(code: string, now: number): RoomData {
+export function createRoomData(code: string, now: number, gameType: GameType = 'normal'): RoomData {
   return {
     code,
+    gameType,
+    hp: null,
     createdAt: now,
     lastActivity: now,
     phase: 'lobby',
     level: 1,
     players: [],
-    board: { positions: { A: 0, B: 0 } },
+    board: { positions: perTeam(0) },
     turnTeam: 'A',
     round: null,
     lastSummary: null,
@@ -56,11 +76,11 @@ export function createRoomData(code: string, now: number): RoomData {
     roulette: null,
     summaryAcks: [],
     summaryAt: null,
-    teamNames: { A: 'Takım A', B: 'Takım B' },
-    teamCaptainIds: { A: null, B: null },
+    teamNames: gameType === 'hp' ? { ...HOUSE_NAMES } : { A: 'Takım A', B: 'Takım B', C: '', D: '' },
+    teamCaptainIds: perTeam<string | null>(null),
     roundCard: null,
-    narratorCursor: { A: 0, B: 0 },
-    observerCursor: { A: 0, B: 0 },
+    narratorCursor: perTeam(0),
+    observerCursor: perTeam(0),
     phaseDeadline: null,
   };
 }
@@ -126,6 +146,8 @@ export function connectedCount(room: RoomData): number {
 export function toSnapshot(room: RoomData): RoomSnapshot {
   return {
     code: room.code,
+    gameType: room.gameType,
+    hp: hpPublicState(room),
     phase: room.phase,
     level: room.level,
     players: room.players,
@@ -137,7 +159,7 @@ export function toSnapshot(room: RoomData): RoomSnapshot {
     roulette: room.roulette,
     summaryAcks: room.summaryAcks,
     teamNames: room.teamNames,
-    teamCaptains: { A: captainOf(room, 'A'), B: captainOf(room, 'B') },
+    teamCaptains: allCaptains(room),
   };
 }
 
@@ -153,5 +175,12 @@ export function captainOf(room: RoomData, team: TeamId): string | null {
  * geri dönse bile eski hakkı gelmez; boşalan kaptanlık takımın ilk oyuncusuna geçer.
  */
 export function settleCaptains(room: RoomData): void {
-  room.teamCaptainIds = { A: captainOf(room, 'A'), B: captainOf(room, 'B') };
+  room.teamCaptainIds = allCaptains(room);
 }
+
+const allCaptains = (room: RoomData): Record<TeamId, string | null> => ({
+  A: captainOf(room, 'A'),
+  B: captainOf(room, 'B'),
+  C: captainOf(room, 'C'),
+  D: captainOf(room, 'D'),
+});

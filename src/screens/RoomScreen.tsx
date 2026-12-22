@@ -6,8 +6,10 @@ import { getSavedName, saveName } from '../lib/identity';
 import { navigate } from '../lib/router';
 import { connectRoom, leaveRoom } from '../net/connection';
 import { useGameStore } from '../store/gameStore';
-import { useConnectionStatus, useFocusMode, useNotice, usePhase } from '../store/selectors';
+import { useHpTheme } from '../theme/useHpTheme';
+import { useConnectionStatus, useFocusMode, useIsHp, useNotice, usePhase } from '../store/selectors';
 import { GameStatusView } from './GameStatusView';
+import { HpLobby } from './hp/HpLobby';
 import { LobbyView } from './LobbyView';
 import './screens.css';
 
@@ -54,6 +56,8 @@ function RoomView({ code }: { code: string }) {
   const hasSnapshot = useGameStore((s) => s.hasSnapshot);
   const phase = usePhase();
   const focus = useFocusMode();
+  const isHp = useIsHp();
+  useHpTheme(isHp);
 
   const onLeave = () => {
     leaveRoom();
@@ -98,8 +102,8 @@ function RoomView({ code }: { code: string }) {
         )
       ) : (
         <>
-          {phase === 'lobby' ? <LobbyView /> : <GameStatusView />}
-          {focus || phase === 'round_summary' ? null : (
+          {phase === 'lobby' ? isHp ? <HpLobby /> : <LobbyView /> : <GameStatusView />}
+          {isHp || focus || phase === 'round_summary' ? null : (
             <Card title="Oyun Tahtası">
               <Board />
             </Card>

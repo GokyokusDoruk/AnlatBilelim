@@ -23,8 +23,10 @@ import {
 } from '../shared/protocol';
 import { isPlayerId, sanitizeName } from '../shared/validation';
 import { CardDeck } from '../shared/words';
+import { TEAM_IDS, type GameType } from '../shared/types';
 import type { Env } from './env';
 import * as engine from './room/engine';
+import * as hp from './room/hp';
 import {
   createRoomData,
   findPlayer,
@@ -69,10 +71,13 @@ export class RoomDurableObject extends DurableObject<Env> {
       this.room = (await ctx.storage.get<RoomData>(STORAGE_KEY)) ?? null;
       // Eski sürümden kalan odalarda yeni alanlar eksik olabilir.
       if (this.room) {
+        this.room.gameType ??= 'normal';
+        this.room.hp ??= null;
         this.room.summaryAcks ??= [];
         this.room.summaryAt ??= null;
-        this.room.teamNames ??= { A: 'Takım A', B: 'Takım B' };
-        this.room.teamCaptainIds ??= { A: null, B: null };
+        this.room.teamNames ??= { A: 'Takım A', B: 'Takım B', C: '', D: '' };
+        this.room.teamCaptainIds ??= { A: null, B: null, C: null, D: null };
+        for (const t of TEAM_IDS) this.room.board.positions[t] ??= 0;
       }
       if (this.room?.deckState) this.deck = new CardDeck(undefined, this.room.deckState);
       this.lastActivityPersistedAt = this.room?.lastActivity ?? 0;
@@ -84,10 +89,10 @@ export class RoomDurableObject extends DurableObject<Env> {
   // ---------------------------------------------------------------------------
 
   /** Odayı ilk kez oluşturur. Kod zaten kullanılıyorsa false döner. */
-  async initialize(code: string): Promise<boolean> {
+  async initialize(code: string, gameType: GameType = 'normal'): Promise<boolean> {
     if (this.room) return false;
     const now = Date.now();
-    this.room = createRoomData(code, now);
+    this.room = createRoomData(code, now, gameType);
     await this.persist();
     await this.rearm();
     return true;
@@ -237,7 +242,8 @@ export class RoomDurableObject extends DurableObject<Env> {
 
     ws.serializeAttachment({ playerId: msg.playerId } satisfies SocketAttachment);
     // Dönen oyuncu: bekleyen oyun varsa devam ettir, rol/özet durumunu tazele.
-    if (result.reconnected) engine.onRosterChanged(room, this.engineCtx());
+    // Harry Potter modunda odadan çıkıp dönen oyuncu da eski yerini geri alır.
+    if (result.reconnected || hp.restoreSeat(room, msg.playerId)) engine.onRosterChanged(room, this.engineCtx());
     room.lastActivity = this.lastActivityPersistedAt = Date.now();
     await this.persist();
 
@@ -310,6 +316,18 @@ export class RoomDurableObject extends DurableObject<Env> {
       case 'summary:continue':
         result = engine.continueFromSummary(room, playerId);
         break;
+      case 'hp:setScore':
+        result = hp.setScore(room, playerId, msg.score);
+        break;
+      case 'hp:confirm':
+        result = hp.confirmScore(room, playerId);
+        break;
+      case 'hp:excuse':
+        result = hp.excuse(room, playerId, msg.playerId, ctx);
+        break;
+      case 'hp:kick':
+        result = hp.kick(room, playerId, msg.playerId);
+        break;
       case 'draw:resync':
         this.forwardResync(room, playerId);
         return;
@@ -347,7 +365,8 @@ export class RoomDurableObject extends DurableObject<Env> {
   /**
    * Yüksek frekanslı ikili akış: yalnızca aktif turdaki Anlatıcı gönderebilir. Yük çözülmez
    * ve sunucuda SAKLANMAZ; aynı ArrayBuffer ilgili oyunculara iletilir (sunucu belleği sabit).
-   *  - Çizim kanalı yalnızca Çizme modunda ve yalnızca Dinleyicilere gider (Gözlemci sadece kartı görür).
+   *  - Çizim kanalı yalnızca Çizme modunda ve yalnızca Dinleyicilere gider (Gözlemci sadece kartı görür;
+   *    Harry Potter modunda denetleyici çizimi de görür).
    *  - Kukla kanalı yalnızca Kukla modunda ve Anlatıcı dışındaki herkese gider.
    */
   private relayBinary(ws: WebSocket, data: ArrayBuffer): void {
@@ -363,7 +382,7 @@ export class RoomDurableObject extends DurableObject<Env> {
       if (other === ws) continue;
       const id = this.attachment(other).playerId;
       if (!id) continue;
-      if (channel === BinaryChannel.Draw && id === round.observerId) continue;
+      if (channel === BinaryChannel.Draw && id === round.observerId && room.gameType !== 'hp') continue;
       try {
         other.send(data);
       } catch {

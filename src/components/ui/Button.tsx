@@ -1,7 +1,7 @@
 import { memo, type ButtonHTMLAttributes } from 'react';
 import { cx } from './cx';
 
-export type ButtonVariant = 'default' | 'primary' | 'success' | 'danger' | 'team-a' | 'team-b' | 'ghost';
+export type ButtonVariant = 'default' | 'primary' | 'success' | 'danger' | 'team-a' | 'team-b' | 'team-c' | 'team-d' | 'ghost';
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: ButtonVariant;

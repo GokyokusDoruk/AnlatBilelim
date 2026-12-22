@@ -1,13 +1,13 @@
 /** Geliştirme önizlemesi (/dev/ui): tahta ve çarkı sunucusuz dener. Üretimde kullanılmaz. */
 import { useCallback, useState } from 'react';
 import { ALL_MODES } from '@shared/board';
-import type { GameMode, TeamId } from '@shared/types';
+import { perTeam, type GameMode, type TeamId } from '@shared/types';
 import { BoardLegend, BoardView } from '../components/board/Board';
 import { ModeRoulette } from '../components/roulette/ModeRoulette';
 import { Button, Card, Screen } from '../components/ui';
 
 export function DevPlayground() {
-  const [pos, setPos] = useState<Record<TeamId, number>>({ A: 0, B: 0 });
+  const [pos, setPos] = useState<Record<TeamId, number>>(perTeam(0));
   const [turn, setTurn] = useState<TeamId>('A');
   const [spin, setSpin] = useState<{ result: GameMode; startedAt: number; seed: number; key: number } | null>(null);
   const now = useCallback(() => Date.now(), []);

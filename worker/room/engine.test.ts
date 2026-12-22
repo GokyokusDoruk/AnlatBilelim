@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { BOARD_SIZE, SUMMARY_MIN_MS, ROULETTE_MS } from '../../shared/constants';
 import { CardDeck, WORDS } from '../../shared/words';
-import type { TabuCard, TripleCard } from '../../shared/types';
+import { perTeam, type TabuCard, type TripleCard } from '../../shared/types';
 import * as e from './engine';
 import { captainOf, createRoomData, joinPlayer, removePlayer, type RoomData } from './RoomData';
 
@@ -44,8 +44,8 @@ function started(ctx = makeCtx()): RoomData {
   room.board.positions.B = 12;
   room.round = null;
   room.turnTeam = 'A';
-  room.narratorCursor = { A: 0, B: 0 };
-  room.observerCursor = { A: 0, B: 0 };
+  room.narratorCursor = perTeam(0);
+  room.observerCursor = perTeam(0);
   e.beginTurn(room, ctx);
   return room;
 }
@@ -409,7 +409,7 @@ describe('karışık mod, kazanma ve tur geçişi', () => {
     expect(room.phase).toBe('game_over');
     e.continueFromSummary(room, uid(1));
     expect(room.phase).toBe('lobby');
-    expect(room.board.positions).toEqual({ A: 0, B: 0 });
+    expect(room.board.positions).toEqual(perTeam(0));
     expect(room.players.every((p) => !p.ready)).toBe(true);
   });
 });
@@ -486,14 +486,15 @@ describe('kelime seviyesi', () => {
     }
   });
 
-  it('her mod ve seviyede en az 100 kelime var, mod toplamı 1000+ ve seviyeler arası tekrar yok', () => {
+  it('her mod ve seviyede en az 100 kelime var, mod toplamı yeterli ve seviyeler arası tekrar yok', () => {
     for (const mode of ['anlatma', 'cizme', 'kukla', 'onbes'] as const) {
       const all: string[] = [];
       for (const list of WORDS[mode]) {
         expect(list.length).toBeGreaterThanOrEqual(100);
         for (const item of list) all.push(typeof item === 'string' ? item : item.word);
       }
-      expect(all.length).toBeGreaterThanOrEqual(1100);
+      // Kukla havuzu bilerek küçültüldü (yalnızca canlandırılabilir, anlamlı girdiler).
+      expect(all.length).toBeGreaterThanOrEqual(mode === 'kukla' ? 600 : 1100);
       expect(new Set(all.map((w) => w.toLocaleLowerCase('tr-TR'))).size).toBe(all.length);
     }
   });

@@ -4,7 +4,7 @@
  * paketine girmez (kartlar sunucudan gelir), böylece istemci bundle'ı küçük kalır.
  */
 import data from './data/words_tr.json';
-import type { GameMode, TabuCard, TripleCard, WordLevel } from './types';
+import type { Card, GameMode, TabuCard, TripleCard, WordLevel } from './types';
 
 export interface WordPool {
   /** Her mod için 4 seviye (index 0 = Seviye 1). */
@@ -13,7 +13,17 @@ export interface WordPool {
   /** Kukla: Anlatıcı kuklayı kendisi oynar; kartta yalnızca kelimeler vardır. */
   readonly kukla: readonly (readonly string[])[];
   readonly onbes: readonly (readonly string[])[];
+  /** Harry Potter modu: seviyesiz havuzlar. */
+  readonly hp: {
+    readonly anlatma: readonly { word: string; forbidden: readonly string[] }[];
+    readonly cizme: readonly string[];
+    readonly kukla: readonly string[];
+    readonly onbes: readonly string[];
+  };
 }
+
+/** Kelimenin türler arası tekrar kontrolünde kullanılan anahtarı. */
+export const wordKey = (word: string): string => word.toLocaleLowerCase('tr-TR');
 
 export const WORDS: WordPool = data;
 
@@ -106,9 +116,12 @@ export class CardDeck {
   ) {}
 
   private bag(mode: GameMode, level: WordLevel): ShuffleBag {
-    const key = `${mode}:${level}`;
+    return this.bagFor(`${mode}:${level}`, poolSize(mode, level));
+  }
+
+  private bagFor(key: string, size: number): ShuffleBag {
     let b = this.bags.get(key);
-    if (!b) this.bags.set(key, (b = new ShuffleBag(poolSize(mode, level), this.rand, this.restored[key])));
+    if (!b) this.bags.set(key, (b = new ShuffleBag(size, this.rand, this.restored[key])));
     return b;
   }
 
@@ -131,6 +144,51 @@ export class CardDeck {
     return {
       kind: 'triple',
       words: [list[bag.next()]!, list[bag.next()]!, list[bag.next()]!],
+      solved: [false, false, false],
+      voided: [false, false, false],
+    };
+  }
+
+  /**
+   * Harry Potter kartı. `used` o oyunda çıkmış kelimelerdir (bütün türler): kart bunlardan seçilmez,
+   * yeni kelimeler listeye eklenir. Havuz tamamen tükenirse tekrar kaçınılmazdır.
+   */
+  hpCard(mode: GameMode, used: string[]): Card {
+    const pool = WORDS.hp[mode];
+    const bag = this.bagFor(`hp:${mode}`, pool.length);
+    const seen = new Set(used);
+    const wordAt = (i: number): string => {
+      const item = pool[i]!;
+      return typeof item === 'string' ? item : item.word;
+    };
+    const draw = (onCard: readonly string[]): number => {
+      let fallback = -1;
+      for (let tries = 0; tries < pool.length * 2; tries++) {
+        const i = bag.next();
+        if (!seen.has(wordKey(wordAt(i)))) return i;
+        if (fallback < 0 && !onCard.includes(wordAt(i))) fallback = i;
+      }
+      return Math.max(0, fallback);
+    };
+    const take = (onCard: readonly string[]): number => {
+      const i = draw(onCard);
+      const key = wordKey(wordAt(i));
+      if (!seen.has(key)) {
+        seen.add(key);
+        used.push(key);
+      }
+      return i;
+    };
+
+    if (mode === 'anlatma') {
+      const entry = WORDS.hp.anlatma[take([])]!;
+      return { kind: 'tabu', word: entry.word, forbidden: entry.forbidden as TabuCard['forbidden'], hit: [false, false, false, false, false, false] };
+    }
+    const words: string[] = [];
+    while (words.length < 3) words.push(wordAt(take(words)));
+    return {
+      kind: 'triple',
+      words: words as unknown as TripleCard['words'],
       solved: [false, false, false],
       voided: [false, false, false],
     };

@@ -14,6 +14,35 @@
 .brand__subtitle {
   margin-top: var(--space-2);
 }
+.gametypes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+.gametype {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 4px;
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  border: 2px solid var(--border);
+  background: var(--bg-sunken);
+  text-align: center;
+  cursor: pointer;
+}
+.gametype--on {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent);
+}
+.gametype__icon {
+  font-size: 32px;
+  line-height: 1.2;
+}
+.gametype__hint {
+  font-size: 13px;
+  color: var(--text-muted);
+}
 .divider {
   display: flex;
   align-items: center;
@@ -38,15 +67,26 @@
   border: 0;
   padding: 0;
   cursor: pointer;
+  min-height: 34px;
 }
 .teams {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  /* minmax(0, …): uzun isimler sütunu ekrandan taşırmasın */
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-3);
 }
 @media (max-width: 520px) {
   .teams {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 340px) {
+  .room-code {
+    font-size: 22px;
+    letter-spacing: 0.1em;
+  }
+  .screen__header .row {
+    gap: var(--space-2);
   }
 }
 .board-strip {

@@ -1,0 +1,294 @@
+# Harry Potter: Kukla (bedenle, konuşmadan canlandırılabilen eylem, büyü, karakter ve sahneler)
+# Bir kelime en fazla 2 oyun modunda bulunabilir (build-words.mjs denetler).
+# @1-@4: Normal moda da giren, herkesin tanıyacağı seçme ana kelimeler. @0: yalnızca Harry Potter modu.
+@1
+Süpürgeyle Uçmak
+Asa Sallamak
+Kazan Karıştırmak
+İksir İçmek
+@2
+Pelerinle Görünmez Olmak
+Asayla Düello Yapmak
+Ejderhadan Kaçmak
+Kurt Adama Dönüşmek
+@3
+Altın Snitch'i Yakalamak
+Duvardan Perona Geçmek
+Kristal Küreye Bakmak
+Baykuştan Mektup Almak
+@4
+Dobby'ye Çorap Vermek
+Seçmen Şapkayı Beklemek
+Zamanı Geri Çevirmek
+Yılanla Konuşmak
+@0
+Büyücü Şapkası Takmak
+Büyü Kitabı Okumak
+Tüyü Havaya Kaldırmak
+Sihirbaz Satrancı Oynamak
+Bozuk Süpürgede Tutunmak
+Adamotu Sökmek
+Hipogrif'e Selam Vermek
+Uçan Araba Kullanmak
+Ruh Emiciden Kaçmak
+Tuvaletteki Trolle Dövüşmek
+Sümüklü Böcek Kusmak
+Şans İksiri İçmek
+Ateş Kadehine Kâğıt Atmak
+Çığırtkan Açmak
+Kelid Aynasına Bakmak
+Uçuç Tozuyla Yolculuk Etmek
+# Karakterler
+Hermione Granger
+Ron Weasley
+Lord Voldemort
+Severus Snape
+Albus Dumbledore
+Hagrid
+Draco Malfoy
+Kreacher
+Dolores Umbridge
+Bellatrix Lestrange
+Luna Lovegood
+Alastor Moody
+Neville Longbottom
+Profesör Trelawney
+Profesör McGonagall
+Gilderoy Lockhart
+Argus Filch
+Bayan Norris
+Mızmız Myrtle
+Peeves
+Şişman Hanım
+Dudley Dursley
+Vernon Enişte
+Marge Hala
+Profesör Quirrell
+Madam Hooch
+Rita Skeeter
+Viktor Krum
+Fred ve George Weasley
+# Yaratıklar
+Nagini
+Aragog
+Fluffy
+Kurt Adam
+Böcürt
+Niffler
+Scabbers
+Köpeğe Arp Çalmak
+Üç Başlı Köpekten Kaçmak
+Ejderha Yavrusu Beslemek
+Ejderhayla Göz Göze Gelmek
+Örümcek Sürüsünden Kaçmak
+Baykuşun Cama Çarpması
+Görünmez Ata Binmek
+Niffler'ı Cepten Çıkarmak
+Bavulun İçine Girmek
+Trevor'ı Aramak
+Kaçan Fareyi Yakalamak
+Cinperileri Kovalamak
+Bahçeden Cüce Fırlatmak
+Şamarcı Söğüt'ten Kaçmak
+Dolunaya Ulumak
+Anka Kuşunun Kuyruğuna Tutunmak
+Basilisk'e Bakmamaya Çalışmak
+At Adamlardan Kaçmak
+Kedi Gibi Yürüyen Profesör
+Fareye Dönüşmek
+Köpeğe Dönüşmek
+# Büyüler
+Wingardium Leviosa
+Expelliarmus
+Expecto Patronum
+Avada Kedavra
+Crucio
+Imperio
+Petrificus Totalus
+Lumos
+Nox
+Accio
+Alohomora
+Riddikulus
+Aguamenti
+Levicorpus
+Obliviate
+Sectumsempra
+Incendio
+Reparo
+# Quidditch ve okul
+Quidditch Maçı
+Bludger'a Sopayla Vurmak
+Quaffle Atmak
+Çemberleri Korumak
+Süpürgeden Düşmek
+Snitch'i Ağzıyla Yakalamak
+Süpürgeye Kalk Demek
+Quidditch Kupasını Kaldırmak
+Tüy Kalemle Yazmak
+İksir Dersinde Kazan Patlatmak
+Uzayan Kulaklarla Dinlemek
+Hareketli Merdivende Durmak
+Parolayı Unutmak
+Yasak Bölüme Gizlice Girmek
+Çapulcu Haritasını Açmak
+Asa Seçmek
+Asayı Kırmak
+Asayla Ateş Yakmak
+Bertie Bott Şekeri Yemek
+Kaymak Birası İçmek
+Çikolatalı Kurbağa Yakalamak
+Isıran Kitabı Okşamak
+Baykuşa Mektup Bağlamak
+Bina Kupasını Kazanmak
+Büyücü Fotoğrafında Donmak
+Çok Özlü İksir İçmek
+Aşk İksirinden Etkilenmek
+Bozulmaz Yemin Etmek
+Kemiksiz Kol
+Karanlık İşareti Göstermek
+Çatalağız Konuşmak
+Altın Yumurtayı Açmak
+Çay Falı Bakmak
+Mezarlıkta Dirilmek
+# Film sahneleri
+Mektup Yağmurunda Mektup Kapmak
+Merdiven Altında Uyumak
+Kayıkla Hogwarts'a Gitmek
+Trolün Burnuna Asa Sokmak
+Uçan Anahtar Yakalamak
+Şeytan Kapanından Kurtulmak
+Devasa Satrançta Attan Düşmek
+Sarığı Çözmek
+Camın Arkasında Mahsur Kalmak
+Şapkadan Kılıç Çıkarmak
+Basilisk'i Kılıçla Öldürmek
+Günlüğe Diş Saplamak
+Marge Hala Gibi Şişmek
+Hızır Otobüste Savrulmak
+Şahgaga'yla Uçmak
+Göl Kıyısında Patronus Çıkarmak
+Göl Altında Yüzmek
+Solungaç Çıkarmak
+Labirentte Koşmak
+Noel Balosunda Dans Etmek
+Gelinciğe Dönüşmek
+Eline Ceza Yazısı Yazmak
+İkizlerin Süpürgeyle Kaçışı
+Perdenin Arkasına Düşmek
+Kuleden Düşmek
+Asayı Göğe Kaldırmak
+Mağaradaki İksiri İçirmek
+Madalyonu Takmak
+Çadırda Dans Etmek
+Gringotts'ta Ejderhaya Binmek
+Yanan Kupayı Tutmak
+Neville'in Yılanı Kesmesi
+Mürver Asayı Kırmak
+Yüzüğü Parmağında Çevirmek
+Trenden El Sallamak
+Dobby'nin Kafasını Duvara Vurması
+Snape'in Kapıyı Çarparak Girmesi
+Umbridge'in Boğazını Temizlemesi
+Hermione'nin El Kaldırması
+Ron'un Örümcekten Korkması
+Hagrid'in Kapıyı Kırması
+Vernon'un Mektup Deliğini Kapatması
+Camdaki Yılana Göz Kırpmak
+Fareyi Sarıya Çevirmeye Çalışmak
+Ayna Karşısında Oturup Kalmak
+Kapaktan Aşağı Düşmek
+Arabayla Pencereden Kaçmak
+Musluğa Tıslamak
+Kaydıraktan Sırlar Odası'na İnmek
+Lockhart'ın Kitap İmzalaması
+Lockhart'ın Kemikleri Yok Etmesi
+Trende Ruh Emiciyle Üşümek
+Çikolata Yiyip Kendine Gelmek
+Çay Fincanında Ölüm İşareti Görmek
+Malfoy'un Yaralı Taklidi
+Şahgaga'nın İpini Çözmek
+Kolyeyi Üç Kez Çevirmek
+Snape'in Sınıf Perdelerini Kapatması
+Kadehten Çıkan Kâğıdı Okumak
+Durmstrang Öğrencilerinin Asa Vurması
+Beauxbatons Kızlarının Girişi
+Yaş Çizgisinden Geri Fırlamak
+Ron'un Tören Cübbesinden Utanması
+Küvette Altın Yumurta Dinlemek
+Gölde Ron'u Çekmek
+Moody'nin Sandıktan Çıkması
+Grawp'un Hermione'yi Kaldırması
+Kehanet Küresini Düşürmek
+Ron'un Lavender'a Yapışması
+Aragog'un Cenazesinde Ağlamak
+Slughorn'un Koltuk Taklidi
+Katie'nin Havada Çığlık Atması
+Buzlu Göle Dalmak
+Madalyonu Kılıçla Parçalamak
+Yaşlı Kadının Yılana Dönüşmesi
+Dobby'yi Kucağında Taşımak
+Heykellerin Canlanması
+Molly'nin Kızını Koruması
+Ölü Taklidi Yapmak
+Voldemort'un Toza Dönüşmesi
+Voldemort'un Kahkahası
+# Okulda
+Tabureye Oturup Şapka Giymek
+Kütüphanede Fısıldaşmak
+Kitap Yığını Taşımak
+Kehanet Dersinde Uyuklamak
+Sihir Tarihi Dersinde Uyumak
+Teleskopla Yıldızlara Bakmak
+Kazana Malzeme Atmak
+İksiri Koklamak
+İksirden Zehirlenmek
+Kibriti İğneye Çevirmek
+Düelloda Eğilerek Selam Vermek
+Düelloda Geriye Uçmak
+Asanın Ters Tepmesi
+Asayı Cüppeden Çekmek
+Görünmez Birini Aramak
+Pelerinin Altında Üç Kişi Yürümek
+Gece Koridorda Yakalanmak
+Filch'ten Saklanmak
+Ceza Olarak Kupa Parlatmak
+Tabloyla Konuşmak
+Armudu Gıdıklamak
+Hayaletin İçinden Geçmek
+Zincirli Hayalet Gibi Yürümek
+Şölende Tıka Basa Yemek
+Bavul Arabası Sürmek
+Trende Şeker Almak
+Hogwarts Mektubunu Açmak
+Asanın Rüzgâr Çıkarması
+Cübbe Ölçüsü Aldırmak
+Gringotts Vagonunda Sarsılmak
+Tuğlalara Asayla Vurmak
+# Quidditch
+Süpürgeyle Rakibe Omuz Atmak
+Bludger'dan Eğilerek Kaçmak
+Bludger'ın Kolu Kırması
+Yağmurda Quidditch Oynamak
+Quidditch Maçını Anlatmak
+Hakem Düdüğü Çalmak
+Süpürgeyi Cilalamak
+Süpürgeyle Yere Dalmak
+Tribünde Bina Atkısı Sallamak
+İki Kişi Bir Süpürgeye Binmek
+# Büyülerin etkisi
+Dişlerin Uzaması
+Bacakların Birbirine Yapışması
+Bayılmak
+Kulaktan Duman Çıkması
+Ağızdan Köpük Çıkması
+Dilin Uzaması
+Yavaş Çekimde Düşmek
+Hafızasını Kaybetmek
+Görünmez İple Bağlanmak
+Kediye Dönüşüp Tüy Yutmak
+Yaşlanma İksiriyle Sakal Çıkarmak
+Anahtara Dokunup Savrulmak
+Şöminenin İçinden Çıkmak
+Kırık Gözlüğü Onarmak
+Aşk İksirli Çikolata Yemek

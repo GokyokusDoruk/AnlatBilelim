@@ -3,7 +3,8 @@
   min-height: 100%;
   display: flex;
   flex-direction: column;
-  padding: calc(var(--space-4) + var(--safe-top)) var(--space-4) calc(var(--space-4) + var(--safe-bottom));
+  /* Yatay tutuşta çentik ve yuvarlak köşeler içeriği kesmesin */
+  padding: calc(var(--space-4) + var(--safe-top)) max(var(--space-4), var(--safe-right)) calc(var(--space-4) + var(--safe-bottom)) max(var(--space-4), var(--safe-left));
   max-width: 720px;
   margin: 0 auto;
   gap: var(--space-4);
@@ -196,6 +197,8 @@
   border-radius: var(--radius-pill);
   font-weight: 900;
   font-size: 13px;
+  flex: none;
+  white-space: nowrap;
   color: #120e26;
   background: var(--mode-color);
 }
@@ -215,14 +218,13 @@
   --mode-color: var(--mode-karisik);
 }
 
-/* ---------- Timer (sağ üst köşe) ---------- */
+/* ---------- Timer (tur satırının sağı) ---------- */
 .timer {
-  position: fixed;
-  top: calc(var(--space-3) + var(--safe-top));
-  right: var(--space-3);
-  z-index: 50;
+  flex: none;
+  margin-left: auto;
   min-width: 76px;
-  padding: 8px 14px;
+  padding: 6px 14px;
+  white-space: nowrap;
   border-radius: var(--radius-pill);
   background: var(--bg-sunken);
   border: 2px solid var(--border);
@@ -298,12 +300,13 @@ button.timer {
 .player-chip__name {
   flex: 1;
   min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
+  line-height: 1.2;
 }
 .player-chip__tags {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
   gap: var(--space-1);
 }
 

@@ -3,8 +3,16 @@
  * yalnızca sunucudan gelen anlık görüntüyü (snapshot) göstermek için kullanır.
  */
 
-export type TeamId = 'A' | 'B';
-export const TEAM_IDS: readonly TeamId[] = ['A', 'B'];
+/** Normal modda yalnızca A ve B oynar; C ve D Harry Potter modunun 3. ve 4. binasıdır. */
+export type TeamId = 'A' | 'B' | 'C' | 'D';
+export const TEAM_IDS: readonly TeamId[] = ['A', 'B', 'C', 'D'];
+export const NORMAL_TEAM_IDS: readonly TeamId[] = ['A', 'B'];
+
+/** Her takım için aynı başlangıç değerini taşıyan yeni bir kayıt üretir. */
+export const perTeam = <T>(value: T): Record<TeamId, T> => ({ A: value, B: value, C: value, D: value });
+
+/** Oda kurulurken seçilen oyun türü. */
+export type GameType = 'normal' | 'hp';
 
 /** Oyun modları. */
 export type GameMode = 'anlatma' | 'cizme' | 'kukla' | 'onbes';
@@ -123,8 +131,49 @@ export type WordLevel = 1 | 2 | 3 | 4;
 export const WORD_LEVELS: readonly WordLevel[] = [1, 2, 3, 4];
 export const LEVEL_LABELS: Readonly<Record<WordLevel, string>> = { 1: 'Kolay', 2: 'Orta', 3: 'Zor', 4: 'Çok Zor' };
 
+// ---------------------------------------------------------------------------
+// Harry Potter modu
+// ---------------------------------------------------------------------------
+
+/** Tur raporunda bir kelimenin sonu; `left` = süre bittiğinde açıktaydı. */
+export type WordFate = 'correct' | 'forbidden' | 'pass' | 'cancel' | 'left';
+
+export interface HpWordEntry {
+  readonly word: string;
+  readonly fate: WordFate;
+}
+
+/** Tur sonu raporu: herkes görür, puanı yalnızca denetleyici değiştirir. */
+export interface HpReport {
+  readonly entries: readonly HpWordEntry[];
+  /** İşaretlerden hesaplanan puan (0'ın altına düşmez). */
+  readonly computed: number;
+  /** Denetleyicinin puanı; geçerli olan budur. */
+  readonly score: number;
+  readonly confirmed: boolean;
+}
+
+export interface HpPublicState {
+  /** Oynayan binalar, oynama sırasıyla. */
+  readonly teams: readonly TeamId[];
+  readonly scores: Readonly<Record<TeamId, number>>;
+  /** 1'den başlar; eşitlik bozma turlarında toplamı aşmaz. */
+  readonly turnNo: number;
+  readonly totalTurns: number;
+  /** Eşitlik bozma turu oynanıyor mu? */
+  readonly tieBreak: boolean;
+  /** Oyunun beklediği kopuk oyuncular. */
+  readonly missing: readonly string[];
+  /** Kurucunun "bu oyuncusuz devam et" dediği oyuncular. */
+  readonly excused: readonly string[];
+  readonly report: HpReport | null;
+}
+
 export interface RoomSnapshot {
   readonly code: string;
+  readonly gameType: GameType;
+  /** Yalnızca Harry Potter modunda ve oyun başladıktan sonra dolu. */
+  readonly hp: HpPublicState | null;
   readonly level: WordLevel;
   readonly phase: RoomPhase;
   readonly players: readonly Player[];

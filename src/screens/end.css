@@ -1,4 +1,4 @@
-.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(72px, 1fr)); gap: 8px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(56px, 1fr)); gap: 8px; }
 .stat { background: rgba(255, 255, 255, 0.06); border-radius: 14px; padding: 10px 6px; text-align: center; }
 .stat__value { font-family: var(--font-display); font-weight: 800; font-size: 26px; }
 .stat__label { font-size: 12px; opacity: 0.7; }
@@ -64,7 +64,7 @@
   box-shadow: 0 0 0 2px rgba(255, 210, 63, 0.3);
 }
 .upcoming__tag {
-  font-size: 10px;
+  font-size: clamp(9.5px, 2.9vw, 12px);
   font-weight: 800;
   color: var(--text-dim);
 }
@@ -111,6 +111,11 @@
   overflow: hidden;
 }
 .upcoming .mode-tag {
+  max-width: 100%;
+  flex: initial;
+  white-space: normal;
+  line-height: 1.1;
+  text-align: center;
   font-size: 11px;
   padding: 2px 6px;
 }

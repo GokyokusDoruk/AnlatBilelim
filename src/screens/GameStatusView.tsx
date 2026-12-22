@@ -4,17 +4,19 @@ import type { Role } from '@shared/types';
 import { Badge, Button, Card, ModeTag } from '../components/ui';
 import { ModeRoulette } from '../components/roulette/ModeRoulette';
 import { GameOverView, SummaryView } from './EndScreens';
+import { HpGameView } from './hp/HpGameView';
 import { RoundScreen } from './rounds/RoundScreen';
 import { useShallow } from 'zustand/react/shallow';
 import { sendAction, serverNow } from '../net/connection';
 import { useGameStore } from '../store/gameStore';
-import { useFocusMode, useMyRole, usePlayerName, usePhase, useRound } from '../store/selectors';
+import { useFocusMode, useIsHp, useMyRole, usePlayerName, usePhase, useRound } from '../store/selectors';
 
 const ROLE_LABEL: Record<Role, string> = { narrator: 'Anlatıcı', observer: 'Gözlemci', observerMate: 'Gözlemci Takımı', listener: 'Dinleyici' };
 
 export function GameStatusView() {
   const phase = usePhase();
   const focus = useFocusMode();
+  if (useIsHp()) return <HpGameView />;
   return (
     <>
       <DisconnectNote />

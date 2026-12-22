@@ -9,7 +9,7 @@ interface CardProps extends Omit<HTMLAttributes<HTMLElement>, 'title'> {
 
 export function Card({ title, team, className, children, ...rest }: CardProps) {
   return (
-    <section className={cx('card', team === 'A' && 'card--team-a', team === 'B' && 'card--team-b', className)} {...rest}>
+    <section className={cx('card', team && `card--team-${team.toLowerCase()}`, className)} {...rest}>
       {title ? <h2 className="card__title">{title}</h2> : null}
       {children}
     </section>

@@ -61,7 +61,7 @@ Durable Object sadece I/O yapar: her eylemden sonra durumu kaydeder, herkese yay
 - Başlatma: herkes takım seçip "Hazırım" der, her takımda en az 2 oyuncu olur, otomatik başlar.
 - Roller: anlatıcı takım içinde sırayla döner, gözlemci rakip takımdan sırayla gelir, bağlantısı kopanlar atlanır.
 - Kartlar Anlatıcı, Gözlemci ve Gözlemci'nin takım arkadaşlarına (salt okunur, butonlar kapalı) `private` mesajıyla gider; anlatan takımın Dinleyicileri hiç almaz.
-- Pass: Anlatma'da 1 hak; üçlü kartlarda bilinmemiş kelime sayısı kadar hak düşer (turda toplam 3).
+- Pass: Anlatma'da 1 hak; üçlü kartlarda bilinmemiş kelime sayısı kadar hak düşer (turda toplam: Normal 3, Harry Potter 10).
 - 15 Kelime: sayaç 0'a inince tur süre bitmeden sona erer.
 - Net skor adıma çevrilir, negatif skor geri götürmez; 45. basamağa ulaşan takım kazanır.
 - Bir takımda bağlı oyuncu kalmazsa oda lobiye döner.
@@ -95,6 +95,16 @@ Kukla modu geri döndü ve tahtaya 8 basamak serpiştirildi (3, 8, 14, 20, 27, 3
 - `src/components/board/Board.tsx`: 45 basamaklı yılan düzenli tahta. Mod renkleri, sıradaki basamak vurgusu, piyonlar basamak basamak yürür (`useSteppedValue`, tek `setTimeout` zinciri).
 - `src/components/roulette/ModeRoulette.tsx` + `shared/roulette.ts`: sunucu yalnızca `result`, `seed` ve `startedAt` yollar. Her cihaz çark açısını sunucu saatine göre kendisi hesaplar, bu yüzden hepsi aynı anda aynı yerde durur ve geç bağlanan doğru kareyi görür. Çark canvas'a bir kez çizilir, dönüş CSS transform ile yapılır, durunca rAF döngüsü kapanır, unmount'ta canvas belleği bırakılır.
 - Geliştirmede `/dev/ui` sayfası sunucusuz önizleme sunar (üretim derlemesine girmez).
+
+## Harry Potter modu
+
+Girişte oyun türü seçilir (`gameType`: `normal` | `hp`), kodla girenler odanın türüne katılır. Tasarım: `docs/superpowers/specs/2026-12-22-harry-potter-modu-design.md`.
+
+- `shared/hp.ts`: binalar ve saf tur çizelgesi (tür sırası, anlatıcı ve denetleyici sırası). `worker/room/hp.ts`: akış, tur raporu, kopan oyuncuyu bekleme, eşitlik bozma. Kart, pas ve süre kuralları `engine.ts` ile ortaktır.
+- Harita, çark ve seviye yoktur. 2-4 bina, bina başına (en kalabalık bina × 2) tur.
+- Tur sonunda kelime raporu herkese gösterilir; denetleyicinin onayladığı puan geçerlidir.
+- Görünüm `src/theme/hp.css` içindeki `[data-theme='hp']` değişkenlerinden gelir, ekranlar `src/screens/hp/` altındadır.
+- Kelimeler `scripts/words_src_hp_<mod>.txt`: `@1`-`@4` bölümleri Normal modun o seviyesine de karışır (yalnızca herkesin tanıyacağı seçme ana kelimeler), `@0` yalnızca bu modda çıkar. `npm run words:build` ayrıca `docs/harry-potter-kelimeler.md` tablosunu yeniler. Aynı kelime en fazla 2 oyun modunda bulunabilir; betik fazlasını reddeder.
 
 ## Kelime havuzu
 

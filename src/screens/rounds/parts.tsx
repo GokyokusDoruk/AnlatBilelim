@@ -1,13 +1,15 @@
 import type { ReactNode } from 'react';
-import { MODE_CONFIG } from '@shared/board';
 import type { GameMode, Role, RoundPublicState } from '@shared/types';
-import { Badge, BigTimer, ModeTag, TimerBadge } from '../../components/ui';
+import { Badge, BigTimer, ModeTag, TimerBadge, teamTone } from '../../components/ui';
 import { PassMeter, ScorePill } from '../../components/game/Meters';
 import { sendAction } from '../../net/connection';
-import { usePlayerName } from '../../store/selectors';
+import { useIsHp, usePassLimit, usePlayerName } from '../../store/selectors';
 import '../../components/game/game.css';
 
 export const ROLE_LABEL: Record<Role, string> = { narrator: 'Anlatıcı', observer: 'Gözlemci', observerMate: 'Gözlemci Takımı', listener: 'Dinleyici' };
+
+/** Harry Potter modunda rakibin adı "denetleyici"dir; oynamayan bütün takımlar izleyicidir. */
+export const HP_ROLE_LABEL: Record<Role, string> = { narrator: 'Anlatıcı', observer: 'Denetleyici', observerMate: 'İzleyici', listener: 'Dinleyici' };
 
 /** Dinleyici ekranındaki fiil: moda göre. */
 export const VERB: Record<GameMode, string> = {
@@ -17,22 +19,25 @@ export const VERB: Record<GameMode, string> = {
   onbes: 'anlatıyor',
 };
 
-/** Tüm tur ekranlarının ortak çerçevesi: sağ üstte sayaç, altında rol ve mod etiketi. */
+/** Tüm tur ekranlarının ortak çerçevesi: rol, mod etiketi ve sayaç satırı; satır kaydırınca üstte kalır. */
 export function RoundShell({ round, role, children, hideTimer = false }: { round: RoundPublicState; role: Role; children: ReactNode; hideTimer?: boolean }) {
+  const isHp = useIsHp();
   return (
     <div className="round">
-      {hideTimer ? null : (
-        <TimerBadge
-          endsAt={round.endsAt}
-          totalSec={round.durationSec}
-          pausedLeftMs={round.pausedLeftMs}
-          onToggle={role === 'observer' && round.endsAt !== null ? () => sendAction({ t: 'round:togglePause' }) : undefined}
-        />
-      )}
       <div className="round__role">
-        <Badge tone={round.team === 'A' ? 'team-a' : 'team-b'}>{ROLE_LABEL[role]}</Badge>
-        <ModeTag kind={round.mode} />
-        <span className="muted" style={{ fontSize: 13 }}>{round.step}. basamak</span>
+        <div className="round__tags">
+          <Badge tone={teamTone(round.team)}>{(isHp ? HP_ROLE_LABEL : ROLE_LABEL)[role]}</Badge>
+          <ModeTag kind={round.mode} />
+          {isHp ? null : <span className="muted" style={{ fontSize: 13 }}>{round.step}. basamak</span>}
+        </div>
+        {hideTimer ? null : (
+          <TimerBadge
+            endsAt={round.endsAt}
+            totalSec={round.durationSec}
+            pausedLeftMs={round.pausedLeftMs}
+            onToggle={role === 'observer' && round.endsAt !== null ? () => sendAction({ t: 'round:togglePause' }) : undefined}
+          />
+        )}
       </div>
       {children}
     </div>
@@ -40,7 +45,7 @@ export function RoundShell({ round, role, children, hideTimer = false }: { round
 }
 
 export function PassLine({ round }: { round: RoundPublicState }) {
-  const limit = MODE_CONFIG[round.mode].passLimit;
+  const limit = usePassLimit(round.mode);
   return (
     <span>
       Pass hakkı <PassMeter used={round.passesUsed} limit={limit} />

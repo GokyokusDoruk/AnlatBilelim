@@ -26,7 +26,7 @@ export const TabuCardView = memo(function TabuCardView({ card, onToggle }: { car
                   {w}
                 </button>
               ) : (
-                w
+                <span>{w}</span>
               )}
             </li>
           );

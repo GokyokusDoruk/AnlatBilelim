@@ -172,13 +172,14 @@
   white-space: nowrap;
 }
 .stepbar__cap {
-  font-size: 9.5px;
+  font-size: clamp(9px, 2.9vw, 11px);
   font-weight: 700;
-  letter-spacing: 0.03em;
   text-transform: uppercase;
   opacity: 0.8;
 }
 .stepbar__top {
+  max-width: 100%;
+  min-width: 0;
   display: inline-flex;
   align-items: center;
   gap: 4px;
@@ -191,7 +192,7 @@
   height: 9px;
 }
 .stepbar__mode {
-  font-size: 12px;
+  font-size: clamp(9.5px, 3vw, 12px);
   color: #fff;
 }
 .stepbar__item--back {
@@ -206,4 +207,25 @@
 }
 .stepbar--down .stepbar__item--now {
   background: rgba(255, 77, 109, 0.28);
+}
+
+/* Dar telefonda uzun mod adları ("15 Kelime") kesilmesin: renk noktası yerini yazıya bırakır */
+@media (max-width: 400px) {
+  .stepbar__item .legend-dot {
+    display: none;
+  }
+}
+
+/* Sabit çubuk içeriğin son satırını örtmesin */
+.above-stepbar {
+  padding-bottom: 50px;
+}
+/* Yatay telefonda yükseklik sayaca ve çizime kalsın; basamak zaten üst satırda yazıyor */
+@media (orientation: landscape) and (max-height: 500px) {
+  .stepbar {
+    display: none;
+  }
+  .above-stepbar {
+    padding-bottom: 0;
+  }
 }

@@ -6,12 +6,13 @@
  * bu yüzden vitest ile deterministik test edilebilir. Durable Object yalnızca
  * I/O yapar (WebSocket, depolama, alarm).
  */
-import { advance, ALL_MODES, canPass, MODE_CONFIG, nextStepFor, passCost, roundDurationSec, stepKind, hasWon } from '../../shared/board';
+import { advance, ALL_MODES, canPass, MODE_CONFIG, nextStepFor, passCost, passLimit, roundDurationSec, stepKind, hasWon } from '../../shared/board';
 import { MIN_PLAYERS_PER_TEAM, PAUSE_MAX_MS, ROULETTE_MS, SUMMARY_MIN_MS } from '../../shared/constants';
 import type { ErrorCode } from '../../shared/protocol';
 import type { CardDeck } from '../../shared/words';
-import type { GameMode, Player, TeamId, TripleCard } from '../../shared/types';
+import { perTeam, TEAM_IDS, type Card, type GameMode, type Player, type TeamId, type TripleCard, type WordFate } from '../../shared/types';
 import { sanitizeName } from '../../shared/validation';
+import * as hp from './hp';
 import { captainOf, findPlayer, settleCaptains, type RoomData } from './RoomData';
 
 export interface EngineCtx {
@@ -58,7 +59,8 @@ function pickRotating(list: Player[], cursor: number): Player | null {
 export function setTeam(room: RoomData, playerId: string, team: TeamId): ActionResult {
   const p = findPlayer(room, playerId);
   if (!p) return fail('not_allowed', 'Oyuncu bulunamadı.');
-  if (team !== 'A' && team !== 'B') return fail('bad_message', 'Geçersiz takım.');
+  const allowed = room.gameType === 'hp' ? (room.hp?.teams ?? TEAM_IDS) : (['A', 'B'] as const);
+  if (!(allowed as readonly unknown[]).includes(team)) return fail('bad_message', 'Geçersiz takım.');
   // Oyun sürerken takım değiştirilemez; sadece takımsız kalan geç katılımcı takım seçebilir.
   if (inGame(room) && p.team !== null) return fail('not_allowed', 'Oyun sırasında takım değiştirilemez.');
   // Takımı ilk seçen kaptan olur; takımdan çıkan kaptan hakkını kaybeder (geri dönse bile).
@@ -70,6 +72,7 @@ export function setTeam(room: RoomData, playerId: string, team: TeamId): ActionR
 
 /** Takım adını yalnızca o takımın kaptanı, yalnızca lobide değiştirir. */
 export function renameTeam(room: RoomData, playerId: string, team: TeamId, name: unknown): ActionResult {
+  if (room.gameType === 'hp') return fail('not_allowed', 'Bina adları sabittir.');
   if (team !== 'A' && team !== 'B') return fail('bad_message', 'Geçersiz takım.');
   if (room.phase !== 'lobby') return fail('not_allowed', 'Takım adı yalnızca lobide değişir.');
   const p = findPlayer(room, playerId);
@@ -84,6 +87,7 @@ export function renameTeam(room: RoomData, playerId: string, team: TeamId, name:
 
 /** Kelime seviyesi: yalnızca oda kurucusu, yalnızca lobide. */
 export function setLevel(room: RoomData, playerId: string, level: number): ActionResult {
+  if (room.gameType === 'hp') return fail('not_allowed', 'Bu modda seviye yok.');
   const p = findPlayer(room, playerId);
   if (!p?.isHost) return fail('not_allowed', 'Seviyeyi yalnızca oda kurucusu seçebilir.');
   if (room.phase !== 'lobby') return fail('not_allowed', 'Oyun başladıktan sonra seviye değişmez.');
@@ -105,6 +109,7 @@ export function setReady(room: RoomData, playerId: string, ready: boolean, ctx: 
 /** Herkes hazır, hiçbir oyuncu takımsız değil ve her takımda en az 2 oyuncu var. */
 export function canStart(room: RoomData): boolean {
   if (room.phase !== 'lobby') return false;
+  if (room.gameType === 'hp') return hp.canStartHp(room);
   if (teamSize(room, 'A') < MIN_PLAYERS_PER_TEAM || teamSize(room, 'B') < MIN_PLAYERS_PER_TEAM) return false;
   return room.players.every((p) => p.team !== null && (p.ready || !p.connected));
 }
@@ -114,18 +119,23 @@ export function canStart(room: RoomData): boolean {
 // ---------------------------------------------------------------------------
 
 export function startGame(room: RoomData, ctx: EngineCtx): void {
-  room.board = { positions: { A: 0, B: 0 } };
+  if (room.gameType === 'hp') {
+    hp.startHpGame(room);
+    return;
+  }
+  room.board = { positions: perTeam(0) };
   room.turnTeam = 'A';
   room.winner = null;
   room.lastSummary = null;
-  room.narratorCursor = { A: 0, B: 0 };
-  room.observerCursor = { A: 0, B: 0 };
+  room.narratorCursor = perTeam(0);
+  room.observerCursor = perTeam(0);
   beginTurn(room, ctx);
 }
 
 /** Lobiye dön: tahta ve hazır durumları sıfırlanır, oyuncular odada kalır. */
 export function resetToLobby(room: RoomData): void {
   room.phase = 'lobby';
+  room.hp = null;
   room.round = null;
   room.roundCard = null;
   room.roulette = null;
@@ -134,7 +144,7 @@ export function resetToLobby(room: RoomData): void {
   room.phaseDeadline = null;
   room.summaryAcks = [];
   room.summaryAt = null;
-  room.board = { positions: { A: 0, B: 0 } };
+  room.board = { positions: perTeam(0) };
   room.turnTeam = 'A';
   for (const p of room.players) p.ready = false;
 }
@@ -195,6 +205,8 @@ export function startRound(room: RoomData, playerId: string, ctx: EngineCtx): Ac
   const r = room.round;
   if (room.phase !== 'pre_round' || !r) return fail('not_allowed', 'Şu an tur başlatılamaz.');
   if (r.observerId !== playerId) return fail('not_allowed', 'Turu yalnızca Gözlemci başlatabilir.');
+  const waiting = hp.waitingMessage(room);
+  if (waiting) return fail('not_allowed', waiting);
   const endsAt = ctx.now + (r.durationSec ?? MODE_CONFIG[r.mode].durationSec) * 1000;
   room.round = { ...r, endsAt };
   room.phase = 'round';
@@ -204,7 +216,13 @@ export function startRound(room: RoomData, playerId: string, ctx: EngineCtx): Ac
   return OK;
 }
 
-function dealCard(room: RoomData, ctx: EngineCtx): void {
+/** `closed`: masadan kalkan kart; Harry Potter modunun tur raporuna yazılır. */
+function dealCard(room: RoomData, ctx: EngineCtx, closed?: { card: Card; fate: WordFate }): void {
+  if (room.hp) {
+    if (closed) hp.recordCard(room.hp, closed.card, closed.fate);
+    hp.dealHpCard(room, ctx);
+    return;
+  }
   const mode = room.round!.mode;
   room.roundCard = mode === 'anlatma' ? ctx.deck.tabuCard(room.level) : ctx.deck.tripleCard(mode, room.level);
 }
@@ -232,7 +250,7 @@ export function markCorrect(room: RoomData, playerId: string, index: number | un
 
   if (card.kind === 'tabu') {
     room.round = { ...r, correct: r.correct + 1 };
-    dealCard(room, ctx);
+    dealCard(room, ctx, { card, fate: 'correct' });
     return OK;
   }
 
@@ -249,7 +267,7 @@ export function markCorrect(room: RoomData, playerId: string, index: number | un
   }
   const solved = card.solved.map((v, i) => (i === index ? true : v)) as unknown as TripleCard['solved'];
   room.round = { ...r, correct: r.correct + 1 };
-  if (solved.every((v, i) => v || card.voided[i])) dealCard(room, ctx); // hepsi bilindi/iptal: otomatik yeni kart
+  if (solved.every((v, i) => v || card.voided[i])) dealCard(room, ctx, { card: { ...card, solved }, fate: 'left' }); // hepsi bilindi/iptal: otomatik yeni kart
   else room.roundCard = { ...card, solved };
   return OK;
 }
@@ -272,7 +290,7 @@ export function markForbidden(room: RoomData, playerId: string, index: number | 
 
   if (index === undefined) {
     room.round = { ...r, forbiddenHits: r.forbiddenHits + (anyHit ? 0 : 1) };
-    dealCard(room, ctx);
+    dealCard(room, ctx, { card, fate: 'forbidden' });
     return OK;
   }
   if (!Number.isInteger(index) || index < 0 || index >= card.forbidden.length) return fail('bad_message', 'Geçersiz kelime.');
@@ -301,7 +319,7 @@ export function cancelWord(room: RoomData, playerId: string, index: number | und
     // Kartta yasaklı kelime işareti varsa -1 zaten yazılmıştır; iptal bunu da geri alır.
     const hits = card.hit.some(Boolean) ? 1 : 0;
     room.round = { ...r, forbiddenHits: Math.max(0, r.forbiddenHits - hits) };
-    dealCard(room, ctx);
+    dealCard(room, ctx, { card, fate: 'cancel' });
     return OK;
   }
   if (index === undefined || !Number.isInteger(index) || index < 0 || index > 2) return fail('bad_message', 'Geçersiz kelime.');
@@ -314,7 +332,7 @@ export function cancelWord(room: RoomData, playerId: string, index: number | und
   }
   room.round = { ...r, correct };
   if (voided[index] && solved.every((v, i) => v || voided[i])) {
-    dealCard(room, ctx);
+    dealCard(room, ctx, { card: { ...card, solved, voided }, fate: 'left' });
   } else {
     room.roundCard = { ...card, solved, voided };
   }
@@ -364,6 +382,8 @@ export function togglePause(room: RoomData, playerId: string, ctx: EngineCtx): A
   if (room.phase !== 'round' || !r || r.endsAt === null) return fail('not_allowed', 'Tur şu an aktif değil.');
   if (r.observerId !== playerId) return fail('not_allowed', 'Süreyi yalnızca Gözlemci durdurabilir.');
   if (r.pausedLeftMs != null) {
+    const waiting = hp.waitingMessage(room);
+    if (waiting) return fail('not_allowed', waiting);
     resume(room, r, ctx);
     return OK;
   }
@@ -384,8 +404,8 @@ function resume(room: RoomData, r: NonNullable<RoomData['round']>, ctx: EngineCt
 
 /**
  * Pass (yalnızca Anlatıcı).
- *  - Anlatma: 1 pass hakkı, yeni kart. Hak 3 olunca reddedilir.
- *  - Üçlü kartlar: kartta tik atılmamış kelime sayısı kadar hak düşer (turda toplam 3).
+ *  - Anlatma: 1 pass hakkı, yeni kart. Hak bitince reddedilir.
+ *  - Üçlü kartlar: kartta tik atılmamış kelime sayısı kadar hak düşer (turda toplam: Normal 3, Harry Potter 10).
  *    Kalan hak, bilinmemiş kelime sayısından azsa reddedilir. Bilinenler zaten skora yazılmıştır.
  */
 export function pass(room: RoomData, playerId: string, ctx: EngineCtx): ActionResult {
@@ -396,9 +416,9 @@ export function pass(room: RoomData, playerId: string, ctx: EngineCtx): ActionRe
   if (!card) return fail('not_allowed', 'Kart yok.');
 
   if (r.narratorId !== playerId) return fail('not_allowed', 'Pass yalnızca Anlatıcı içindir.');
-  if (!canPass(r.mode, r.passesUsed, card)) return fail('not_allowed', 'Yeterli pass hakkın yok.');
+  if (!canPass(passLimit(r.mode, room.gameType), r.passesUsed, card)) return fail('not_allowed', 'Yeterli pass hakkın yok.');
   room.round = { ...r, passesUsed: r.passesUsed + passCost(card) };
-  dealCard(room, ctx);
+  dealCard(room, ctx, { card, fate: 'pass' });
   return OK;
 }
 
@@ -406,6 +426,10 @@ export function pass(room: RoomData, playerId: string, ctx: EngineCtx): ActionRe
 export function endRound(room: RoomData, ctx: EngineCtx, endedByClueLimit: boolean): void {
   const r = room.round;
   if (!r || (room.phase !== 'round')) return;
+  if (room.hp) {
+    hp.endHpRound(room);
+    return;
+  }
   const net = r.correct - r.forbiddenHits;
   const before = room.board.positions[r.team];
   const after = advance(before, net);
@@ -451,6 +475,7 @@ export function continueFromSummary(room: RoomData, playerId: string): ActionRes
 export function ackSummary(room: RoomData, playerId: string, ctx: EngineCtx): ActionResult {
   if (room.phase !== 'round_summary') return fail('not_allowed', 'Şu an onaylanamaz.');
   if (!findPlayer(room, playerId)) return fail('not_allowed', 'Oyuncu bulunamadı.');
+  if (room.hp) return hp.ackReport(room, playerId);
   if (room.summaryAt !== null && ctx.now < room.summaryAt + SUMMARY_MIN_MS) return fail('not_allowed', 'Biraz bekle.');
   if (!room.summaryAcks.includes(playerId)) room.summaryAcks = [...room.summaryAcks, playerId];
   advanceIfAllAcked(room, ctx);
@@ -499,6 +524,10 @@ export function onDeadline(room: RoomData, ctx: EngineCtx): boolean {
  *  - Tur sürerken süre işlemeye devam eder; rol sahibi dönerse kaldığı yerden devam eder.
  */
 export function onRosterChanged(room: RoomData, ctx: EngineCtx): void {
+  if (room.gameType === 'hp') {
+    hp.onHpRosterChanged(room, ctx);
+    return;
+  }
   if (room.phase === 'lobby') {
     return;
   }
@@ -526,9 +555,9 @@ export function onRosterChanged(room: RoomData, ctx: EngineCtx): void {
 
 /** Sadece geliştirme: tahtayı ayarlar ve sıradaki turu yeni basamağa göre yeniden başlatır. */
 export function devSetBoard(room: RoomData, a: number, b: number, ctx: EngineCtx): ActionResult {
-  if (!inGame(room) || !Number.isInteger(a) || !Number.isInteger(b)) return fail('bad_message', 'Geçersiz istek.');
+  if (room.gameType === 'hp' || !inGame(room) || !Number.isInteger(a) || !Number.isInteger(b)) return fail('bad_message', 'Geçersiz istek.');
   const clamp = (n: number) => Math.max(0, Math.min(44, n));
-  room.board = { positions: { A: clamp(a), B: clamp(b) } };
+  room.board = { positions: { ...perTeam(0), A: clamp(a), B: clamp(b) } };
   room.round = null;
   room.roundCard = null;
   beginTurn(room, ctx);

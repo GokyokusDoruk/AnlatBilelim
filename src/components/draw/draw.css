@@ -53,10 +53,15 @@
   flex-wrap: wrap;
   justify-content: center;
 }
+.draw-toolbar__row[role='radiogroup'] {
+  flex-wrap: nowrap;
+}
 .swatch {
   appearance: none;
-  width: 36px;
-  height: 36px;
+  /* Bütün renkler tek satırda: dar ekranda birlikte küçülürler */
+  flex: 0 1 36px;
+  min-width: 0;
+  aspect-ratio: 1;
   border-radius: 50%;
   border: 3px solid transparent;
   padding: 0;

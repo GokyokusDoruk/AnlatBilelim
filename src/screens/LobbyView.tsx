@@ -7,7 +7,7 @@ import { sendAction } from '../net/connection';
 import { useGameStore } from '../store/gameStore';
 import { useSelf, useTeamName, useTeamPlayers } from '../store/selectors';
 
-const TEAM_COLOR: Record<TeamId, string> = { A: 'Kırmızı', B: 'Mavi' };
+const TEAM_COLOR: Record<'A' | 'B', string> = { A: 'Kırmızı', B: 'Mavi' };
 
 export function LobbyView() {
   return (
@@ -23,7 +23,7 @@ export function LobbyView() {
   );
 }
 
-function TeamCard({ team }: { team: TeamId }) {
+function TeamCard({ team }: { team: 'A' | 'B' }) {
   const players = useTeamPlayers(team);
   const self = useSelf();
   const selfId = useGameStore((s) => s.selfId);

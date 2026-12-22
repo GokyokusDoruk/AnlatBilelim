@@ -6,6 +6,7 @@ import { TripleCardView } from '../../components/game/WordCard';
 import { Spinner } from '../../components/ui';
 import { sendAction } from '../../net/connection';
 import { useGameStore } from '../../store/gameStore';
+import { useIsHp, usePassLimit } from '../../store/selectors';
 import { ListenerDraw } from '../../components/draw/ListenerDraw';
 import { NarratorDraw } from '../../components/draw/NarratorDraw';
 import { ListenerBig, ListenerView, PassLine, RoundShell } from './parts';
@@ -19,6 +20,7 @@ const CLUE_TOTAL = MODE_CONFIG.onbes.clueLimit ?? 15;
 export function TripleRound({ round, role }: { round: RoundPublicState; role: Role }) {
   const card = useGameStore((s) => (s.privateData?.card?.kind === 'triple' ? s.privateData.card : null));
   const isClueMode = round.cluesLeft !== null;
+  const isHp = useIsHp();
   const stage = round.mode === 'cizme' ? <ListenerDraw /> : null;
 
   // Dinleyici: Çizme'de yalnızca çizim ekranı; diğerlerinde kocaman sayaç + sayılar.
@@ -73,12 +75,15 @@ export function TripleRound({ round, role }: { round: RoundPublicState; role: Ro
         <Spinner label="Kart yükleniyor" />
       )}
       {role === 'narrator' ? <NarratorControls round={round} card={card} /> : <ObserverControls round={round} isClueMode={isClueMode} />}
+      {/* Harry Potter modunda denetleyici çizimi de görür. */}
+      {isHp && role === 'observer' ? stage : null}
     </RoundShell>
   );
 }
 
 function NarratorControls({ round, card }: { round: RoundPublicState; card: TripleCard | null }) {
-  const left = passesLeft(round.mode, round.passesUsed);
+  const limit = usePassLimit(round.mode);
+  const left = passesLeft(limit, round.passesUsed);
   const cost = card ? passCost(card) : 0;
   return (
     <div className="round__actions">
@@ -86,7 +91,7 @@ function NarratorControls({ round, card }: { round: RoundPublicState; card: Trip
         variant="primary"
         size="lg"
         block
-        disabled={!canPass(round.mode, round.passesUsed, card)}
+        disabled={!canPass(limit, round.passesUsed, card)}
         onClick={() => sendAction({ t: 'round:pass' })}
       >
         Pass ({left} hak kaldı)
@@ -105,6 +110,7 @@ function NarratorControls({ round, card }: { round: RoundPublicState; card: Trip
 
 /** `readOnly`: Gözlemci'nin takım arkadaşı butonu görür ama basamaz (skor zaten Dinleyici bölümünde). */
 function ObserverControls({ round, isClueMode, readOnly = false }: { round: RoundPublicState; isClueMode: boolean; readOnly?: boolean }) {
+  if (useIsHp() && readOnly) return <PassLine round={round} />;
   return (
     <>
       {isClueMode ? (

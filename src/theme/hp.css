@@ -1,0 +1,138 @@
+/* Harry Potter modu: gece mavisi + altın, parşömen kartlar, bina renkleri. Yalnızca [data-theme='hp'] iken geçerlidir. */
+:root[data-theme='hp'] {
+  --bg: #0b1026;
+  --bg-elevated: #141b3c;
+  --bg-sunken: #080c1d;
+  --surface: #202a57;
+  --border: rgba(226, 190, 106, 0.28);
+  --text: #f7f0dc;
+  --text-muted: #b9b699;
+  --text-dim: #8f8d78;
+  --accent: #e2be6a;
+  --font-display: 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
+
+  --team-a: #c2303b;
+  --team-a-soft: rgba(194, 48, 59, 0.22);
+  --team-b: #efc13d;
+  --team-b-soft: rgba(239, 193, 61, 0.18);
+  --team-c: #3b78cf;
+  --team-c-soft: rgba(59, 120, 207, 0.22);
+  --team-d: #23814a;
+  --team-d-soft: rgba(35, 129, 74, 0.24);
+}
+[data-theme='hp'] body {
+  background:
+    radial-gradient(1.5px 1.5px at 12% 18%, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 28% 62%, #f6e3b0, transparent),
+    radial-gradient(1px 1px at 44% 12%, #fff, transparent),
+    radial-gradient(2px 2px at 63% 34%, #f6e3b0, transparent),
+    radial-gradient(1px 1px at 78% 72%, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 90% 22%, #fff, transparent),
+    radial-gradient(1px 1px at 8% 86%, #fff, transparent),
+    radial-gradient(1200px 600px at 50% -10%, #26357a 0%, var(--bg) 62%), var(--bg);
+  background-attachment: fixed;
+}
+[data-theme='hp'] .brand__title span:nth-child(n) {
+  color: var(--accent);
+}
+[data-theme='hp'] .word-card,
+[data-theme='hp'] .triple-word,
+[data-theme='hp'] .draw-word {
+  background: radial-gradient(circle at 25% 15%, #f8ecc9, #e8d3a0);
+  color: #3a2611;
+  border: 1px solid #b98f4a;
+}
+[data-theme='hp'] .triple-word--solved,
+[data-theme='hp'] .draw-word--solved {
+  background: #cfe6b8;
+}
+[data-theme='hp'] .btn--team-a { --btn-edge: #7c1a23; }
+[data-theme='hp'] .btn--team-b { --btn-fg: #2a1f00; --btn-edge: #a17d15; }
+[data-theme='hp'] .badge--team-b,
+[data-theme='hp'] .player-chip__avatar--B {
+  color: #2a1f00;
+}
+.btn--team-c { --btn-bg: var(--team-c); --btn-fg: #fff; --btn-edge: #21498a; }
+.btn--team-d { --btn-bg: var(--team-d); --btn-fg: #fff; --btn-edge: #12502c; }
+.badge--team-c,
+.player-chip__avatar--C { background: var(--team-c); }
+.badge--team-d,
+.player-chip__avatar--D { background: var(--team-d); }
+.card--team-c {
+  border-color: var(--team-c);
+  background: linear-gradient(180deg, var(--team-c-soft), transparent 70%), var(--bg-elevated);
+}
+.card--team-d {
+  border-color: var(--team-d);
+  background: linear-gradient(180deg, var(--team-d-soft), transparent 70%), var(--bg-elevated);
+}
+
+/* ---------- Puan tablosu ---------- */
+.hp-score {
+  display: grid;
+  gap: var(--space-2);
+}
+.hp-score__row {
+  display: grid;
+  grid-template-columns: 28px 1fr auto;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 8px 12px;
+  border-radius: var(--radius-md);
+  background: var(--bg-sunken);
+  border-left: 6px solid var(--house);
+}
+.hp-score__row--turn {
+  outline: 2px solid var(--accent);
+}
+.hp-score__points {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Tur raporu ---------- */
+.hp-fate {
+  display: grid;
+  gap: 6px;
+}
+.hp-fate__title {
+  font-size: 14px;
+  font-weight: 800;
+}
+.hp-fate__words {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.hp-word {
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-sunken);
+  border: 1px solid var(--fate);
+  font-weight: 700;
+}
+.hp-final {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--bg-sunken);
+  text-align: center;
+}
+.hp-final__row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+}
+.hp-final__value {
+  min-width: 2ch;
+  font-family: var(--font-display);
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}

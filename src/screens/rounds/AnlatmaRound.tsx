@@ -6,9 +6,10 @@ import { TabuCardView } from '../../components/game/WordCard';
 import { Spinner } from '../../components/ui';
 import { sendAction } from '../../net/connection';
 import { useGameStore } from '../../store/gameStore';
+import { useIsHp, usePassLimit } from '../../store/selectors';
 import { ListenerBig, ListenerView, PassLine, RoundShell } from './parts';
 
-/** Anlatma modu (60 sn): 1 kelime + 6 yasaklı, 3 pass. */
+/** Anlatma modu (60 sn): 1 kelime + 6 yasaklı. */
 export function AnlatmaRound({ round, role }: { round: RoundPublicState; role: Role }) {
   const card = useGameStore((s) => (s.privateData?.card?.kind === 'tabu' ? s.privateData.card : null));
 
@@ -40,14 +41,15 @@ export function AnlatmaRound({ round, role }: { round: RoundPublicState; role: R
 }
 
 function NarratorControls({ round, card }: { round: RoundPublicState; card: TabuCard | null }) {
-  const left = passesLeft(round.mode, round.passesUsed);
+  const limit = usePassLimit(round.mode);
+  const left = passesLeft(limit, round.passesUsed);
   return (
     <div className="round__actions">
       <ActionButton
         variant="primary"
         size="lg"
         block
-        disabled={!canPass(round.mode, round.passesUsed, card)}
+        disabled={!canPass(limit, round.passesUsed, card)}
         onClick={() => sendAction({ t: 'round:pass' })}
       >
         Pass ({left} hak kaldı)
@@ -62,6 +64,8 @@ function NarratorControls({ round, card }: { round: RoundPublicState; card: Tabu
 
 /** `readOnly`: Gözlemci'nin takım arkadaşı butonları görür ama basamaz (skor zaten Dinleyici bölümünde). */
 function ObserverControls({ round, card, readOnly = false }: { round: RoundPublicState; card: TabuCard | null; readOnly?: boolean }) {
+  // Harry Potter modunda izleyenler paneli görür, düğmeleri hiç görmez.
+  if (useIsHp() && readOnly) return <PassLine round={round} />;
   return (
     <>
       <div className="round__actions round__actions--two">

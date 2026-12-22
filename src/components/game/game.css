@@ -4,14 +4,30 @@
   gap: var(--space-4);
   padding-top: var(--space-2);
 }
-/* Sağ üstteki sabit sayaç içeriği örtmesin */
+/* Rol + mod + sayaç satırı: kaydırınca üstte kalır, sayaç hep görünür ve hiçbir düğmeyi örtmez */
 .round__role {
+  position: sticky;
+  top: var(--safe-top);
+  z-index: 30;
   min-height: 52px;
-  padding-right: 96px;
+  margin: 0 calc(-1 * var(--space-2));
+  padding: 4px var(--space-2);
+  border-radius: 0 0 var(--radius-md) var(--radius-md);
+  background: var(--bg);
+  background: color-mix(in srgb, var(--bg) 82%, transparent);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
   display: flex;
   align-items: center;
   gap: var(--space-2);
+}
+.round__tags {
+  flex: 1;
+  min-width: 0;
+  display: flex;
   flex-wrap: wrap;
+  align-items: center;
+  gap: 4px var(--space-2);
 }
 .round__actions {
   display: grid;
@@ -64,7 +80,7 @@
 }
 .word-card__forbidden li {
   position: relative;
-  padding: 4px 28px;
+  padding: 0;
 }
 .word-card__forbidden li::before {
   content: '✕';
@@ -205,6 +221,13 @@
   gap: 4px;
   vertical-align: middle;
 }
+.pass-meter--many {
+  gap: 3px;
+}
+.pass-meter--many .pass-meter__pip {
+  width: 8px;
+  height: 8px;
+}
 .pass-meter__pip {
   width: 12px;
   height: 12px;
@@ -276,7 +299,8 @@
     opacity: 1;
   }
 }
-.forbidden__btn { all: unset; display: block; width: 100%; cursor: pointer; border-radius: 8px; }
+.forbidden__btn { all: unset; display: block; width: 100%; box-sizing: border-box; padding: 4px 28px; cursor: pointer; border-radius: 8px; }
+.word-card__forbidden li > span { display: block; padding: 4px 28px; }
 .word-card__forbidden li.forbidden--hit {
   background: #22c55e;
   color: #052e16;
@@ -319,7 +343,7 @@
   font-family: var(--font-display);
   font-weight: 800;
   line-height: 1;
-  font-size: clamp(96px, 36vw, 200px);
+  font-size: clamp(72px, min(36vw, 38vh), 200px);
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.02em;
 }
@@ -367,10 +391,10 @@
 }
 /* Sayaç boyutunun 1/3'ü ve 1/2'si */
 .big-stat--third .big-stat__value {
-  font-size: clamp(32px, 12vw, 67px);
+  font-size: clamp(28px, min(12vw, 14vh), 67px);
 }
 .big-stat--half .big-stat__value {
-  font-size: clamp(48px, 18vw, 100px);
+  font-size: clamp(36px, min(18vw, 19vh), 100px);
 }
 .big-stat--low .big-stat__value {
   color: var(--danger);
@@ -389,6 +413,8 @@
   font-size: 13px;
   font-weight: 800;
   color: #8a1f1f;
+  box-sizing: border-box;
+  min-height: 36px;
   padding: 6px 10px;
   border-radius: 10px;
   border: 2px solid rgba(138, 31, 31, 0.35);
@@ -406,4 +432,168 @@
 .draw-word--voided {
   opacity: 0.4;
   text-decoration: line-through;
+}
+
+/* ---------- Kısa ekranlar (iPhone SE, adres çubuğu açık telefonlar): tur düğmeleri kaydırmadan görünsün ---------- */
+@media (max-height: 760px) {
+  .screen:has(.round) {
+    gap: var(--space-2);
+    padding-top: calc(var(--space-2) + var(--safe-top));
+    padding-bottom: calc(var(--space-2) + var(--safe-bottom));
+  }
+  .round {
+    gap: 10px;
+    padding-top: 0;
+  }
+  /* .screen: süre durunca çıkan "Süreyi devam ettir" düğmesi de küçülsün */
+  .screen:has(.round) .btn--lg {
+    min-height: 54px;
+    font-size: 18px;
+    line-height: 1.2;
+  }
+  .round .btn:not(.btn--lg) {
+    min-height: 44px;
+    padding: 8px 12px;
+  }
+  .word-card {
+    padding: var(--space-4) var(--space-3) var(--space-3);
+  }
+  .word-card__main {
+    font-size: clamp(26px, 8vw, 38px);
+    margin-bottom: var(--space-3);
+  }
+  .word-card__forbidden {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 4px 8px;
+  }
+  .word-card__forbidden li {
+    font-size: 17px;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+  .word-card__forbidden li::before {
+    left: 4px;
+  }
+  .forbidden__btn,
+  .word-card__forbidden li > span {
+    padding: 8px 6px 8px 20px;
+  }
+  .triple-card {
+    gap: var(--space-2);
+  }
+  .triple-word {
+    min-height: 56px;
+    padding: 6px 12px;
+    font-size: clamp(18px, 5.4vw, 24px);
+    line-height: 1.15;
+  }
+  .round .tick:not(.tick--static) {
+    width: 44px;
+    height: 44px;
+  }
+  .clue-counter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-3);
+    padding: 4px var(--space-3);
+  }
+  .clue-counter__value {
+    font-size: 44px;
+  }
+  .listener {
+    gap: var(--space-3);
+    padding: var(--space-3) 0;
+  }
+  .draw-panel {
+    gap: var(--space-2);
+  }
+  /* Kalınlık + Silgi / Geri al / Temizle tek satıra sığsın */
+  .draw-panel .draw-toolbar__row {
+    gap: 5px;
+  }
+  .draw-panel .width-btn {
+    width: 32px;
+  }
+  .round .draw-toolbar .btn {
+    min-height: 38px;
+    padding: 6px 7px;
+    font-size: 13px;
+  }
+  .draw-panel .draw-word {
+    padding: 6px 3px;
+    font-size: clamp(12px, 3.6vw, 17px);
+    hyphens: auto;
+  }
+}
+
+/* ---------- Yatay tutulan telefon: kart solda, düğmeler sağda ---------- */
+@media (orientation: landscape) and (max-height: 500px) {
+  .round:has(> .word-card, > .triple-card) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: var(--space-2) var(--space-4);
+  }
+  .round:has(> .word-card, > .triple-card) > * {
+    grid-column: 2;
+  }
+  .round > .round__role {
+    grid-column: 1 / -1;
+  }
+  .round > .word-card,
+  .round > .triple-card {
+    grid-column: 1;
+    grid-row: 2 / span 5;
+  }
+  .word-card__main {
+    font-size: 28px;
+  }
+  .round__role {
+    min-height: 44px;
+  }
+  .draw-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-content: start;
+    gap: var(--space-2) var(--space-4);
+  }
+  .draw-panel > * {
+    grid-column: 2;
+  }
+  .draw-panel > .draw-stage {
+    grid-column: 1;
+    grid-row: 1 / span 5;
+  }
+  .listener {
+    gap: var(--space-2);
+    padding: 0;
+  }
+  .listener__headline:not(.listener__headline--small) {
+    font-size: 22px;
+  }
+  .round .triple-word {
+    font-size: 17px;
+  }
+  .draw-panel .draw-word {
+    font-size: 13px;
+  }
+}
+.listener > * {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+/* 15 Kelime sayacı: uzun ekranlı telefonlarda da denetleyicinin bütün düğmeleri sığsın */
+@media (max-height: 960px) and (max-width: 520px) {
+  .clue-counter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-3);
+    padding: 4px var(--space-3);
+  }
+  .clue-counter__value {
+    font-size: 52px;
+  }
 }

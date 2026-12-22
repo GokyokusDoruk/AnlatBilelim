@@ -25,7 +25,7 @@ export function ListenerDraw() {
     const d = createDisposer();
     const board = new DrawBoard(canvas);
 
-    const fit = () => board.resize(Math.min(MAX_SIDE, wrap.clientWidth));
+    const fit = () => board.resize(Math.min(MAX_SIDE, wrap.clientWidth, Math.max(200, window.innerHeight - 124)));
     fit();
     const ro = new ResizeObserver(fit);
     ro.observe(wrap);

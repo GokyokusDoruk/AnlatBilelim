@@ -1,7 +1,12 @@
+import type { GameType } from '@shared/types';
 import { normalizeRoomCode } from '@shared/validation';
 
-export async function createRoom(): Promise<string> {
-  const res = await fetch('/api/rooms', { method: 'POST' });
+export async function createRoom(gameType: GameType): Promise<string> {
+  const res = await fetch('/api/rooms', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ gameType }),
+  });
   if (!res.ok) throw new Error('Oda oluşturulamadı.');
   const body = (await res.json()) as { code: string };
   return body.code;

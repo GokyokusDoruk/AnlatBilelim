@@ -13,7 +13,7 @@
 import { create } from 'zustand';
 import { subscribeWithSelector } from 'zustand/middleware';
 import type { ServerMessage } from '@shared/protocol';
-import type { RoomSnapshot, RoundPrivateState } from '@shared/types';
+import { perTeam, type RoomSnapshot, type RoundPrivateState } from '@shared/types';
 import type { ConnectionStatus } from '../net/RoomSocket';
 
 type SnapshotFields = Omit<RoomSnapshot, 'code'>;
@@ -41,18 +41,20 @@ const initialState: GameState = {
   notice: null,
   privateData: null,
   hasSnapshot: false,
+  gameType: 'normal',
+  hp: null,
   phase: 'lobby',
   level: 1,
   players: [],
-  board: { positions: { A: 0, B: 0 } },
+  board: { positions: perTeam(0) },
   turnTeam: 'A',
   round: null,
   lastSummary: null,
   winner: null,
   roulette: null,
   summaryAcks: [],
-  teamNames: { A: 'Takım A', B: 'Takım B' },
-  teamCaptains: { A: null, B: null },
+  teamNames: { A: 'Takım A', B: 'Takım B', C: '', D: '' },
+  teamCaptains: perTeam<string | null>(null),
 };
 
 /** JSON eşitliği küçük nesnelerde ucuzdur; değişmemiş dilimin referansını korur. */
@@ -65,6 +67,8 @@ function mergeSnapshot(state: GameState, s: RoomSnapshot): Partial<GameState> {
   return {
     hasSnapshot: true,
     code: s.code,
+    gameType: s.gameType ?? 'normal',
+    hp: keep(state.hp, s.hp ?? null),
     phase: s.phase,
     level: s.level,
     turnTeam: s.turnTeam,

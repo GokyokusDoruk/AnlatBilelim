@@ -12,7 +12,7 @@ interface Props {
 }
 
 /**
- * Sağ üstteki geri sayım. Kendi state'ini tutar; saniyede bir yalnızca
+ * Tur satırının sağındaki geri sayım. Kendi state'ini tutar; saniyede bir yalnızca
  * bu küçük bileşen render olur, ekranın geri kalanı etkilenmez.
  * Gözlemci için tıklanabilir: süreyi durdurur / devam ettirir.
  */

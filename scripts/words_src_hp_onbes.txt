@@ -1,0 +1,55 @@
+# Harry Potter: 15 Kelime (sözle tarif edilen kişi, yer, büyü, nesne ve sahneler)
+# Bir kelime en fazla 2 oyun modunda bulunabilir (build-words.mjs denetler).
+# @1-@4: Normal moda da giren, herkesin tanıyacağı seçme ana kelimeler. @0: yalnızca Harry Potter modu.
+@1
+Harry Potter Filmleri, Büyücü Okulu, Büyücü Düellosu
+@2
+Muggle, Sırlar Odası, Daniel Radcliffe
+@3
+Ravenclaw, Hufflepuff, Sirius Black, Gringotts
+@4
+Melez Prens, Ölüm Yiyen, Diagon Yolu, Zümrüdüanka Yoldaşlığı, Tom Riddle
+@0
+Büyü Yapmak, Harry Potter Kitapları, Hogwarts Binaları, Büyücü Dünyası, Hogwarts'ta İlk Gün, Ron'un Kızıl Saçları, Kötü Büyücü, Büyü Dersi
+Cadılar Bayramı Şöleni, Voldemort'un Burnu, Hogwarts Öğretmenleri, Gizli Geçit, Asa Dükkânı, Baykuş Dükkânı, Harry ile Ron'un Dostluğu, Harry Potter Hayranı
+Dursley Ailesi, Harry'nin Asası, Birinci Sınıf Öğrencisi, Okul Malzemeleri Listesi, Bina Puanı, Ceza Almak
+Quidditch Takım Kaptanı, Şaka Dükkânı, Taşlaşmak, Bina Başkanı, Hogwarts'ta Noel
+Vaftiz Babası, Okul Bekçisi, Yasak Koridor, Yatakhane, Yüzyılın En Genç Arayıcısı, Sınıf Başkanı, Melez
+Çapulcular, Dırdırcı, Sihir Bakanı, Kehanet Salonu, Öğrenciler Başkanı
+Kehanet Küresi
+Şampiyonların Seçilmesi, Slughorn'un Partisi, Ozan Beedle
+# Kişiler
+Narcissa Malfoy, Bayan Figg, Madam Pince, Stan Shunpike, Madam Rosmerta
+# Yaratıklar ve hayvanlar
+Trevor, Pigwidgeon, Errol, Cinperi, Bowtruckle
+# Büyüler
+Reparo, Incendio, Muffliato, Sonorus, Reducto, Bombarda, Diffindo
+Confundo, Impedimenta, Finite Incantatem, Lumos Maxima
+# Nesneler
+Gaunt'ın Yüzüğü, Uzayan Kulaklar, Püfür, Knut, Sickle, Yaşam İksiri, Kurtboğan İksiri
+# Yerler
+Hogsmeade İstasyonu, Mızmız Myrtle'ın Tuvaleti, Sınıf Başkanları Banyosu, Hufflepuff Ortak Salonu, Ravenclaw Kulesi
+Hogwarts Seraları, Hogwarts Kayıkhanesi, Riddle'ın Yetimhanesi, Uçan Halı
+# Dersler, kavramlar ve olaylar
+Tılsım Dersi, Hogwarts: Bir Tarih
+# Oyuncular ve yaratıcılar
+Robert Pattinson, Michael Gambon, Richard Harris, Evanna Lynch, Imelda Staunton, Chris Columbus, Alfonso Cuarón
+David Tennant, James ve Oliver Phelps
+Mads Mikkelsen, Colin Farrell
+Hogwarts Legacy, Harry Potter Stüdyo Turu
+# Film sahneleri
+Hagrid'in Harry'ye Pasta Getirmesi, Dobby'nin Özgür Kalması, Şahgaga'nın Kurtarılması, Snape'in Kurt Adama Siper Olması, Göl Altındaki Görev, Cedric'in Ölümü, Malfoy'un Gelinciğe Dönüşmesi, Harry ile Cho'nun Öpüşmesi
+Umbridge'in Ceza Kalemi, Dumbledore ile Voldemort'un Düellosu, Bill ile Fleur'un Düğünü, Gringotts Soygunu, Yasak Ormanda Teslim Olmak
+# Yaratıklar
+Gulyabani
+# Kavramlar ve olaylar
+Astronomi Dersi, Kardeş Asalar
+Quidditch Hakemi, Yüz Elli Puan, Cisimlenme Ehliyeti
+Yedi Hortkuluk, Annesinin Sevgisi
+Ölüm Yiyen Baskını, En Çekici Gülümseme Ödülü, Ölüm Günü Partisi, Seçmen Şapka'nın Şarkısı
+# Sahneler
+Harry'nin Kapıya Bırakılması, Neville'in Arkadaşlarına Karşı Çıkması, Son Dakikada Verilen Puanlar, Norbert'in Yumurtadan Çıkması, Kapının Harry'ye Kapanması, Lockhart'ın Hafızasını Kaybetmesi, Hagrid'in Azkaban'a Götürülmesi
+Ginny'nin Kurtarılması, Hermione'nin Taşlaşması, Şişman Hanım'ın Kaçması, Scabbers'ın Pettigrew Çıkması, Trende Ruh Emici, Snape'e Üç Asayla Saldırmak, Harry'nin Adının Kadehten Çıkması
+Ron ile Harry'nin Küsmesi, Hermione'nin Merdivenden İnişi, Kampın Ateşe Verilmesi, Sahte Moody'nin Yakalanması, Harry'nin Mahkemesi, Arthur'a Yılan Saldırısı, Testralle Londra'ya Uçmak
+Kehanetin Kırılması, Draco'nun Asayı İndirmesi, Hedwig'in Ölümü, Bakanlığa Kılık Değiştirip Girmek, Ron'un Ayrılıp Dönmesi, Harry'nin Anne Babasının Mezarı, Hermione'nin İşkence Görmesi
+İhtiyaç Odası'nın Yanması, Narcissa'nın Yalan Söylemesi, King's Cross'ta Dumbledore

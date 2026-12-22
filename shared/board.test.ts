@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ALL_MODES, advance, bonusSecondsFor, canPass, passCost, passesLeft, roundDurationSec, stepKind } from './board';
+import { ALL_MODES, advance, bonusSecondsFor, canPass, passCost, passesLeft, passLimit, roundDurationSec, stepKind } from './board';
 import type { TabuCard, TripleCard } from './types';
 
 const tabu: TabuCard = { kind: 'tabu', word: 'x', forbidden: ['a', 'b', 'c', 'd', 'e', 'f'], hit: [false, false, false, false, false, false] };
@@ -31,13 +31,20 @@ describe('tahta kuralları', () => {
     expect(passCost(triple([true, false, false], [false, true, false]))).toBe(1); // iptal edilen sayılmaz
   });
 
+  it('tur başına pass hakkı: Normal 3, Harry Potter 10', () => {
+    for (const mode of ALL_MODES) {
+      expect(passLimit(mode, 'normal')).toBe(3);
+      expect(passLimit(mode, 'hp')).toBe(10);
+    }
+  });
+
   it('kalan hak maliyetten azsa pass kapalı', () => {
-    expect(passesLeft('cizme', 1)).toBe(2);
-    expect(canPass('cizme', 1, triple([false, false, false]))).toBe(false);
-    expect(canPass('cizme', 1, triple([true, false, false]))).toBe(true);
-    expect(canPass('anlatma', 2, tabu)).toBe(true);
-    expect(canPass('anlatma', 3, tabu)).toBe(false);
-    expect(canPass('anlatma', 0, null)).toBe(false);
+    expect(passesLeft(3, 1)).toBe(2);
+    expect(canPass(3, 1, triple([false, false, false]))).toBe(false);
+    expect(canPass(3, 1, triple([true, false, false]))).toBe(true);
+    expect(canPass(3, 2, tabu)).toBe(true);
+    expect(canPass(3, 3, tabu)).toBe(false);
+    expect(canPass(3, 0, null)).toBe(false);
   });
 });
 

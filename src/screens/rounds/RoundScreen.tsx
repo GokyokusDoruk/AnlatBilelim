@@ -1,4 +1,4 @@
-import { useMyRole, useRound } from '../../store/selectors';
+import { useIsHp, useMyRole, useRound } from '../../store/selectors';
 import { StepBar } from '../../components/game/StepBar';
 import { AnlatmaRound } from './AnlatmaRound';
 import { TripleRound } from './TripleRound';
@@ -7,12 +7,13 @@ import { TripleRound } from './TripleRound';
 export function RoundScreen() {
   const round = useRound();
   const role = useMyRole();
+  const isHp = useIsHp();
   if (!round || !role) return null;
   const screen = round.mode === 'anlatma' ? <AnlatmaRound round={round} role={role} /> : <TripleRound round={round} role={role} />;
   return (
-    <div style={role === 'listener' ? { paddingBottom: 50 } : undefined}>
+    <div className={role === 'listener' && !isHp ? 'above-stepbar' : undefined}>
       {screen}
-      {role === 'listener' ? <StepBar /> : null}
+      {role === 'listener' && !isHp ? <StepBar /> : null}
     </div>
   );
 }

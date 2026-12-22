@@ -3,7 +3,8 @@
  * render'ı önler. Bileşenler store'un tamamına ASLA abone olmamalıdır.
  */
 import { useShallow } from 'zustand/react/shallow';
-import type { Player, Role, TeamId } from '@shared/types';
+import { passLimit } from '@shared/board';
+import type { GameMode, Player, Role, TeamId } from '@shared/types';
 import { useGameStore } from './gameStore';
 
 export const usePhase = () => useGameStore((s) => s.phase);
@@ -11,6 +12,10 @@ export const useConnectionStatus = () => useGameStore((s) => s.status);
 export const useRoomCode = () => useGameStore((s) => s.code);
 export const useNotice = () => useGameStore((s) => s.notice);
 export const useRound = () => useGameStore((s) => s.round);
+/** Anlatıcı'nın bu turdaki toplam pass hakkı. */
+export const usePassLimit = (mode: GameMode) => useGameStore((s) => passLimit(mode, s.gameType));
+export const useIsHp = () => useGameStore((s) => s.gameType === 'hp');
+export const useHp = () => useGameStore((s) => s.hp);
 export const useBoard = () => useGameStore((s) => s.board);
 
 export const useSelf = (): Player | undefined =>

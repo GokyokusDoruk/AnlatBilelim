@@ -24,7 +24,7 @@ Girişte **Normal** veya **Harry Potter** seçilir. Harry Potter modu haritasız
 - Birincilikte eşitlik: yalnızca eşit takımlar birer Anlatma oynar, bozulana kadar sürer.
 
 ## Kelimeler
-`scripts/words_src_hp_<mod>.txt`; `@1`-`@4` bölümleri Normal modun o seviyesine de girer, `@0` yalnızca Harry Potter modundadır.
+`scripts/words_src_hp_<mod>.txt`; `@1`-`@4` bölümleri Normal modun o seviyesine de girer (yalnızca herkesin tanıyacağı seçme ana kelimeler), `@0` yalnızca Harry Potter modundadır.
 
 ## Kapsam dışı
 Normal modun kural ve hataları; resmi logo veya film görselleri.

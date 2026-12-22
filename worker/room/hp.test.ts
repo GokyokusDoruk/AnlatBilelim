@@ -364,14 +364,14 @@ describe('kelimeler', () => {
     expect(count.size).toBeGreaterThanOrEqual(1290);
   });
 
-  it('Harry Potter kelimeleri Normal modun her seviyesine %3-8 oranında karışır', () => {
+  it('Normal moda yalnızca az sayıda seçme Harry Potter kelimesi karışır', () => {
     for (const mode of ['anlatma', 'cizme', 'kukla', 'onbes'] as const) {
       const of = (x: string | { word: string }) => wordKey(typeof x === 'string' ? x : x.word);
       const pool = new Set((WORDS.hp[mode] as readonly (string | { word: string })[]).map(of));
       for (const list of WORDS[mode] as readonly (readonly (string | { word: string })[])[]) {
-        const share = list.filter((x) => pool.has(of(x))).length / list.length;
-        expect(share).toBeGreaterThan(0.03);
-        expect(share).toBeLessThan(0.08);
+        const n = list.filter((x) => pool.has(of(x))).length;
+        expect(n).toBeGreaterThanOrEqual(3);
+        expect(n).toBeLessThanOrEqual(20); // Normal'de önceden de bulunan ortak kelimeler (Kazan, Vampir...) dahil
       }
     }
   });

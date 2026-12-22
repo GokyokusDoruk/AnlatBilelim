@@ -1,42 +1,43 @@
 # Harry Potter: Kukla (bedenle, konuşmadan canlandırılabilen eylem, büyü, karakter ve sahneler)
 # Bir kelime en fazla 2 oyun modunda bulunabilir (build-words.mjs denetler).
+# @1-@4: Normal moda da giren, herkesin tanıyacağı seçme ana kelimeler. @0: yalnızca Harry Potter modu.
 @1
 Süpürgeyle Uçmak
 Asa Sallamak
 Kazan Karıştırmak
 İksir İçmek
-Büyücü Şapkası Takmak
-Pelerinle Görünmez Olmak
-Baykuştan Mektup Almak
-Büyü Kitabı Okumak
 @2
+Pelerinle Görünmez Olmak
+Asayla Düello Yapmak
+Ejderhadan Kaçmak
+Kurt Adama Dönüşmek
+@3
 Altın Snitch'i Yakalamak
 Duvardan Perona Geçmek
-Asayla Düello Yapmak
-Kurt Adama Dönüşmek
-Ejderhadan Kaçmak
+Kristal Küreye Bakmak
+Baykuştan Mektup Almak
+@4
+Dobby'ye Çorap Vermek
+Seçmen Şapkayı Beklemek
+Zamanı Geri Çevirmek
+Yılanla Konuşmak
+@0
+Büyücü Şapkası Takmak
+Büyü Kitabı Okumak
 Tüyü Havaya Kaldırmak
 Sihirbaz Satrancı Oynamak
-Yılanla Konuşmak
-@3
 Bozuk Süpürgede Tutunmak
 Adamotu Sökmek
-Dobby'ye Çorap Vermek
 Hipogrif'e Selam Vermek
 Uçan Araba Kullanmak
 Ruh Emiciden Kaçmak
-Seçmen Şapkayı Beklemek
 Tuvaletteki Trolle Dövüşmek
-@4
 Sümüklü Böcek Kusmak
-Zamanı Geri Çevirmek
 Şans İksiri İçmek
 Ateş Kadehine Kâğıt Atmak
 Çığırtkan Açmak
-Kristal Küreye Bakmak
 Kelid Aynasına Bakmak
 Uçuç Tozuyla Yolculuk Etmek
-@0
 # Karakterler
 Hermione Granger
 Ron Weasley

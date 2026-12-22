@@ -1,22 +1,26 @@
 # Harry Potter: 15 Kelime (sözle tarif edilen kişi, yer, büyü, nesne ve sahneler)
 # Bir kelime en fazla 2 oyun modunda bulunabilir (build-words.mjs denetler).
+# @1-@4: Normal moda da giren, herkesin tanıyacağı seçme ana kelimeler. @0: yalnızca Harry Potter modu.
 @1
-Büyücü Okulu, Büyü Yapmak, Harry Potter Filmleri, Harry Potter Kitapları, Hogwarts Binaları, Büyücü Dünyası, Hogwarts'ta İlk Gün, Ron'un Kızıl Saçları
-Kötü Büyücü, Büyücü Düellosu, Büyü Dersi, Cadılar Bayramı Şöleni, Voldemort'un Burnu, Hogwarts Öğretmenleri, Gizli Geçit, Asa Dükkânı
-Baykuş Dükkânı, Harry ile Ron'un Dostluğu, Harry Potter Hayranı, Hogwarts'a Kabul Edilmek, Gryffindor Takımı
+Harry Potter Filmleri, Büyücü Okulu, Büyücü Düellosu
 @2
-Dursley Ailesi, Harry'nin Asası, Birinci Sınıf Öğrencisi, Okul Malzemeleri Listesi, Bina Puanı, Ceza Almak, Hogwarts Arabaları, Quidditch Takım Kaptanı
-Büyücü Parası, Şaka Dükkânı, Taşlaşmak, Kütüphanede Araştırma, Bina Başkanı, Hogwarts'ta Noel, Vaftiz Babası, Okul Bekçisi
-Yasak Koridor, Yetim Harry, Yatakhane, Yüzyılın En Genç Arayıcısı
+Muggle, Sırlar Odası, Daniel Radcliffe
 @3
-Sınıf Başkanı, Melez, Çapulcular, Dırdırcı, Sihir Bakanı, Kehanet Salonu
-Envaigöz, Tükürenbilye, Öğrenciler Başkanı, F.Y.B.S. Sınavları, Burunkanatan Nugat, Bayıltan Lezzetler, Kusma Pastili, Kaytartan Çerez Kutusu
-Anlık Karanlık Tozu, Gösterişli Parlamalar, Sahte Galleon, Kehanet Küresi, Bakanlık Atriyumu, Şampiyonların Seçilmesi, Slughorn'un Partisi
+Ravenclaw, Hufflepuff, Sirius Black, Gringotts
 @4
-Zihinbend, Zihnefend, Ozan Beedle, Dürüstlük Dürterölçer, Düşman Camı, Gösterici, Sır Sezici, Susturucu Tüy
-Otomatik Cevap Tüyü, Kendini Karan Oyun Kartları, Gubraithia Ateşi, Çağlar Boyunca Quidditch, En Karanlık Sanatın Sırları, Septima Vector, Aurora Sinistra, Madam Malkin
-Aidan Lynch, Rodolphus Lestrange, Augustus Rookwood, Hestia Jones, Emmeline Vance, Sturgis Podmore, Obscurus
+Melez Prens, Ölüm Yiyen, Diagon Yolu, Zümrüdüanka Yoldaşlığı, Tom Riddle
 @0
+Büyü Yapmak, Harry Potter Kitapları, Hogwarts Binaları, Büyücü Dünyası, Hogwarts'ta İlk Gün, Ron'un Kızıl Saçları, Kötü Büyücü, Büyü Dersi
+Cadılar Bayramı Şöleni, Voldemort'un Burnu, Hogwarts Öğretmenleri, Gizli Geçit, Asa Dükkânı, Baykuş Dükkânı, Harry ile Ron'un Dostluğu, Harry Potter Hayranı
+Hogwarts'a Kabul Edilmek, Gryffindor Takımı, Dursley Ailesi, Harry'nin Asası, Birinci Sınıf Öğrencisi, Okul Malzemeleri Listesi, Bina Puanı, Ceza Almak
+Hogwarts Arabaları, Quidditch Takım Kaptanı, Büyücü Parası, Şaka Dükkânı, Taşlaşmak, Kütüphanede Araştırma, Bina Başkanı, Hogwarts'ta Noel
+Vaftiz Babası, Okul Bekçisi, Yasak Koridor, Yetim Harry, Yatakhane, Yüzyılın En Genç Arayıcısı, Sınıf Başkanı, Melez
+Çapulcular, Dırdırcı, Sihir Bakanı, Kehanet Salonu, Envaigöz, Tükürenbilye, Öğrenciler Başkanı, F.Y.B.S. Sınavları
+Burunkanatan Nugat, Bayıltan Lezzetler, Kusma Pastili, Kaytartan Çerez Kutusu, Anlık Karanlık Tozu, Gösterişli Parlamalar, Sahte Galleon, Kehanet Küresi
+Bakanlık Atriyumu, Şampiyonların Seçilmesi, Slughorn'un Partisi, Zihinbend, Zihnefend, Ozan Beedle, Dürüstlük Dürterölçer, Düşman Camı
+Gösterici, Sır Sezici, Susturucu Tüy, Otomatik Cevap Tüyü, Kendini Karan Oyun Kartları, Gubraithia Ateşi, Çağlar Boyunca Quidditch, En Karanlık Sanatın Sırları
+Septima Vector, Aurora Sinistra, Madam Malkin, Aidan Lynch, Rodolphus Lestrange, Augustus Rookwood, Hestia Jones, Emmeline Vance
+Sturgis Podmore, Obscurus
 # Kişiler
 Narcissa Malfoy, Bayan Figg, Madam Pince, Stan Shunpike, Madam Rosmerta, Frank Longbottom, Millicent Bulstrode, Alicia Spinnet
 Michael Corner, Terry Boot, Anthony Goldstein, Roger Davies, Dennis Creevey, Demelza Robins, Alice Longbottom, Amelia Bones
@@ -36,10 +40,10 @@ Aresto Momentum, Ascendio, Aparecium, Dissendium, Brackium Emendo, Flipendo, Fer
 # Nesneler
 Gaunt'ın Yüzüğü, Uzayan Kulaklar, Püfür, Knut, Sickle, Yaşam İksiri, Kurtboğan İksiri
 # Yerler
-Dervish ve Banges, Scrivenshaft'ın Tüy Kalem Dükkânı, Eeylops Baykuş Dükkânı, Kaliteli Quidditch Eşyaları, Gambol ve Japes, Ilvermorny, Castelobruxo
-Mahoutokoro, Uagadou, Koldovstoretz, Hogsmeade İstasyonu, Mızmız Myrtle'ın Tuvaleti, Sınıf Başkanları Banyosu, Hufflepuff Ortak Salonu, Ravenclaw Kulesi
-Kehanet Sınıfı, Hogwarts Seraları, Hogwarts Kayıkhanesi, Hogwarts Avlusu, Bakanlık Mahkemesi, Riddle'ın Yetimhanesi, Uçan Halı, Ölüm Odası
-Zaman Odası, Aşk Odası
+Dervish ve Banges, Scrivenshaft'ın Tüy Kalem Dükkânı, Eeylops Baykuş Dükkânı, Kaliteli Quidditch Eşyaları, Gambol ve Japes, Ilvermorny, Castelobruxo, Mahoutokoro
+Uagadou, Koldovstoretz, Hogsmeade İstasyonu, Mızmız Myrtle'ın Tuvaleti, Sınıf Başkanları Banyosu, Hufflepuff Ortak Salonu, Ravenclaw Kulesi, Kehanet Sınıfı
+Hogwarts Seraları, Hogwarts Kayıkhanesi, Hogwarts Avlusu, Bakanlık Mahkemesi, Riddle'ın Yetimhanesi, Uçan Halı, Ölüm Odası, Zaman Odası
+Aşk Odası
 # Dersler, kavramlar ve olaylar
 Tılsım Dersi, Birinci Büyücü Savaşı, Hogwarts: Bir Tarih
 # Oyuncular ve yaratıcılar
@@ -57,9 +61,9 @@ Demiguise, Erumpent, Kelpi, Zouwu, Grindylow, Gulyabani, Yer Cücesi
 # Kavramlar ve olaylar
 Aritmansi, Astronomi Dersi, Antik Rünler, Metamorfmagus, Asa Özü, Anka Teleği, Ejderha Yüreği, Kardeş Asalar
 Kan Haini, Likantropi, Obliviatör, Quidditch Hakemi, Yüz Elli Puan, Wronski Aldatmacası, Bludger Darbesi, Cisimlenme Ehliyeti
-Reşit Olmayan Büyücülük, Uluslararası Gizlilik Tüzüğü, Birinci Görev, İkinci Görev, Üçüncü Görev, Yedi Hortkuluk, Ruhun Bölünmesi
-Annesinin Sevgisi, Potterwatch, Ölüm Yiyen Baskını, Kapanışta Açılırım, En Çekici Gülümseme Ödülü, Peeves'in Şarkısı, Mungo'da Noel, Ölüm Günü Partisi
-Seçmen Şapka'nın Şarkısı, Asanın Sadakati
+Reşit Olmayan Büyücülük, Uluslararası Gizlilik Tüzüğü, Birinci Görev, İkinci Görev, Üçüncü Görev, Yedi Hortkuluk, Ruhun Bölünmesi, Annesinin Sevgisi
+Potterwatch, Ölüm Yiyen Baskını, Kapanışta Açılırım, En Çekici Gülümseme Ödülü, Peeves'in Şarkısı, Mungo'da Noel, Ölüm Günü Partisi, Seçmen Şapka'nın Şarkısı
+Asanın Sadakati
 # Sahneler
 Harry'nin Kapıya Bırakılması, Hagrid'in Dudley'ye Kuyruk Takması, Neville'in Arkadaşlarına Karşı Çıkması, Son Dakikada Verilen Puanlar, Norbert'in Yumurtadan Çıkması, Kapının Harry'ye Kapanması, Lockhart'ın Hafızasını Kaybetmesi, Hagrid'in Azkaban'a Götürülmesi
 Ginny'nin Kurtarılması, Hermione'nin Taşlaşması, Şişman Hanım'ın Kaçması, Scabbers'ın Pettigrew Çıkması, Trende Ruh Emici, Snape'e Üç Asayla Saldırmak, Zamanda Geri Gidip Kurtarmak, Harry'nin Adının Kadehten Çıkması

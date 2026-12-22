@@ -104,7 +104,7 @@ Girişte oyun türü seçilir (`gameType`: `normal` | `hp`), kodla girenler odan
 - Harita, çark ve seviye yoktur. 2-4 bina, bina başına (en kalabalık bina × 2) tur.
 - Tur sonunda kelime raporu herkese gösterilir; denetleyicinin onayladığı puan geçerlidir.
 - Görünüm `src/theme/hp.css` içindeki `[data-theme='hp']` değişkenlerinden gelir, ekranlar `src/screens/hp/` altındadır.
-- Kelimeler `scripts/words_src_hp_<mod>.txt`: `@1`-`@4` bölümleri Normal modun o seviyesine de karışır, `@0` yalnızca bu modda çıkar. `npm run words:build` ayrıca `docs/harry-potter-kelimeler.md` tablosunu yeniler. Aynı kelime en fazla 2 oyun modunda bulunabilir; betik fazlasını reddeder.
+- Kelimeler `scripts/words_src_hp_<mod>.txt`: `@1`-`@4` bölümleri Normal modun o seviyesine de karışır (yalnızca herkesin tanıyacağı seçme ana kelimeler), `@0` yalnızca bu modda çıkar. `npm run words:build` ayrıca `docs/harry-potter-kelimeler.md` tablosunu yeniler. Aynı kelime en fazla 2 oyun modunda bulunabilir; betik fazlasını reddeder.
 
 ## Kelime havuzu
 
